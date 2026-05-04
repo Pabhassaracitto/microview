@@ -6,6 +6,8 @@ import 'package:microview/data/models/child_profile.dart';
 // Note: In a real project, we would also have ChildBitProgress
 // For now, focusing on the ones requested in the prompt steps.
 
+import 'package:microview/data/models/child_bit_progress.dart';
+
 class HiveSetup {
   static const String bitsBox = 'bits';
   static const String profilesBox = 'profiles';
@@ -22,7 +24,9 @@ class HiveSetup {
     if (!Hive.isAdapterRegistered(1)) {
       Hive.registerAdapter(BitAdapter());
     }
-    // Type IDs 2 for ChildBitProgress would go here
+    if (!Hive.isAdapterRegistered(2)) {
+      Hive.registerAdapter(ChildBitProgressAdapter());
+    }
     if (!Hive.isAdapterRegistered(3)) {
       Hive.registerAdapter(ChildProfileAdapter());
     }
@@ -37,7 +41,7 @@ class HiveSetup {
     await Future.wait([
       Hive.openBox<Bit>(bitsBox),
       Hive.openBox<ChildProfile>(profilesBox),
-      Hive.openBox(progressBox), // Generic map for simplicity in this example
+      Hive.openBox<ChildBitProgress>(progressBox),
       Hive.openBox(settingsBox),
     ]);
   }
@@ -45,7 +49,7 @@ class HiveSetup {
   static Future<void> clearAll() async {
     await Hive.box<Bit>(bitsBox).clear();
     await Hive.box<ChildProfile>(profilesBox).clear();
-    await Hive.box(progressBox).clear();
+    await Hive.box<ChildBitProgress>(progressBox).clear();
     await Hive.box(settingsBox).clear();
   }
 }

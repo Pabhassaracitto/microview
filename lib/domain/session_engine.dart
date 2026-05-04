@@ -1,7 +1,9 @@
 import 'dart:async';
 import 'dart:math';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:microview/data/models/models.dart';
+import 'package:microview/data/models/bit.dart';
+import 'package:microview/data/models/session_config.dart';
+import 'package:microview/core/providers/repository_providers.dart';
 import 'package:microview/core/constants/doman_constants.dart';
 
 enum SessionState { idle, running, paused, completed }
@@ -23,23 +25,31 @@ class SessionProgress {
 class SessionEngine extends StateNotifier<SessionProgress> {
   final Ref _ref;
 
-  SessionEngine(this._ref) : super(const SessionProgress(
-    currentIndex: 0,
-    totalCards: 0,
-    state: SessionState.idle,
-  ));
+  SessionEngine(this._ref)
+      : super(const SessionProgress(
+          currentIndex: 0,
+          totalCards: 0,
+          state: SessionState.idle,
+        ));
 
   Timer? _timer;
   List<Bit> _bits = [];
   SessionConfig? _config;
 
   void startSession(List<Bit> bits, [SessionConfig? config]) {
-    _bits = bits;
+    if (bits.isEmpty) return;
+
     _config = config;
+    _bits = bits;
+
+    if (_config != null && _config!.maxCards < _bits.length) {
+      _bits = _bits.sublist(0, _config!.maxCards);
+    }
+
     state = SessionProgress(
       currentIndex: 0,
-      totalCards: bits.length,
-      currentBit: bits[0],
+      totalCards: _bits.length,
+      currentBit: _bits[0],
       state: SessionState.running,
     );
     _scheduleNext();
@@ -47,15 +57,20 @@ class SessionEngine extends StateNotifier<SessionProgress> {
 
   void _scheduleNext() {
     _timer?.cancel();
-    _timer = Timer(const Duration(milliseconds: DomanConstants.defaultCardDisplayMs), () {
+    final speed = _config?.speedMs ?? DomanConstants.defaultCardDisplayMs;
+    _timer = Timer(Duration(milliseconds: speed), () {
       _advance();
     });
   }
 
   void _advance() async {
-    final nextIndex = state.currentIndex + 1;
+    if (state.currentBit != null && _config != null) {
+      final progressRepo = _ref.read(progressRepositoryProvider);
+      await progressRepo.recordView(
+          _config!.childProfileId, state.currentBit!.id);
+    }
 
-    // TODO: Record view in ProgressRepository if implemented
+    final nextIndex = state.currentIndex + 1;
 
     if (nextIndex >= state.totalCards) {
       if (_config != null) {
@@ -66,6 +81,7 @@ class SessionEngine extends StateNotifier<SessionProgress> {
       state = SessionProgress(
         currentIndex: state.totalCards,
         totalCards: state.totalCards,
+        currentBit: null,
         state: SessionState.completed,
       );
       return;
@@ -87,4 +103,6 @@ class SessionEngine extends StateNotifier<SessionProgress> {
   }
 }
 
-final sessionEngineProvider = StateNotifierProvider<SessionEngine, SessionProgress>((ref) => SessionEngine(ref));
+final sessionEngineProvider =
+    StateNotifierProvider<SessionEngine, SessionProgress>(
+        (ref) => SessionEngine(ref));

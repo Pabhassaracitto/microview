@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:microview/presentation/screens/home/home_screen.dart';
 import 'package:microview/presentation/screens/session/session_screen.dart';
 
-class MicroViewApp extends StatelessWidget {
-  const MicroViewApp({super.key});
+class MicroView extends StatelessWidget {
+  const MicroView({super.key});
 
   @override
   Widget build(BuildContext context) {

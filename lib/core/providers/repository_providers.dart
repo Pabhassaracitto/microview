@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:microview/data/repositories/bit_repository.dart';
 import 'package:microview/data/repositories/profile_repository.dart';
+import 'package:microview/data/repositories/progress_repository.dart';
 import 'package:microview/data/models/child_profile.dart';
 
 final bitRepositoryProvider = Provider<BitRepository>((ref) {
@@ -11,10 +12,8 @@ final profileRepositoryProvider = Provider<ProfileRepository>((ref) {
   return ProfileRepository();
 });
 
-// For simplicity, we define a basic progress repository as a provider here too
-// In a full app this would be a separate file
-final progressRepositoryProvider = Provider<dynamic>((ref) {
-  return null; // TODO: Implement ProgressRepository properly if needed
+final progressRepositoryProvider = Provider<ProgressRepository>((ref) {
+  return ProgressRepository();
 });
 
 final activeProfileProvider = StreamProvider<ChildProfile?>((ref) {

@@ -10,10 +10,10 @@ import 'package:microview/core/providers/repository_providers.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  
+
   // Initialize Hive and Adapters
   await HiveSetup.initialize();
-  
+
   // Initialize Services
   await NotificationService.initialize();
 
@@ -63,6 +63,6 @@ class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
       );
     }
 
-    return const MicroViewApp();
+    return const MicroView();
   }
 }
