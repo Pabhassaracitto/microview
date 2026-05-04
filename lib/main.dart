@@ -41,12 +41,24 @@ class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
   }
 
   Future<void> _initializeApp() async {
+    print("--- Khởi tạo Ứng dụng ---");
+
     final bitRepo = ref.read(bitRepositoryProvider);
-    final seedService = SeedDataService(bitRepo);
+    final profileRepo = ref.read(profileRepositoryProvider);
+    final seedService = SeedDataService(bitRepo, profileRepo);
+
+    print("Trước khi seed - Bits: ${bitRepo.totalCount}");
+    print("Trước khi seed - Profiles: ${profileRepo.getAll().length}");
 
     if (!seedService.isSeeded) {
       await seedService.loadStarterPack();
     }
+
+    // Đảm bảo Profile luôn được seed nếu trống
+    await seedService.seedProfileIfEmpty(profileRepo);
+
+    print("Sau khi seed - Bits: ${bitRepo.totalCount}");
+    print("Sau khi seed - Profiles: ${profileRepo.getAll().length}");
 
     setState(() => _isInitialized = true);
   }

@@ -32,3 +32,4 @@ flutter:
   assets:
     - assets/bits/
     - assets/audio/
+    - assets/data/

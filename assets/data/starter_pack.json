@@ -8,9 +8,122 @@
     "image": "https://images.unsplash.com/photo-1626078330364-b52b2b938361?q=80&w=1000&auto=format&fit=crop",
     "audio_vi": "biology/insects/cicada_001_vi.mp3",
     "intelligence_programs": [
-      {"level": 1, "fact": "Khi nhiều con ve đập cánh cùng lúc, âm thanh phát ra nghe như tiếng nhạc"},
-      {"level": 2, "fact": "Ve trưởng thành không ăn gì; ở giai đoạn nhộng, chúng uống nhựa từ rễ cây"},
-      {"level": 3, "fact": "Nhộng ve sống trong đất từ 13-17 năm trước khi lên mặt đất"}
+      {
+        "level": 1,
+        "fact": "Khi nhiều con ve đập cánh cùng lúc, âm thanh phát ra nghe như tiếng nhạc"
+      },
+      {
+        "level": 2,
+        "fact": "Ve trưởng thành không ăn gì; ở giai đoạn nhộng, chúng uống nhựa từ rễ cây"
+      },
+      {
+        "level": 3,
+        "fact": "Nhộng ve sống trong đất từ 13-17 năm trước khi lên mặt đất"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_elephant_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Voi châu Phi",
+    "name_en": "African Elephant",
+    "image": "biology/mammals/elephant_001.webp",
+    "audio_vi": "biology/mammals/elephant_001_vi.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Voi là động vật có vú lớn nhất trên cạn"
+      },
+      {
+        "level": 2,
+        "fact": "Voi ăn cỏ, lá cây và trái cây"
+      },
+      {
+        "level": 3,
+        "fact": "Voi sống ở châu Phi và châu Á"
+      },
+      {
+        "level": 4,
+        "fact": "Voi có thể cao tới 4 mét"
+      },
+      {
+        "level": 5,
+        "fact": "Voi có ngà làm từ ngà voi"
+      },
+      {
+        "level": 6,
+        "fact": "Voi sống theo đàn do con cái dẫn đầu"
+      },
+      {
+        "level": 7,
+        "fact": "Voi có trí nhớ rất tốt"
+      },
+      {
+        "level": 8,
+        "fact": "Voi có thể dùng vòi để uống nước"
+      },
+      {
+        "level": 9,
+        "fact": "Voi giao tiếp bằng âm thanh tần số thấp"
+      },
+      {
+        "level": 10,
+        "fact": "Lớp: Thú | Bộ: Có vòi | Họ: Elephantidae | Chi: Loxodonta | Loài: L.africana"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "geo_country_vietnam_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Việt Nam",
+    "name_en": "Vietnam",
+    "image": "geography/countries/vietnam_001.webp",
+    "audio_vi": "geography/countries/vietnam_001_vi.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Việt Nam nằm ở Đông Nam Á"
+      },
+      {
+        "level": 2,
+        "fact": "Thủ đô của Việt Nam là Hà Nội"
+      },
+      {
+        "level": 3,
+        "fact": "Việt Nam có bờ biển dài hơn 3.200 km"
+      },
+      {
+        "level": 4,
+        "fact": "Hoa sen là quốc hoa của Việt Nam"
+      },
+      {
+        "level": 5,
+        "fact": "Việt Nam nổi tiếng với phở"
+      },
+      {
+        "level": 6,
+        "fact": "Việt Nam có 54 dân tộc"
+      },
+      {
+        "level": 7,
+        "fact": "Vịnh Hạ Long là di sản thế giới"
+      },
+      {
+        "level": 8,
+        "fact": "Việt Nam giành độc lập năm 1945"
+      },
+      {
+        "level": 9,
+        "fact": "Việt Nam gia nhập ASEAN năm 1995"
+      },
+      {
+        "level": 10,
+        "fact": "Việt Nam là quốc gia thứ 2 ở Đông Nam Á gia nhập Liên Hợp Quốc"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   }
