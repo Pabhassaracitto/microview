@@ -1,0 +1,1965 @@
+════════════════════════════════════════════════════════════════════════════════
+                         FLUTTER PROJECT EXPORT
+════════════════════════════════════════════════════════════════════════════════
+ Generated: 2026-05-04T16:12:58.988Z
+ Project:   e:\PROJECTS\microview
+════════════════════════════════════════════════════════════════════════════════
+
+════════════════════════════════════════════════════════════════════════════════
+                              CODE CONTENT
+════════════════════════════════════════════════════════════════════════════════
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: assets/data/starter_pack.json
+ Size: 0.75 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+[
+  {
+    "id": "bio_insect_cicada_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Ve sầu định kỳ",
+    "name_en": "Periodical Cicada",
+    "image": "https://images.unsplash.com/photo-1626078330364-b52b2b938361?q=80&w=1000&auto=format&fit=crop",
+    "audio_vi": "biology/insects/cicada_001_vi.mp3",
+    "intelligence_programs": [
+      {"level": 1, "fact": "Khi nhiều con ve đập cánh cùng lúc, âm thanh phát ra nghe như tiếng nhạc"},
+      {"level": 2, "fact": "Ve trưởng thành không ăn gì; ở giai đoạn nhộng, chúng uống nhựa từ rễ cây"},
+      {"level": 3, "fact": "Nhộng ve sống trong đất từ 13-17 năm trước khi lên mặt đất"}
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  }
+]
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/core/constants/app_colors.dart
+ Size: 0.48 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+
+class AppColors {
+  static const primary = Color(0xFF4CAF50);
+  static const secondary = Color(0xFF8BC34A);
+  static const background = Color(0xFFF8F9FA);
+  static const white = Colors.white;
+  static const textPrimary = Color(0xFF333333);
+  static const textSecondary = Color(0xFF757575);
+}
+
+class AppStrings {
+  static const appName = 'MicroView';
+  static const startSession = 'Bắt đầu ngay';
+  static const nextSession = 'Buổi tiếp theo';
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/core/constants/doman_constants.dart
+ Size: 0.58 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+class DomanConstants {
+  DomanConstants._();
+
+  // === SESSION ENGINE ===
+  static const int defaultCardDisplayMs = 800;
+  static const int minCardDisplayMs = 500;
+  static const int maxCardDisplayMs = 2000;
+
+  static const int defaultCardsPerSession = 10;
+  static const int maxCardsPerSession = 30;
+  static const int sessionsPerDay = 3;
+
+  // === BIT LIFECYCLE ===
+  static const int defaultViewsToRetire = 30;
+  static const int fastLearnerViewsToRetire = 15;
+  static const int reintroduceCooldownDays = 30;
+
+  // === VIEWING DISTANCE ===
+  static const double recommendedDistanceCm = 45.0;
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/core/constants/realm_data.dart
+ Size: 1.12 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+enum RealmId {
+  biology, history, geography, music, art, mathematics, anatomy, science, language, literature,
+}
+
+class RealmInfo {
+  final RealmId id;
+  final String nameVi;
+  final String emoji;
+  final bool availableInMvp;
+  final List<String> defaultCategories;
+
+  const RealmInfo({
+    required this.id,
+    required this.nameVi,
+    required this.emoji,
+    required this.availableInMvp,
+    required this.defaultCategories,
+  });
+}
+
+const List<RealmInfo> kAllRealms = [
+  RealmInfo(
+    id: RealmId.biology,
+    nameVi: 'Sinh học',
+    emoji: '🦋',
+    availableInMvp: true,
+    defaultCategories: ['Động vật có vú', 'Các loài chim', 'Bò sát', 'Cá', 'Côn trùng'],
+  ),
+  RealmInfo(
+    id: RealmId.history,
+    nameVi: 'Lịch sử',
+    emoji: '🏛️',
+    availableInMvp: true,
+    defaultCategories: ['Nhà lãnh đạo', 'Nhà phát minh', 'Nhà khoa học'],
+  ),
+  RealmInfo(
+    id: RealmId.geography,
+    nameVi: 'Địa lý',
+    emoji: '🌍',
+    availableInMvp: true,
+    defaultCategories: ['Châu lục', 'Quốc kỳ', 'Núi sông'],
+  ),
+  // ... Các realm khác có thể thêm sau dựa trên PRD
+];
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/core/data/seed_data_service.dart
+ Size: 1.33 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'dart:convert';
+import 'package:flutter/services.dart' show rootBundle;
+import 'package:microview/data/models/bit.dart';
+import 'package:microview/data/models/intelligence_program.dart';
+import 'package:microview/data/repositories/bit_repository.dart';
+
+class SeedDataService {
+  final BitRepository _bitRepo;
+
+  SeedDataService(this._bitRepo);
+
+  Future<void> loadStarterPack() async {
+    try {
+      final jsonString = await rootBundle.loadString('assets/data/starter_pack.json');
+      final List<dynamic> data = json.decode(jsonString);
+
+      final bits = data.map((json) => Bit(
+        id: json['id'],
+        realmId: json['realm'],
+        categoryId: json['category'],
+        nameVi: json['name_vi'],
+        nameEn: json['name_en'],
+        imagePath: json['image'],
+        audioPathVi: json['audio_vi'],
+        intelligencePrograms: (json['intelligence_programs'] as List)
+            .map((p) => IntelligenceProgram(
+                  level: p['level'],
+                  fact: p['fact'],
+                  isUnlocked: p['level'] == 1,
+                ))
+            .toList(),
+        source: BitSource.official,
+        createdAt: DateTime.parse(json['created_at']),
+      )).toList();
+
+      await _bitRepo.addAll(bits);
+    } catch (e) {
+      print('Error seeding data: $e');
+    }
+  }
+
+  bool get isSeeded => _bitRepo.totalCount > 0;
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/core/database/hive_setup.dart
+ Size: 1.62 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:hive_flutter/hive_flutter.dart';
+import 'package:microview/data/models/intelligence_program.dart';
+import 'package:microview/data/models/bit.dart';
+import 'package:microview/data/models/child_profile.dart';
+
+// Note: In a real project, we would also have ChildBitProgress
+// For now, focusing on the ones requested in the prompt steps.
+
+class HiveSetup {
+  static const String bitsBox = 'bits';
+  static const String profilesBox = 'profiles';
+  static const String progressBox = 'progress';
+  static const String settingsBox = 'settings';
+
+  static Future<void> initialize() async {
+    await Hive.initFlutter();
+
+    // Register adapters
+    if (!Hive.isAdapterRegistered(0)) {
+      Hive.registerAdapter(IntelligenceProgramAdapter());
+    }
+    if (!Hive.isAdapterRegistered(1)) {
+      Hive.registerAdapter(BitAdapter());
+    }
+    // Type IDs 2 for ChildBitProgress would go here
+    if (!Hive.isAdapterRegistered(3)) {
+      Hive.registerAdapter(ChildProfileAdapter());
+    }
+    if (!Hive.isAdapterRegistered(4)) {
+      Hive.registerAdapter(BitSourceAdapter());
+    }
+    if (!Hive.isAdapterRegistered(5)) {
+      Hive.registerAdapter(BitPhaseAdapter());
+    }
+
+    // Open boxes
+    await Future.wait([
+      Hive.openBox<Bit>(bitsBox),
+      Hive.openBox<ChildProfile>(profilesBox),
+      Hive.openBox(progressBox), // Generic map for simplicity in this example
+      Hive.openBox(settingsBox),
+    ]);
+  }
+
+  static Future<void> clearAll() async {
+    await Hive.box<Bit>(bitsBox).clear();
+    await Hive.box<ChildProfile>(profilesBox).clear();
+    await Hive.box(progressBox).clear();
+    await Hive.box(settingsBox).clear();
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/core/providers/repository_providers.dart
+ Size: 1.08 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:microview/data/repositories/bit_repository.dart';
+import 'package:microview/data/repositories/profile_repository.dart';
+import 'package:microview/data/models/child_profile.dart';
+
+final bitRepositoryProvider = Provider<BitRepository>((ref) {
+  return BitRepository();
+});
+
+final profileRepositoryProvider = Provider<ProfileRepository>((ref) {
+  return ProfileRepository();
+});
+
+// For simplicity, we define a basic progress repository as a provider here too
+// In a full app this would be a separate file
+final progressRepositoryProvider = Provider<dynamic>((ref) {
+  return null; // TODO: Implement ProgressRepository properly if needed
+});
+
+final activeProfileProvider = StreamProvider<ChildProfile?>((ref) {
+  final repo = ref.watch(profileRepositoryProvider);
+  return repo.watch().map((_) => repo.getActive());
+});
+
+final activeProfileIdProvider = Provider<String?>((ref) {
+  final profileAsync = ref.watch(activeProfileProvider);
+  return profileAsync.maybeWhen(
+    data: (profile) => profile?.id,
+    orElse: () => null,
+  );
+});
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/core/theme/app_theme.dart
+ Size: 0.60 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+import 'package:microview/core/constants/app_colors.dart';
+
+class AppTheme {
+  static ThemeData get light {
+    return ThemeData(
+      useMaterial3: true,
+      colorScheme: ColorScheme.fromSeed(seedColor: AppColors.primary),
+      scaffoldBackgroundColor: AppColors.white,
+      appBarTheme: const AppBarTheme(
+        backgroundColor: AppColors.white,
+        elevation: 0,
+        iconTheme: IconThemeData(color: AppColors.textPrimary),
+        titleTextStyle: TextStyle(color: AppColors.textPrimary, fontSize: 20, fontWeight: FontWeight.bold),
+      ),
+    );
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/models/bit.dart
+ Size: 1.81 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:hive/hive.dart';
+import 'package:microview/data/models/intelligence_program.dart';
+
+part 'bit.g.dart';
+
+enum BitSource { official, custom }
+
+@HiveType(typeId: 4)
+class BitSourceAdapter extends TypeAdapter<BitSource> {
+  @override
+  final int typeId = 4;
+
+  @override
+  BitSource read(BinaryReader reader) {
+    return BitSource.values[reader.readByte()];
+  }
+
+  @override
+  void write(BinaryWriter writer, BitSource obj) {
+    writer.writeByte(obj.index);
+  }
+}
+
+enum BitPhase {
+  newBit,     // 0-10 views  🌱
+  learning,   // 11-25 views 📖
+  retiring,   // 26-30 views 🎓
+  archived,   // 31+ views   ✅
+}
+
+@HiveType(typeId: 5)
+class BitPhaseAdapter extends TypeAdapter<BitPhase> {
+  @override
+  final int typeId = 5;
+
+  @override
+  BitPhase read(BinaryReader reader) {
+    return BitPhase.values[reader.readByte()];
+  }
+
+  @override
+  void write(BinaryWriter writer, BitPhase obj) {
+    writer.writeByte(obj.index);
+  }
+}
+
+@HiveType(typeId: 1)
+class Bit extends HiveObject {
+  @HiveField(0)
+  final String id;
+
+  @HiveField(1)
+  final String realmId;
+
+  @HiveField(2)
+  final String categoryId;
+
+  @HiveField(3)
+  final String nameVi;
+
+  @HiveField(4)
+  final String? nameEn;
+
+  @HiveField(5)
+  final String imagePath;
+
+  @HiveField(6)
+  final String? audioPathVi;
+
+  @HiveField(7)
+  final List<IntelligenceProgram> intelligencePrograms;
+
+  @HiveField(8)
+  final BitSource source;
+
+  @HiveField(9)
+  final DateTime createdAt;
+
+  Bit({
+    required this.id,
+    required this.realmId,
+    required this.categoryId,
+    required this.nameVi,
+    this.nameEn,
+    required this.imagePath,
+    this.audioPathVi,
+    required this.intelligencePrograms,
+    this.source = BitSource.official,
+    required this.createdAt,
+  });
+
+  bool get isValid => imagePath.isNotEmpty && nameVi.isNotEmpty && intelligencePrograms.isNotEmpty;
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/models/bit.g.dart
+ Size: 2.85 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'bit.dart';
+
+// **************************************************************************
+// TypeAdapterGenerator
+// **************************************************************************
+
+class BitSourceAdapterAdapter extends TypeAdapter<BitSourceAdapter> {
+  @override
+  final int typeId = 4;
+
+  @override
+  BitSourceAdapter read(BinaryReader reader) {
+    return BitSourceAdapter();
+  }
+
+  @override
+  void write(BinaryWriter writer, BitSourceAdapter obj) {
+    writer.writeByte(0);
+  }
+
+  @override
+  int get hashCode => typeId.hashCode;
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is BitSourceAdapterAdapter &&
+          runtimeType == other.runtimeType &&
+          typeId == other.typeId;
+}
+
+class BitPhaseAdapterAdapter extends TypeAdapter<BitPhaseAdapter> {
+  @override
+  final int typeId = 5;
+
+  @override
+  BitPhaseAdapter read(BinaryReader reader) {
+    return BitPhaseAdapter();
+  }
+
+  @override
+  void write(BinaryWriter writer, BitPhaseAdapter obj) {
+    writer.writeByte(0);
+  }
+
+  @override
+  int get hashCode => typeId.hashCode;
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is BitPhaseAdapterAdapter &&
+          runtimeType == other.runtimeType &&
+          typeId == other.typeId;
+}
+
+class BitAdapter extends TypeAdapter<Bit> {
+  @override
+  final int typeId = 1;
+
+  @override
+  Bit read(BinaryReader reader) {
+    final numOfFields = reader.readByte();
+    final fields = <int, dynamic>{
+      for (int i = 0; i < numOfFields; i++) reader.readByte(): reader.read(),
+    };
+    return Bit(
+      id: fields[0] as String,
+      realmId: fields[1] as String,
+      categoryId: fields[2] as String,
+      nameVi: fields[3] as String,
+      nameEn: fields[4] as String?,
+      imagePath: fields[5] as String,
+      audioPathVi: fields[6] as String?,
+      intelligencePrograms: (fields[7] as List).cast<IntelligenceProgram>(),
+      source: fields[8] as BitSource,
+      createdAt: fields[9] as DateTime,
+    );
+  }
+
+  @override
+  void write(BinaryWriter writer, Bit obj) {
+    writer
+      ..writeByte(10)
+      ..writeByte(0)
+      ..write(obj.id)
+      ..writeByte(1)
+      ..write(obj.realmId)
+      ..writeByte(2)
+      ..write(obj.categoryId)
+      ..writeByte(3)
+      ..write(obj.nameVi)
+      ..writeByte(4)
+      ..write(obj.nameEn)
+      ..writeByte(5)
+      ..write(obj.imagePath)
+      ..writeByte(6)
+      ..write(obj.audioPathVi)
+      ..writeByte(7)
+      ..write(obj.intelligencePrograms)
+      ..writeByte(8)
+      ..write(obj.source)
+      ..writeByte(9)
+      ..write(obj.createdAt);
+  }
+
+  @override
+  int get hashCode => typeId.hashCode;
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is BitAdapter &&
+          runtimeType == other.runtimeType &&
+          typeId == other.typeId;
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/models/child_profile.dart
+ Size: 0.95 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:hive/hive.dart';
+
+part 'child_profile.g.dart';
+
+@HiveType(typeId: 3)
+class ChildProfile extends HiveObject {
+  @HiveField(0)
+  final String id;
+
+  @HiveField(1)
+  String name;
+
+  @HiveField(2)
+  DateTime birthDate;
+
+  @HiveField(3)
+  String avatarEmoji;
+
+  @HiveField(4)
+  List<String> activeCategoryIds; // Max 10
+
+  @HiveField(5)
+  DateTime createdAt;
+
+  @HiveField(6)
+  int totalBitsLearned;
+
+  @HiveField(7)
+  int currentStreakDays;
+
+  @HiveField(8)
+  DateTime? lastSessionAt;
+
+  @HiveField(9)
+  int sessionSpeedMs;
+
+  @HiveField(10)
+  int cardsPerSession;
+
+  ChildProfile({
+    required this.id,
+    required this.name,
+    required this.birthDate,
+    this.avatarEmoji = '👧',
+    List<String>? activeCategoryIds,
+    required this.createdAt,
+    this.totalBitsLearned = 0,
+    this.currentStreakDays = 0,
+    this.lastSessionAt,
+    this.sessionSpeedMs = 800,
+    this.cardsPerSession = 10,
+  }) : activeCategoryIds = activeCategoryIds ?? [];
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/models/child_profile.g.dart
+ Size: 1.96 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'child_profile.dart';
+
+// **************************************************************************
+// TypeAdapterGenerator
+// **************************************************************************
+
+class ChildProfileAdapter extends TypeAdapter<ChildProfile> {
+  @override
+  final int typeId = 3;
+
+  @override
+  ChildProfile read(BinaryReader reader) {
+    final numOfFields = reader.readByte();
+    final fields = <int, dynamic>{
+      for (int i = 0; i < numOfFields; i++) reader.readByte(): reader.read(),
+    };
+    return ChildProfile(
+      id: fields[0] as String,
+      name: fields[1] as String,
+      birthDate: fields[2] as DateTime,
+      avatarEmoji: fields[3] as String,
+      activeCategoryIds: (fields[4] as List?)?.cast<String>(),
+      createdAt: fields[5] as DateTime,
+      totalBitsLearned: fields[6] as int,
+      currentStreakDays: fields[7] as int,
+      lastSessionAt: fields[8] as DateTime?,
+      sessionSpeedMs: fields[9] as int,
+      cardsPerSession: fields[10] as int,
+    );
+  }
+
+  @override
+  void write(BinaryWriter writer, ChildProfile obj) {
+    writer
+      ..writeByte(11)
+      ..writeByte(0)
+      ..write(obj.id)
+      ..writeByte(1)
+      ..write(obj.name)
+      ..writeByte(2)
+      ..write(obj.birthDate)
+      ..writeByte(3)
+      ..write(obj.avatarEmoji)
+      ..writeByte(4)
+      ..write(obj.activeCategoryIds)
+      ..writeByte(5)
+      ..write(obj.createdAt)
+      ..writeByte(6)
+      ..write(obj.totalBitsLearned)
+      ..writeByte(7)
+      ..write(obj.currentStreakDays)
+      ..writeByte(8)
+      ..write(obj.lastSessionAt)
+      ..writeByte(9)
+      ..write(obj.sessionSpeedMs)
+      ..writeByte(10)
+      ..write(obj.cardsPerSession);
+  }
+
+  @override
+  int get hashCode => typeId.hashCode;
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is ChildProfileAdapter &&
+          runtimeType == other.runtimeType &&
+          typeId == other.typeId;
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/models/intelligence_program.dart
+ Size: 0.54 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:hive/hive.dart';
+
+part 'intelligence_program.g.dart';
+
+@HiveType(typeId: 0)
+class IntelligenceProgram extends HiveObject {
+  @HiveField(0)
+  final int level; // 1-10
+
+  @HiveField(1)
+  final String fact;
+
+  @HiveField(2)
+  final bool isUnlocked;
+
+  IntelligenceProgram({
+    required this.level,
+    required this.fact,
+    this.isUnlocked = false,
+  });
+
+  IntelligenceProgram copyWith({bool? isUnlocked}) {
+    return IntelligenceProgram(
+      level: level,
+      fact: fact,
+      isUnlocked: isUnlocked ?? this.isUnlocked,
+    );
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/models/intelligence_program.g.dart
+ Size: 1.23 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'intelligence_program.dart';
+
+// **************************************************************************
+// TypeAdapterGenerator
+// **************************************************************************
+
+class IntelligenceProgramAdapter extends TypeAdapter<IntelligenceProgram> {
+  @override
+  final int typeId = 0;
+
+  @override
+  IntelligenceProgram read(BinaryReader reader) {
+    final numOfFields = reader.readByte();
+    final fields = <int, dynamic>{
+      for (int i = 0; i < numOfFields; i++) reader.readByte(): reader.read(),
+    };
+    return IntelligenceProgram(
+      level: fields[0] as int,
+      fact: fields[1] as String,
+      isUnlocked: fields[2] as bool,
+    );
+  }
+
+  @override
+  void write(BinaryWriter writer, IntelligenceProgram obj) {
+    writer
+      ..writeByte(3)
+      ..writeByte(0)
+      ..write(obj.level)
+      ..writeByte(1)
+      ..write(obj.fact)
+      ..writeByte(2)
+      ..write(obj.isUnlocked);
+  }
+
+  @override
+  int get hashCode => typeId.hashCode;
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is IntelligenceProgramAdapter &&
+          runtimeType == other.runtimeType &&
+          typeId == other.typeId;
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/models/models.dart
+ Size: 0.90 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+
+enum BitSource { official, custom }
+enum BitPhase { newBit, learning, retiring, archived }
+
+class Bit {
+  final String id;
+  final String realmId;
+  final String categoryId;
+  final String nameVi;
+  final String? nameEn;
+  final String imagePath;
+  final BitSource source;
+  final DateTime createdAt;
+
+  Bit({
+    required this.id,
+    required this.realmId,
+    required this.categoryId,
+    required this.nameVi,
+    this.nameEn,
+    required this.imagePath,
+    this.source = BitSource.official,
+    required this.createdAt,
+  });
+}
+
+class ChildProfile {
+  final String id;
+  String name;
+  DateTime birthDate;
+  String avatarEmoji;
+  int totalBitsLearned;
+  int currentStreakDays;
+
+  ChildProfile({
+    required this.id,
+    required this.name,
+    required this.birthDate,
+    this.avatarEmoji = '👧',
+    this.totalBitsLearned = 0,
+    this.currentStreakDays = 0,
+  });
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/models/session_config.dart
+ Size: 0.38 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+class SessionConfig {
+  final String childProfileId;
+  final String categoryId;
+  final List<String> bitIds;
+  final int speedMs;
+  final int maxCards;
+  final bool isHandsFreeMode;
+
+  const SessionConfig({
+    required this.childProfileId,
+    required this.categoryId,
+    required this.bitIds,
+    required this.speedMs,
+    required this.maxCards,
+    this.isHandsFreeMode = true,
+  });
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/repositories/bit_repository.dart
+ Size: 1.47 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:hive_flutter/hive_flutter.dart';
+import 'package:microview/data/models/bit.dart';
+import 'package:microview/core/database/hive_setup.dart';
+
+class BitRepository {
+  late Box<Bit> _box;
+
+  BitRepository() {
+    _box = Hive.box<Bit>(HiveSetup.bitsBox);
+  }
+
+  List<Bit> getAll() {
+    return _box.values.toList();
+  }
+
+  List<Bit> getByRealm(String realmId) {
+    return _box.values.where((bit) => bit.realmId == realmId).toList();
+  }
+
+  List<Bit> getByCategory(String categoryId) {
+    return _box.values.where((bit) => bit.categoryId == categoryId).toList();
+  }
+
+  Bit? getById(String id) {
+    return _box.get(id);
+  }
+
+  Future<void> add(Bit bit) async {
+    await _box.put(bit.id, bit);
+  }
+
+  Future<void> addAll(List<Bit> bits) async {
+    final entries = {for (var bit in bits) bit.id: bit};
+    await _box.putAll(entries);
+  }
+
+  Future<void> update(Bit bit) async {
+    await _box.put(bit.id, bit);
+  }
+
+  Future<void> delete(String id) async {
+    await _box.delete(id);
+  }
+
+  List<Bit> getBySource(BitSource source) {
+    return _box.values.where((bit) => bit.source == source).toList();
+  }
+
+  List<Bit> search(String query) {
+    final lowerQuery = query.toLowerCase();
+    return _box.values
+        .where((bit) =>
+            bit.nameVi.toLowerCase().contains(lowerQuery) ||
+            (bit.nameEn?.toLowerCase().contains(lowerQuery) ?? false))
+        .toList();
+  }
+
+  Stream<BoxEvent> watch() {
+    return _box.watch();
+  }
+
+  int get totalCount => _box.length;
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/repositories/profile_repository.dart
+ Size: 2.44 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:hive_flutter/hive_flutter.dart';
+import 'package:microview/data/models/child_profile.dart';
+import 'package:microview/core/database/hive_setup.dart';
+
+class ProfileRepository {
+  late Box<ChildProfile> _box;
+
+  ProfileRepository() {
+    _box = Hive.box<ChildProfile>(HiveSetup.profilesBox);
+  }
+
+  List<ChildProfile> getAll() {
+    return _box.values.toList();
+  }
+
+  ChildProfile? getById(String id) {
+    return _box.get(id);
+  }
+
+  ChildProfile? getActive() {
+    final settingsBox = Hive.box(HiveSetup.settingsBox);
+    final activeId = settingsBox.get('active_profile_id') as String?;
+    if (activeId == null) return null;
+    return getById(activeId);
+  }
+
+  Future<void> setActive(String profileId) async {
+    final settingsBox = Hive.box(HiveSetup.settingsBox);
+    await settingsBox.put('active_profile_id', profileId);
+  }
+
+  Future<void> create(ChildProfile profile) async {
+    await _box.put(profile.id, profile);
+    if (_box.length == 1) {
+      await setActive(profile.id);
+    }
+  }
+
+  Future<void> update(ChildProfile profile) async {
+    await _box.put(profile.id, profile);
+  }
+
+  Future<void> delete(String id) async {
+    await _box.delete(id);
+    final active = getActive();
+    if (active?.id == id && _box.isNotEmpty) {
+      await setActive(_box.values.first.id);
+    }
+  }
+
+  Future<void> updateStreak(String profileId) async {
+    final profile = getById(profileId);
+    if (profile == null) return;
+
+    final now = DateTime.now();
+    final lastSession = profile.lastSessionAt;
+    int newStreak = profile.currentStreakDays;
+
+    if (lastSession == null) {
+      newStreak = 1;
+    } else {
+      final daysSinceLastSession = now.difference(lastSession).inDays;
+      if (daysSinceLastSession == 0) {
+        newStreak = profile.currentStreakDays;
+      } else if (daysSinceLastSession == 1) {
+        newStreak = profile.currentStreakDays + 1;
+      } else {
+        newStreak = 1;
+      }
+    }
+
+    final updated = ChildProfile(
+      id: profile.id,
+      name: profile.name,
+      birthDate: profile.birthDate,
+      avatarEmoji: profile.avatarEmoji,
+      activeCategoryIds: profile.activeCategoryIds,
+      createdAt: profile.createdAt,
+      totalBitsLearned: profile.totalBitsLearned,
+      currentStreakDays: newStreak,
+      lastSessionAt: now,
+      sessionSpeedMs: profile.sessionSpeedMs,
+      cardsPerSession: profile.cardsPerSession,
+    );
+
+    await update(updated);
+  }
+
+  Stream<BoxEvent> watch() {
+    return _box.watch();
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/data/repositories/progress_repository.dart
+ Size: 0.70 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:hive_flutter/hive_flutter.dart';
+import 'package:microview/core/database/hive_setup.dart';
+import 'package:microview/data/models/bit.dart';
+
+class ProgressRepository {
+  late Box _box;
+
+  ProgressRepository() {
+    _box = Hive.box(HiveSetup.progressBox);
+  }
+
+  Future<void> recordView(String childId, String bitId) async {
+    final key = '${childId}_$bitId';
+    final current = _box.get(key, defaultValue: 0) as int;
+    await _box.put(key, current + 1);
+  }
+
+  int getViewCount(String childId, String bitId) {
+    return _box.get('${childId}_$bitId', defaultValue: 0) as int;
+  }
+
+  Map<BitPhase, int> getPhaseStats(String childId) {
+    // Basic implementation for stats
+    return {};
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/domain/bit_lifecycle_service.dart
+ Size: 1.04 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:microview/core/constants/doman_constants.dart';
+import 'package:microview/data/models/bit.dart';
+
+class LifecycleSummary {
+  final int newCount;
+  final int learningCount;
+  final int retiringCount;
+  final int archivedCount;
+
+  int get total => newCount + learningCount + retiringCount + archivedCount;
+
+  bool get needsNewContent => total > 0 && (retiringCount / total > 0.70);
+
+  const LifecycleSummary({
+    required this.newCount,
+    required this.learningCount,
+    required this.retiringCount,
+    required this.archivedCount,
+  });
+}
+
+class BitLifecycleService {
+  bool shouldRetire(int viewCount, {bool fastMode = false}) {
+    final threshold = fastMode 
+      ? DomanConstants.fastLearnerViewsToRetire 
+      : DomanConstants.defaultViewsToRetire;
+    return viewCount >= threshold;
+  }
+
+  BitPhase getPhase(int viewCount, DateTime? retiredAt) {
+    if (retiredAt != null) return BitPhase.archived;
+    if (viewCount <= 10) return BitPhase.newBit;
+    if (viewCount <= 25) return BitPhase.learning;
+    return BitPhase.retiring;
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/domain/notification_service.dart
+ Size: 0.82 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+import 'package:flutter_local_notifications/flutter_local_notifications.dart';
+import 'package:timezone/data/latest.dart' as tz;
+import 'package:timezone/timezone.dart' as tz;
+
+class NotificationService {
+  static final FlutterLocalNotificationsPlugin _plugin = FlutterLocalNotificationsPlugin();
+
+  static Future<void> initialize() async {
+    tz.initializeTimeZones();
+    const androidInit = AndroidInitializationSettings('@mipmap/ic_launcher');
+    const iosInit = DarwinInitializationSettings();
+    await _plugin.initialize(const InitializationSettings(android: androidInit, iOS: iosInit));
+  }
+
+  static Future<void> scheduleSessionReminders({
+    required String categoryName,
+    required int categoryIndex,
+  }) async {
+    // Logic đặt lịch 3 lần/ngày theo DomanConstants
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/domain/session_engine.dart
+ Size: 2.14 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'dart:async';
+import 'dart:math';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:microview/data/models/models.dart';
+import 'package:microview/core/constants/doman_constants.dart';
+
+enum SessionState { idle, running, paused, completed }
+
+class SessionProgress {
+  final int currentIndex;
+  final int totalCards;
+  final Bit? currentBit;
+  final SessionState state;
+
+  const SessionProgress({
+    required this.currentIndex,
+    required this.totalCards,
+    this.currentBit,
+    required this.state,
+  });
+}
+
+class SessionEngine extends StateNotifier<SessionProgress> {
+  final Ref _ref;
+
+  SessionEngine(this._ref) : super(const SessionProgress(
+    currentIndex: 0,
+    totalCards: 0,
+    state: SessionState.idle,
+  ));
+
+  Timer? _timer;
+  List<Bit> _bits = [];
+  SessionConfig? _config;
+
+  void startSession(List<Bit> bits, [SessionConfig? config]) {
+    _bits = bits;
+    _config = config;
+    state = SessionProgress(
+      currentIndex: 0,
+      totalCards: bits.length,
+      currentBit: bits[0],
+      state: SessionState.running,
+    );
+    _scheduleNext();
+  }
+
+  void _scheduleNext() {
+    _timer?.cancel();
+    _timer = Timer(const Duration(milliseconds: DomanConstants.defaultCardDisplayMs), () {
+      _advance();
+    });
+  }
+
+  void _advance() async {
+    final nextIndex = state.currentIndex + 1;
+
+    // TODO: Record view in ProgressRepository if implemented
+
+    if (nextIndex >= state.totalCards) {
+      if (_config != null) {
+        final profileRepo = _ref.read(profileRepositoryProvider);
+        await profileRepo.updateStreak(_config!.childProfileId);
+      }
+
+      state = SessionProgress(
+        currentIndex: state.totalCards,
+        totalCards: state.totalCards,
+        state: SessionState.completed,
+      );
+      return;
+    }
+
+    state = SessionProgress(
+      currentIndex: nextIndex,
+      totalCards: state.totalCards,
+      currentBit: _bits[nextIndex],
+      state: SessionState.running,
+    );
+    _scheduleNext();
+  }
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    super.dispose();
+  }
+}
+
+final sessionEngineProvider = StateNotifierProvider<SessionEngine, SessionProgress>((ref) => SessionEngine(ref));
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/domain/validation_service.dart
+ Size: 1.24 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'dart:io';
+
+class BitValidationResult {
+  final bool isAccurate;
+  final bool isSingular;
+  final bool isSpecific;
+  final bool isNew;
+  final bool isLargeEnough;
+  final bool isClear;
+  final String? warningMessage;
+
+  const BitValidationResult({
+    required this.isAccurate,
+    required this.isSingular,
+    required this.isSpecific,
+    required this.isNew,
+    required this.isLargeEnough,
+    required this.isClear,
+    this.warningMessage,
+  });
+
+  bool get isValid => isAccurate && isSingular && isSpecific && isNew && isLargeEnough && isClear;
+}
+
+class ValidationService {
+  bool validateBitName(String name) {
+    if (name.trim().isEmpty) return false;
+    const genericNames = ['con vật', 'đồ vật', 'con', 'cái', 'thứ này', 'animal', 'thing'];
+    final lowerName = name.toLowerCase().trim();
+    return !genericNames.contains(lowerName) && name.length >= 2;
+  }
+
+  BitValidationResult validateCustomBit({
+    required String name,
+    required File? imageFile,
+    bool hasComplexBackground = false,
+  }) {
+    return BitValidationResult(
+      isAccurate: imageFile != null,
+      isSingular: !hasComplexBackground,
+      isSpecific: validateBitName(name),
+      isNew: true,
+      isLargeEnough: true,
+      isClear: true,
+    );
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/presentation/screens/dashboard/lifecycle_detail_screen.dart
+ Size: 1.42 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:microview/core/providers/repository_providers.dart';
+import 'package:microview/data/models/bit.dart';
+
+class LifecycleDetailScreen extends ConsumerWidget {
+  const LifecycleDetailScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final profileId = ref.watch(activeProfileIdProvider);
+    // Note: We don't have a real progress repository yet, so this is showing empty/mock stats
+    
+    if (profileId == null) {
+      return const Scaffold(
+        body: Center(child: Text('Chưa có profile')),
+      );
+    }
+
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Vòng đời Bit'),
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: BitPhase.values.map((phase) {
+          return Card(
+            child: ListTile(
+              leading: Text(_emojiForPhase(phase),
+                  style: const TextStyle(fontSize: 24)),
+              title: Text(phase.name),
+              trailing: const Text('0'), // Mock count
+            ),
+          );
+        }).toList(),
+      ),
+    );
+  }
+
+  String _emojiForPhase(BitPhase phase) {
+    switch (phase) {
+      case BitPhase.newBit: return '🌱';
+      case BitPhase.learning: return '📖';
+      case BitPhase.retiring: return '🎓';
+      case BitPhase.archived: return '✅';
+    }
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/presentation/screens/home/home_provider.dart
+ Size: 1.50 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:microview/data/models/child_profile.dart';
+import 'package:microview/data/models/bit.dart';
+import 'package:microview/core/providers/repository_providers.dart';
+import 'package:microview/domain/bit_lifecycle_service.dart';
+
+class HomeState {
+  final ChildProfile? activeProfile;
+  final Map<BitPhase, int> phaseStats;
+  final bool isLoading;
+
+  const HomeState({
+    this.activeProfile,
+    this.phaseStats = const {},
+    this.isLoading = true,
+  });
+
+  HomeState copyWith({
+    ChildProfile? activeProfile,
+    Map<BitPhase, int>? phaseStats,
+    bool? isLoading,
+  }) {
+    return HomeState(
+      activeProfile: activeProfile ?? this.activeProfile,
+      phaseStats: phaseStats ?? this.phaseStats,
+      isLoading: isLoading ?? this.isLoading,
+    );
+  }
+}
+
+class HomeNotifier extends StateNotifier<HomeState> {
+  final ProfileRepository _profileRepo;
+  
+  HomeNotifier({
+    required ProfileRepository profileRepo,
+  }) : _profileRepo = profileRepo,
+       super(const HomeState()) {
+    _init();
+  }
+
+  Future<void> _init() async {
+    final profile = _profileRepo.getActive();
+    state = state.copyWith(activeProfile: profile, isLoading: false);
+  }
+
+  Future<void> refresh() async {
+    final profile = _profileRepo.getActive();
+    state = state.copyWith(activeProfile: profile);
+  }
+}
+
+final homeProvider = StateNotifierProvider<HomeNotifier, HomeState>((ref) {
+  return HomeNotifier(
+    profileRepo: ref.watch(profileRepositoryProvider),
+  );
+});
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/presentation/screens/home/home_screen.dart
+ Size: 3.10 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+class HomeScreen extends ConsumerWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    return Scaffold(
+      backgroundColor: const Color(0xFFF8F9FA),
+      appBar: AppBar(
+        backgroundColor: Colors.white,
+        elevation: 0,
+        title: const Text('MicroView', style: TextStyle(color: Color(0xFF333333), fontWeight: FontWeight.bold)),
+        actions: [
+          IconButton(onPressed: () {}, icon: const Icon(Icons.account_circle, color: Color(0xFF4CAF50))),
+        ],
+      ),
+      body: SingleChildScrollView(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          children: [
+            _buildChildHeader(),
+            const SizedBox(height: 20),
+            _buildQuickStartButton(context),
+            const SizedBox(height: 20),
+            _buildCategoryList(),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildChildHeader() {
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(color: const Color(0xFF4CAF50).withOpacity(0.1), borderRadius: BorderRadius.circular(16)),
+      child: const Row(
+        children: [
+          CircleAvatar(radius: 25, child: Text('👧', style: TextStyle(fontSize: 24))),
+          SizedBox(width: 12),
+          Column(crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('Minh Anh', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+              Text('2t 6th • 487 Bits đã học', style: TextStyle(fontSize: 12, color: Colors.grey)),
+            ],
+          ),
+          Spacer(),
+          Text('🔥 12 ngày', style: TextStyle(fontWeight: FontWeight.bold, color: Colors.orange)),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildQuickStartButton(BuildContext context) {
+    return SizedBox(width: double.infinity, height: 60,
+      child: ElevatedButton.icon(
+        onPressed: () => Navigator.pushNamed(context, '/session'),
+        icon: const Icon(Icons.play_arrow, size: 30),
+        label: const Text('BẮT ĐẦU NGAY', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+        style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF4CAF50), foregroundColor: Colors.white, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))),
+      ),
+    );
+  }
+
+  Widget _buildCategoryList() {
+    return Column(crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Text('Danh sách đang học', style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
+        const SizedBox(height: 10),
+        _buildCategoryCard('🦋 Côn trùng', 18, 30),
+        _buildCategoryCard('🎨 Van Gogh', 28, 30),
+      ],
+    );
+  }
+
+  Widget _buildCategoryCard(String title, int current, int max) {
+    return Card(elevation: 0, margin: const EdgeInsets.only(bottom: 8),
+      child: ListTile(title: Text(title), subtitle: LinearProgressIndicator(value: current/max, backgroundColor: Colors.grey[200], color: const Color(0xFF4CAF50)), trailing: Text('$current/$max')),
+    );
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/presentation/screens/session/widgets/bit_card_widget.dart
+ Size: 0.94 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+import 'package:microview/data/models/bit.dart';
+
+class BitCardWidget extends StatelessWidget {
+  final Bit bit;
+  const BitCardWidget({super.key, required this.bit});
+
+  @override
+  Widget build(BuildContext context) {
+    return Center(
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Expanded(
+            child: Padding(
+              padding: const EdgeInsets.all(20.0),
+              child: Image.network(bit.imagePath, fit: BoxFit.contain,
+                errorBuilder: (context, error, stackTrace) => const Icon(Icons.image, size: 100, color: Colors.grey),
+              ),
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.only(bottom: 40.0),
+            child: Text(bit.nameVi, style: const TextStyle(fontSize: 32, fontWeight: FontWeight.bold, color: Color(0xFF333333))),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/presentation/screens/session/widgets/celebration_overlay.dart
+ Size: 0.75 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+
+class CelebrationOverlay extends StatelessWidget {
+  final VoidCallback onDone;
+  const CelebrationOverlay({super.key, required this.onDone});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(color: Colors.white, width: double.infinity, height: double.infinity,
+      child: Column(mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          const Text('🎉', style: TextStyle(fontSize: 80)),
+          const SizedBox(height: 20),
+          const Text('Bé rất tuyệt vời!', style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
+          const SizedBox(height: 40),
+          ElevatedButton(onPressed: onDone, child: const Text('Xong')),
+        ],
+      ),
+    );
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/presentation/screens/session/session_screen.dart
+ Size: 1.04 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:microview/domain/session_engine.dart';
+import 'widgets/bit_card_widget.dart';
+import 'widgets/celebration_overlay.dart';
+
+class SessionScreen extends ConsumerWidget {
+  const SessionScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final session = ref.watch(sessionEngineProvider);
+
+    return Scaffold(
+      backgroundColor: Colors.white,
+      body: SafeArea(
+        child: Stack(
+          children: [
+            if (session.state == SessionState.running && session.currentBit != null)
+              BitCardWidget(bit: session.currentBit!),
+            
+            if (session.state == SessionState.completed)
+              CelebrationOverlay(onDone: () => Navigator.pop(context)),
+            
+            Positioned(top: 10, right: 10,
+              child: IconButton(icon: const Icon(Icons.close), onPressed: () => Navigator.pop(context)),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/app.dart
+ Size: 0.81 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+import 'package:microview/presentation/screens/home/home_screen.dart';
+import 'package:microview/presentation/screens/session/session_screen.dart';
+
+class MicroViewApp extends StatelessWidget {
+  const MicroViewApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'MicroView',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF4CAF50),
+          brightness: Brightness.light,
+        ),
+        useMaterial3: true,
+        scaffoldBackgroundColor: Colors.white,
+      ),
+      initialRoute: '/',
+      routes: {
+        '/': (context) => const HomeScreen(),
+        '/session': (context) => const SessionScreen(),
+      },
+    );
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: lib/main.dart
+ Size: 1.63 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hive_flutter/hive_flutter.dart';
+import 'package:microview/app.dart';
+import 'package:microview/domain/notification_service.dart';
+
+import 'package:microview/core/database/hive_setup.dart';
+import 'package:microview/core/data/seed_data_service.dart';
+import 'package:microview/core/providers/repository_providers.dart';
+
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  
+  // Initialize Hive and Adapters
+  await HiveSetup.initialize();
+  
+  // Initialize Services
+  await NotificationService.initialize();
+
+  runApp(
+    const ProviderScope(
+      child: MicroViewBootstrap(),
+    ),
+  );
+}
+
+class MicroViewBootstrap extends ConsumerStatefulWidget {
+  const MicroViewBootstrap({super.key});
+
+  @override
+  ConsumerState<MicroViewBootstrap> createState() => _MicroViewBootstrapState();
+}
+
+class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
+  bool _isInitialized = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _initializeApp();
+  }
+
+  Future<void> _initializeApp() async {
+    final bitRepo = ref.read(bitRepositoryProvider);
+    final seedService = SeedDataService(bitRepo);
+
+    if (!seedService.isSeeded) {
+      await seedService.loadStarterPack();
+    }
+
+    setState(() => _isInitialized = true);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (!_isInitialized) {
+      return const MaterialApp(
+        home: Scaffold(
+          body: Center(
+            child: CircularProgressIndicator(),
+          ),
+        ),
+      );
+    }
+
+    return const MicroViewApp();
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: macos/Flutter/GeneratedPluginRegistrant.swift
+ Size: 0.70 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+//
+//  Generated file. Do not edit.
+//
+
+import FlutterMacOS
+import Foundation
+
+import audio_session
+import flutter_local_notifications
+import flutter_tts
+import just_audio
+import sqflite_darwin
+
+func RegisterGeneratedPlugins(registry: FlutterPluginRegistry) {
+  AudioSessionPlugin.register(with: registry.registrar(forPlugin: "AudioSessionPlugin"))
+  FlutterLocalNotificationsPlugin.register(with: registry.registrar(forPlugin: "FlutterLocalNotificationsPlugin"))
+  FlutterTtsPlugin.register(with: registry.registrar(forPlugin: "FlutterTtsPlugin"))
+  JustAudioPlugin.register(with: registry.registrar(forPlugin: "JustAudioPlugin"))
+  SqflitePlugin.register(with: registry.registrar(forPlugin: "SqflitePlugin"))
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+ Size: 1.33 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+{
+  "images" : [
+    {
+      "size" : "16x16",
+      "idiom" : "mac",
+      "filename" : "app_icon_16.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "16x16",
+      "idiom" : "mac",
+      "filename" : "app_icon_32.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "32x32",
+      "idiom" : "mac",
+      "filename" : "app_icon_32.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "32x32",
+      "idiom" : "mac",
+      "filename" : "app_icon_64.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "128x128",
+      "idiom" : "mac",
+      "filename" : "app_icon_128.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "128x128",
+      "idiom" : "mac",
+      "filename" : "app_icon_256.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "256x256",
+      "idiom" : "mac",
+      "filename" : "app_icon_256.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "256x256",
+      "idiom" : "mac",
+      "filename" : "app_icon_512.png",
+      "scale" : "2x"
+    },
+    {
+      "size" : "512x512",
+      "idiom" : "mac",
+      "filename" : "app_icon_512.png",
+      "scale" : "1x"
+    },
+    {
+      "size" : "512x512",
+      "idiom" : "mac",
+      "filename" : "app_icon_1024.png",
+      "scale" : "2x"
+    }
+  ],
+  "info" : {
+    "version" : 1,
+    "author" : "xcode"
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: macos/Runner/AppDelegate.swift
+ Size: 0.32 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import Cocoa
+import FlutterMacOS
+
+@main
+class AppDelegate: FlutterAppDelegate {
+  override func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool {
+    return true
+  }
+
+  override func applicationSupportsSecureRestorableState(_ app: NSApplication) -> Bool {
+    return true
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: macos/Runner/MainFlutterWindow.swift
+ Size: 0.39 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import Cocoa
+import FlutterMacOS
+
+class MainFlutterWindow: NSWindow {
+  override func awakeFromNib() {
+    let flutterViewController = FlutterViewController()
+    let windowFrame = self.frame
+    self.contentViewController = flutterViewController
+    self.setFrame(windowFrame, display: true)
+
+    RegisterGeneratedPlugins(registry: flutterViewController)
+
+    super.awakeFromNib()
+  }
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: macos/RunnerTests/RunnerTests.swift
+ Size: 0.29 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+import Cocoa
+import FlutterMacOS
+import XCTest
+
+class RunnerTests: XCTestCase {
+
+  func testExample() {
+    // If you add code to the Runner application, consider adding tests here.
+    // See https://developer.apple.com/documentation/xctest for more information about using XCTest.
+  }
+
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: test/widget_test.dart
+ Size: 1.06 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+// This is a basic Flutter widget test.
+//
+// To perform an interaction with a widget in your test, use the WidgetTester
+// utility in the flutter_test package. For example, you can send tap and scroll
+// gestures. You can also use WidgetTester to find child widgets in the widget
+// tree, read text, and verify that the values of widget properties are correct.
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:microview/main.dart';
+
+void main() {
+  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
+    // Build our app and trigger a frame.
+    await tester.pumpWidget(const MyApp());
+
+    // Verify that our counter starts at 0.
+    expect(find.text('0'), findsOneWidget);
+    expect(find.text('1'), findsNothing);
+
+    // Tap the '+' icon and trigger a frame.
+    await tester.tap(find.byIcon(Icons.add));
+    await tester.pump();
+
+    // Verify that our counter has incremented.
+    expect(find.text('0'), findsNothing);
+    expect(find.text('1'), findsOneWidget);
+  });
+}
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: analysis_options.yaml
+ Size: 1.41 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  # The lint rules applied to this project can be customized in the
+  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
+  # included above or to enable additional rules. A list of all available lints
+  # and their documentation is published at https://dart.dev/lints.
+  #
+  # Instead of disabling a lint rule for the entire project in the
+  # section below, it can also be suppressed for a single line of code
+  # or a specific dart file by using the `// ignore: name_of_lint` and
+  # `// ignore_for_file: name_of_lint` syntax on the line or in the file
+  # producing the lint.
+  rules:
+    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
+    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options
+
+
++──────────────────────────────────────────────────────────────────────────────+
+ FILE: pubspec.yaml
+ Size: 0.65 KB
++──────────────────────────────────────────────────────────────────────────────+
+
+name: microview
+description: Glenn Doman Intelligence Bits System for families
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+  hive_flutter: ^1.1.0
+  hive: ^2.2.3
+  just_audio: ^0.9.38
+  cached_network_image: ^3.3.1
+  flutter_local_notifications: ^17.0.0
+  flutter_tts: ^4.0.2
+  confetti: ^0.7.0
+  lottie: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.9
+  riverpod_generator: ^2.4.0
+  hive_generator: ^2.0.1
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/bits/
+    - assets/audio/
+
+
+════════════════════════════════════════════════════════════════════════════════
+                               STATISTICS
+════════════════════════════════════════════════════════════════════════════════
+ Total files: 39
+ Generated: 2026-05-04T16:12:59.320Z
+════════════════════════════════════════════════════════════════════════════════

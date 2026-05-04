@@ -1,0 +1,44 @@
+enum RealmId {
+  biology, history, geography, music, art, mathematics, anatomy, science, language, literature,
+}
+
+class RealmInfo {
+  final RealmId id;
+  final String nameVi;
+  final String emoji;
+  final bool availableInMvp;
+  final List<String> defaultCategories;
+
+  const RealmInfo({
+    required this.id,
+    required this.nameVi,
+    required this.emoji,
+    required this.availableInMvp,
+    required this.defaultCategories,
+  });
+}
+
+const List<RealmInfo> kAllRealms = [
+  RealmInfo(
+    id: RealmId.biology,
+    nameVi: 'Sinh học',
+    emoji: '🦋',
+    availableInMvp: true,
+    defaultCategories: ['Động vật có vú', 'Các loài chim', 'Bò sát', 'Cá', 'Côn trùng'],
+  ),
+  RealmInfo(
+    id: RealmId.history,
+    nameVi: 'Lịch sử',
+    emoji: '🏛️',
+    availableInMvp: true,
+    defaultCategories: ['Nhà lãnh đạo', 'Nhà phát minh', 'Nhà khoa học'],
+  ),
+  RealmInfo(
+    id: RealmId.geography,
+    nameVi: 'Địa lý',
+    emoji: '🌍',
+    availableInMvp: true,
+    defaultCategories: ['Châu lục', 'Quốc kỳ', 'Núi sông'],
+  ),
+  // ... Các realm khác có thể thêm sau dựa trên PRD
+];
