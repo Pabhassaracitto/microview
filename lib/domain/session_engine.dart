@@ -1,10 +1,10 @@
 import 'dart:async';
-import 'dart:math';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:microview/core/constants/doman_constants.dart';
+import 'package:microview/core/providers/repository_providers.dart';
 import 'package:microview/data/models/bit.dart';
 import 'package:microview/data/models/session_config.dart';
-import 'package:microview/core/providers/repository_providers.dart';
-import 'package:microview/core/constants/doman_constants.dart';
 
 enum SessionState { idle, running, paused, completed }
 
@@ -64,12 +64,13 @@ class SessionEngine extends StateNotifier<SessionProgress> {
   }
 
   void _advance() async {
-    if (state.currentBit != null && _config != null) {
-      final progressRepo = _ref.read(progressRepositoryProvider);
-      await progressRepo.recordView(
-          _config!.childProfileId, state.currentBit!.id);
-    }
+    final currentBit = state.currentBit;
+    final config = _config;
 
+    if (currentBit != null && config != null) {
+      final progressRepo = _ref.read(progressRepositoryProvider);
+      await progressRepo.recordView(config.childProfileId, currentBit.id);
+    }
     final nextIndex = state.currentIndex + 1;
 
     if (nextIndex >= state.totalCards) {
