@@ -65,6 +65,6 @@ flutter run                                                # chọn thiết bị
 
 ## Kế hoạch & tiến độ
 
-- Bảng công việc theo dõi hằng ngày: **[kanban.md](kanban.md)**
-- Kế hoạch dự án chính thức: chủ dự án đang xác minh vị trí lưu trữ (Linear / Google Drive) —
-  sẽ được liên kết vào kanban khi có.
+- **Kế hoạch chính thức: [docs/PRD_v4.md](docs/PRD_v4.md)** — PRD v4.0 FINAL CANDIDATE (36 ACs,
+  verified theo sách Doman; Section 7 trở đi đang chờ bổ sung)
+- Bảng công việc theo dõi hằng ngày: **[kanban.md](kanban.md)** — đã ánh xạ todo sang AC của PRD
