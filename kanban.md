@@ -29,11 +29,14 @@
 - [x] **P1-1 phần 1: Home Dashboard dùng dữ liệu thật** — `homeProvider` được nối vào UI: header hồ sơ (tên/emoji/tuổi/streak thật), chips thống kê phase 🌱📖🎓✅, danh mục từ `activeCategoryIds`, luồng tạo hồ sơ mới (tên + số tháng tuổi), refresh sau session (AC-23); session lấy bits theo danh mục active + dùng `sessionSpeedMs`/`cardsPerSession` của hồ sơ
 - [x] SessionEngine: shuffle thẻ mỗi buổi (AC-10) + điều khiển pause/resume DUY NHẤT theo PRD 4.3
 - [x] Seed hồ sơ mặc định kích hoạt đủ 3 danh mục starter pack (insects, mammals, countries_asia)
-- [x] P0-3 phần 1: viết lại `widget_test.dart` thành smoke test thật (pump app + seed Hive tạm + assert dữ liệu thật) — *chưa chạy được: sandbox không có Flutter SDK*
+- [x] P0-3 phần 1: viết lại `widget_test.dart` thành smoke test thật (pump app + seed Hive tạm + assert dữ liệu thật)
+- [x] **CI GitHub Actions xanh** — `flutter analyze` 0 lỗi/0 warning + `flutter test` PASS trên Flutter stable thật (run 47922472941) — đóng P0-3, issues #1/#3 closed
+- [x] **Guard web cho NotificationService** (plugin không có bản web → MissingPluginException trong main() sẽ chết app web) + title web MicroView
+- [x] Workflow Deploy Web: **job build web PASS** (`flutter build web --base-href /microview/`, 1m12s) — chỉ còn đợi bật GitHub Pages (chủ dự án bật thủ công: Settings → Pages → Source: **GitHub Actions**)
 
 ## 📋 Todo — P0 (làm tiếp)
 
-- [ ] **P0-3 phần 2** — chạy `flutter test` trên máy có Flutter SDK để xác nhận smoke test pass
+- [ ] **Bật GitHub Pages** *(chủ dự án, 1 click)* — https://github.com/Pabhassaracitto/microview/settings/pages → Source: **GitHub Actions** → báo lại để re-run deploy
 - [ ] **P0-4** — chạy thử end-to-end trên thiết bị (Hive → Notification → seed → Home → Session)
 
 ## 📥 Backlog — P1 (lõi MVP Phase 1, ánh xạ PRD)
