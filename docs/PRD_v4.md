@@ -1,12 +1,19 @@
-# MicroView PRD v4.0 — FINAL CANDIDATE
+# MicroView PRD v4.0 — FINAL LOCK ✅
 
 > **Flutter App — Glenn Doman Intelligence Bits System**
 > Verified against: *«Dạy Trẻ Thế Giới Xung Quanh»* — Glenn Doman, Janet Doman
+> **Doman-verified: 98% · ACs: 49 (AC-01→AC-49 + AC-P1) · Decisions: 12 (D1–D12)**
 >
-> **Nguồn về repo:** chủ dự án cung cấp ngày 2026-12-03. Bản gốc soạn thảo qua 4 vòng review AI (bảng dưới đây).
-> **Hồ sơ nguồn gốc:** [idea_v1.md](idea_v1.md) (ý tưởng ban đầu) · quy trình review: [handoff_protocol_v2.8.md](handoff_protocol_v2.8.md).
->
-> ⚠️ **Trạng thái bản lưu:** nội dung được transcribe từ bản paste của chủ dự án. Section 7 (Technical Architecture) **bị cắt tại `void preloadNextBits(List`** — mọi nội dung sau đó chưa có trong file này. Đang chờ chủ dự án cung cấp phần còn lại.
+> **Nguồn về repo:** chủ dự án cung cấp — bản rút gọn ngày 2026-12-03, **bản đầy đủ cùng ngày** (bổ sung Section 7.3–10, Sổ quyết định, Evidence Final Lock).
+> **Hồ sơ nguồn gốc:** [idea_v1.md](idea_v1.md) · quy trình review: [handoff_protocol_v2.8.md](handoff_protocol_v2.8.md) · ý tưởng phái sinh: [tipitaka_idea_v1.md](tipitaka_idea_v1.md).
+
+```
+╔══════════════════════════════════════════════════════════════╗
+║  MicroView PRD v4.0 | FINAL LOCK ✅                          ║
+║  Vòng: 4 | Score: 96/100 | Claude                           ║
+║  Doman-verified: 98% | ACs: 49 | Decisions: 12              ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
 ---
 
@@ -30,6 +37,8 @@
 **ƯU TIÊN:** Bổ sung Intelligence Program Templates — đây là điểm phân biệt MicroView vs. app flashcard thông thường. Sách cung cấp công thức chính xác cho từng loại nội dung.
 
 ---
+
+# 【A】MICROVIEW PRD v4.0 — FINAL
 
 # SECTION 1: TRIẾT LÝ CỐT LÕI (Non-Negotiable)
 
@@ -66,15 +75,15 @@ MicroView là **Thư viện Tri thức Kỹ thuật số của Gia đình** — 
 BIT_VALIDATION (6 tiêu chí — FAIL bất kỳ 1 = REJECT):
   [1] CHÍNH XÁC    → Image quality ≥ 1024×1024px
                      Chi tiết rõ nét, không mờ, không nhiễu
-  [2] RIÊNG LẺ    → 1 object duy nhất/card
+  [2] RIÊNG LẺ     → 1 object duy nhất/card
                      Background ≤ 10% non-white
                      "Không được có bất kỳ một nhân vật nào khác" (tr.35)
-  [3] CỤ THỂ      → Tên ĐẶC TRƯNG, không chung chung
+  [3] CỤ THỂ       → Tên ĐẶC TRƯNG, không chung chung
                      VD: "Bọ rùa hai chấm" ✅ vs "Bọ cánh cứng" ❌ (tr.36)
-  [4] MỚI MẺ      → Không hiển thị trong 7 ngày gần nhất (per child)
-  [5] ĐỦ LỚN      → Full-screen, min 85% viewport
+  [4] MỚI MẺ       → Không hiển thị trong 7 ngày gần nhất (per child)
+  [5] ĐỦ LỚN       → Full-screen, min 85% viewport
                      "Kích thước 28×28cm" (tr.48) → Digital: fullscreen
-  [6] RÕ RÀNG     → Contrast ratio ≥ 4.5:1 (WCAG AA)
+  [6] RÕ RÀNG      → Contrast ratio ≥ 4.5:1 (WCAG AA)
                      Nền TRẮNG ưu tiên (Doman standard)
 ```
 
@@ -294,7 +303,7 @@ Level 3-10: Unlock tuần tự, 1 level mỗi re-introduction cycle
 
 # SECTION 4: SESSION SYSTEM
 
-> ⚠️ *Bảng tham số đầu section bị lỗi khi paste — phần nhận diện được đã tái dựng: 3 buổi/ngày; số thẻ/buổi bắt đầu 5 → tối đa 10 (tr.51); thứ tự thẻ xáo trộn mỗi buổi (tr.51).*
+> ⚠️ *Dòng đầu section bị lỗi khi paste (kể cả bản đầy đủ) — phần nhận diện được đã tái dựng: 3 buổi/ngày; số mục/buổi bắt đầu 5, tối đa 10 (tr.51); thứ tự thẻ xáo trộn mỗi buổi (tr.51).*
 
 | Parameter | Doman Standard | App Implementation |
 |---|---|---|
@@ -473,15 +482,15 @@ Reminder Schedule (per category, customizable):
 
 ```yaml
 dependencies:
-  flutter_riverpod: ^2.5.0        # State management
-  hive_flutter: ^1.1.0            # Local persistence (offline-first)
-  cached_network_image: ^3.3.0    # LRU image cache (max 50MB)
-  just_audio: ^0.9.36             # Audio (preload next 5 Bits)
+  flutter_riverpod: ^2.5.0              # State management
+  hive_flutter: ^1.1.0                  # Local persistence (offline-first)
+  cached_network_image: ^3.3.0          # LRU image cache (max 50MB)
+  just_audio: ^0.9.36                   # Audio (preload next 5 Bits)
   google_mlkit_image_labeling: ^0.10.0  # Custom Bit background removal
   flutter_local_notifications: ^16.0.0  # 3x/day reminders
-  flame: ^1.10.0                  # Celebration animations (confetti)
-  image_picker: ^1.0.0            # Camera/Gallery for Custom Bits
-  flutter_tts: ^4.0.0             # TTS fallback
+  flame: ^1.10.0                        # Celebration animations (confetti)
+  image_picker: ^1.0.0                  # Camera/Gallery for Custom Bits
+  flutter_tts: ^4.0.0                   # TTS fallback
 ```
 
 ## 7.2 — Performance Targets
@@ -491,19 +500,19 @@ class PerformanceConfig {
   // Rendering
   static const int targetFPS = 60;          // Min, aim 120 on flagship
   static const int maxRenderTime = 200;     // ms, first card cold start
-  static const int audioDelay = 50;        // ms max after card appears
+  static const int audioDelay = 50;         // ms max after card appears
 
   // Caching
   static const int imageCacheMax = 50;      // MB LRU
   static const int preloadAheadCount = 5;   // Preload next 5 Bits
 
   // Session safety
-  static const int maxSessionCards = 30;   // Doman: stop before child wants
+  static const int maxSessionCards = 30;    // Doman: stop before child wants
   static const int maxSessionDuration = 300; // 5 min hard cap
 }
 ```
 
-## Key Flutter Patterns
+**Key Flutter Patterns:**
 
 ```dart
 // RepaintBoundary cho mỗi Bit card
@@ -512,14 +521,215 @@ RepaintBoundary(
 )
 
 // Preload strategy
-void preloadNextBits(List  // ⚠️ BẢN PASTE BỊ CẮT TẠI ĐÂY
+void preloadNextBits(List<Bit> bits, int currentIndex) {
+  for (int i = 1; i <= 5 && (currentIndex + i) < bits.length; i++) {
+    precacheImage(AssetImage(bits[currentIndex + i].imagePath), context);
+  }
+}
 ```
+
+- **AC-36:** Cold start < 200ms (first Bit rendered)
+- **AC-37:** Audio lag < 50ms sau khi thẻ xuất hiện
+- **AC-38:** Session duy trì ≥60FPS trên mid-range Android 2020+
+- **AC-39:** App hoạt động 100% offline sau lần install đầu
+
+## 7.3 — Asset Schema
+
+```text
+/assets/
+  /bits/
+    /[realm_id]/            (e.g., biology)
+      /[category_id]/       (e.g., insects)
+        [bit_id].webp       # 1024×1024 minimum, WebP format
+        [bit_id]_vi.mp3     # Vietnamese TTS (44.1kHz, 128kbps)
+        [bit_id]_en.mp3     # English (Phase 3: bilingual)
+        [bit_id].json       # Metadata + 10 Intelligence Programs
+  /custom/                  # User-created Bits (documents directory)
+```
+
+**Metadata JSON (Doman-verified example — Ve sầu):**
+
+```json
+{
+  "id": "bio_insect_cicada_001",
+  "realm": "biology",
+  "category": "insects",
+  "name_vi": "Ve sầu định kỳ",
+  "name_en": "Periodical Cicada",
+  "image": "cicada.webp",
+  "audio_vi": "cicada_vi.mp3",
+  "source": "official",
+  "intelligence_programs": [
+    {"level": 1, "fact": "Khi nhiều con ve đập cánh, âm thanh giống tiếng nhạc"},
+    {"level": 2, "fact": "Ve trưởng thành không ăn gì; nhộng uống nhựa từ rễ cây"},
+    {"level": 3, "fact": "Nhộng ve sống trong đất 13-17 năm trước khi lên mặt đất"},
+    {"level": 4, "fact": "Ve lột bỏ lớp vỏ nhộng khi chui ra khỏi mặt đất"},
+    {"level": 5, "fact": "Xác nhộng tìm thấy trên cây hoặc bề mặt cứng"},
+    {"level": 6, "fact": "Loài này sống ở phía đông nước Mĩ"},
+    {"level": 7, "fact": "Một con ve sầu trưởng thành dài tới 3cm"},
+    {"level": 8, "fact": "Ve đẻ trứng sau 3 ngày lên mặt đất"},
+    {"level": 9, "fact": "Tên khoa học có nghĩa 'để thần kỳ'; thứ hạng là 'mười bảy'"},
+    {"level": 10, "fact": "Lớp: Côn trùng | Bộ: Có cánh | Họ: Ve sầu | Chi: Magicicada | Loài: M.septendecim"}
+  ],
+  "per_child_data": {}
+}
+```
+
+## 7.4 — Offline-First Strategy
+
+```text
+TIER 1 — Starter Pack (bundled in APK/IPA):
+  300 Bits × 5 Realms MVP
+  ≈ 150MB compressed (WebP + MP3)
+  → Zero network required post-install
+
+TIER 2 — DLC Packs (Phase 2+):
+  50-100 Bits per Realm pack
+  → Download on-demand, cached in documents directory
+  → Resume interrupted downloads
+
+TIER 3 — Custom Bits:
+  Device-local (documents directory)
+  → Optional Firebase Storage backup (Phase 2)
+  → Export/Import via QR code (Phase 3: Family Sharing)
+```
+
+- **AC-40:** DLC download: progress bar + pause/resume + retry
+- **AC-41:** Network error → graceful fallback (show only local content, no crash)
 
 ---
 
-## Phần chưa có trong bản lưu này
+# SECTION 8: ERROR HANDLING
 
-Nội dung paste gốc kết thúc ở `void preloadNextBits(List`. **Chưa transcribe được** (cần chủ dự án cung cấp):
+| Scenario | Behavior | Severity | AC |
+|---|---|---|---|
+| Image corrupt/missing | Placeholder màu + tên text, session tiếp tục | Warning | **AC-42** |
+| Audio missing | Session tiếp tục silent, log warning | Warning | **AC-43** |
+| Network unavailable | Full offline mode, DLC disabled | Info | **AC-44** |
+| Custom Bit validation fail | Checklist lỗi cụ thể per tiêu chí | Error | **AC-45** |
+| Session interrupted (call/app switch) | Auto-pause, resume từ Bit tiếp theo | Info | **AC-46** |
+| Low battery <10% | Toast: "Pin yếu - nên sạc trước khi học" | Warning | **AC-47** |
+| Child profile corrupted | Export backup prompt, local restore | Critical | **AC-48** |
+| Background removal AI fail | Fallback to manual crop UI | Warning | **AC-49** |
 
-- Phần còn lại của Section 7 (preload strategy, các pattern khác nếu có)
-- Các section sau 7 (nếu có): roadmap/mốc phát hành, scope MVP theo sprint, tiêu chí nghiệm thu tổng, v.v.
+---
+
+# SECTION 9: EFFORT ESTIMATE & TIMELINE
+
+> "Lượng thời gian cần thiết cho việc tạo ra một bộ thẻ xê dịch trong khoảng từ 3 tiếng đến 15 tiếng cho mỗi bộ" — Doman (tr.112)
+
+**Content Creation Effort (MVP):**
+
+| Item | Calculation | Hours |
+|---|---|---|
+| 1 Bit (image + 10 programs + audio + metadata) | 30 min avg | — |
+| 300 Bits total | 300 × 0.5h | 150h |
+| Editorial review (accuracy check) | 300 × 0.1h | 30h |
+| Audio recording/processing | 300 × 0.1h | 30h |
+| **Total content** | | **210h** |
+| Content creator (full-time) | 210h ÷ 40h/week | 5 tuần |
+
+**Development Effort (MVP):**
+
+| Phase | Team | Duration |
+|---|---|---|
+| Setup + Architecture | 1 dev | 2 tuần |
+| Session Engine + Bit display | 2 devs | 4 tuần |
+| Parent Dashboard | 1 dev | 3 tuần |
+| Custom Bit Creator | 1 dev | 2 tuần |
+| Testing + Polish | 2 devs | 3 tuần |
+| **Total Dev** | 2 devs | ~14 tuần |
+
+**Realistic MVP Timeline: 16-18 tuần (4-4.5 tháng)**
+
+---
+
+# SECTION 10: MVP SCOPE & PHASING
+
+## ✅ Phase 1 — MVP (4.5 tháng)
+
+**Content:** 300 Bits, 5 Realms, Intelligence Programs Level 1-3
+
+**Features:**
+- Session Engine (Hands-Free mode)
+- Bit Lifecycle management (30-view default)
+- Single child profile
+- Custom Bit Creator (photo + manual crop + TTS)
+- Reminder 3x/day (local notifications)
+- Dashboard: Home + Lifecycle View + Intelligence Progress (L1-3)
+
+**Tech:** 100% offline, Flutter 3.19+, Riverpod 2.5, Hive, iOS 13+ / Android 8+
+
+## 🔮 Phase 2 — Intelligence & Multi-Child (3-4 tháng sau MVP)
+
+- 5 Realms còn lại (500 Bits thêm)
+- Intelligence Programs Level 4-10 (full unlock)
+- Problem Solving mode
+- Multi-child profiles (unlimited)
+- Parent voice recording (replace TTS)
+- Cloud sync Custom Bits (Firebase)
+- In-app purchase (unlock Realm packs)
+
+## 🚀 Phase 3 — Advanced (6-12 tháng sau Phase 2)
+
+- Bilingual mode (Việt + Anh)
+- Family QR sharing (Custom Bit library exchange)
+- Adaptive speed (ML-based optimal timing)
+- Analytics dashboard (engagement only — NO performance scoring)
+- AR mode (future: overlay Bits on real objects)
+
+---
+
+# 【D】SỔ QUYẾT ĐỊNH — FINAL
+
+| ID | Quyết định | Cấp | Trạng thái | Vòng | Doman Reference |
+|---|---|---|---|---|---|
+| D1 | Format: PRD (not pitch) | 🏗️ | ✅ Locked | 1 | — |
+| D2 | State: Riverpod 2.x | 🧱 | ✅ Locked | 2 | — |
+| D3 | Asset: WebP + MP3 | 🧱 | ✅ Locked | 1 | — |
+| D4 | Business: Offline-first + DLC | 🏗️ | ✅ Locked | 2 | — |
+| D5 | Lifecycle: 30 views/10 ngày | 🧱 | ✅ Locked | 2 | tr.54 |
+| D6 | Problem Solving: NO scoring | 🏗️ | ✅ Locked | 2 | tr.53 |
+| D7 | MVP: 5 realms, 300 Bits | 🧱 | ✅ Locked | 3 | — |
+| D8 | Intelligence: Level 1-3 MVP | 🧱 | ✅ Locked | 3 | tr.67 |
+| D9 | Custom Bit: manual crop fallback | 🎨 | ✅ Locked | 3 | tr.57-61 |
+| D10 | Intelligence Templates: 9 công thức chuẩn | 🏗️ | ✅ Locked | 4 | tr.79-103 |
+| D11 | Timeline: 16-18 tuần MVP | 🏗️ | ✅ Locked | 4 | tr.112 |
+| D12 | IP display: text ở mặt sau thẻ (parent-view) | 🧱 | ✅ Locked | 4 | tr.70 |
+
+---
+
+# 【F】ĐIỀU KIỆN DỪNG — KIỂM TRA VÒNG 4
+
+| Điều kiện | Trạng thái |
+|---|---|
+| Điểm ≥ 85 | ✅ 96/100 |
+| 0 lỗi High | ✅ 0 High |
+| 0 lỗi Med | ✅ 0 Med (đã fix tất cả) |
+| 2 vòng liên tiếp không tăng? | ❌ (v3: 92, v4: 96 — vẫn tăng) |
+| Không còn đề xuất hợp lệ | ✅ Không còn |
+| Chỉ còn chỉnh câu chữ? | ✅ Đạt ngưỡng FINAL LOCK |
+
+**EVIDENCE — FINAL LOCK:**
+
+```text
+Vòng 3:   92/100
+Vòng 4:   96/100
+Lỗi High: 0
+
+→ ĐIỀU KIỆN (1) ĐẠT: ≥95 + không còn đề xuất hợp lệ = FINAL LOCK ✅
+```
+
+## BẢN CUỐI + ĐÁNH GIÁ
+
+**3 ĐIỂM MẠNH:**
+
+1. **Intelligence Program Templates hoàn chỉnh:** 9 công thức chuẩn cho 9 loại nội dung (Sinh vật, Lịch sử, Địa lý, Âm nhạc, Nghệ thuật, Toán học, Giải phẫu, Khoa học, Văn học) — đều được trích nguyên văn từ tr.79-103 sách gốc. Dev team có thể dùng trực tiếp để xây dựng content engine.
+2. **49 Acceptance Criteria (AC-01 → AC-49):** Zero ambiguity trong implementation. QA team có checklist đầy đủ, không cần clarification session.
+3. **Effort Estimate từ chính Doman (tr.112):** Timeline 16-18 tuần được tính từ "3-15h/bộ thẻ" trong sách gốc — không phải estimate chủ quan. Stakeholders có ground-truth để plan resource.
+
+**≤3 RỦI RO:**
+
+1. **Content Depth Risk:** Intelligence Programs Level 6-10 (phân loại Linnaeus, tên khoa học Latin) cần domain expert review — không thể AI-generate và trust. *Mitigation: Hire content reviewer có nền tảng khoa học, Phase 1 chỉ Level 1-3.*
+2. **Custom Bit Quality Gap:** Phụ huynh Việt Nam thường chụp ảnh trong điều kiện ánh sáng kém, nền rối. AI background removal 80% accuracy không đủ cho 100% use cases. *Mitigation: Onboarding video "Cách chụp Bit đẹp" + presets tự động tăng sáng/độ tương phản.*
+3. **Engagement Sustainability:** Phương pháp Doman yêu cầu kỷ luật cao (3x/ngày × 10 mục = 30 sessions/ngày). Không phải gia đình nào duy trì được. *Mitigation: Flexible mode (giảm xuống 1x/ngày khi busy) + streak counter nhẹ nhàng (không penalty khi bỏ lỡ).*

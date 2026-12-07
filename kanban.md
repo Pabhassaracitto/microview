@@ -2,9 +2,9 @@
 
 > **Cập nhật:** 2026-12-03 · nhánh `arena/f249f525-microview` (base `main` @ `8b75d68`)
 >
-> **Nguồn kế hoạch chính thức:** ✅ **[docs/PRD_v4.md](docs/PRD_v4.md)** — PRD v4.0 FINAL CANDIDATE
-> (36 ACs, verified theo sách Doman, chủ dự án cung cấp 2026-12-03). Các thẻ dưới đây đã ánh xạ
-> sang AC của PRD. ⚠️ PRD bị cắt ở Section 7 — đang chờ phần còn lại.
+> **Nguồn kế hoạch chính thức:** ✅ **[docs/PRD_v4.md](docs/PRD_v4.md)** — PRD v4.0 **FINAL LOCK**
+> (49 ACs + AC-P1, 12 quyết định D1–D12, timeline MVP 16-18 tuần, Doman-verified 98%).
+> Các thẻ dưới đây đã ánh xạ sang AC/Section của PRD.
 
 ---
 
@@ -17,61 +17,64 @@
 - [x] HiveSetup + adapters, SeedDataService, Theme/DomanConstants/RealmData (10 realms, có cờ `availableInMvp` khớp AC-04)
 - [x] Dọn repo: gỡ `.dart_tool/` (30 file ~66 MB) khỏi git — 2026-12-03
 - [x] Viết lại README đúng với dự án Flutter — 2026-12-03
-- [x] **Nhận PRD v4.0 từ chủ dự án, lưu `docs/PRD_v4.md`** — 2026-12-03
-- [x] Lưu hồ sơ nguồn gốc: `docs/idea_v1.md` (ý tưởng V1 — đã đối chiếu, không mâu thuẫn với PRD) + `docs/handoff_protocol_v2.8.md` (giao thức review đa AI) — 2026-12-03
-
-## 🔄 In Progress
-
-- [ ] **[chủ dự án]** Cung cấp phần PRD bị cắt (từ `preloadNextBits` trở đi — Section 7.2 cuối + các section sau nếu có)
+- [x] Nhận PRD v4.0 từ chủ dự án, lưu `docs/PRD_v4.md` — 2026-12-03
+- [x] Lưu hồ sơ nguồn gốc: `docs/idea_v1.md` + `docs/handoff_protocol_v2.8.md` — 2026-12-03
+- [x] **Nhận bản đầy đủ PRD v4.0 (Section 7.3–10, D1–D12, Evidence Final Lock) — cập nhật repo** — 2026-12-03
+- [x] Lưu ý tưởng phái sinh Tipitaka: `docs/tipitaka_idea_v1.md` (V1, chờ vòng lặp tinh hoa) — 2026-12-03
 
 ## 📋 Todo — P0 (chặn build/chạy, làm ngay khi resume)
 
 - [ ] **P0-1 · Codegen** — `riverpod_generator`/`hive_generator` có trong pubspec nhưng **chưa có file `*.g.dart` nào**. Chạy `dart run build_runner build --delete-conflicting-outputs`
-- [ ] **P0-2 · Assets rỗng** — pubspec khai báo `assets/bits/` + `assets/audio/` nhưng 2 thư mục rỗng → có thể fail build. Thêm giữ chỗ hoặc nạp nội dung thật
+- [ ] **P0-2 · Assets rỗng** — pubspec khai báo `assets/bits/` + `assets/audio/` nhưng 2 thư mục rỗng → có thể fail build. **Nên dựng luôn cấu trúc theo Asset Schema PRD 7.3** (`assets/bits/[realm]/[category]/...`)
 - [ ] **P0-3 · Test giả** — `test/widget_test.dart` vẫn là template counter, sẽ fail. Thay bằng smoke test thật
 - [ ] **P0-4 · Chạy thử trên máy thật** — xác nhận `main.dart` (Hive → Notification → seed) chạy end-to-end
 
-## 📥 Backlog — P1 (lõi tính năng, ánh xạ PRD)
+## 📥 Backlog — P1 (lõi MVP Phase 1, ánh xạ PRD)
 
-- [ ] **P1-1 · Home Dashboard thật** *(PRD 6.1 — AC-21/22/23)* — Home screen đang **hardcode** toàn bộ ("Minh Anh 2t 6th • 487 Bits", "🔥 12 ngày", card Côn trùng/Van Gogh) trong khi `homeProvider` đã viết sẵn nhưng không được dùng. Nối provider vào UI + max 10 active categories + badge ⚠️ >70% retiring
-- [ ] **P1-2 · ProgressRepository thật** — code còn TODO; ghi lượt xem, tự chuyển phase theo PRD 4.2 (ngưỡng 10/25/30 đã đúng trong `DomanConstants`), auto-retirement prompt (AC-14), "Bỏ qua hôm nay" (AC-35)
-- [ ] **P1-3 · Hands-Free Session hoàn chỉnh** *(PRD 4.3 — AC-09/10/13/15)* — hard stop, shuffle khác 100% giữa 3 buổi, overlay nhắc khoảng cách 45cm 3s, end screen không điểm số. Hiện session screen mới là khung
-- [ ] **P1-4 · Intelligence Program 10 levels + Rollout** *(PRD 3.3 — AC-06/07/08/24/25)* — điểm khác biệt cốt lõi. Starter pack hiện mới 3 levels/bit; cần công thức theo realm (A-J), unlock theo re-introduction, màn xem tiến độ "Ve sầu: Level 3/10 🔓"
-- [ ] **P1-5 · Validation Pipeline 6 tiêu chí** *(PRD 2.1 — AC-01/02/03)* — `ValidationService` hiện là stub (6 trường bool nhưng gán cứng true). Cần: ảnh ≥1024px, nền ≤10% non-white, tên đặc trưng, contrast ≥4.5:1
-- [ ] **P1-6 · Âm thanh bit** *(AC-12)* — just_audio đồng thời ≤50ms với hình + flutter_tts fallback; audio giờ rỗng
-- [ ] **P1-7 · Nội dung bits** *(PRD 3.2, Phase 1 = 5 realms)* — hiện chỉ 3 bits; mở rộng theo công thức Section 3.3 cho 5 realm MVP (Sinh học, Lịch sử, Địa lý, Âm nhạc, Nghệ thuật)
-- [ ] **P1-8 · Hồ sơ trẻ + switch profile** *(PRD 6.4 — AC-31/32/33)*
-- [ ] **P1-9 · Schedule Manager** *(PRD 6.5 — AC-11/34)* — nhắc 3x/ngày per category, giờ tùy chỉnh
+- [ ] **P1-1 · Home Dashboard thật** *(PRD 6.1 — AC-21/22/23)* — Home screen đang **hardcode** ("Minh Anh 2t 6th • 487 Bits", "🔥 12 ngày") trong khi `homeProvider` đã viết sẵn nhưng không được dùng. Nối provider vào UI + max 10 active categories + badge ⚠️ >70% retiring
+- [ ] **P1-2 · ProgressRepository thật** *(PRD 4.2 — AC-14)* — code còn TODO; ghi lượt xem, tự chuyển phase (ngưỡng 10/25/30 đã đúng trong `DomanConstants`), auto-retirement prompt, "Bỏ qua hôm nay" (AC-35)
+- [ ] **P1-3 · Hands-Free Session hoàn chỉnh** *(PRD 4.3 — AC-09/10/12/13/15)* — hard stop, shuffle khác 100% giữa 3 buổi, overlay nhắc khoảng cách 45cm 3s, audio đồng thời ≤50ms, end screen không điểm số
+- [ ] **P1-4 · Intelligence Program + Rollout (L1-3 cho MVP)** *(PRD 3.3 — AC-06/07/08, D8)* — seed hiện 3 levels/bit **khớp đúng scope MVP**; cần unlock logic theo re-introduction + màn xem tiến độ "Ve sầu: Level 3/10 🔓" (mẫu JSON đầy đủ 10 levels có sẵn ở PRD 7.3 cho Phase 2)
+- [ ] **P1-5 · Validation Pipeline 6 tiêu chí** *(PRD 2.1 — AC-01/02/03)* — `ValidationService` hiện là stub (gán cứng true). Cần: ảnh ≥1024px, nền ≤10% non-white, tên đặc trưng, contrast ≥4.5:1
+- [ ] **P1-6 · Âm thanh bit** *(AC-12, D3)* — just_audio (WebP+MP3 schema 7.3) + flutter_tts fallback; audio giờ rỗng
+- [ ] **P1-7 · Nội dung 300 Bits / 5 Realms** *(PRD 10, D7)* — theo công thức Section 3.3, effort từ PRD 9: ~210h content (≈5 tuần full-time). Cần content creator + editorial review (rủi ro #1 của PRD)
+- [ ] **P1-8 · Single child profile** *(PRD 10 Phase 1)* — MVP chỉ 1 hồ sơ (multi-child là Phase 2)
+- [ ] **P1-9 · Schedule Manager** *(PRD 6.5 — AC-11/34)* — nhắc 3x/ngày per category, giờ tùy chỉnh, local notification
+- [ ] **P1-10 · Error Handling cơ bản** *(PRD 8)* — tối thiểu AC-42 (ảnh hỏng → placeholder + tên), AC-43 (audio thiếu → silent + log), AC-46 (interrupt → auto-pause resume)
 
-## 📥 Backlog — P2 (làm sau)
+## 📥 Backlog — P2 (Phase 2+, làm sau MVP)
 
-- [ ] **Problem Solving Mode** *(PRD 5 — AC-16…20)* — celebration bất kể chọn gì, KHÔNG lưu đúng/sai
-- [ ] **Custom Bit Creator** *(PRD 6.3 — AC-26…30)* — cần thêm deps `google_mlkit_image_labeling`, `image_picker`; audio record ưu tiên giọng cha/mẹ
-- [ ] Unlock Phase 2/3 realms *(AC-05 — IAP hoặc milestone 500 bits archived)*
-- [ ] `lifecycle_detail_screen` hoàn thiện theo Dashboard PRD 6.1
+- [ ] **Problem Solving Mode** *(PRD 5 — AC-16…20)* — celebration bất kể chọn gì, KHÔNG lưu đúng/sai *(PRD 10 xếp Phase 2)*
+- [ ] **Custom Bit Creator** *(PRD 6.3 — AC-26…30, D9)* — manual crop fallback (không cần ML Kit cho MVP); thêm `image_picker`
+- [ ] **Intelligence L4-10 full unlock** *(PRD 10 Phase 2)* — cần domain expert review (rủi ro #1)
+- [ ] **Multi-child + IAP + DLC packs** *(PRD 7.4 TIER 2 — AC-40/41, AC-05)*
+- [ ] **Cloud sync Firebase + Family QR** *(PRD 7.4 TIER 3, Phase 2-3)*
+- [ ] Unlock Phase 2/3 realms *(AC-05)*
 - [ ] CI GitHub Actions: `flutter analyze` + `flutter test`
 - [ ] Dọn tiếp repo: `flutter_export2605042144.txt`, `.idea/` (bị track dù .gitignore có)
 - [ ] App icon thay mặc định Flutter
 
-## 🚧 Blocked / Chờ
+## 🚧 Blocked / Chờ quyết định
 
-- [ ] **PRD Section 7 trở đi bị cắt** — chờ chủ dự án paste phần còn lại; ảnh hưởng trực tiếp: preload strategy, performance patterns
-- [ ] **Quyết định dep celebration:** PRD 7.1 chỉ định `flame`, repo đang dùng `confetti` + `lottie` — chọn 1 trước khi làm P1-3
+- [ ] **Dep celebration:** PRD 7.1 chỉ định `flame`, repo đang dùng `confetti` + `lottie` — chọn 1 trước khi làm P1-3
+- [ ] **Ý tưởng Tipitaka** (`docs/tipitaka_idea_v1.md`) — chờ chủ dự án: (1) thuộc project **microgems** hay module của MicroView? (2) có đặt vòng lặp tinh hoa (vòng 1) không? (3) trùng chủ đề với PaliNeti/VDP trên Linear — gộp hay tách?
 
 ---
 
-## Đối chiếu nhanh PRD ↔ repo (2026-12-03)
+## Đối chiếu nhanh PRD ↔ repo (2026-12-03, sau bản đầy đủ)
 
 | PRD | Repo hiện tại | Trạng thái |
 |---|---|---|
 | 800ms/thẻ, range 500-2000 (1.1) | `DomanConstants.defaultCardDisplayMs = 800`, min/max 500/2000 | ✅ khớp |
 | 3 buổi/ngày, retirement 30 views, fast 15 (4.2) | `sessionsPerDay = 3`, `defaultViewsToRetire = 30`, `fastLearner = 15` | ✅ khớp |
 | Lifecycle ngưỡng 0-10/11-25/26-30/31+ (4.2) | `BitPhase` + `getPhase()` đúng ngưỡng | ✅ khớp |
-| 10 realms, Phase 1 = 5 realms (3.2, AC-04) | `kAllRealms` đủ 10, có `availableInMvp` | ✅ khớp dữ liệu, **chưa có logic lock 5 realm** |
-| Validation 6 tiêu chí (2.1) | `ValidationService` stub | ⚠️ cần implement |
-| Intelligence 10 levels (3.3) | Model có `intelligence_programs`, seed 3 levels | ⚠️ thiếu 7 levels + rollout |
-| Dashboard real-time (6.1) | Home hardcode, `homeProvider` không dùng | ❌ cần nối |
-| Deps PRD 7.1 | Thiếu `google_mlkit_image_labeling`, `image_picker`, `flame`; có thêm `confetti`, `lottie`, `cached_network_image` | ⚠️ chờ quyết định |
+| 10 realms, Phase 1 = 5 realms (3.2, AC-04) | `kAllRealms` đủ 10, có `availableInMvp` | ✅ dữ liệu khớp, **chưa có logic lock** |
+| Intelligence L1-3 MVP (D8) | Seed 3 levels/bit | ✅ khớp scope MVP |
+| Validation 6 tiêu chí (2.1) | `ValidationService` stub | ⚠️ cần implement (P1-5) |
+| Asset Schema (7.3) | `assets/bits/`, `assets/audio/` rỗng | ❌ chưa có (P0-2) |
+| Error Handling (8) | chưa có | ❌ (P1-10) |
+| Dashboard real-time (6.1) | Home hardcode, `homeProvider` không dùng | ❌ (P1-1) |
+| Deps PRD 7.1 | Thiếu `google_mlkit_image_labeling` (Phase 2 mới cần), `image_picker`, `flame`; có thêm `confetti`, `lottie`, `cached_network_image` | ⚠️ chờ quyết định flame |
 
 ---
 

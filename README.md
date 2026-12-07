@@ -65,8 +65,9 @@ flutter run                                                # chọn thiết bị
 
 ## Kế hoạch & tiến độ
 
-- **Kế hoạch chính thức: [docs/PRD_v4.md](docs/PRD_v4.md)** — PRD v4.0 FINAL CANDIDATE (36 ACs,
-  verified theo sách Doman; Section 7 trở đi đang chờ bổ sung)
+- **Kế hoạch chính thức: [docs/PRD_v4.md](docs/PRD_v4.md)** — PRD v4.0 **FINAL LOCK**
+  (49 ACs + AC-P1, 12 quyết định D1–D12, timeline MVP 16-18 tuần, Doman-verified 98%)
 - Bảng công việc theo dõi hằng ngày: **[kanban.md](kanban.md)** — đã ánh xạ todo sang AC của PRD
 - Hồ sơ nguồn gốc & quy trình: [docs/idea_v1.md](docs/idea_v1.md) (ý tưởng ban đầu) ·
-  [docs/handoff_protocol_v2.8.md](docs/handoff_protocol_v2.8.md) (giao thức review đa AI)
+  [docs/handoff_protocol_v2.8.md](docs/handoff_protocol_v2.8.md) (giao thức review đa AI) ·
+  [docs/tipitaka_idea_v1.md](docs/tipitaka_idea_v1.md) (ý tưởng phái sinh — học Tam Tạng theo phương pháp Doman)
