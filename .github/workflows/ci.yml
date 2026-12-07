@@ -1,6 +1,8 @@
 name: CI
 
 # flutter analyze + flutter test trên mọi push/PR — thay cho việc chạy SDK cục bộ.
+# Lỗi được emit thành GitHub annotations để đọc được cả qua API (sandbox không
+# tải được log trực tiếp từ results-receiver.actions.githubusercontent.com).
 on:
   push:
   pull_request:
@@ -20,8 +22,27 @@ jobs:
       - name: Pub get
         run: flutter pub get
 
-      - name: Analyze
-        run: flutter analyze
+      - name: Analyze (emit annotations)
+        run: |
+          set +e
+          flutter analyze --machine > /tmp/analyze.json
+          code=$?
+          # Chuyển mỗi issue thành ::error/::warning annotation
+          jq -r '.[] | select(.severity != "info") |
+            "::\(.severity) file=\(.location.file | sub("/home/runner/work/[^/]+/[^/]+/"; "")) line=\(.location.startLine) col=\(.location.startColumn)::\(.message) [\(.code)]"' \
+            /tmp/analyze.json
+          # Thông tin (info) gom lại thành 1 annotation tóm tắt
+          INFO_COUNT=$(jq '[.[] | select(.severity == "info")] | length' /tmp/analyze.json)
+          echo "::notice::flutter analyze exit=$code, info issues=$INFO_COUNT"
+          jq -r '.[] | select(.severity == "info") |
+            "- \(.location.file | sub("/home/runner/work/[^/]+/[^/]+/"; "")):\(.location.startLine) [\(.code)] \(.message)"' \
+            /tmp/analyze.json > /tmp/info.txt
+          {
+            echo "### flutter analyze (exit=$code)"
+            if [ "$code" != "0" ]; then echo "❌ FAILED — xem annotations bên trên"; else echo "✅ passed"; fi
+            cat /tmp/info.txt
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $code
 
-      - name: Test
-        run: flutter test
+      - name: Test (emit annotations)
+        run: flutter test --reporter github
