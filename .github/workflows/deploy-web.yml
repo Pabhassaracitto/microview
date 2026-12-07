@@ -4,7 +4,7 @@ name: Deploy Web
 # URL: https://pabhassaracitto.github.io/microview/
 on:
   push:
-    branches: [main, arena/f249f525-microview]
+    branches: [main]
   workflow_dispatch:
 
 permissions:

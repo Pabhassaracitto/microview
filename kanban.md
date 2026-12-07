@@ -34,10 +34,11 @@
 - [x] **Guard web cho NotificationService** (plugin không có bản web → MissingPluginException trong main() sẽ chết app web) + title web MicroView
 - [x] Workflow Deploy Web: **job build web PASS** (`flutter build web --base-href /microview/`, 1m12s) — chỉ còn đợi bật GitHub Pages (chủ dự án bật thủ công: Settings → Pages → Source: **GitHub Actions**)
 
+- [x] **Bật GitHub Pages + deploy thành công từ `main`** — app live tại **https://pabhassaracitto.github.io/microview/** (environment `github-pages` chỉ nhận branch mặc định → workflow đổi trigger sang `main`)
+
 ## 📋 Todo — P0 (làm tiếp)
 
-- [ ] **Bật GitHub Pages** *(chủ dự án, 1 click)* — https://github.com/Pabhassaracitto/microview/settings/pages → Source: **GitHub Actions** → báo lại để re-run deploy
-- [ ] **P0-4** — chạy thử end-to-end trên thiết bị (Hive → Notification → seed → Home → Session)
+- [ ] **P0-4** — chạy thử end-to-end trên thiết bị/web thật (Hive → Notification → seed → Home → Session) — *web preview đã có, phần còn lại là kiểm tra thiết bị mobile*
 
 ## 📥 Backlog — P1 (lõi MVP Phase 1, ánh xạ PRD)
 
