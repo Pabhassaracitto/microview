@@ -5,7 +5,6 @@ import 'package:microview/data/repositories/profile_repository.dart';
 import 'package:microview/data/repositories/progress_repository.dart';
 import 'package:microview/data/repositories/bit_repository.dart';
 import 'package:microview/core/providers/repository_providers.dart';
-import 'package:microview/domain/bit_lifecycle_service.dart';
 
 /// Dữ liệu hiển thị của một hồ sơ trên Dashboard (PRD 6.1).
 class ChildProfileView {
@@ -105,7 +104,6 @@ class HomeNotifier extends StateNotifier<HomeViewState> {
   final ProfileRepository _profileRepo;
   final ProgressRepository _progressRepo;
   final BitRepository _bitRepo;
-  final BitLifecycleService _lifecycleService = BitLifecycleService();
 
   HomeNotifier({
     required ProfileRepository profileRepo,

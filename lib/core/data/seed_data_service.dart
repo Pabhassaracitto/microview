@@ -9,9 +9,8 @@ import 'package:microview/data/repositories/profile_repository.dart';
 
 class SeedDataService {
   final BitRepository _bitRepo;
-  final ProfileRepository _profileRepo;
 
-  SeedDataService(this._bitRepo, this._profileRepo);
+  SeedDataService(this._bitRepo);
 
   Future<void> loadStarterPack() async {
     try {
