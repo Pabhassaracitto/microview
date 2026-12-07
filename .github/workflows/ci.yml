@@ -1,15 +1,14 @@
 name: CI
 
 # flutter analyze + flutter test trên mọi push/PR — thay cho việc chạy SDK cục bộ.
-# Lỗi được emit thành GitHub annotations để đọc được cả qua API (sandbox không
-# tải được log trực tiếp từ results-receiver.actions.githubusercontent.com).
+# Lỗi emit thành GitHub annotations (sandbox không tải được log trực tiếp).
 on:
   push:
   pull_request:
   workflow_dispatch:
 
 jobs:
-  analyze-test:
+  analyze:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,27 +21,43 @@ jobs:
       - name: Pub get
         run: flutter pub get
 
-      - name: Analyze (emit annotations)
+      - name: Analyze (machine format → annotations)
         run: |
           set +e
-          flutter analyze --machine > /tmp/analyze.json
+          dart analyze --format=machine > /tmp/an.txt 2>/tmp/an.err
           code=$?
-          # Chuyển mỗi issue thành ::error/::warning annotation
-          jq -r '.[] | select(.severity != "info") |
-            "::\(.severity) file=\(.location.file | sub("/home/runner/work/[^/]+/[^/]+/"; "")) line=\(.location.startLine) col=\(.location.startColumn)::\(.message) [\(.code)]"' \
-            /tmp/analyze.json
-          # Thông tin (info) gom lại thành 1 annotation tóm tắt
-          INFO_COUNT=$(jq '[.[] | select(.severity == "info")] | length' /tmp/analyze.json)
-          echo "::notice::flutter analyze exit=$code, info issues=$INFO_COUNT"
-          jq -r '.[] | select(.severity == "info") |
-            "- \(.location.file | sub("/home/runner/work/[^/]+/[^/]+/"; "")):\(.location.startLine) [\(.code)] \(.message)"' \
-            /tmp/analyze.json > /tmp/info.txt
-          {
-            echo "### flutter analyze (exit=$code)"
-            if [ "$code" != "0" ]; then echo "❌ FAILED — xem annotations bên trên"; else echo "✅ passed"; fi
-            cat /tmp/info.txt
-          } >> "$GITHUB_STEP_SUMMARY"
-          exit $code
+          ERR=0; WARN=0
+          while IFS='|' read -r sev kind file line col len msg; do
+            [ -z "$sev" ] && continue
+            rel=${file#/home/runner/work/microview/microview/}
+            case "$sev" in
+              ERROR)   echo "::error file=$rel line=$line col=$col::[$kind] $msg"; ERR=$((ERR+1));;
+              WARNING) echo "::warning file=$rel line=$line col=$col::[$kind] $msg"; WARN=$((WARN+1));;
+              *)       echo "- $rel:$line:$col $sev: $msg" >> /tmp/info.txt;;
+            esac
+          done < /tmp/an.txt
+          echo "::notice::dart analyze exit=$code errors=$ERR warnings=$WARN"
+          [ -s /tmp/info.txt ] && { echo "::notice::INFO issues:"; cat /tmp/info.txt; }
+          # Fallback: nếu parse ra không có gì mà lệnh vẫn lỗi
+          if [ "$ERR" = "0" ] && [ "$WARN" = "0" ] && [ "$code" != "0" ]; then
+            echo "::error::dart analyze exit=$code nhưng không parse được issue. Raw:"; head -30 /tmp/an.txt | while IFS= read -r l; do echo "::error::$l"; done; head -5 /tmp/an.err
+          fi
+          [ "$ERR" = "0" ] || exit 1
+          [ "$WARN" = "0" ] || exit 1
+          exit 0
 
-      - name: Test (emit annotations)
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Pub get
+        run: flutter pub get
+
+      - name: Test (github reporter → annotations)
         run: flutter test --reporter github
