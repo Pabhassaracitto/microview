@@ -40,7 +40,8 @@ class SessionEngine extends StateNotifier<SessionProgress> {
     if (bits.isEmpty) return;
 
     _config = config;
-    _bits = bits;
+    // AC-10: xáo trộn thứ tự thẻ mỗi buổi (Doman tr.51).
+    _bits = bits.toList()..shuffle();
 
     if (_config != null && _config!.maxCards < _bits.length) {
       _bits = _bits.sublist(0, _config!.maxCards);
@@ -50,6 +51,30 @@ class SessionEngine extends StateNotifier<SessionProgress> {
       currentIndex: 0,
       totalCards: _bits.length,
       currentBit: _bits[0],
+      state: SessionState.running,
+    );
+    _scheduleNext();
+  }
+
+  /// PRD 4.3 — Hands-Free Mode: [⏸ Tạm dừng] là điều khiển DUY NHẤT
+  /// (không Skip, không Replay).
+  void pause() {
+    if (state.state != SessionState.running) return;
+    _timer?.cancel();
+    state = SessionProgress(
+      currentIndex: state.currentIndex,
+      totalCards: state.totalCards,
+      currentBit: state.currentBit,
+      state: SessionState.paused,
+    );
+  }
+
+  void resume() {
+    if (state.state != SessionState.paused) return;
+    state = SessionProgress(
+      currentIndex: state.currentIndex,
+      totalCards: state.totalCards,
+      currentBit: state.currentBit,
       state: SessionState.running,
     );
     _scheduleNext();

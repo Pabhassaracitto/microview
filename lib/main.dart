@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:hive_flutter/hive_flutter.dart';
 import 'package:microview/app.dart';
 import 'package:microview/domain/notification_service.dart';
 
@@ -45,7 +44,7 @@ class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
 
     final bitRepo = ref.read(bitRepositoryProvider);
     final profileRepo = ref.read(profileRepositoryProvider);
-    final seedService = SeedDataService(bitRepo, profileRepo);
+    final seedService = SeedDataService(bitRepo);
 
     print("Trước khi seed - Bits: ${bitRepo.totalCount}");
     print("Trước khi seed - Profiles: ${profileRepo.getAll().length}");

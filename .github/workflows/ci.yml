@@ -1,0 +1,63 @@
+name: CI
+
+# flutter analyze + flutter test trên mọi push/PR — thay cho việc chạy SDK cục bộ.
+# Lỗi emit thành GitHub annotations (sandbox không tải được log trực tiếp).
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Pub get
+        run: flutter pub get
+
+      - name: Analyze (machine format → annotations)
+        run: |
+          set +e
+          dart analyze --format=machine > /tmp/an.txt 2>/tmp/an.err
+          code=$?
+          ERR=0; WARN=0
+          while IFS='|' read -r sev kind file line col len msg; do
+            [ -z "$sev" ] && continue
+            rel=${file#/home/runner/work/microview/microview/}
+            case "$sev" in
+              ERROR)   echo "::error file=$rel line=$line col=$col::[$kind] $msg"; ERR=$((ERR+1));;
+              WARNING) echo "::warning file=$rel line=$line col=$col::[$kind] $msg"; WARN=$((WARN+1));;
+              *)       echo "- $rel:$line:$col $sev: $msg" >> /tmp/info.txt;;
+            esac
+          done < /tmp/an.txt
+          echo "::notice::dart analyze exit=$code errors=$ERR warnings=$WARN"
+          [ -s /tmp/info.txt ] && { echo "::notice::INFO issues:"; cat /tmp/info.txt; }
+          # Fallback: nếu parse ra không có gì mà lệnh vẫn lỗi
+          if [ "$ERR" = "0" ] && [ "$WARN" = "0" ] && [ "$code" != "0" ]; then
+            echo "::error::dart analyze exit=$code nhưng không parse được issue. Raw:"; head -30 /tmp/an.txt | while IFS= read -r l; do echo "::error::$l"; done; head -5 /tmp/an.err
+          fi
+          [ "$ERR" = "0" ] || exit 1
+          [ "$WARN" = "0" ] || exit 1
+          exit 0
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Pub get
+        run: flutter pub get
+
+      - name: Test (github reporter → annotations)
+        run: flutter test --reporter github

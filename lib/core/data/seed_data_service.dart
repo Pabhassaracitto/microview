@@ -9,9 +9,8 @@ import 'package:microview/data/repositories/profile_repository.dart';
 
 class SeedDataService {
   final BitRepository _bitRepo;
-  final ProfileRepository _profileRepo;
 
-  SeedDataService(this._bitRepo, this._profileRepo);
+  SeedDataService(this._bitRepo);
 
   Future<void> loadStarterPack() async {
     try {
@@ -57,7 +56,8 @@ class SeedDataService {
         name: 'Bé Minh Anh',
         birthDate: DateTime(2022, 1, 1),
         avatarEmoji: '👧',
-        activeCategoryIds: ['insects'],
+        // Kích hoạt đủ các danh mục có sẵn trong starter pack.
+        activeCategoryIds: ['insects', 'mammals', 'countries_asia'],
         createdAt: DateTime.now(),
       );
       await profileRepo.create(profile);
