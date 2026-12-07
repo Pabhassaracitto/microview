@@ -24,18 +24,22 @@
 - [x] Lưu hồ sơ nguồn gốc: `docs/idea_v1.md` + `docs/handoff_protocol_v2.8.md` — 2026-12-03
 - [x] **Nhận bản đầy đủ PRD v4.0 (Section 7.3–10, D1–D12, Evidence Final Lock) — cập nhật repo** — 2026-12-03
 - [x] Gỡ `docs/tipitaka_idea_v1.md` — ý tưởng Tipitaka thuộc **microgems** (dán nhầm repo; nội dung 10 levels Kinh Mangala còn trong hội thoại, chuyển sang microgems khi mở dự án) — 2026-12-03
+- [x] **Đợt code 2026-12-03:** P0-1 xử lý xong — xác nhận **codegen KHÔNG cần** (0 chỗ dùng `@riverpod`/`part '*.g.dart'`, adapters Hive viết tay đầy đủ) → gỡ `build_runner`/`riverpod_annotation`/`riverpod_generator`/`hive_generator` khỏi pubspec
+- [x] P0-2 phần 1: tạo `assets/bits/` + `assets/audio/` với `.gitkeep` — hết nguy cơ fail build vì thư mục khai báo không tồn tại
+- [x] **P1-1 phần 1: Home Dashboard dùng dữ liệu thật** — `homeProvider` được nối vào UI: header hồ sơ (tên/emoji/tuổi/streak thật), chips thống kê phase 🌱📖🎓✅, danh mục từ `activeCategoryIds`, luồng tạo hồ sơ mới (tên + số tháng tuổi), refresh sau session (AC-23); session lấy bits theo danh mục active + dùng `sessionSpeedMs`/`cardsPerSession` của hồ sơ
+- [x] SessionEngine: shuffle thẻ mỗi buổi (AC-10) + điều khiển pause/resume DUY NHẤT theo PRD 4.3
+- [x] Seed hồ sơ mặc định kích hoạt đủ 3 danh mục starter pack (insects, mammals, countries_asia)
+- [x] P0-3 phần 1: viết lại `widget_test.dart` thành smoke test thật (pump app + seed Hive tạm + assert dữ liệu thật) — *chưa chạy được: sandbox không có Flutter SDK*
 
-## 📋 Todo — P0 (chặn build/chạy, làm ngay khi resume)
+## 📋 Todo — P0 (làm tiếp)
 
-- [ ] **P0-1 · Codegen** — `riverpod_generator`/`hive_generator` có trong pubspec nhưng **chưa có file `*.g.dart` nào**. Chạy `dart run build_runner build --delete-conflicting-outputs`
-- [ ] **P0-2 · Assets rỗng** — pubspec khai báo `assets/bits/` + `assets/audio/` nhưng 2 thư mục rỗng → có thể fail build. **Nên dựng luôn cấu trúc theo Asset Schema PRD 7.3** (`assets/bits/[realm]/[category]/...`)
-- [ ] **P0-3 · Test giả** — `test/widget_test.dart` vẫn là template counter, sẽ fail. Thay bằng smoke test thật
-- [ ] **P0-4 · Chạy thử trên máy thật** — xác nhận `main.dart` (Hive → Notification → seed) chạy end-to-end
+- [ ] **P0-3 phần 2** — chạy `flutter test` trên máy có Flutter SDK để xác nhận smoke test pass
+- [ ] **P0-4** — chạy thử end-to-end trên thiết bị (Hive → Notification → seed → Home → Session)
 
 ## 📥 Backlog — P1 (lõi MVP Phase 1, ánh xạ PRD)
 
-- [ ] **P1-1 · Home Dashboard thật** *(PRD 6.1 — AC-21/22/23)* — Home screen đang **hardcode** ("Minh Anh 2t 6th • 487 Bits", "🔥 12 ngày") trong khi `homeProvider` đã viết sẵn nhưng không được dùng. Nối provider vào UI + max 10 active categories + badge ⚠️ >70% retiring
-- [ ] **P1-2 · ProgressRepository thật** *(PRD 4.2 — AC-14)* — code còn TODO; ghi lượt xem, tự chuyển phase (ngưỡng 10/25/30 đã đúng trong `DomanConstants`), auto-retirement prompt, "Bỏ qua hôm nay" (AC-35)
+- [ ] **P1-1 phần 2** *(PRD 6.1)* — còn lại: CRUD "+ Thêm Category" (AC-22 max 10), progress indicator Intelligence "Ve sầu: Level 3/10 🔓" (AC-07), đếm buổi học trong ngày + "Buổi tiếp theo" (AC-11)
+- [ ] **P1-2 phần 2** *(PRD 4.2)* — `ProgressRepository` đã có sẵn (recordView/getSummary/getNeedingRetirement — comment TODO trong export cũ đã lỗi thời); còn thiếu: auto-retirement prompt (AC-14), "Bỏ qua hôm nay" (AC-35), tăng `totalBitsLearned` khi archive
 - [ ] **P1-3 · Hands-Free Session hoàn chỉnh** *(PRD 4.3 — AC-09/10/12/13/15)* — hard stop, shuffle khác 100% giữa 3 buổi, overlay nhắc khoảng cách 45cm 3s, audio đồng thời ≤50ms, end screen không điểm số
 - [ ] **P1-4 · Intelligence Program + Rollout (L1-3 cho MVP)** *(PRD 3.3 — AC-06/07/08, D8)* — seed hiện 3 levels/bit **khớp đúng scope MVP**; cần unlock logic theo re-introduction + màn xem tiến độ "Ve sầu: Level 3/10 🔓" (mẫu JSON đầy đủ 10 levels có sẵn ở PRD 7.3 cho Phase 2)
 - [ ] **P1-5 · Validation Pipeline 6 tiêu chí** *(PRD 2.1 — AC-01/02/03)* — `ValidationService` hiện là stub (gán cứng true). Cần: ảnh ≥1024px, nền ≤10% non-white, tên đặc trưng, contrast ≥4.5:1

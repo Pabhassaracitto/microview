@@ -57,7 +57,8 @@ class SeedDataService {
         name: 'Bé Minh Anh',
         birthDate: DateTime(2022, 1, 1),
         avatarEmoji: '👧',
-        activeCategoryIds: ['insects'],
+        // Kích hoạt đủ các danh mục có sẵn trong starter pack.
+        activeCategoryIds: ['insects', 'mammals', 'countries_asia'],
         createdAt: DateTime.now(),
       );
       await profileRepo.create(profile);
