@@ -69,5 +69,6 @@ flutter run                                                # chọn thiết bị
   (49 ACs + AC-P1, 12 quyết định D1–D12, timeline MVP 16-18 tuần, Doman-verified 98%)
 - Bảng công việc theo dõi hằng ngày: **[kanban.md](kanban.md)** — đã ánh xạ todo sang AC của PRD
 - Hồ sơ nguồn gốc & quy trình: [docs/idea_v1.md](docs/idea_v1.md) (ý tưởng ban đầu) ·
-  [docs/handoff_protocol_v2.8.md](docs/handoff_protocol_v2.8.md) (giao thức review đa AI) ·
-  [docs/tipitaka_idea_v1.md](docs/tipitaka_idea_v1.md) (ý tưởng phái sinh — học Tam Tạng theo phương pháp Doman)
+  [docs/handoff_protocol_v2.8.md](docs/handoff_protocol_v2.8.md) (giao thức review đa AI)
+- Quản lý tiến độ qua **kanban.md + GitHub Issues**. *Phân định: MicroView = kiến thức đời sống;
+  dự án **microgems** (repo riêng) = chuyên tu Phật giáo theo cùng phương thức Doman.*

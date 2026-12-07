@@ -5,6 +5,9 @@
 > **Nguồn kế hoạch chính thức:** ✅ **[docs/PRD_v4.md](docs/PRD_v4.md)** — PRD v4.0 **FINAL LOCK**
 > (49 ACs + AC-P1, 12 quyết định D1–D12, timeline MVP 16-18 tuần, Doman-verified 98%).
 > Các thẻ dưới đây đã ánh xạ sang AC/Section của PRD.
+>
+> **Quản lý tiến độ:** kanban.md + GitHub Issues *(Linear đã dừng — hết hạn mức miễn phí, 2026-12-03)*.
+> **Phân định hệ sinh thái:** MicroView = kiến thức đời sống; **microgems** (repo riêng) = chuyên tu Phật giáo, cùng phương thức Doman.
 
 ---
 
@@ -20,7 +23,7 @@
 - [x] Nhận PRD v4.0 từ chủ dự án, lưu `docs/PRD_v4.md` — 2026-12-03
 - [x] Lưu hồ sơ nguồn gốc: `docs/idea_v1.md` + `docs/handoff_protocol_v2.8.md` — 2026-12-03
 - [x] **Nhận bản đầy đủ PRD v4.0 (Section 7.3–10, D1–D12, Evidence Final Lock) — cập nhật repo** — 2026-12-03
-- [x] Lưu ý tưởng phái sinh Tipitaka: `docs/tipitaka_idea_v1.md` (V1, chờ vòng lặp tinh hoa) — 2026-12-03
+- [x] Gỡ `docs/tipitaka_idea_v1.md` — ý tưởng Tipitaka thuộc **microgems** (dán nhầm repo; nội dung 10 levels Kinh Mangala còn trong hội thoại, chuyển sang microgems khi mở dự án) — 2026-12-03
 
 ## 📋 Todo — P0 (chặn build/chạy, làm ngay khi resume)
 
@@ -57,7 +60,6 @@
 ## 🚧 Blocked / Chờ quyết định
 
 - [ ] **Dep celebration:** PRD 7.1 chỉ định `flame`, repo đang dùng `confetti` + `lottie` — chọn 1 trước khi làm P1-3
-- [ ] **Ý tưởng Tipitaka** (`docs/tipitaka_idea_v1.md`) — chờ chủ dự án: (1) thuộc project **microgems** hay module của MicroView? (2) có đặt vòng lặp tinh hoa (vòng 1) không? (3) trùng chủ đề với PaliNeti/VDP trên Linear — gộp hay tách?
 
 ---
 

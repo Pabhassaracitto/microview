@@ -5,7 +5,9 @@
 > **Doman-verified: 98% · ACs: 49 (AC-01→AC-49 + AC-P1) · Decisions: 12 (D1–D12)**
 >
 > **Nguồn về repo:** chủ dự án cung cấp — bản rút gọn ngày 2026-12-03, **bản đầy đủ cùng ngày** (bổ sung Section 7.3–10, Sổ quyết định, Evidence Final Lock).
-> **Hồ sơ nguồn gốc:** [idea_v1.md](idea_v1.md) · quy trình review: [handoff_protocol_v2.8.md](handoff_protocol_v2.8.md) · ý tưởng phái sinh: [tipitaka_idea_v1.md](tipitaka_idea_v1.md).
+> **Hồ sơ nguồn gốc:** [idea_v1.md](idea_v1.md) · quy trình review: [handoff_protocol_v2.8.md](handoff_protocol_v2.8.md).
+>
+> **Phân định hệ sinh thái:** MicroView = **kiến thức đời sống** (10 realms). Dự án **microgems** (repo riêng) cùng phương thức Doman nhưng khác nội dung — chuyên tu học Phật Giáo. Ý tưởng Tipitaka đã gỡ khỏi repo này (thuộc microgems).
 
 ```
 ╔══════════════════════════════════════════════════════════════╗
