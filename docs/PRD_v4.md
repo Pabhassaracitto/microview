@@ -4,6 +4,7 @@
 > Verified against: *«Dạy Trẻ Thế Giới Xung Quanh»* — Glenn Doman, Janet Doman
 >
 > **Nguồn về repo:** chủ dự án cung cấp ngày 2026-12-03. Bản gốc soạn thảo qua 4 vòng review AI (bảng dưới đây).
+> **Hồ sơ nguồn gốc:** [idea_v1.md](idea_v1.md) (ý tưởng ban đầu) · quy trình review: [handoff_protocol_v2.8.md](handoff_protocol_v2.8.md).
 >
 > ⚠️ **Trạng thái bản lưu:** nội dung được transcribe từ bản paste của chủ dự án. Section 7 (Technical Architecture) **bị cắt tại `void preloadNextBits(List`** — mọi nội dung sau đó chưa có trong file này. Đang chờ chủ dự án cung cấp phần còn lại.
 

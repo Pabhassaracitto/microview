@@ -18,6 +18,7 @@
 - [x] Dọn repo: gỡ `.dart_tool/` (30 file ~66 MB) khỏi git — 2026-12-03
 - [x] Viết lại README đúng với dự án Flutter — 2026-12-03
 - [x] **Nhận PRD v4.0 từ chủ dự án, lưu `docs/PRD_v4.md`** — 2026-12-03
+- [x] Lưu hồ sơ nguồn gốc: `docs/idea_v1.md` (ý tưởng V1 — đã đối chiếu, không mâu thuẫn với PRD) + `docs/handoff_protocol_v2.8.md` (giao thức review đa AI) — 2026-12-03
 
 ## 🔄 In Progress
 

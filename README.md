@@ -68,3 +68,5 @@ flutter run                                                # chọn thiết bị
 - **Kế hoạch chính thức: [docs/PRD_v4.md](docs/PRD_v4.md)** — PRD v4.0 FINAL CANDIDATE (36 ACs,
   verified theo sách Doman; Section 7 trở đi đang chờ bổ sung)
 - Bảng công việc theo dõi hằng ngày: **[kanban.md](kanban.md)** — đã ánh xạ todo sang AC của PRD
+- Hồ sơ nguồn gốc & quy trình: [docs/idea_v1.md](docs/idea_v1.md) (ý tưởng ban đầu) ·
+  [docs/handoff_protocol_v2.8.md](docs/handoff_protocol_v2.8.md) (giao thức review đa AI)
