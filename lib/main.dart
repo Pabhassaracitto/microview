@@ -70,10 +70,7 @@ class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
       await seedService.seedProfileIfEmpty(ref.read(profileRepositoryProvider));
     } catch (e, s) {
       debugPrint('Seed lỗi (không chặn): $e\n$s');
-<<<<<<< Updated upstream
-=======
       SeedDataService.lastError ??= '$e';
->>>>>>> Stashed changes
     }
 
     // 4. Nhắc lịch 3 buổi/ngày (P1-9, PRD 6.5) — đặt lại mỗi lần mở app
