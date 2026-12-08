@@ -307,7 +307,7 @@ class HomeScreen extends ConsumerWidget {
       {String? onlyCategoryId}) async {
     final notifier = ref.read(homeProvider.notifier);
     final plan = await notifier.prepareSession(onlyCategoryId: onlyCategoryId);
-    final profile = plan == null ? null : notifier.state.activeProfile;
+    final profile = plan == null ? null : ref.read(homeProvider).activeProfile;
 
     if (plan == null || profile == null || plan.bits.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
