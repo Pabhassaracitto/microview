@@ -59,10 +59,23 @@ class ChildProfileView {
   }
 }
 
+/// Dữ liệu hiển thị của một danh mục đang học trên Dashboard (PRD 6.1).
+class CategoryView {
+  final String categoryId;
+  final String realmId;
+  final int bitCount;
+
+  const CategoryView({
+    required this.categoryId,
+    required this.realmId,
+    required this.bitCount,
+  });
+}
+
 /// Trạng thái toàn màn hình Home.
 class HomeViewState {
   final ChildProfileView? activeProfile;
-  final Map<String, List<String>> categoriesByRealm; // realmId → [bitIds]
+  final List<CategoryView> activeCategories; // theo categoryId, không gộp realm
   final Map<String, int> phaseStats; // BitPhase.name → số lượng
   final List<String> retiringBitIds;
   final int sessionsCompletedToday;
@@ -71,7 +84,7 @@ class HomeViewState {
 
   const HomeViewState({
     this.activeProfile,
-    this.categoriesByRealm = const {},
+    this.activeCategories = const [],
     this.phaseStats = const {},
     this.retiringBitIds = const [],
     this.sessionsCompletedToday = 0,
@@ -81,7 +94,7 @@ class HomeViewState {
 
   HomeViewState copyWith({
     ChildProfileView? activeProfile,
-    Map<String, List<String>>? categoriesByRealm,
+    List<CategoryView>? activeCategories,
     Map<String, int>? phaseStats,
     List<String>? retiringBitIds,
     int? sessionsCompletedToday,
@@ -90,10 +103,11 @@ class HomeViewState {
   }) {
     return HomeViewState(
       activeProfile: activeProfile ?? this.activeProfile,
-      categoriesByRealm: categoriesByRealm ?? this.categoriesByRealm,
+      activeCategories: activeCategories ?? this.activeCategories,
       phaseStats: phaseStats ?? this.phaseStats,
       retiringBitIds: retiringBitIds ?? this.retiringBitIds,
-      sessionsCompletedToday: sessionsCompletedToday ?? this.sessionsCompletedToday,
+      sessionsCompletedToday:
+          sessionsCompletedToday ?? this.sessionsCompletedToday,
       nextSessionTime: nextSessionTime ?? this.nextSessionTime,
       isLoading: isLoading ?? this.isLoading,
     );
@@ -145,18 +159,23 @@ class HomeNotifier extends StateNotifier<HomeViewState> {
     final summary = _progressRepo.getSummary(allProgress);
     final retiring = _progressRepo.getNeedingRetirement(profile.id);
 
-    final categoriesByRealm = <String, List<String>>{};
+    // Nhóm theo categoryId (KHÔNG gộp theo realm — các danh mục cùng realm
+    // sẽ ghi đè nhau nếu dùng realmId làm key).
+    final categories = <CategoryView>[];
     for (final categoryId in profile.activeCategoryIds) {
       final bits = _bitRepo.getByCategory(categoryId);
       if (bits.isNotEmpty) {
-        final realmId = bits.first.realmId;
-        categoriesByRealm[realmId] = bits.map((b) => b.id).toList();
+        categories.add(CategoryView(
+          categoryId: categoryId,
+          realmId: bits.first.realmId,
+          bitCount: bits.length,
+        ));
       }
     }
 
     state = state.copyWith(
       activeProfile: ChildProfileView.fromProfile(profile),
-      categoriesByRealm: categoriesByRealm,
+      activeCategories: categories,
       phaseStats: {
         BitPhase.newBit.name: summary.newCount,
         BitPhase.learning.name: summary.learningCount,

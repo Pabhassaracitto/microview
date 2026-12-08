@@ -94,7 +94,8 @@ class HomeScreen extends ConsumerWidget {
     );
   }
 
-  Future<void> _showCreateProfileDialog(BuildContext context, WidgetRef ref) async {
+  Future<void> _showCreateProfileDialog(
+      BuildContext context, WidgetRef ref) async {
     final nameController = TextEditingController();
     final ageController = TextEditingController();
     final created = await showDialog<bool>(
@@ -133,10 +134,9 @@ class HomeScreen extends ConsumerWidget {
 
     if (created == true && context.mounted) {
       final months = int.tryParse(ageController.text.trim()) ?? 0;
-      await ref.read(homeProvider.notifier).createProfile(
-            nameController.text,
-            months,
-          );
+      await ref
+          .read(homeProvider.notifier)
+          .createProfile(nameController.text, months);
     }
   }
 
@@ -154,7 +154,8 @@ class HomeScreen extends ConsumerWidget {
         children: [
           CircleAvatar(
               radius: 25,
-              child: Text(profile.avatarEmoji, style: const TextStyle(fontSize: 24))),
+              child: Text(profile.avatarEmoji,
+                  style: const TextStyle(fontSize: 24))),
           const SizedBox(width: 12),
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -210,7 +211,8 @@ class HomeScreen extends ConsumerWidget {
 
   // ===================== SESSION =====================
 
-  Widget _buildQuickStartButton(BuildContext context, WidgetRef ref, HomeViewState home) {
+  Widget _buildQuickStartButton(
+      BuildContext context, WidgetRef ref, HomeViewState home) {
     return SizedBox(
       width: double.infinity,
       height: 60,
@@ -228,12 +230,20 @@ class HomeScreen extends ConsumerWidget {
     );
   }
 
-  Future<void> _startSession(BuildContext context, WidgetRef ref, HomeViewState home) async {
+  Future<void> _startSession(
+    BuildContext context,
+    WidgetRef ref,
+    HomeViewState home, {
+    String? onlyCategoryId,
+  }) async {
     final profile = home.activeProfile;
     final bitRepo = ref.read(bitRepositoryProvider);
 
     final List<Bit> bits;
-    if (profile != null && profile.activeCategoryIds.isNotEmpty) {
+    if (onlyCategoryId != null) {
+      // Chạm 1 danh mục → học riêng danh mục đó.
+      bits = bitRepo.getByCategory(onlyCategoryId);
+    } else if (profile != null && profile.activeCategoryIds.isNotEmpty) {
       bits = profile.activeCategoryIds
           .expand((categoryId) => bitRepo.getByCategory(categoryId))
           .toList();
@@ -274,13 +284,13 @@ class HomeScreen extends ConsumerWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
-          home.categoriesByRealm.isEmpty
+          home.activeCategories.isEmpty
               ? 'Danh sách đang học (trống)'
               : 'Danh sách đang học',
           style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 10),
-        if (home.categoriesByRealm.isEmpty)
+        if (home.activeCategories.isEmpty)
           const Card(
             elevation: 0,
             child: ListTile(
@@ -290,26 +300,38 @@ class HomeScreen extends ConsumerWidget {
             ),
           )
         else
-          ...home.categoriesByRealm.entries.map(
-            (entry) => _buildCategoryCard(
-              realmId: entry.key,
-              bitCount: entry.value.length,
+          ...home.activeCategories.map(
+            (category) => _buildCategoryCard(
+              context,
+              ref,
+              home,
+              category: category,
             ),
           ),
       ],
     );
   }
 
-  Widget _buildCategoryCard({required String realmId, required int bitCount}) {
-    final label = _kCategoryLabels[realmId] ?? realmId;
+  Widget _buildCategoryCard(
+    BuildContext context,
+    WidgetRef ref,
+    HomeViewState home, {
+    required CategoryView category,
+  }) {
+    final label = _kCategoryLabels[category.categoryId] ?? category.categoryId;
     return Card(
       elevation: 0,
       margin: const EdgeInsets.only(bottom: 8),
       child: ListTile(
-          leading: Text(_realmEmoji(realmId), style: const TextStyle(fontSize: 24)),
+          onTap: () => _startSession(context, ref, home,
+              onlyCategoryId: category.categoryId),
+          leading: Text(_realmEmoji(category.realmId),
+              style: const TextStyle(fontSize: 24)),
           title: Text(label),
-          subtitle: Text('${_realmName(realmId)} • $bitCount Bits sẵn sàng'),
-          trailing: const Text('🌱', style: TextStyle(fontSize: 18))),
+          subtitle: Text(
+              '${_realmName(category.realmId)} • ${category.bitCount} Bits — chạm để học'),
+          trailing:
+              const Icon(Icons.play_circle_outline, color: Color(0xFF4CAF50))),
     );
   }
 
