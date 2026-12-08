@@ -36,6 +36,14 @@ jobs:
       - name: Build web
         run: flutter build web --release --base-href "/microview/" --pwa-strategy=none
 
+      # Xác minh webp thật sự được đóng gói (Flutter asset không đệ quy —
+      # từng gây 404 ảnh trên web dù JSON vẫn load được).
+      - name: Verify bundled webp
+        run: |
+          N=$(find build/web/assets -name '*.webp' | wc -l)
+          echo "::notice::Số webp đóng gói: $N"
+          [ "$N" -ge 11 ] || { echo "::error::Chỉ $N webp được đóng gói (< 11)"; exit 1; }
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
