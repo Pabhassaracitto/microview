@@ -80,6 +80,8 @@ class NotificationService {
           ),
           // Lặp lại mỗi ngày cùng giờ.
           matchDateTimeComponents: DateTimeComponents.time,
+          uiLocalNotificationDateInterpretation:
+              UILocalNotificationDateInterpretation.absoluteTime,
           androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
         );
       }
