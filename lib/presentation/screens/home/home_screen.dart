@@ -54,7 +54,7 @@ class HomeScreen extends ConsumerWidget {
                   ],
                   _buildQuickStartButton(context, ref, home),
                   const SizedBox(height: 20),
-                  _buildCategoryList(home),
+                  _buildCategoryList(context, ref, home),
                 ],
               ),
             ),
@@ -279,7 +279,8 @@ class HomeScreen extends ConsumerWidget {
 
   // ===================== DANH MỤC ĐANG HỌC =====================
 
-  Widget _buildCategoryList(HomeViewState home) {
+  Widget _buildCategoryList(
+      BuildContext context, WidgetRef ref, HomeViewState home) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
