@@ -1,16 +1,69 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:microview/data/models/bit.dart';
 import 'package:microview/domain/session_engine.dart';
 import 'widgets/bit_card_widget.dart';
 import 'widgets/celebration_overlay.dart';
 
 /// Màn hình session Hands-Free (PRD 4.3): auto-play toàn bộ, điều khiển
 /// DUY NHẤT là ⏸ Tạm dừng. Không Skip, không Replay, không điểm số (AC-15).
-class SessionScreen extends ConsumerWidget {
+///
+/// Trước khi bấm giờ: PRELOAD toàn bộ ảnh của session (quan trọng trên web —
+/// ảnh tải qua mạng, nếu auto-play 800ms/thẻ ngay thì ảnh chưa kịp hiện).
+class SessionScreen extends ConsumerStatefulWidget {
   const SessionScreen({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<SessionScreen> createState() => _SessionScreenState();
+}
+
+class _SessionScreenState extends ConsumerState<SessionScreen> {
+  int _preloadDone = 0;
+  bool _preloadStarted = false;
+
+  @override
+  void initState() {
+    super.initState();
+    // Post-frame: cần context đã mount cho precacheImage.
+    WidgetsBinding.instance.addPostFrameCallback((_) => _preloadImages());
+  }
+
+  Future<void> _preloadImages() async {
+    if (_preloadStarted) return;
+    _preloadStarted = true;
+
+    final engine = ref.read(sessionEngineProvider.notifier);
+    final bits = engine.sessionBits;
+    final current = ref.read(sessionEngineProvider).state;
+    if (bits.isEmpty || current != SessionState.preparing) {
+      return;
+    }
+
+    Future<void> preloadOne(Bit bit) async {
+      try {
+        final ImageProvider provider;
+        if (bit.imagePath.startsWith('http')) {
+          provider = NetworkImage(bit.imagePath);
+        } else {
+          provider = AssetImage(bit.imagePath);
+        }
+        await precacheImage(provider, context)
+            .timeout(const Duration(seconds: 8));
+      } catch (_) {
+        // AC-42: ảnh lỗi/treo → vẫn chạy session với placeholder.
+      }
+      if (mounted) setState(() => _preloadDone++);
+    }
+
+    await Future.wait(bits.map(preloadOne));
+
+    if (mounted) {
+      ref.read(sessionEngineProvider.notifier).startPlayback();
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
     final session = ref.watch(sessionEngineProvider);
 
     return Scaffold(
@@ -18,9 +71,31 @@ class SessionScreen extends ConsumerWidget {
       body: SafeArea(
         child: Stack(
           children: [
-            if (session.state == SessionState.running ||
+            if (session.state == SessionState.preparing ||
+                session.state == SessionState.running ||
                 session.state == SessionState.paused)
               BitCardWidget(bit: session.currentBit!),
+
+            if (session.state == SessionState.preparing)
+              // Overlay tiến trình tải ảnh — session chỉ bắt đầu khi sẵn sàng.
+              Container(
+                color: Colors.white.withOpacity(0.9),
+                alignment: Alignment.center,
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const CircularProgressIndicator(color: Color(0xFF4CAF50)),
+                    const SizedBox(height: 16),
+                    Text(
+                      'Đang chuẩn bị thẻ ${_preloadDone}/${session.totalCards}…',
+                      style: const TextStyle(
+                          fontSize: 14,
+                          color: Color(0xFF757575),
+                          fontWeight: FontWeight.w500),
+                    ),
+                  ],
+                ),
+              ),
 
             if (session.state == SessionState.completed)
               CelebrationOverlay(onDone: () => Navigator.pop(context)),

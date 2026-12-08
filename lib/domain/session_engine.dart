@@ -7,7 +7,7 @@ import 'package:microview/data/models/bit.dart';
 import 'package:microview/data/models/session_config.dart';
 import 'package:microview/domain/tts_service.dart';
 
-enum SessionState { idle, running, paused, completed }
+enum SessionState { idle, preparing, running, paused, completed }
 
 class SessionProgress {
   final int currentIndex;
@@ -37,6 +37,9 @@ class SessionEngine extends StateNotifier<SessionProgress> {
   List<Bit> _bits = [];
   SessionConfig? _config;
 
+  /// Danh sách bits của session hiện tại — cho màn hình preload ảnh (web).
+  List<Bit> get sessionBits => List.unmodifiable(_bits);
+
   void startSession(List<Bit> bits, [SessionConfig? config]) {
     if (bits.isEmpty) return;
 
@@ -48,10 +51,24 @@ class SessionEngine extends StateNotifier<SessionProgress> {
       _bits = _bits.sublist(0, _config!.maxCards);
     }
 
+    // Trạng thái `preparing`: màn session tải sẵn (precache) toàn bộ ảnh
+    // TRƯỚC khi bấm giờ — trên web ảnh tải qua mạng, nếu chạy 800ms/thẻ
+    // ngay thì ảnh chưa kịp hiện (bug user báo). Xong preload → startPlayback().
     state = SessionProgress(
       currentIndex: 0,
       totalCards: _bits.length,
       currentBit: _bits[0],
+      state: SessionState.preparing,
+    );
+  }
+
+  /// Bắt đầu auto-play sau khi ảnh đã tải xong (gọi từ SessionScreen).
+  void startPlayback() {
+    if (state.state != SessionState.preparing) return;
+    state = SessionProgress(
+      currentIndex: state.currentIndex,
+      totalCards: state.totalCards,
+      currentBit: state.currentBit,
       state: SessionState.running,
     );
     _speakCurrent();
