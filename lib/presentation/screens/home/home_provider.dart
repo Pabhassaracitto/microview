@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:microview/core/constants/doman_constants.dart';
 import 'package:microview/data/models/child_profile.dart';
 import 'package:microview/data/models/bit.dart';
 import 'package:microview/data/repositories/profile_repository.dart';
@@ -65,11 +66,34 @@ class CategoryView {
   final String realmId;
   final int bitCount;
 
+  /// AC-07: mức Intelligence trung bình đã unlock (1.0 → 10.0).
+  final double avgIntelLevel;
+
   const CategoryView({
     required this.categoryId,
     required this.realmId,
     required this.bitCount,
+    required this.avgIntelLevel,
   });
+}
+
+/// Kế hoạch session do HomeNotifier chuẩn bị (PRD 3.3 + 4.2).
+class SessionPlan {
+  final List<Bit> bits;
+
+  /// Tên các bit re-introduce (đã unlock Intelligence Level kế tiếp) —
+  /// hiển thị toast "Bé đã biết [tên]! 🌟".
+  final List<String> reintroducedNames;
+
+  const SessionPlan({required this.bits, required this.reintroducedNames});
+}
+
+/// Một bit vừa nghỉ hưu trong session cuối — cho prompt AC-14.
+class RetirementCandidate {
+  final String bitId;
+  final String name;
+
+  const RetirementCandidate({required this.bitId, required this.name});
 }
 
 /// Trạng thái toàn màn hình Home.
@@ -78,8 +102,10 @@ class HomeViewState {
   final List<CategoryView> activeCategories; // theo categoryId, không gộp realm
   final Map<String, int> phaseStats; // BitPhase.name → số lượng
   final List<String> retiringBitIds;
-  final int sessionsCompletedToday;
-  final DateTime? nextSessionTime;
+  final int sessionsToday;
+  final int targetSessionsPerDay;
+  final String? nextSessionLabel;
+  final bool skippedToday;
   final bool isLoading;
 
   const HomeViewState({
@@ -87,8 +113,10 @@ class HomeViewState {
     this.activeCategories = const [],
     this.phaseStats = const {},
     this.retiringBitIds = const [],
-    this.sessionsCompletedToday = 0,
-    this.nextSessionTime,
+    this.sessionsToday = 0,
+    this.targetSessionsPerDay = DomanConstants.sessionsPerDay,
+    this.nextSessionLabel,
+    this.skippedToday = false,
     this.isLoading = true,
   });
 
@@ -97,8 +125,10 @@ class HomeViewState {
     List<CategoryView>? activeCategories,
     Map<String, int>? phaseStats,
     List<String>? retiringBitIds,
-    int? sessionsCompletedToday,
-    DateTime? nextSessionTime,
+    int? sessionsToday,
+    String? nextSessionLabel,
+    bool clearNextSessionLabel = false,
+    bool? skippedToday,
     bool? isLoading,
   }) {
     return HomeViewState(
@@ -106,9 +136,12 @@ class HomeViewState {
       activeCategories: activeCategories ?? this.activeCategories,
       phaseStats: phaseStats ?? this.phaseStats,
       retiringBitIds: retiringBitIds ?? this.retiringBitIds,
-      sessionsCompletedToday:
-          sessionsCompletedToday ?? this.sessionsCompletedToday,
-      nextSessionTime: nextSessionTime ?? this.nextSessionTime,
+      sessionsToday: sessionsToday ?? this.sessionsToday,
+      targetSessionsPerDay: targetSessionsPerDay,
+      nextSessionLabel: clearNextSessionLabel
+          ? null
+          : (nextSessionLabel ?? this.nextSessionLabel),
+      skippedToday: skippedToday ?? this.skippedToday,
       isLoading: isLoading ?? this.isLoading,
     );
   }
@@ -165,12 +198,29 @@ class HomeNotifier extends StateNotifier<HomeViewState> {
     for (final categoryId in profile.activeCategoryIds) {
       final bits = _bitRepo.getByCategory(categoryId);
       if (bits.isNotEmpty) {
+        // AC-07: mức Intelligence trung bình đã unlock của danh mục.
+        var levelSum = 0.0;
+        for (final bit in bits) {
+          levelSum += _progressRepo
+                  .getForBit(profile.id, bit.id)
+                  ?.currentIntelligenceProgramLevel ??
+              1;
+        }
         categories.add(CategoryView(
           categoryId: categoryId,
           realmId: bits.first.realmId,
           bitCount: bits.length,
+          avgIntelLevel: levelSum / bits.length,
         ));
       }
+    }
+
+    // AC-11: đếm buổi trong ngày + slot kế tiếp (8:00 / 14:00 / 19:00 — PRD 6.5).
+    final sessionsToday = _profileRepo.getSessionCountToday(profile.id);
+    final skipped = _profileRepo.isSkippedToday(profile.id);
+    String? nextLabel;
+    if (!skipped && sessionsToday < DomanConstants.sessionsPerDay) {
+      nextLabel = _nextSlotLabel(DateTime.now());
     }
 
     state = state.copyWith(
@@ -183,7 +233,141 @@ class HomeNotifier extends StateNotifier<HomeViewState> {
         BitPhase.archived.name: summary.archivedCount,
       },
       retiringBitIds: retiring.map((p) => p.bitId).toList(),
+      sessionsToday: sessionsToday,
+      nextSessionLabel: nextLabel,
+      clearNextSessionLabel: nextLabel == null,
+      skippedToday: skipped,
       isLoading: false,
+    );
+  }
+
+  String _nextSlotLabel(DateTime now) {
+    const slots = [8, 14, 19]; // PRD 6.5: sáng / chiều / tối
+    for (final hour in slots) {
+      if (now.hour < hour) return '$hour:00';
+    }
+    return '8:00'; // buổi sáng ngày mai
+  }
+
+  /// Chuẩn bị session: chọn bits, xử lý re-introduce + unlock Intelligence
+  /// Level kế tiếp (PRD 3.3 Rollout, AC-06).
+  ///
+  /// Lưu ý: nếu re-introduced bits rơi ngoài maxCards sau shuffle, chúng sẽ
+  /// được học trong session kế tiếp (unlock đã ghi nhận, không mất dữ kiện).
+  Future<SessionPlan?> prepareSession({String? onlyCategoryId}) async {
+    final profile = _profileRepo.getActive();
+    if (profile == null) return null;
+
+    final List<Bit> bits;
+    if (onlyCategoryId != null) {
+      bits = _bitRepo.getByCategory(onlyCategoryId);
+    } else if (profile.activeCategoryIds.isNotEmpty) {
+      bits = profile.activeCategoryIds
+          .expand((categoryId) => _bitRepo.getByCategory(categoryId))
+          .toList();
+    } else {
+      bits = _bitRepo.getAll();
+    }
+    if (bits.isEmpty) return null;
+
+    final reintroducedNames = <String>[];
+    final reintroducedIds = _progressRepo
+        .getReintroducible(profile.id)
+        .map((p) => p.bitId)
+        .toSet();
+    for (final bit in bits) {
+      if (reintroducedIds.contains(bit.id)) {
+        await _progressRepo.unlockNextIntelligenceLevel(profile.id, bit.id);
+        reintroducedNames.add(bit.nameVi);
+      }
+    }
+
+    return SessionPlan(bits: bits, reintroducedNames: reintroducedNames);
+  }
+
+  /// Gọi sau khi session kết thúc: đếm buổi (AC-11), tăng totalBitsLearned
+  /// khi bit nghỉ hưu lần đầu (P1-2), trả về danh sách cho prompt AC-14.
+  Future<List<RetirementCandidate>> onSessionCompleted() async {
+    final profile = _profileRepo.getActive();
+    if (profile == null) return const [];
+
+    await _profileRepo.incrementSessionCountToday(profile.id);
+    final pending = _progressRepo.takePendingRetirements(profile.id);
+    await _profileRepo.incrementTotalBitsLearned(profile.id, pending.length);
+    await _loadData(profile);
+
+    return pending
+        .map((p) => RetirementCandidate(
+              bitId: p.bitId,
+              name: _bitRepo.getById(p.bitId)?.nameVi ?? p.bitId,
+            ))
+        .toList();
+  }
+
+  /// AC-14 nhánh "Thêm 10 lần nữa".
+  Future<void> extendRetirement(String bitId) async {
+    final profile = _profileRepo.getActive();
+    if (profile == null) return;
+    await _progressRepo.extendRetirement(profile.id, bitId);
+    await _loadData(profile);
+  }
+
+  /// AC-35: "Bỏ qua hôm nay" — không penalty.
+  Future<void> skipToday() async {
+    final profile = _profileRepo.getActive();
+    if (profile == null) return;
+    await _profileRepo.skipToday(profile.id);
+    await _loadData(profile);
+  }
+
+  /// AC-22: thêm danh mục (max 10 active).
+  Future<void> addCategory(String categoryId) async {
+    final profile = _profileRepo.getActive();
+    if (profile == null) return;
+    if (profile.activeCategoryIds.contains(categoryId)) return;
+    if (profile.activeCategoryIds.length >= 10) return;
+    await _profileRepo.update(_copyProfileWith(
+      profile,
+      activeCategoryIds: [...profile.activeCategoryIds, categoryId],
+    ));
+    await _loadData(profile);
+  }
+
+  /// Danh mục có nội dung trong repo nhưng chưa active (cho "+ Thêm").
+  List<CategoryView> availableCategoriesToAdd() {
+    final profile = _profileRepo.getActive();
+    if (profile == null) return const [];
+    final active = profile.activeCategoryIds.toSet();
+    final result = <CategoryView>[];
+    final seen = <String>{};
+    for (final bit in _bitRepo.getAll()) {
+      if (active.contains(bit.categoryId) || seen.contains(bit.categoryId)) {
+        continue;
+      }
+      seen.add(bit.categoryId);
+      result.add(CategoryView(
+        categoryId: bit.categoryId,
+        realmId: bit.realmId,
+        bitCount: _bitRepo.getByCategory(bit.categoryId).length,
+        avgIntelLevel: 1.0,
+      ));
+    }
+    return result;
+  }
+
+  ChildProfile _copyProfileWith(ChildProfile p, {List<String>? activeCategoryIds}) {
+    return ChildProfile(
+      id: p.id,
+      name: p.name,
+      birthDate: p.birthDate,
+      avatarEmoji: p.avatarEmoji,
+      activeCategoryIds: activeCategoryIds ?? p.activeCategoryIds,
+      createdAt: p.createdAt,
+      totalBitsLearned: p.totalBitsLearned,
+      currentStreakDays: p.currentStreakDays,
+      lastSessionAt: p.lastSessionAt,
+      sessionSpeedMs: p.sessionSpeedMs,
+      cardsPerSession: p.cardsPerSession,
     );
   }
 

@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:microview/core/constants/realm_data.dart';
-import 'package:microview/core/providers/repository_providers.dart';
-import 'package:microview/data/models/bit.dart';
 import 'package:microview/data/models/session_config.dart';
 import 'package:microview/domain/session_engine.dart';
 import 'package:microview/presentation/screens/home/home_provider.dart';
@@ -52,6 +50,8 @@ class HomeScreen extends ConsumerWidget {
                   const SizedBox(height: 20),
                   if (profile != null) ...[
                     _buildPhaseStats(home.phaseStats),
+                    const SizedBox(height: 20),
+                    _buildSessionProgress(context, ref, home),
                     const SizedBox(height: 20),
                   ],
                   _buildQuickStartButton(context, ref, home),
@@ -211,6 +211,77 @@ class HomeScreen extends ConsumerWidget {
     );
   }
 
+  // ===================== TIẾN ĐỘ NGÀY (AC-11) =====================
+
+  Widget _buildSessionProgress(
+      BuildContext context, WidgetRef ref, HomeViewState home) {
+    final done = home.sessionsToday;
+    final target = home.targetSessionsPerDay;
+    final line = done >= target
+        ? const Row(
+            children: [
+              Icon(Icons.celebration, color: Color(0xFF4CAF50), size: 18),
+              SizedBox(width: 6),
+              Text('Hoàn thành đủ 3/3 buổi hôm nay! 🎉',
+                  style: TextStyle(fontSize: 13, fontWeight: FontWeight.w500)),
+            ],
+          )
+        : Row(
+            children: [
+              Text('✅ Đã học: $done/$target buổi',
+                  style: const TextStyle(fontSize: 13)),
+              const Spacer(),
+              if (home.nextSessionLabel != null)
+                Text('⏰ Buổi tiếp theo: ${home.nextSessionLabel}',
+                    style: const TextStyle(fontSize: 13, color: Colors.grey)),
+            ],
+          );
+
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+      decoration: BoxDecoration(
+          color: Colors.white, borderRadius: BorderRadius.circular(12)),
+      child: Column(
+        children: [
+          line,
+          if (home.skippedToday)
+            const Padding(
+              padding: EdgeInsets.only(top: 6),
+              child: Row(
+                children: [
+                  Text('😴', style: TextStyle(fontSize: 14)),
+                  SizedBox(width: 6),
+                  Expanded(
+                    child: Text(
+                      'Đã bỏ qua hôm nay — hẹn gặp ngày mai (không mất streak)',
+                      style: TextStyle(fontSize: 12, color: Colors.grey),
+                    ),
+                  ),
+                ],
+              ),
+            )
+          else ...[
+            const SizedBox(height: 4),
+            Align(
+              alignment: Alignment.centerRight,
+              child: GestureDetector(
+                onTap: () async {
+                  // AC-35: bỏ qua hôm nay — không penalty (PRD 6.5).
+                  await ref.read(homeProvider.notifier).skipToday();
+                },
+                child: const Text('Bỏ qua hôm nay',
+                    style: TextStyle(
+                        fontSize: 11,
+                        color: Colors.grey,
+                        decoration: TextDecoration.underline)),
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+
   // ===================== SESSION =====================
 
   Widget _buildQuickStartButton(
@@ -219,7 +290,7 @@ class HomeScreen extends ConsumerWidget {
       width: double.infinity,
       height: 60,
       child: ElevatedButton.icon(
-        onPressed: () => _startSession(context, ref, home),
+        onPressed: () => _startSession(context, ref),
         icon: const Icon(Icons.play_arrow, size: 30),
         label: const Text('BẮT ĐẦU NGAY',
             style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
@@ -232,28 +303,13 @@ class HomeScreen extends ConsumerWidget {
     );
   }
 
-  Future<void> _startSession(
-    BuildContext context,
-    WidgetRef ref,
-    HomeViewState home, {
-    String? onlyCategoryId,
-  }) async {
-    final profile = home.activeProfile;
-    final bitRepo = ref.read(bitRepositoryProvider);
+  Future<void> _startSession(BuildContext context, WidgetRef ref,
+      {String? onlyCategoryId}) async {
+    final notifier = ref.read(homeProvider.notifier);
+    final plan = await notifier.prepareSession(onlyCategoryId: onlyCategoryId);
+    final profile = plan == null ? null : ref.read(homeProvider).activeProfile;
 
-    final List<Bit> bits;
-    if (onlyCategoryId != null) {
-      // Chạm 1 danh mục → học riêng danh mục đó.
-      bits = bitRepo.getByCategory(onlyCategoryId);
-    } else if (profile != null && profile.activeCategoryIds.isNotEmpty) {
-      bits = profile.activeCategoryIds
-          .expand((categoryId) => bitRepo.getByCategory(categoryId))
-          .toList();
-    } else {
-      bits = bitRepo.getAll();
-    }
-
-    if (profile == null || bits.isEmpty) {
+    if (plan == null || profile == null || plan.bits.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
             content: Text(
@@ -262,20 +318,67 @@ class HomeScreen extends ConsumerWidget {
       return;
     }
 
+    // PRD 3.3 Rollout toast: "Bé đã biết [tên]! 🌟 Hôm nay khám phá thêm nhé"
+    if (plan.reintroducedNames.isNotEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+            duration: const Duration(seconds: 3),
+            content: Text(
+                '🌟 Bé đã biết ${plan.reintroducedNames.join(", ")}! Hôm nay khám phá thêm về nó nhé')),
+      );
+    }
+
     final config = SessionConfig(
       childProfileId: profile.id,
-      categoryId: bits.first.categoryId,
-      bitIds: bits.map((b) => b.id).toList(),
+      categoryId: plan.bits.first.categoryId,
+      bitIds: plan.bits.map((b) => b.id).toList(),
       speedMs: profile.sessionSpeedMs,
       maxCards: profile.cardsPerSession,
     );
 
-    ref.read(sessionEngineProvider.notifier).startSession(bits, config);
+    ref.read(sessionEngineProvider.notifier).startSession(plan.bits, config);
     await Navigator.pushNamed(context, '/session');
 
-    // AC-23: Dashboard cập nhật ngay sau khi kết thúc session.
+    // AC-23 + AC-14: cập nhật dashboard, rồi prompt nghỉ hưu nếu có.
     if (context.mounted) {
-      ref.read(homeProvider.notifier).refresh();
+      final retired = await notifier.onSessionCompleted();
+      if (retired.isNotEmpty) {
+        await _showRetirementPrompts(context, ref, retired);
+      }
+      await notifier.refresh();
+    }
+  }
+
+  /// AC-14: "Thẻ [tên] đã học 30 lần. Nghỉ hưu và thêm thẻ mới?"
+  Future<void> _showRetirementPrompts(BuildContext context, WidgetRef ref,
+      List<RetirementCandidate> candidates) async {
+    for (final candidate in candidates) {
+      if (!context.mounted) return;
+      final extend = await showDialog<bool>(
+        context: context,
+        barrierDismissible: false,
+        builder: (dialogContext) => AlertDialog(
+          title: const Text('🎓 Thẻ đã hoàn thành!'),
+          content: Text(
+              'Thẻ "${candidate.name}" đã học đủ 30 lần.\nNghỉ hưu và thêm thẻ mới?'),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, true),
+              child: const Text('Thêm 10 lần nữa'),
+            ),
+            ElevatedButton(
+              onPressed: () => Navigator.pop(dialogContext, false),
+              style: ElevatedButton.styleFrom(
+                  backgroundColor: const Color(0xFF4CAF50),
+                  foregroundColor: Colors.white),
+              child: const Text('Nghỉ hưu'),
+            ),
+          ],
+        ),
+      );
+      if (extend == true) {
+        await ref.read(homeProvider.notifier).extendRetirement(candidate.bitId);
+      }
     }
   }
 
@@ -307,34 +410,92 @@ class HomeScreen extends ConsumerWidget {
             (category) => _buildCategoryCard(
               context,
               ref,
-              home,
               category: category,
             ),
           ),
+        const SizedBox(height: 8),
+        // AC-22: tối đa 10 danh mục active.
+        OutlinedButton.icon(
+          onPressed: () => _showAddCategorySheet(context, ref),
+          icon: const Icon(Icons.add, size: 18),
+          label: Text(
+              'Thêm danh mục (${home.activeCategories.length}/10)',
+              style: const TextStyle(fontSize: 13)),
+        ),
       ],
     );
   }
 
   Widget _buildCategoryCard(
     BuildContext context,
-    WidgetRef ref,
-    HomeViewState home, {
+    WidgetRef ref, {
     required CategoryView category,
   }) {
     final label = _kCategoryLabels[category.categoryId] ?? category.categoryId;
+    final intel = category.avgIntelLevel;
+    final intelText = intel > 1.05
+        ? ' • 🌿 Level TB ${intel.toStringAsFixed(1)}/10 🔓'
+        : '';
     return Card(
       elevation: 0,
       margin: const EdgeInsets.only(bottom: 8),
       child: ListTile(
-          onTap: () => _startSession(context, ref, home,
-              onlyCategoryId: category.categoryId),
+          onTap: () =>
+              _startSession(context, ref, onlyCategoryId: category.categoryId),
           leading: Text(_realmEmoji(category.realmId),
               style: const TextStyle(fontSize: 24)),
           title: Text(label),
           subtitle: Text(
-              '${_realmName(category.realmId)} • ${category.bitCount} Bits — chạm để học'),
-          trailing:
-              const Icon(Icons.play_circle_outline, color: Color(0xFF4CAF50))),
+              '${_realmName(category.realmId)} • ${category.bitCount} Bits$intelText\nChạm để học riêng danh mục này',
+              style: const TextStyle(fontSize: 12)),
+          isThreeLine: true,
+          trailing: const Icon(Icons.play_circle_outline,
+              color: Color(0xFF4CAF50))),
+    );
+  }
+
+  Future<void> _showAddCategorySheet(BuildContext context, WidgetRef ref) async {
+    final notifier = ref.read(homeProvider.notifier);
+    final available = notifier.availableCategoriesToAdd();
+
+    if (!context.mounted) return;
+    if (available.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+            content: Text(
+                'Tất cả danh mục có nội dung đã được kích hoạt. Nội dung mới sẽ xuất hiện ở đây.')),
+      );
+      return;
+    }
+
+    await showModalBottomSheet<void>(
+      context: context,
+      builder: (sheetContext) => SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const Padding(
+              padding: EdgeInsets.all(16),
+              child: Text('Chọn danh mục để thêm',
+                  style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
+            ),
+            ...available.map(
+              (category) => ListTile(
+                leading: Text(_realmEmoji(category.realmId),
+                    style: const TextStyle(fontSize: 24)),
+                title: Text(_kCategoryLabels[category.categoryId] ??
+                    category.categoryId),
+                subtitle: Text('${category.bitCount} Bits'),
+                trailing: const Icon(Icons.add),
+                onTap: () async {
+                  Navigator.pop(sheetContext);
+                  await notifier.addCategory(category.categoryId);
+                },
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 

@@ -39,6 +39,9 @@
 - [x] **Ảnh Bits thật (Asset Schema 7.3, phần starter pack)** — 3 WebP 1024×1024 (~116KB offline): ve sầu (ảnh thật), voi (ảnh AI thay ảnh stock có watermark), cờ VN; starter_pack trỏ asset cục bộ; placeholder AC-42 — PR #7
 - [x] **FIX "chọn danh mục không được"** — provider gộp theo realmId làm insects/mammals ghi đè nhau + tap truyền sai key (realmId vào getByCategory nhận categoryId) → `CategoryView` theo categoryId + chạm card = học riêng danh mục đó — PR #7
 - [x] Triển khai web để check không cần APK — workflow Deploy Web + CI analyze/test với annotations — PR #5
+- [x] **P1-6 hoàn thành** — TTS đọc tên Bit (vi-VN, flutter_tts; tự vô hiệu nếu thiếu plugin) + SessionConfig.withAudio; pause vẫn là control duy nhất — PR #8 *(audio record giọng cha/mẹ → P2)*
+- [x] **P1-7 phần 1: nội dung 3 → 11 bits / 4 realm** — Côn trùng 3, Động vật có vú 3, Quốc gia châu Á 3, Nhạc cụ 2; facts L1-3 (D8); 11 ảnh WebP 1024×1024 ~352KB offline (7.4 TIER 1) — PR #8
+- [x] Repo: bỏ image-search/ (ảnh gốc) khỏi git; CI bắt và sửa lỗi conflict-marker + method-duplicate do stash pop
 
 ## 📋 Todo — P0 (làm tiếp)
 
@@ -51,8 +54,8 @@
 - [ ] **P1-3 · Hands-Free Session hoàn chỉnh** *(PRD 4.3 — AC-09/10/12/13/15)* — hard stop, shuffle khác 100% giữa 3 buổi, overlay nhắc khoảng cách 45cm 3s, audio đồng thời ≤50ms, end screen không điểm số
 - [ ] **P1-4 · Intelligence Program + Rollout (L1-3 cho MVP)** *(PRD 3.3 — AC-06/07/08, D8)* — seed hiện 3 levels/bit **khớp đúng scope MVP**; cần unlock logic theo re-introduction + màn xem tiến độ "Ve sầu: Level 3/10 🔓" (mẫu JSON đầy đủ 10 levels có sẵn ở PRD 7.3 cho Phase 2)
 - [ ] **P1-5 · Validation Pipeline 6 tiêu chí** *(PRD 2.1 — AC-01/02/03)* — `ValidationService` hiện là stub (gán cứng true). Cần: ảnh ≥1024px, nền ≤10% non-white, tên đặc trưng, contrast ≥4.5:1
-- [ ] **P1-6 · Âm thanh bit** *(AC-12, D3)* — just_audio (WebP+MP3 schema 7.3) + flutter_tts fallback; audio giờ rỗng
-- [ ] **P1-7 · Nội dung 300 Bits / 5 Realms** *(PRD 10, D7)* — theo công thức Section 3.3, effort từ PRD 9: ~210h content (≈5 tuần full-time). Cần content creator + editorial review (rủi ro #1 của PRD)
+- [ ] **P1-6 phần 2** *(AC-12, D3)* — audio MP3 thật theo schema 7.3 + just_audio; TTS hiện là fallback duy nhất
+- [ ] **P1-7 phần 2: mở rộng 11 → 300 bits** *(PRD 10, D7)* — còn thiếu realm Nghệ thuật + Lịch sử (chưa có bit nào), mỗi danh mục cần ≥10 bits (Doman); effort từ PRD 9: ~210h content. Cần content creator + editorial review (rủi ro #1 của PRD)
 - [ ] **P1-8 · Single child profile** *(PRD 10 Phase 1)* — MVP chỉ 1 hồ sơ (multi-child là Phase 2)
 - [ ] **P1-9 · Schedule Manager** *(PRD 6.5 — AC-11/34)* — nhắc 3x/ngày per category, giờ tùy chỉnh, local notification
 - [ ] **P1-10 · Error Handling cơ bản** *(PRD 8)* — tối thiểu AC-42 (ảnh hỏng → placeholder + tên), AC-43 (audio thiếu → silent + log), AC-46 (interrupt → auto-pause resume)
