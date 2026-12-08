@@ -10,6 +10,12 @@ import 'package:microview/data/repositories/profile_repository.dart';
 class SeedDataService {
   final BitRepository _bitRepo;
 
+<<<<<<< Updated upstream
+=======
+  /// Lỗi seed gần nhất — Home hiển thị khi bits trống để KHÔNG nuốt lỗi âm thầm.
+  static String? lastError;
+
+>>>>>>> Stashed changes
   SeedDataService(this._bitRepo);
 
   Future<void> loadStarterPack() async {
@@ -41,10 +47,12 @@ class SeedDataService {
           .toList();
 
       await _bitRepo.addAll(bits);
+      SeedDataService.lastError = null;
       print(
           "SeedDataService: Hoàn tất seed Bits. Tổng cộng: ${_bitRepo.totalCount}");
     } catch (e) {
       print('SeedDataService Error (loadStarterPack): $e');
+      SeedDataService.lastError = '$e';
     }
   }
 
