@@ -32,6 +32,9 @@ class HomeScreen extends ConsumerWidget {
                 color: Color(0xFF333333), fontWeight: FontWeight.bold)),
         actions: [
           IconButton(
+              onPressed: () => Navigator.pushNamed(context, '/schedule'),
+              icon: const Icon(Icons.schedule, color: Color(0xFF4CAF50))),
+          IconButton(
               onPressed: () {
                 ref.read(homeProvider.notifier).refresh();
               },

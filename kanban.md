@@ -39,6 +39,10 @@
 - [x] **Ảnh Bits thật (Asset Schema 7.3, phần starter pack)** — 3 WebP 1024×1024 (~116KB offline): ve sầu (ảnh thật), voi (ảnh AI thay ảnh stock có watermark), cờ VN; starter_pack trỏ asset cục bộ; placeholder AC-42 — PR #7
 - [x] **FIX "chọn danh mục không được"** — provider gộp theo realmId làm insects/mammals ghi đè nhau + tap truyền sai key (realmId vào getByCategory nhận categoryId) → `CategoryView` theo categoryId + chạm card = học riêng danh mục đó — PR #7
 - [x] Triển khai web để check không cần APK — workflow Deploy Web + CI analyze/test với annotations — PR #5
+- [x] **P1-4 hoàn thành: Intelligence Rollout** — re-introduce bits archived quá 30 ngày → unlock Level kế tiếp (AC-06) + toast "Bé đã biết [tên]! 🌟"; dashboard hiển thị "Level TB x.x/10 🔓" (AC-07) — PR #9
+- [x] **P1-2 hoàn thành** — AC-14 prompt "Nghỉ hưu / Thêm 10 lần nữa" sau session; totalBitsLearned tăng khi bit nghỉ hưu; AC-35 "Bỏ qua hôm nay" (no penalty) — PR #9
+- [x] AC-11 phần dashboard: đếm buổi "X/3" + "⏰ Buổi tiếp theo: 8:00/14:00/19:00" (PRD 6.5) — PR #9
+- [x] AC-22: "+ Thêm danh mục (n/10)" bottom sheet — PR #9
 - [x] **P1-6 hoàn thành** — TTS đọc tên Bit (vi-VN, flutter_tts; tự vô hiệu nếu thiếu plugin) + SessionConfig.withAudio; pause vẫn là control duy nhất — PR #8 *(audio record giọng cha/mẹ → P2)*
 - [x] **P1-7 phần 1: nội dung 3 → 11 bits / 4 realm** — Côn trùng 3, Động vật có vú 3, Quốc gia châu Á 3, Nhạc cụ 2; facts L1-3 (D8); 11 ảnh WebP 1024×1024 ~352KB offline (7.4 TIER 1) — PR #8
 - [x] Repo: bỏ image-search/ (ảnh gốc) khỏi git; CI bắt và sửa lỗi conflict-marker + method-duplicate do stash pop
@@ -49,8 +53,8 @@
 
 ## 📥 Backlog — P1 (lõi MVP Phase 1, ánh xạ PRD)
 
-- [ ] **P1-1 phần 2** *(PRD 6.1)* — còn lại: CRUD "+ Thêm Category" (AC-22 max 10), progress indicator Intelligence "Ve sầu: Level 3/10 🔓" (AC-07), đếm buổi học trong ngày + "Buổi tiếp theo" (AC-11)
-- [ ] **P1-2 phần 2** *(PRD 4.2)* — `ProgressRepository` đã có sẵn (recordView/getSummary/getNeedingRetirement — comment TODO trong export cũ đã lỗi thời); còn thiếu: auto-retirement prompt (AC-14), "Bỏ qua hôm nay" (AC-35), tăng `totalBitsLearned` khi archive
+- [ ] **P1-1 phần 3** *(PRD 6.1)* — còn lại: màn Intelligence Program View đầy đủ per-bit "Ve sầu: Level 3/10 🔓" (AC-07 dạng per-bit, AC-24/25 parent view/edit)
+- [ ] **P1-2 phần 3** *(PRD 4.2)* — Logic "Bỏ qua hôm nay" đã có UI; còn nối vào reminder khi làm P1-9 (nhắc 3x/ngày sẽ check skip)
 - [ ] **P1-3 · Hands-Free Session hoàn chỉnh** *(PRD 4.3 — AC-09/10/12/13/15)* — hard stop, shuffle khác 100% giữa 3 buổi, overlay nhắc khoảng cách 45cm 3s, audio đồng thời ≤50ms, end screen không điểm số
 - [ ] **P1-4 · Intelligence Program + Rollout (L1-3 cho MVP)** *(PRD 3.3 — AC-06/07/08, D8)* — seed hiện 3 levels/bit **khớp đúng scope MVP**; cần unlock logic theo re-introduction + màn xem tiến độ "Ve sầu: Level 3/10 🔓" (mẫu JSON đầy đủ 10 levels có sẵn ở PRD 7.3 cho Phase 2)
 - [ ] **P1-5 · Validation Pipeline 6 tiêu chí** *(PRD 2.1 — AC-01/02/03)* — `ValidationService` hiện là stub (gán cứng true). Cần: ảnh ≥1024px, nền ≤10% non-white, tên đặc trưng, contrast ≥4.5:1

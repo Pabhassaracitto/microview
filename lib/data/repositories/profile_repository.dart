@@ -117,6 +117,32 @@ class ProfileRepository {
     await update(_copyWith(profile, totalBitsLearned: profile.totalBitsLearned + count));
   }
 
+  // ===================== P1-9 · NHẮC LỊCH (PRD 6.5) =====================
+
+  /// Slot giờ nhắc (mặc định 8:00 / 14:00 / 19:00 — PRD 6.5).
+  List<int> getReminderSlots() {
+    final raw = Hive.box(HiveSetup.settingsBox).get('reminder_slots');
+    if (raw is List && raw.isNotEmpty) {
+      final slots = raw.cast<int>().take(3).toList()..sort();
+      return slots;
+    }
+    return const [8, 14, 19];
+  }
+
+  Future<void> setReminderSlots(List<int> slots) async {
+    final fixed = slots.take(3).toList()..sort();
+    await Hive.box(HiveSetup.settingsBox).put('reminder_slots', fixed);
+  }
+
+  bool getRemindersEnabled() {
+    return Hive.box(HiveSetup.settingsBox)
+            .get('reminders_enabled', defaultValue: true) as bool;
+  }
+
+  Future<void> setRemindersEnabled(bool value) async {
+    await Hive.box(HiveSetup.settingsBox).put('reminders_enabled', value);
+  }
+
   ChildProfile _copyWith(
     ChildProfile p, {
     int? totalBitsLearned,

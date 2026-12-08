@@ -72,6 +72,18 @@ class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
       debugPrint('Seed lỗi (không chặn): $e\n$s');
     }
 
+    // 4. Nhắc lịch 3 buổi/ngày (P1-9, PRD 6.5) — đặt lại mỗi lần mở app
+    //    (kể cả sau khi "Bỏ qua hôm nay" đã cancelAll ở phiên trước).
+    try {
+      final profileRepo = ref.read(profileRepositoryProvider);
+      final profile = profileRepo.getActive();
+      if (profile != null && profileRepo.getRemindersEnabled()) {
+        await NotificationService.scheduleReminders(profileRepo.getReminderSlots());
+      }
+    } catch (e) {
+      debugPrint('Nhắc lịch lỗi (không chặn): $e');
+    }
+
     if (mounted) setState(() => _isInitialized = true);
   }
 
