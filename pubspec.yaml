@@ -25,7 +25,13 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  # QUAN TRỌNG: Flutter asset KHÔNG đệ quy — mỗi thư mục con phải khai báo
+  # tường minh (webp lồng sâu từng không được đóng gói → ảnh trắng trên web).
   assets:
     - assets/bits/
+    - assets/bits/biology/insects/
+    - assets/bits/biology/mammals/
+    - assets/bits/geography/countries_asia/
+    - assets/bits/music/instruments/
     - assets/audio/
     - assets/data/
