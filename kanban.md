@@ -35,6 +35,10 @@
 - [x] Workflow Deploy Web: **job build web PASS** (`flutter build web --base-href /microview/`, 1m12s) — chỉ còn đợi bật GitHub Pages (chủ dự án bật thủ công: Settings → Pages → Source: **GitHub Actions**)
 
 - [x] **Bật GitHub Pages + deploy thành công từ `main`** — app live tại **https://pabhassaracitto.github.io/microview/** (environment `github-pages` chỉ nhận branch mặc định → workflow đổi trigger sang `main`)
+- [x] **Fix màn hình trắng web** — boot diagnostic (try/catch + Hive timeout 12s, lỗi hiện lên màn hình thay vì trắng) + CanvasKit bundle cục bộ thay CDN gstatic + text "Đang tải MicroView…" — PR #6
+- [x] **Ảnh Bits thật (Asset Schema 7.3, phần starter pack)** — 3 WebP 1024×1024 (~116KB offline): ve sầu (ảnh thật), voi (ảnh AI thay ảnh stock có watermark), cờ VN; starter_pack trỏ asset cục bộ; placeholder AC-42 — PR #7
+- [x] **FIX "chọn danh mục không được"** — provider gộp theo realmId làm insects/mammals ghi đè nhau + tap truyền sai key (realmId vào getByCategory nhận categoryId) → `CategoryView` theo categoryId + chạm card = học riêng danh mục đó — PR #7
+- [x] Triển khai web để check không cần APK — workflow Deploy Web + CI analyze/test với annotations — PR #5
 
 ## 📋 Todo — P0 (làm tiếp)
 
