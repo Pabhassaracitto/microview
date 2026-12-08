@@ -61,12 +61,12 @@ class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
     }
 
     // 3. Seed dữ liệu ban đầu — không chặn: lỗi seed vẫn cho vào app.
+    //    ensureSeeded(): seed lần đầu / seed đè khi version cũ / dọn bits
+    //    legacy (ảnh URL mạng chết) rồi nạp lại — máy user tự chữa lành.
     try {
       final bitRepo = ref.read(bitRepositoryProvider);
       final seedService = SeedDataService(bitRepo);
-      if (!seedService.isSeeded) {
-        await seedService.loadStarterPack();
-      }
+      await seedService.ensureSeeded();
       await seedService.seedProfileIfEmpty(ref.read(profileRepositoryProvider));
     } catch (e, s) {
       debugPrint('Seed lỗi (không chặn): $e\n$s');

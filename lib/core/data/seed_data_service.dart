@@ -1,6 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter/services.dart' show rootBundle;
+import 'package:hive_flutter/hive_flutter.dart';
+import 'package:microview/core/database/hive_setup.dart';
 import 'package:microview/data/models/bit.dart';
 import 'package:microview/data/models/child_profile.dart';
 import 'package:microview/data/models/intelligence_program.dart';
@@ -13,7 +15,44 @@ class SeedDataService {
   /// Lỗi seed gần nhất — Home hiển thị khi bits trống để KHÔNG nuốt lỗi âm thầm.
   static String? lastError;
 
+  /// Phiên bản nội dung starter pack — TĂNG mỗi khi thêm/đổi bits
+  /// (P1-7 phần 2, đổi ảnh, sửa facts...) để máy user tự cập nhật dữ liệu.
+  static const int currentPackVersion = 2;
+
   SeedDataService(this._bitRepo);
+
+  /// Đảm bảo bits trong box khớp starter pack MỚI NHẤT:
+  /// - Box có bits LEGACY (ảnh URL mạng từ bản seed đầu tiên — trỏ link chết)
+  ///   → dọn sạch rồi seed lại.
+  /// - Box có bits bản cũ hơn (version thấp) → seed ĐÈ (id trùng giữ được
+  ///   progress, bit mới được thêm vào).
+  /// - Box trống → seed lần đầu.
+  ///
+  /// (Bug thật: `isSeeded = totalCount > 0` khiến máy user từng seed 3 bits
+  /// legacy bị kẹt mãi — không bao giờ nhận 11 bits mới, ảnh URL chết 404.)
+  Future<void> ensureSeeded() async {
+    final settings = Hive.box(HiveSetup.settingsBox);
+    final storedVersion =
+        settings.get('starter_pack_version', defaultValue: 0) as int;
+    final hasLegacyBits =
+        _bitRepo.getAll().any((b) => b.imagePath.startsWith('http'));
+
+    if (storedVersion >= currentPackVersion && !hasLegacyBits) return;
+
+    if (hasLegacyBits) {
+      print('SeedDataService: phát hiện bits legacy (ảnh URL mạng) → dọn & seed lại');
+      for (final bit in _bitRepo.getAll()) {
+        await _bitRepo.delete(bit.id);
+      }
+    }
+
+    await loadStarterPack();
+    // Chỉ ghi version khi seed thành công (có bits) — lỗi thì lần mở app
+    // kế tiếp tự thử lại.
+    if (_bitRepo.totalCount > 0) {
+      await settings.put('starter_pack_version', currentPackVersion);
+    }
+  }
 
   Future<void> loadStarterPack() async {
     try {
