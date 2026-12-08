@@ -12,6 +12,8 @@ const Map<String, String> _kCategoryLabels = {
   'insects': 'Côn trùng',
   'mammals': 'Động vật có vú',
   'countries_asia': 'Quốc gia châu Á',
+  'instruments': 'Nhạc cụ',
+  'paintings': 'Tác phẩm hội họa',
 };
 
 class HomeScreen extends ConsumerWidget {

@@ -11,6 +11,39 @@
       {"level": 1, "fact": "Khi nhiều con ve đập cánh cùng lúc, âm thanh phát ra nghe như tiếng nhạc"},
       {"level": 2, "fact": "Ve trưởng thành không ăn gì; ở giai đoạn nhộng, chúng uống nhựa từ rễ cây"},
       {"level": 3, "fact": "Nhộng ve sống trong đất từ 13-17 năm trước khi lên mặt đất"}
+<<<<<<< Updated upstream
+=======
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_ladybug_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bọ rùa bảy chấm",
+    "name_en": "Seven-spot Ladybug",
+    "image": "assets/bits/biology/insects/bio_insect_ladybug_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {"level": 1, "fact": "Bọ rùa là bạn của nông dân — một con có thể ăn hàng trăm con rầy hại cây trong một ngày"},
+      {"level": 2, "fact": "Bọ rùa chủ yếu ăn rầy mềm và các côn trùng nhỏ gây hại cây trồng"},
+      {"level": 3, "fact": "Khi gặp nguy hiểm, bọ rùa tiết dịch màu vàng có mùi hôi để tự vệ"}
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_monarch_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bướm vua",
+    "name_en": "Monarch Butterfly",
+    "image": "assets/bits/biology/insects/bio_insect_monarch_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {"level": 1, "fact": "Bướm vua di cư hơn 4.000 km mỗi năm — hành trình dài nhất trong các loài bướm"},
+      {"level": 2, "fact": "Sâu bướm của bướm vua chỉ ăn một loại cây duy nhất là cây sữa (milkweed)"},
+      {"level": 3, "fact": "Bướm vua có thể sống tới 8 tháng — lâu hơn nhiều so với các loài bướm khác"}
+>>>>>>> Stashed changes
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -33,6 +66,39 @@
       {"level": 8, "fact": "Voi có thể dùng vòi để uống nước"},
       {"level": 9, "fact": "Voi giao tiếp bằng âm thanh tần số thấp"},
       {"level": 10, "fact": "Lớp: Thú | Bộ: Có vòi | Họ: Elephantidae | Chi: Loxodonta | Loài: L.africana"}
+<<<<<<< Updated upstream
+=======
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_tiger_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Hổ Đông Dương",
+    "name_en": "Indochinese Tiger",
+    "image": "assets/bits/biology/mammals/bio_mammal_tiger_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {"level": 1, "fact": "Mỗi con hổ có bộ sọc lông khác nhau — giống như vân tay của con người"},
+      {"level": 2, "fact": "Hổ là loài thú ăn thịt lớn nhất trong họ mèo"},
+      {"level": 3, "fact": "Hổ chỉ sống ở châu Á, từ rừng Siberia lạnh giá đến rừng nhiệt đới Đông Nam Á"}
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_giraffe_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Hươu cao cổ",
+    "name_en": "Giraffe",
+    "image": "assets/bits/biology/mammals/bio_mammal_giraffe_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {"level": 1, "fact": "Cổ hươu cao cổ dài tới 2 mét nhưng chỉ có đúng 7 đốt sống cổ — giống con người"},
+      {"level": 2, "fact": "Hươu cao cổ ăn lá trên ngọn cây cao mà không loài nào với tới"},
+      {"level": 3, "fact": "Lưỡi hươu cao cổ dài khoảng 50 cm và có màu xanh thẫm"}
+>>>>>>> Stashed changes
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -55,6 +121,69 @@
       {"level": 8, "fact": "Việt Nam giành độc lập năm 1945"},
       {"level": 9, "fact": "Việt Nam gia nhập ASEAN năm 1995"},
       {"level": 10, "fact": "Việt Nam là quốc gia thứ 2 ở Đông Nam Á gia nhập Liên Hợp Quốc"}
+<<<<<<< Updated upstream
+=======
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "geo_country_japan_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Nhật Bản",
+    "name_en": "Japan",
+    "image": "assets/bits/geography/countries_asia/geo_country_japan_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {"level": 1, "fact": "Nhật Bản là quốc đảo gồm hơn 14.000 hòn đảo ở Đông Á"},
+      {"level": 2, "fact": "Thủ đô của Nhật Bản là Tokyo"},
+      {"level": 3, "fact": "Hoa anh đào là biểu tượng của Nhật Bản, nở rộ vào mùa xuân"}
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "geo_country_south_korea_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Hàn Quốc",
+    "name_en": "South Korea",
+    "image": "assets/bits/geography/countries_asia/geo_country_south_korea_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {"level": 1, "fact": "Hàn Quốc nằm trên bán đảo Triều Tiên ở Đông Á"},
+      {"level": 2, "fact": "Thủ đô của Hàn Quốc là Seoul"},
+      {"level": 3, "fact": "Kimchi — món rau cải muối cay — là món ăn truyền thống nổi tiếng của Hàn Quốc"}
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_piano_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Piano",
+    "name_en": "Piano",
+    "image": "assets/bits/music/instruments/mus_instrument_piano_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {"level": 1, "fact": "Đàn piano có 88 phím, gồm phím đen và phím trắng"},
+      {"level": 2, "fact": "Khi nhấn một phím, búa nhỏ bên trong đàn gõ vào dây để tạo âm thanh"},
+      {"level": 3, "fact": "Piano được phát minh tại Ý bởi Bartolomeo Cristofori khoảng năm 1700"}
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_guitar_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Guitar",
+    "name_en": "Guitar",
+    "image": "assets/bits/music/instruments/mus_instrument_guitar_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {"level": 1, "fact": "Đàn guitar thường có 6 dây, gảy bằng tay hoặc phím gảy"},
+      {"level": 2, "fact": "Âm thanh guitar phát ra từ hộp cộng hưởng khi dây đàn rung động"},
+      {"level": 3, "fact": "Guitar có hai loại phổ biến: guitar cổ dùng dây nylon và guitar điện"}
+>>>>>>> Stashed changes
     ],
     "created_at": "2024-01-01T00:00:00Z"
   }
