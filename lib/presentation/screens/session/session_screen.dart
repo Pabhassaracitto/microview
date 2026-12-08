@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:microview/data/models/bit.dart';
 import 'package:microview/domain/session_engine.dart';
 import 'widgets/bit_card_widget.dart';
 import 'widgets/celebration_overlay.dart';
@@ -33,7 +34,8 @@ class _SessionScreenState extends ConsumerState<SessionScreen> {
 
     final engine = ref.read(sessionEngineProvider.notifier);
     final bits = engine.sessionBits;
-    if (bits.isEmpty || engine.state.state != SessionState.preparing) {
+    final current = ref.read(sessionEngineProvider).state;
+    if (bits.isEmpty || current != SessionState.preparing) {
       return;
     }
 
