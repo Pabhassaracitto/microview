@@ -30,9 +30,11 @@ jobs:
       - name: Pub get
         run: flutter pub get
 
-      # PRD 7.4 — web là bản preview nội dung; asset schema thật sẽ đi kèm P1-7
+      # PRD 7.4 — web là bản preview nội dung; asset schema thật sẽ đi kèm P1-7.
+      # --pwa-strategy=none: bỏ service worker → trình duyệt luôn tải bản mới
+      # (không còn cần hard refresh sau mỗi lần deploy).
       - name: Build web
-        run: flutter build web --release --base-href "/microview/"
+        run: flutter build web --release --base-href "/microview/" --pwa-strategy=none
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
