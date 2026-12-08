@@ -69,21 +69,74 @@ class ProfileRepository {
       }
     }
 
-    final updated = ChildProfile(
-      id: profile.id,
-      name: profile.name,
-      birthDate: profile.birthDate,
-      avatarEmoji: profile.avatarEmoji,
-      activeCategoryIds: profile.activeCategoryIds,
-      createdAt: profile.createdAt,
-      totalBitsLearned: profile.totalBitsLearned,
-      currentStreakDays: newStreak,
-      lastSessionAt: now,
-      sessionSpeedMs: profile.sessionSpeedMs,
-      cardsPerSession: profile.cardsPerSession,
-    );
+    await update(_copyWith(profile,
+        currentStreakDays: newStreak, lastSessionAt: now));
+  }
 
-    await update(updated);
+  /// AC-11: đếm buổi học trong ngày (settings box, key theo ngày).
+  String _sessionCountKey(String childId, DateTime day) {
+    final mm = day.month.toString().padLeft(2, '0');
+    final dd = day.day.toString().padLeft(2, '0');
+    return 'sessions_${childId}_${day.year}-$mm-$dd';
+  }
+
+  int getSessionCountToday(String childId) {
+    final settingsBox = Hive.box(HiveSetup.settingsBox);
+    return settingsBox.get(_sessionCountKey(childId, DateTime.now()),
+        defaultValue: 0) as int;
+  }
+
+  Future<void> incrementSessionCountToday(String childId) async {
+    final settingsBox = Hive.box(HiveSetup.settingsBox);
+    final key = _sessionCountKey(childId, DateTime.now());
+    final current = settingsBox.get(key, defaultValue: 0) as int;
+    await settingsBox.put(key, current + 1);
+  }
+
+  /// AC-35: "Bỏ qua hôm nay" — không penalty, streak giữ nguyên.
+  bool isSkippedToday(String childId) {
+    final settingsBox = Hive.box(HiveSetup.settingsBox);
+    final value = settingsBox.get('skip_until_$childId');
+    if (value is! DateTime) return false;
+    final now = DateTime.now();
+    final endOfDay = DateTime(value.year, value.month, value.day)
+        .add(const Duration(days: 1));
+    return now.isBefore(endOfDay);
+  }
+
+  Future<void> skipToday(String childId) async {
+    await Hive.box(HiveSetup.settingsBox)
+        .put('skip_until_$childId', DateTime.now());
+  }
+
+  /// Tăng tổng số Bits đã học (khi bit nghỉ hưu lần đầu — P1-2).
+  Future<void> incrementTotalBitsLearned(String childId, int count) async {
+    if (count <= 0) return;
+    final profile = getById(childId);
+    if (profile == null) return;
+    await update(_copyWith(profile, totalBitsLearned: profile.totalBitsLearned + count));
+  }
+
+  ChildProfile _copyWith(
+    ChildProfile p, {
+    int? totalBitsLearned,
+    int? currentStreakDays,
+    DateTime? lastSessionAt,
+    List<String>? activeCategoryIds,
+  }) {
+    return ChildProfile(
+      id: p.id,
+      name: p.name,
+      birthDate: p.birthDate,
+      avatarEmoji: p.avatarEmoji,
+      activeCategoryIds: activeCategoryIds ?? p.activeCategoryIds,
+      createdAt: p.createdAt,
+      totalBitsLearned: totalBitsLearned ?? p.totalBitsLearned,
+      currentStreakDays: currentStreakDays ?? p.currentStreakDays,
+      lastSessionAt: lastSessionAt ?? p.lastSessionAt,
+      sessionSpeedMs: p.sessionSpeedMs,
+      cardsPerSession: p.cardsPerSession,
+    );
   }
 
   Stream<BoxEvent> watch() {
