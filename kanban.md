@@ -48,6 +48,7 @@
 - [x] **P1-7 phần 1: nội dung 3 → 11 bits / 4 realm** — Côn trùng 3, Động vật có vú 3, Quốc gia châu Á 3, Nhạc cụ 2; facts L1-3 (D8); 11 ảnh WebP 1024×1024 ~352KB offline (7.4 TIER 1) — PR #8
 - [x] **FIX "web không có bit nào"** — starter_pack.json chứa conflict marker (stash-pop P1-7) → JSON không parse → seed âm thầm thất bại; sửa + CI validate JSON + hiện lỗi seed trên UI — PR #11
 - [x] **FIX "thẻ chuyển nhanh hơn tải ảnh trên web"** — preload toàn bộ ảnh session trước khi auto-play: startSession → state preparing + overlay "Đang chuẩn bị thẻ x/y" → startPlayback() khi ảnh sẵn sàng — PR #12
+- [x] **FIX "vẫn không thấy hình" (nguyên nhân thật)** — Flutter asset KHÔNG đệ quy: pubspec chỉ khai `assets/bits/` → 11 webp lồng sâu 404; khai báo tường minh từng thư mục con + CI validate asset coverage + deploy `--pwa-strategy=none` (bỏ service worker, không cần hard refresh) — PR #13
 - [x] Repo: bỏ image-search/ (ảnh gốc) khỏi git; CI bắt và sửa lỗi conflict-marker + method-duplicate do stash pop
 
 ## 📋 Todo — P0 (làm tiếp)
