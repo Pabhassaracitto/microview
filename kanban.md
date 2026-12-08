@@ -46,6 +46,8 @@
 - [x] **P1-9 hoàn thành: Schedule Manager** — ScheduleScreen ('/schedule', icon ⏰): toggle nhắc + 3 slot giờ tùy chỉnh (8:00/14:00/19:00 mặc định); thông báo daily (AC-34, local); "Bỏ qua hôm nay" → tắt nhắc còn lại, mở app sau tự đặt lại (AC-35); reschedule khi thêm danh mục/mở app — PR #10. *Deviation MVP: slot giờ toàn cục thay vì per-category*
 - [x] **P1-6 hoàn thành** — TTS đọc tên Bit (vi-VN, flutter_tts; tự vô hiệu nếu thiếu plugin) + SessionConfig.withAudio; pause vẫn là control duy nhất — PR #8 *(audio record giọng cha/mẹ → P2)*
 - [x] **P1-7 phần 1: nội dung 3 → 11 bits / 4 realm** — Côn trùng 3, Động vật có vú 3, Quốc gia châu Á 3, Nhạc cụ 2; facts L1-3 (D8); 11 ảnh WebP 1024×1024 ~352KB offline (7.4 TIER 1) — PR #8
+- [x] **FIX "web không có bit nào"** — starter_pack.json chứa conflict marker (stash-pop P1-7) → JSON không parse → seed âm thầm thất bại; sửa + CI validate JSON + hiện lỗi seed trên UI — PR #11
+- [x] **FIX "thẻ chuyển nhanh hơn tải ảnh trên web"** — preload toàn bộ ảnh session trước khi auto-play: startSession → state preparing + overlay "Đang chuẩn bị thẻ x/y" → startPlayback() khi ảnh sẵn sàng — PR #12
 - [x] Repo: bỏ image-search/ (ảnh gốc) khỏi git; CI bắt và sửa lỗi conflict-marker + method-duplicate do stash pop
 
 ## 📋 Todo — P0 (làm tiếp)
