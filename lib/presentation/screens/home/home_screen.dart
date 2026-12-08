@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:microview/core/constants/realm_data.dart';
+import 'package:microview/core/data/seed_data_service.dart';
 import 'package:microview/data/models/session_config.dart';
 import 'package:microview/domain/session_engine.dart';
 import 'package:microview/presentation/screens/home/home_provider.dart';
@@ -400,12 +401,21 @@ class HomeScreen extends ConsumerWidget {
         ),
         const SizedBox(height: 10),
         if (home.activeCategories.isEmpty)
-          const Card(
+          Card(
             elevation: 0,
             child: ListTile(
-              leading: Text('📭'),
-              title: Text('Chưa có danh mục nào có Bit'),
-              subtitle: Text('Nội dung Bits sẽ xuất hiện ở đây'),
+              leading: const Text('📭'),
+              title: const Text('Chưa có danh mục nào có Bit'),
+              subtitle: Text(
+                SeedDataService.lastError == null
+                    ? 'Nội dung Bits sẽ xuất hiện ở đây'
+                    : '⚠️ Lỗi tải nội dung: ${SeedDataService.lastError}',
+                style: TextStyle(
+                    fontSize: 13,
+                    color: SeedDataService.lastError == null
+                        ? Colors.grey
+                        : const Color(0xFFD32F2F)),
+              ),
             ),
           )
         else

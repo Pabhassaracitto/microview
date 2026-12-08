@@ -43,6 +43,7 @@
 - [x] **P1-2 hoàn thành** — AC-14 prompt "Nghỉ hưu / Thêm 10 lần nữa" sau session; totalBitsLearned tăng khi bit nghỉ hưu; AC-35 "Bỏ qua hôm nay" (no penalty) — PR #9
 - [x] AC-11 phần dashboard: đếm buổi "X/3" + "⏰ Buổi tiếp theo: 8:00/14:00/19:00" (PRD 6.5) — PR #9
 - [x] AC-22: "+ Thêm danh mục (n/10)" bottom sheet — PR #9
+- [x] **P1-9 hoàn thành: Schedule Manager** — ScheduleScreen ('/schedule', icon ⏰): toggle nhắc + 3 slot giờ tùy chỉnh (8:00/14:00/19:00 mặc định); thông báo daily (AC-34, local); "Bỏ qua hôm nay" → tắt nhắc còn lại, mở app sau tự đặt lại (AC-35); reschedule khi thêm danh mục/mở app — PR #10. *Deviation MVP: slot giờ toàn cục thay vì per-category*
 - [x] **P1-6 hoàn thành** — TTS đọc tên Bit (vi-VN, flutter_tts; tự vô hiệu nếu thiếu plugin) + SessionConfig.withAudio; pause vẫn là control duy nhất — PR #8 *(audio record giọng cha/mẹ → P2)*
 - [x] **P1-7 phần 1: nội dung 3 → 11 bits / 4 realm** — Côn trùng 3, Động vật có vú 3, Quốc gia châu Á 3, Nhạc cụ 2; facts L1-3 (D8); 11 ảnh WebP 1024×1024 ~352KB offline (7.4 TIER 1) — PR #8
 - [x] Repo: bỏ image-search/ (ảnh gốc) khỏi git; CI bắt và sửa lỗi conflict-marker + method-duplicate do stash pop
@@ -54,14 +55,14 @@
 ## 📥 Backlog — P1 (lõi MVP Phase 1, ánh xạ PRD)
 
 - [ ] **P1-1 phần 3** *(PRD 6.1)* — còn lại: màn Intelligence Program View đầy đủ per-bit "Ve sầu: Level 3/10 🔓" (AC-07 dạng per-bit, AC-24/25 parent view/edit)
-- [ ] **P1-2 phần 3** *(PRD 4.2)* — Logic "Bỏ qua hôm nay" đã có UI; còn nối vào reminder khi làm P1-9 (nhắc 3x/ngày sẽ check skip)
+- [ ] **P1-2 phần 3** *(PRD 4.2)* — Logic "Bỏ qua hôm nay" đã nối vào reminder (PR #10); còn: nhắc per-category nếu tách khỏi slot toàn cục
 - [ ] **P1-3 · Hands-Free Session hoàn chỉnh** *(PRD 4.3 — AC-09/10/12/13/15)* — hard stop, shuffle khác 100% giữa 3 buổi, overlay nhắc khoảng cách 45cm 3s, audio đồng thời ≤50ms, end screen không điểm số
 - [ ] **P1-4 · Intelligence Program + Rollout (L1-3 cho MVP)** *(PRD 3.3 — AC-06/07/08, D8)* — seed hiện 3 levels/bit **khớp đúng scope MVP**; cần unlock logic theo re-introduction + màn xem tiến độ "Ve sầu: Level 3/10 🔓" (mẫu JSON đầy đủ 10 levels có sẵn ở PRD 7.3 cho Phase 2)
 - [ ] **P1-5 · Validation Pipeline 6 tiêu chí** *(PRD 2.1 — AC-01/02/03)* — `ValidationService` hiện là stub (gán cứng true). Cần: ảnh ≥1024px, nền ≤10% non-white, tên đặc trưng, contrast ≥4.5:1
 - [ ] **P1-6 phần 2** *(AC-12, D3)* — audio MP3 thật theo schema 7.3 + just_audio; TTS hiện là fallback duy nhất
+- [ ] **P1-9 phần 2** *(PRD 6.5)* — nhắc per-category (hiện slot toàn cục); auto-reschedule trong ngày sau skip
 - [ ] **P1-7 phần 2: mở rộng 11 → 300 bits** *(PRD 10, D7)* — còn thiếu realm Nghệ thuật + Lịch sử (chưa có bit nào), mỗi danh mục cần ≥10 bits (Doman); effort từ PRD 9: ~210h content. Cần content creator + editorial review (rủi ro #1 của PRD)
 - [ ] **P1-8 · Single child profile** *(PRD 10 Phase 1)* — MVP chỉ 1 hồ sơ (multi-child là Phase 2)
-- [ ] **P1-9 · Schedule Manager** *(PRD 6.5 — AC-11/34)* — nhắc 3x/ngày per category, giờ tùy chỉnh, local notification
 - [ ] **P1-10 · Error Handling cơ bản** *(PRD 8)* — tối thiểu AC-42 (ảnh hỏng → placeholder + tên), AC-43 (audio thiếu → silent + log), AC-46 (interrupt → auto-pause resume)
 
 ## 📥 Backlog — P2 (Phase 2+, làm sau MVP)

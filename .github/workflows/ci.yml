@@ -13,6 +13,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Chặn sớm dữ liệu seed hỏng (starter_pack.json từng có conflict marker
+      # → JSON không parse được → seed bits âm thầm thất bại trên app).
+      - name: Validate JSON dữ liệu
+        run: |
+          python3 -m json.tool assets/data/starter_pack.json > /dev/null \
+            || { echo "::error file=assets/data/starter_pack.json::JSON không hợp lệ"; exit 1; }
+          python3 - <<'PY'
+          import json
+          bits = json.load(open('assets/data/starter_pack.json'))
+          ids = [b['id'] for b in bits]
+          assert len(ids) == len(set(ids)), 'Trùng bit id'
+          for b in bits:
+              assert b['name_vi'] and b['realm'] and b['category'], f"Thiếu trường: {b['id']}"
+              assert b['intelligence_programs'], f"Thiếu intelligence_programs: {b['id']}"
+          print(f"OK: {len(bits)} bits hợp lệ")
+          PY
+
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
