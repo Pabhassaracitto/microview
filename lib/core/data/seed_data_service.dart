@@ -57,7 +57,11 @@ class SeedDataService {
         birthDate: DateTime(2022, 1, 1),
         avatarEmoji: '👧',
         // Kích hoạt đủ các danh mục có sẵn trong starter pack.
+<<<<<<< Updated upstream
         activeCategoryIds: ['insects', 'mammals', 'countries_asia'],
+=======
+        activeCategoryIds: ['insects', 'mammals', 'countries_asia', 'instruments'],
+>>>>>>> Stashed changes
         createdAt: DateTime.now(),
       );
       await profileRepo.create(profile);
