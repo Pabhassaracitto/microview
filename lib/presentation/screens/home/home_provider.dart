@@ -6,6 +6,7 @@ import 'package:microview/data/repositories/profile_repository.dart';
 import 'package:microview/data/repositories/progress_repository.dart';
 import 'package:microview/data/repositories/bit_repository.dart';
 import 'package:microview/core/providers/repository_providers.dart';
+import 'package:microview/domain/notification_service.dart';
 
 /// Dữ liệu hiển thị của một hồ sơ trên Dashboard (PRD 6.1).
 class ChildProfileView {
@@ -312,11 +313,12 @@ class HomeNotifier extends StateNotifier<HomeViewState> {
     await _loadData(profile);
   }
 
-  /// AC-35: "Bỏ qua hôm nay" — không penalty.
+  /// AC-35: "Bỏ qua hôm nay" — không penalty; tắt nhắc còn lại trong ngày.
   Future<void> skipToday() async {
     final profile = _profileRepo.getActive();
     if (profile == null) return;
     await _profileRepo.skipToday(profile.id);
+    await NotificationService.cancelAllReminders();
     await _loadData(profile);
   }
 
@@ -331,6 +333,8 @@ class HomeNotifier extends StateNotifier<HomeViewState> {
       activeCategoryIds: [...profile.activeCategoryIds, categoryId],
     ));
     await _loadData(profile);
+    // P1-9: danh mục active đổi → đặt lại nhắc nhở.
+    await NotificationService.scheduleReminders(_profileRepo.getReminderSlots());
   }
 
   /// Danh mục có nội dung trong repo nhưng chưa active (cho "+ Thêm").
