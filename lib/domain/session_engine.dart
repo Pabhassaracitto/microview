@@ -94,30 +94,6 @@ class SessionEngine extends StateNotifier<SessionProgress> {
     _scheduleNext();
   }
 
-  /// PRD 4.3 — Hands-Free Mode: [⏸ Tạm dừng] là điều khiển DUY NHẤT
-  /// (không Skip, không Replay).
-  void pause() {
-    if (state.state != SessionState.running) return;
-    _timer?.cancel();
-    state = SessionProgress(
-      currentIndex: state.currentIndex,
-      totalCards: state.totalCards,
-      currentBit: state.currentBit,
-      state: SessionState.paused,
-    );
-  }
-
-  void resume() {
-    if (state.state != SessionState.paused) return;
-    state = SessionProgress(
-      currentIndex: state.currentIndex,
-      totalCards: state.totalCards,
-      currentBit: state.currentBit,
-      state: SessionState.running,
-    );
-    _scheduleNext();
-  }
-
   void _scheduleNext() {
     _timer?.cancel();
     final speed = _config?.speedMs ?? DomanConstants.defaultCardDisplayMs;
