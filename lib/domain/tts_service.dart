@@ -1,5 +1,5 @@
-import 'tts_impl_native.dart'
-    if (dart.library.html) 'tts_impl_web.dart' as impl;
+import 'tts/tts_impl_native.dart'
+    if (dart.library.html) 'tts/tts_impl_web.dart' as impl;
 
 /// TTS đọc tên Bit — fallback theo AC-28 (ưu tiên ghi âm cha mẹ, làm sau).
 /// AC-12: gọi NGAY khi thẻ xuất hiện (fire-and-forget, không chặn timer).
