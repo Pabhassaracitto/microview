@@ -15,7 +15,9 @@ EM NHẬN TEST-004-ENGINE — nhánh arena/1e164320-microview
 | Thời điểm | Trạng thái | Commit |
 |---|---|---|
 | bắt đầu | 🟡 mới nhận — chưa có commit | — |
-| xong test | ⏳ đã push, chờ CI | _(điền khi push)_ |
+| xong test | ⏳ đã push, chờ CI | `4191b04` |
+| sửa theo CI | ⏳ đã push, chờ CI | `e444377` → `00f95be` |
+| CI xanh | ✅ đã push — CI 🟢 (run `48381501062`) | `00f95be` |
 
 ## Ghi chú môi trường
 
@@ -95,9 +97,36 @@ thiết kế repo ("CI thay cho việc chạy SDK cục bộ").
 - **Đã KHÔNG sửa `lib/`**; test viết theo đúng hành vi thật (dỗn hàng đợi trước
   khi extend) để chứng minh việc học thêm 10 lượt vẫn nghỉ hưu lại.
 
+### `SessionEngine.cancel()` / `dispose()` không xoá `_bits`
+- **File:** `lib/domain/session_engine.dart` (`cancel`, `dispose`, getter
+  `sessionBits`).
+- **Hành vi:** `cancel()` chỉ reset `state` về `idle`; `_bits` vẫn giữ danh sách
+  thẻ ⇒ `engine.sessionBits` (getter "danh sách bits của session hiện tại")
+  vẫn trả về thẻ sau khi hủy.
+- **Kỳ vọng (pack):** "cancel() về idle và hủy timer" — về `state` thì đúng;
+  `sessionBits` có nên rỗng thì pack không nói rõ.
+- **Mức độ:** rất nhẹ. `sessionBits` chỉ dùng để preload ảnh cho session đang
+  chạy; `startSession` luôn gán lại `_bits`. Không ảnh hưởng chức năng.
+- **Đã KHÔNG sửa `lib/`**; test assert đúng `state`/`currentIndex`/
+  `totalCards`/`currentBit` và ghi chú hiện trạng.
+
+### Môi trường test: plain `test()` cần binding
+- `just_audio` (`AudioService._player` → `AudioSession.instance`) và
+  `flutter_tts` gọi `MethodChannel.setMethodCallHandler` khi khởi tạo ⇒
+  **assert** nếu chưa có `WidgetsFlutterBinding`.
+- `testWidgets` tự init binding nhưng plain `test()` thì không ⇒ engine test
+  phải gọi `TestWidgetsFlutterBinding.ensureInitialized()` trong `setUpAll`.
+- Đây là lỗi **cách viết test**, không phải bug `lib/`.
+
 ## CI
 
-- ⏳ chờ chạy CI trên nhánh.
+- ✅ **CI xanh** trên nhánh: run `48381501062` (commit `00f95be`) — cả 2 job
+  `analyze` + `test` đều `success`.
+- Lịch sử run: `48374950165` (lỗi compile `.notifier` + import thừa + 1 test
+  sai kỳ vọng) → `48376949624` (sửa dở) → `48381501062` (xanh).
+- Sandbox chặn `storage.googleapis.com`/`pub.dev` nên không chạy SDK cục bộ;
+  đã dùng 1 workflow debug **tạm** trên chính nhánh này để đọc tên test fail,
+  **đã xoá** trước khi mở PR (chỉ còn `ci.yml`, `deploy-web.yml`).
 
 ## CẦN GATEWAY WIRE
 
