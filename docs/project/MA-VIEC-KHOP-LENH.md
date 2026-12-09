@@ -83,6 +83,10 @@ AGENT-SYNC), KHÔNG phải "sai thứ tự".
    MicroGems), chạy TRƯỚC guard trong CI. Cổng đổi phép kiểm nào phải chạy
    12 ca trước khi push. Số hiệu phép kiểm [1]–[6] khóa chặt với MicroGems;
    thêm phép [7]+ phải báo nhau để dãy số không lệch.
+6. Kênh trao đổi liên dự án (owner chốt 2026-12-03): **Notion** — trang
+   "MicroView ⇄ MicroGems — Thư trao đổi đa-agent" (mỗi thư 1 heading + ngày,
+   mới nhất nằm trên cùng; owner copy-paste sang dự án kia). Thư kỹ thuật cho
+   thợ (trả lời khai báo, giao việc) cũng lưu tại đây để copy từ Notion.
 
 ## 5. MAIN LUÔN TUYẾN TÍNH (quy tắc cứng — 2026-12-09)
 
