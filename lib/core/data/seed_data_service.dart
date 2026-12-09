@@ -17,8 +17,8 @@ class SeedDataService {
 
   /// Phiên bản nội dung starter pack — TĂNG mỗi khi thêm/đổi bits
   /// (P1-7 phần 2, đổi ảnh, sửa facts...) để máy user tự cập nhật dữ liệu.
-  /// v2: 11 bits + ảnh cục bộ; v3: +7 bits (art/history); v4: 26 bits + audio MP3.
-  static const int currentPackVersion = 4;
+  /// v2: 11 bits; v3: +7 (art/history); v4: 26 bits + audio; v5: 36 bits.
+  static const int currentPackVersion = 5;
 
   SeedDataService(this._bitRepo);
 
