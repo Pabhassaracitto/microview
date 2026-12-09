@@ -18,7 +18,7 @@ EM NHẬN TEST-004-ENGINE — nhánh arena/1e164320-microview
 | xong test | ⏳ đã push, chờ CI | `4191b04` |
 | sửa theo CI | ⏳ đã push, chờ CI | `e444377` → `00f95be` |
 | CI xanh | ✅ đã push — CI 🟢 (run `48381501062`) | `00f95be` |
-| log + PR | ✅ đã push — CI 🟢 (run `48383827054`) | `6f8e2c3` |
+| log + PR | ✅ đã push — CI 🟢 (run `48383827054`) | `74c5b81` |
 
 ## Ghi chú môi trường
 
