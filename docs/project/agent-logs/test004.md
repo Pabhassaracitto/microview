@@ -15,21 +15,70 @@ EM NHẬN TEST-004-ENGINE — nhánh arena/1e164320-microview
 | Thời điểm | Trạng thái | Commit |
 |---|---|---|
 | bắt đầu | 🟡 mới nhận — chưa có commit | — |
+| xong test | ⏳ đã push, chờ CI | _(điền khi push)_ |
 
 ## Ghi chú môi trường
 
-Sandbox này **không tải được Flutter/Dart SDK cục bộ** (chặn
+Sandbox **không tải được Flutter/Dart SDK cục bộ** (chặn
 `storage.googleapis.com` + `pub.dev`) ⇒ không chạy `flutter test` tại máy.
 CI GitHub Actions (`.github/workflows/ci.yml`) là trạng thái chân lý — đúng
-thiết kế của repo ("CI thay cho việc chạy SDK cục bộ").
+thiết kế repo ("CI thay cho việc chạy SDK cục bộ").
 
-## Đã làm
+## Đã làm — chỉ thêm `test/`, KHÔNG sửa `lib/`
 
-_(cập nhật ở commit kế)_
+### 1. `test/session_engine_test.dart` (11 test)
+- idle ban đầu; `startSession([])` giữ idle.
+- `startSession` → `preparing`, `totalCards` = số bit, `currentBit` = thẻ đầu.
+- **AC-10:** 12 lần `startSession` cho **>1 thứ tự khác nhau**; giữ nguyên tập
+  bit; `startSession` nhận **bản sao** (sửa list gốc không ảnh hưởng).
+- `maxCards` **cắt đúng** (maxCards < số bit) / giữ toàn bộ (maxCards ≥ số bit).
+- `startPlayback` chỉ chạy từ `preparing` → `running`.
+- `pause` **giữ `currentIndex`** + hủy timer; `resume` tiếp tục từ đúng index cũ.
+- `cancel()` về `idle` + hủy timer (kể cả khi đang `preparing`).
+- Hết thẻ → `completed`, `currentIndex == totalCards`, `currentBit == null`.
+- Dùng Hive thật (temp dir) vì `_advance()` đọc `progressRepositoryProvider`
+  + `profileRepositoryProvider`; `withAudio: false` để không chạm plugin
+  audio/TTS trong môi trường test.
+
+### 2. `test/bit_lifecycle_test.dart` (8 test, 1 skip)
+- `shouldRetire`: ngưỡng **30** (29 ❌ / 30 ✅ / 31 ✅), `fastMode` **15**;
+  hằng số khớp spec.
+- `getPhase`: **0-10 🌱 / 11-25 📖 / 26-30 🎓**; `retiredAt != null` → **✅ archived**.
+- `LifecycleSummary`: `total` + `needsNewContent` (>70% retiring, 70% đúng bằng
+  thì không, total = 0 thì không).
+
+### 3. `test/progress_repository_lifecycle_test.dart` (15 test)
+> ⚠️ **Tên file KHÁC pack (`progress_repository_test.dart`)**: nhánh cổng
+> `arena/f249f525-microview` đã có `test/progress_repository_test.dart` (của
+> INTEL-002, test `setIntelligenceLevel`). Đặt tên khác để **tránh xung đột
+> add/add** khi cổng hợp nhất. Nội dung vẫn đúng phạm vi PACK-4.
+- `recordView`: tạo mới `viewCount = 1` + `lastViewedAt`; đếm tăng dần +
+  `lastViewedAt` cập nhật; mỗi `(child, bit)` một bản ghi riêng.
+- **30 views → nghỉ hưu** (`retiredAt != null`); 29 views → chưa.
+- **`retiredAt` ghi đúng 1 lần**: view 31, 32 không ghi đè; hàng đợi pending
+  không trùng.
+- `takePendingRetirements`: trả đúng bit + **xóa hàng đợi** (lần 2 rỗng).
+- `extendRetirement`: `retiredAt = null`, `viewCount` **về 20**; `viewCount ≤ 20`
+  giữ nguyên; bit không tồn tại → no-op; học thêm 10 lượt → nghỉ hưu lại.
+- `unlockNextIntelligenceLevel`: 1 → 10 dần, **trần 10**; bit không tồn tại → 0.
+- `getNeedingRetirement`, `getReintroducible` (cooldown 30 ngày), `getSummary`
+  đếm đúng 4 phase.
 
 ## PHÁT HIỆN BUG
 
-_(cập nhật ở commit kế)_
+### `BitLifecycleService.getPhase` — enum doc ghi "31+ ✅ archived", code không làm
+- **File:** `lib/domain/bit_lifecycle_service.dart` (`getPhase`) +
+  `lib/data/models/bit.dart` (`enum BitPhase` — comment `archived, // 31+ views ✅`).
+- **Kỳ vọng (theo pack + enum doc):** `getPhase(31, null) == BitPhase.archived`
+  (phase map 0-10🌱 / 11-25📖 / 26-30🎓 / **31+✅**).
+- **Thực tế:** `getPhase(31, null) == BitPhase.retiring` — `archived` chỉ trả về
+  khi `retiredAt != null`.
+- **Mức độ:** nhẹ / nhiều khả năng chỉ là **comment lỏng**. `recordView` tự set
+  `retiredAt` khi đủ 30 views nên trạng thái `viewCount ≥ 31 && retiredAt == null`
+  gần như không xảy ra trong luồng thật (chỉ xảy ra nếu sửa tay Hive).
+- **Đã KHÔNG sửa `lib/`** (đúng luật PACK-4). Test kỳ vọng được `skip` lại với
+  chú thích trỏ về log này — cổng quyết: sửa code (`viewCount > 30` → archived)
+  hay sửa comment enum.
 
 ## CI
 
@@ -37,4 +86,4 @@ _(cập nhật ở commit kế)_
 
 ## CẦN GATEWAY WIRE
 
-- Không có — PACK-4 chỉ **thêm `test/`**, không đụng `lib/`.
+- Không có — PACK-4 chỉ **thêm `test/`**, không đụng `lib/`, không cần wire.
