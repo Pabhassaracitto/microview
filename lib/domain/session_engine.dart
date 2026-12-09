@@ -175,6 +175,10 @@ class SessionEngine extends StateNotifier<SessionProgress> {
 
   /// P1-10 (AC-46 tinh thần): dừng hẳn session khi user thoát giữa chừng —
   /// hủy timer + audio; view/dữ liệu đã ghi vẫn giữ. Trả engine về idle.
+  ///
+  /// Quyết cổng theo phát hiện TEST-004 (BUG #3): giữ `_bits` — `sessionBits`
+  /// chỉ dùng preload cho session đang chạy và `startSession` luôn gán lại,
+  /// nên về `idle` + hủy timer là đủ theo pack.
   void cancel() {
     _timer?.cancel();
     TtsService.stop();

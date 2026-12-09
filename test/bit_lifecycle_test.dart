@@ -49,17 +49,14 @@ void main() {
           reason: 'đã nghỉ hưu thì luôn archived, bất kể viewCount');
     });
 
-    // PHÁT HIỆN BUG — xem docs/project/agent-logs/test004.md mục "PHÁT HIỆN BUG".
-    // enum BitPhase ghi `archived, // 31+ views ✅` nhưng getPhase chỉ trả
-    // archived khi retiredAt != null. Test này kỳ vọng đúng enum doc; hiện
-    // code trả `retiring` nên SKIP để CI xanh, chờ cổng quyết sửa code hay sửa
-    // comment.
+    // PHÁT HIỆN BUG #1 của TEST-004 — ĐÃ FIX: getPhase giờ trả archived khi
+    // `retiredAt != null` HOẶC `viewCount > 30`, khớp enum doc
+    // (`archived, // 31+ views ✅`). Xem docs/project/agent-logs/test004.md.
     test(
-      'BUG: getPhase(31, null) theo enum doc là archived (31+)',
+      'BUG (đã fix): getPhase(31, null) theo enum doc là archived (31+)',
       () {
         expect(service.getPhase(31, null), BitPhase.archived);
       },
-      skip: 'Code hiện trả retiring — bug đã ghi log; chờ cổng quyết.',
     );
   });
 

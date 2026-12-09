@@ -63,8 +63,8 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | `arena/f249f525-microview` (cổng) | — | Điều phối + hợp nhất + nội dung nền (60 bits, P1-1…P1-10) | ✅ đã push | `944a984` | CI 🟢 · Deploy 🟢 | — |
 | ~~`arena/4da42de3-microview`~~ (đã xóa remote — hấp thụ trọn) | `RMND-001-PER-CATEGORY` | PACK-1: nhắc per-category (12 test; gateway wire main.dart xong) | ✅ đã nghiệm thu vào cổng | `199db7e` + wire cổng | 🟢 analyze+test (run 48369726897) | — |
 | ~~`arena/75ecb838-microview`~~ (đã xóa remote — hấp thụ trọn) | `INTEL-002-EDIT-LEVELS` | PACK-2: parent edit Intelligence Level (AC-25) | ✅ đã nghiệm thu vào cổng | `36243c0`/`4cac787` | 🟢 analyze+test | — |
+| ~~`arena/1e164320-microview`~~ (đã xóa remote — hấp thụ trọn) | `TEST-004-ENGINE` | PACK-4: unit test engine (37 test + 4 bug nhẹ phát hiện, cổng đã xử lý) | ✅ đã nghiệm thu vào cổng | `cd4c733`→rebase `5b64dcd` + fix cổng | 🟢 analyze+test (push run 48384274636; PR-run đỏ do guard [6] false-positive — cổng đã sửa `8e270bb`) | — |
 | — | `SCI-003-SCIENCE-PACK` | PACK-3: 10 bits Khoa học | 🟡 mới phân công — chờ agent nhận | — | — | — |
-| — | `TEST-004-ENGINE` | PACK-4: unit test engine | 🟡 mới phân công — chờ agent nhận | — | — | — |
 
 ## Mã việc & quyết định nhận việc
 

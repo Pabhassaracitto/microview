@@ -6,7 +6,7 @@
 - [x] `RMND-001-PER-CATEGORY` — PACK-1 nhắc per-category — thợ PR #26 nghiệm thu ✅ + gateway wire main.dart (PR #28) *(từ đây mỗi danh mục có 3 slot giờ riêng)*
 - [x] `INTEL-002-EDIT-LEVELS` — PACK-2 parent edit Intelligence Level — thợ PR #27 nghiệm thu ✅ (AC-25 xong)
 - [ ] `SCI-003-SCIENCE-PACK` — PACK-3 pack 10 bits Khoa học *(🟡 chờ agent nhận)*
-- [ ] `TEST-004-ENGINE` — PACK-4 unit test engine/lifecycle *(🟡 chờ agent nhận)*
+- [x] `TEST-004-ENGINE` — PACK-4 unit test engine/lifecycle — thợ PR #30 nghiệm thu ✅ (37 test; 4 bug nhẹ: [1] getPhase 31+ archived — ĐÃ FIX khớp enum doc + un-skip test, [2] extendRetirement dọn hàng đợi pending — ĐÃ FIX + test mới, [3] cancel() giữ `_bits` — quyết giữ nguyên + ghi chú code, [4] guard [6] false-positive — ĐÃ FIX `8e270bb` scope log-PR-dem-ve)
 - [x] **P1-9 phần 2 hoàn thành** *(PRD 6.5)* — nhắc per-category: thợ RMND-001 (PR #26) + gateway wire (PR #28) — slot giờ từng danh mục, ScheduleScreen chỉnh riêng
 - [x] **P1-7 phần 2 đợt 1: 18 bits / 5 realm** — +7 bits mới: Nghệ thuật (paintings: Mona Lisa, Đêm đầy sao, Tiếng thét, Cô gái đeo khuyên trân châu) + Lịch sử (figures_vietnam: Hai Bà Trưng, Trần Hưng Đạo, Quang Trung); ảnh AI nền trắng 1024²; `starter_pack_version` 3 — hồ sơ sẵn có TỪ KÍCH HOẠT danh mục mới (AC-22); realm_data thêm music + art — PR #16
 - [x] **P1-6 hoàn chỉnh cho web** — flutter_tts không có bản web (MissingPluginException → im lặng) → `TtsService` facade conditional import: web = Web Speech API (giọng vi ưu tiên, rate 0.8), native = flutter_tts — PR #16
