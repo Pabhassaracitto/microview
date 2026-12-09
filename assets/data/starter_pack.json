@@ -6,7 +6,7 @@
     "name_vi": "Ve sầu định kỳ",
     "name_en": "Periodical Cicada",
     "image": "assets/bits/biology/insects/bio_insect_cicada_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_insect_cicada_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -30,7 +30,7 @@
     "name_vi": "Bọ rùa bảy chấm",
     "name_en": "Seven-spot Ladybug",
     "image": "assets/bits/biology/insects/bio_insect_ladybug_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_insect_ladybug_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -54,7 +54,7 @@
     "name_vi": "Bướm vua",
     "name_en": "Monarch Butterfly",
     "image": "assets/bits/biology/insects/bio_insect_monarch_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_insect_monarch_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -78,7 +78,7 @@
     "name_vi": "Voi châu Phi",
     "name_en": "African Elephant",
     "image": "assets/bits/biology/mammals/bio_mammal_elephant_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_mammal_elephant_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -130,7 +130,7 @@
     "name_vi": "Hổ Đông Dương",
     "name_en": "Indochinese Tiger",
     "image": "assets/bits/biology/mammals/bio_mammal_tiger_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_mammal_tiger_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -154,7 +154,7 @@
     "name_vi": "Hươu cao cổ",
     "name_en": "Giraffe",
     "image": "assets/bits/biology/mammals/bio_mammal_giraffe_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_mammal_giraffe_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -178,7 +178,7 @@
     "name_vi": "Việt Nam",
     "name_en": "Vietnam",
     "image": "assets/bits/geography/countries_asia/geo_country_vietnam_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_country_vietnam_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -230,7 +230,7 @@
     "name_vi": "Nhật Bản",
     "name_en": "Japan",
     "image": "assets/bits/geography/countries_asia/geo_country_japan_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_country_japan_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -254,7 +254,7 @@
     "name_vi": "Hàn Quốc",
     "name_en": "South Korea",
     "image": "assets/bits/geography/countries_asia/geo_country_south_korea_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_country_south_korea_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -278,7 +278,7 @@
     "name_vi": "Đàn Piano",
     "name_en": "Piano",
     "image": "assets/bits/music/instruments/mus_instrument_piano_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/mus_instrument_piano_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -302,7 +302,7 @@
     "name_vi": "Đàn Guitar",
     "name_en": "Guitar",
     "image": "assets/bits/music/instruments/mus_instrument_guitar_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/mus_instrument_guitar_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -326,7 +326,7 @@
     "name_vi": "Bà Mona Lisa",
     "name_en": "Mona Lisa",
     "image": "assets/bits/art/paintings/art_paint_monalisa_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/art_paint_monalisa_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -350,7 +350,7 @@
     "name_vi": "Đêm đầy sao",
     "name_en": "The Starry Night",
     "image": "assets/bits/art/paintings/art_paint_starrynight_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/art_paint_starrynight_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -374,7 +374,7 @@
     "name_vi": "Tiếng thét",
     "name_en": "The Scream",
     "image": "assets/bits/art/paintings/art_paint_scream_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/art_paint_scream_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -398,7 +398,7 @@
     "name_vi": "Cô gái đeo khuyên trân châu",
     "name_en": "Girl with a Pearl Earring",
     "image": "assets/bits/art/paintings/art_paint_pearlear_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/art_paint_pearlear_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -422,7 +422,7 @@
     "name_vi": "Hai Bà Trưng",
     "name_en": "The Trung Sisters",
     "image": "assets/bits/history/figures_vietnam/his_fig_haibatrung_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/his_fig_haibatrung_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -446,7 +446,7 @@
     "name_vi": "Trần Hưng Đạo",
     "name_en": "Tran Hung Dao",
     "image": "assets/bits/history/figures_vietnam/his_fig_tranhungdao_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/his_fig_tranhungdao_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -470,7 +470,7 @@
     "name_vi": "Vua Quang Trung",
     "name_en": "Emperor Quang Trung",
     "image": "assets/bits/history/figures_vietnam/his_fig_quangtrung_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/his_fig_quangtrung_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -483,6 +483,198 @@
       {
         "level": 3,
         "fact": "Quang Trung nổi tiếng với trận Ngọc Hồi - Đống Đa và tốc hành quân thần tốc"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_grasshopper_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Châu chấu",
+    "name_en": "Grasshopper",
+    "image": "assets/bits/biology/insects/bio_insect_grasshopper_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_grasshopper_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Châu chấu nhảy xa gấp 20 lần chiều dài cơ thể của nó"
+      },
+      {
+        "level": 2,
+        "fact": "Tai của châu chấu nằm ở hai bên thân, chứ không ở trên đầu"
+      },
+      {
+        "level": 3,
+        "fact": "Đàn châu chấu di cư có thể gồm hàng tỉ con, ăn sạch cây trồng trên diện rộng"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_honeybee_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Ong mật",
+    "name_en": "Honeybee",
+    "image": "assets/bits/biology/insects/bio_insect_honeybee_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_honeybee_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ong mật làm ra mật ong ngọt từ hoa"
+      },
+      {
+        "level": 2,
+        "fact": "Một tổ ong có thể có hơn 40.000 con ong thợ"
+      },
+      {
+        "level": 3,
+        "fact": "Ong nhảy múa hình số 8 để báo cho đồng loại nơi có hoa"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_panda_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Gấu trúc",
+    "name_en": "Giant Panda",
+    "image": "assets/bits/biology/mammals/bio_mammal_panda_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_panda_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gấu trúc lớn ăn lá tre gần như cả ngày"
+      },
+      {
+        "level": 2,
+        "fact": "Gấu trúc sống trong rừng tre trên núi cao ở Trung Quốc"
+      },
+      {
+        "level": 3,
+        "fact": "Gấu trúc con mới sinh chỉ nặng bằng khoảng một chén nước"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_lion_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Sư tử châu Phi",
+    "name_en": "African Lion",
+    "image": "assets/bits/biology/mammals/bio_mammal_lion_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_lion_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sư tử được gọi là vua của các loài thú trên đồng cỏ châu Phi"
+      },
+      {
+        "level": 2,
+        "fact": "Sư tử là loài mèo lớn sống theo đàn, sư tử đực có bờm to"
+      },
+      {
+        "level": 3,
+        "fact": "Tiếng gầm của sư tử có thể nghe được xa tới 8 km"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "geo_country_thailand_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Thái Lan",
+    "name_en": "Thailand",
+    "image": "assets/bits/geography/countries_asia/geo_country_thailand_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_thailand_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thái Lan nằm ở Đông Nam Á"
+      },
+      {
+        "level": 2,
+        "fact": "Thủ đô của Thái Lan là Bangkok"
+      },
+      {
+        "level": 3,
+        "fact": "Thái Lan nổi tiếng với chùa vàng và boxing Thái"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "geo_country_china_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Trung Quốc",
+    "name_en": "China",
+    "image": "assets/bits/geography/countries_asia/geo_country_china_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_china_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trung Quốc là nước có dân số đông nhất thế giới"
+      },
+      {
+        "level": 2,
+        "fact": "Thủ đô của Trung Quốc là Bắc Kinh"
+      },
+      {
+        "level": 3,
+        "fact": "Vạn Lý Trường Thành của Trung Quốc dài hơn 20.000 km"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_violin_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Violin",
+    "name_en": "Violin",
+    "image": "assets/bits/music/instruments/mus_instrument_violin_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_violin_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đàn violin có 4 dây, chơi bằng cách kéo đàn"
+      },
+      {
+        "level": 2,
+        "fact": "Violin là nhạc cụ dây cao nhất trong dàn nhạc giao hưởng"
+      },
+      {
+        "level": 3,
+        "fact": "Những cây violin danh tiếng của Stradivari có giá hàng chục triệu đô la"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_drum_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Chiếc Trống",
+    "name_en": "Drum",
+    "image": "assets/bits/music/instruments/mus_instrument_drum_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_drum_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trống tạo âm thanh khi dùng tay hoặc gậy gõ vào mặt trống"
+      },
+      {
+        "level": 2,
+        "fact": "Trống xuất hiện ở hầu hết các nền văn hóa trên thế giới"
+      },
+      {
+        "level": 3,
+        "fact": "Tiếng trống từ xa xưa được dùng để báo hiệu và giữ nhịp trong lễ hội"
       }
     ],
     "created_at": "2024-01-01T00:00:00Z"

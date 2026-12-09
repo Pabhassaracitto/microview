@@ -37,4 +37,5 @@ flutter:
     - assets/bits/art/paintings/
     - assets/bits/history/figures_vietnam/
     - assets/audio/
+    - assets/audio/bits/
     - assets/data/

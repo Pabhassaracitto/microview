@@ -8,6 +8,9 @@ class TtsPlatform {
   static bool _ready = false;
   static bool _failed = false;
 
+  /// Native không cần gesture unlock — flutter_tts tự xin quyền khi nói.
+  static Future<void> unlock() async {}
+
   static Future<void> _ensure() async {
     if (_ready || _failed) return;
     try {
