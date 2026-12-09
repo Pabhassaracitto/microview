@@ -36,6 +36,7 @@ flutter:
     - assets/bits/music/instruments/
     - assets/bits/art/paintings/
     - assets/bits/history/figures_vietnam/
+    - assets/bits/science/concepts/
     - assets/audio/
     - assets/audio/bits/
     - assets/data/
