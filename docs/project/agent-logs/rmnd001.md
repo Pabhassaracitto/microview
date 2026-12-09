@@ -12,7 +12,7 @@ EM NHẬN RMND-001-PER-CATEGORY — nhánh arena/4da42de3-microview
 
 ## Trạng thái
 
-✅ đã push — CI xanh (run mới nhất `48369377456`, nhánh `arena/4da42de3-microview`)
+✅ đã push — CI xanh (run mới nhất `48369726897`, nhánh `arena/4da42de3-microview`)
 
 ## Commit đã push
 
@@ -22,7 +22,7 @@ EM NHẬN RMND-001-PER-CATEGORY — nhánh arena/4da42de3-microview
 | `033cf0b` | `RMND-001-PER-CATEGORY: log — CI xanh + phần CẦN GATEWAY WIRE (main.dart)` |
 | (mới) | `RMND-001-PER-CATEGORY: giữ đúng ngữ nghĩa chữ ký cũ scheduleReminders (rỗng = không đặt buổi)` — `normalizeReminderSlots(..., fallbackToDefault: false)` cho API toàn cục, tiêu đề thông báo bản toàn cục giữ nguyên câu cũ |
 
-- CI: https://github.com/Pabhassaracitto/microview/actions/runs/48369377456 — 🟢
+- CI: https://github.com/Pabhassaracitto/microview/actions/runs/48369726897 — 🟢
   (ma_viec_guard + validate JSON + validate_flashcards + dart analyze + flutter test)
 - PR vào nhánh cổng `arena/f249f525-microview`.
 
