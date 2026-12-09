@@ -7,6 +7,7 @@ import 'package:microview/data/repositories/progress_repository.dart';
 import 'package:microview/data/repositories/bit_repository.dart';
 import 'package:microview/core/providers/repository_providers.dart';
 import 'package:microview/domain/notification_service.dart';
+import 'package:microview/presentation/screens/home/category_labels.dart';
 
 /// Dữ liệu hiển thị của một hồ sơ trên Dashboard (PRD 6.1).
 class ChildProfileView {
@@ -340,8 +341,16 @@ class HomeNotifier extends StateNotifier<HomeViewState> {
       activeCategoryIds: [...profile.activeCategoryIds, categoryId],
     ));
     await _loadData(profile);
-    // P1-9: danh mục active đổi → đặt lại nhắc nhở.
-    await NotificationService.scheduleReminders(_profileRepo.getReminderSlots());
+    // P1-9 phần 2: danh mục active đổi → đặt lại nhắc nhở PER-CATEGORY
+    // (KHÔNG dùng scheduleReminders toàn cục — nó cancelAll rồi đặt lại 3 giờ
+    // dùng chung, sẽ xoá mất giờ riêng từng danh mục).
+    final updated = _profileRepo.getActive();
+    if (updated != null && _profileRepo.getRemindersEnabled()) {
+      await NotificationService.scheduleRemindersPerCategory(
+        _profileRepo.getReminderSlotsByCategory(),
+        categoryLabels: kCategoryLabels,
+      );
+    }
   }
 
   /// Danh mục có nội dung trong repo nhưng chưa active (cho "+ Thêm").

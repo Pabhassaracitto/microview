@@ -1,6 +1,7 @@
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:microview/data/models/child_profile.dart';
 import 'package:microview/core/database/hive_setup.dart';
+import 'package:microview/domain/reminder_slot_helper.dart';
 
 class ProfileRepository {
   late Box<ChildProfile> _box;
@@ -132,6 +133,48 @@ class ProfileRepository {
   Future<void> setReminderSlots(List<int> slots) async {
     final fixed = slots.take(3).toList()..sort();
     await Hive.box(HiveSetup.settingsBox).put('reminder_slots', fixed);
+  }
+
+  // ============ P1-9 phần 2 · NHẮC LỊCH PER-CATEGORY (PRD 6.5) ============
+  //
+  // Mỗi danh mục active có 3 slot giờ RIÊNG (key `reminder_slots_<categoryId>`).
+  // Danh mục chưa từng chỉnh ⇒ mặc định [8,14,19] — hoặc kế thừa slot toàn cục
+  // cũ (`reminder_slots`) để user đã tùy chỉnh từ bản trước không bị mất.
+
+  /// Slot giờ nhắc riêng của một danh mục (mặc định [8,14,19]).
+  List<int> getReminderSlotsForCategory(String categoryId) {
+    final settingsBox = Hive.box(HiveSetup.settingsBox);
+    final raw = settingsBox.get(reminderSlotsKey(categoryId));
+    if (raw is List && raw.isNotEmpty) return normalizeReminderSlots(raw);
+    // Chưa có slot riêng → kế thừa slot toàn cục cũ (nếu user đã chỉnh),
+    // không thì mặc định Doman.
+    final legacy = settingsBox.get('reminder_slots');
+    if (legacy is List && legacy.isNotEmpty) return normalizeReminderSlots(legacy);
+    return List<int>.of(kDefaultReminderSlots);
+  }
+
+  Future<void> setReminderSlotsForCategory(
+      String categoryId, List<int> slots) async {
+    await Hive.box(HiveSetup.settingsBox)
+        .put(reminderSlotsKey(categoryId), normalizeReminderSlots(slots));
+  }
+
+  /// Slot giờ của TẤT CẢ danh mục active của hồ sơ đang dùng, theo thứ tự
+  /// `activeCategoryIds` (map rỗng nếu chưa có hồ sơ active).
+  Map<String, List<int>> getReminderSlotsByCategory() {
+    final profile = getActive();
+    if (profile == null) return {};
+    return {
+      for (final id in profile.activeCategoryIds)
+        id: getReminderSlotsForCategory(id),
+    };
+  }
+
+  Future<void> setReminderSlotsByCategory(
+      Map<String, List<int>> slotsByCategory) async {
+    for (final entry in slotsByCategory.entries) {
+      await setReminderSlotsForCategory(entry.key, entry.value);
+    }
   }
 
   bool getRemindersEnabled() {

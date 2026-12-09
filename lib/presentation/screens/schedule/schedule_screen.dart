@@ -3,12 +3,18 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:microview/core/providers/repository_providers.dart';
 import 'package:microview/domain/notification_service.dart';
+import 'package:microview/domain/reminder_slot_helper.dart';
 import 'package:microview/domain/tts_service.dart';
+import 'package:microview/presentation/screens/home/category_labels.dart';
 
 String _formatHour(int hour) => '${hour.toString().padLeft(2, '0')}:00';
 
-/// Schedule Manager (PRD 6.5 — AC-11/34): 3 slot giờ tùy chỉnh,
-/// nhắc nhở local notification, "Bỏ qua hôm nay" không penalty.
+/// Schedule Manager (PRD 6.5 — AC-11/34): 3 slot giờ TÙY CHỈNH CHO TỪNG DANH
+/// MỤC (P1-9 phần 2), nhắc nhở local notification, "Bỏ qua hôm nay" không
+/// penalty.
+///
+/// Mỗi danh mục active của hồ sơ là một section (mặc định 8:00 / 14:00 / 19:00)
+/// — đúng PRD "per category" thay cho slot toàn cục trước đây.
 class ScheduleScreen extends ConsumerStatefulWidget {
   const ScheduleScreen({super.key});
 
@@ -18,7 +24,8 @@ class ScheduleScreen extends ConsumerStatefulWidget {
 
 class _ScheduleScreenState extends ConsumerState<ScheduleScreen> {
   bool _enabled = true;
-  List<int> _slots = const [8, 14, 19];
+  /// categoryId → 3 giờ nhắc riêng.
+  Map<String, List<int>> _slotsByCategory = const {};
   bool _loaded = false;
 
   @override
@@ -26,16 +33,19 @@ class _ScheduleScreenState extends ConsumerState<ScheduleScreen> {
     super.initState();
     final profileRepo = ref.read(profileRepositoryProvider);
     _enabled = profileRepo.getRemindersEnabled();
-    _slots = profileRepo.getReminderSlots();
+    _slotsByCategory = profileRepo.getReminderSlotsByCategory();
     _loaded = true;
   }
 
   Future<void> _saveAndReschedule() async {
     final profileRepo = ref.read(profileRepositoryProvider);
     await profileRepo.setRemindersEnabled(_enabled);
-    await profileRepo.setReminderSlots(_slots);
+    await profileRepo.setReminderSlotsByCategory(_slotsByCategory);
     if (_enabled) {
-      await NotificationService.scheduleReminders(_slots);
+      await NotificationService.scheduleRemindersPerCategory(
+        _slotsByCategory,
+        categoryLabels: _labels,
+      );
     } else {
       await NotificationService.cancelAllReminders();
     }
@@ -43,21 +53,88 @@ class _ScheduleScreenState extends ConsumerState<ScheduleScreen> {
     if (mounted) setState(() {});
   }
 
-  Future<void> _pickSlot(int index) async {
+  Map<String, String> get _labels => {
+        for (final id in _slotsByCategory.keys)
+          id: kCategoryLabels[id] ?? id,
+      };
+
+  Future<void> _pickSlot(String categoryId, int index) async {
+    final slots = _slotsByCategory[categoryId];
+    if (slots == null || index >= slots.length) return;
+    final label = kCategoryLabels[categoryId] ?? categoryId;
     final picked = await showTimePicker(
       context: context,
-      initialTime: TimeOfDay(hour: _slots[index], minute: 0),
-      helpText: 'Chọn giờ buổi ${index + 1}',
+      initialTime: TimeOfDay(hour: slots[index], minute: 0),
+      helpText: 'Giờ buổi ${index + 1} — $label',
     );
     if (picked == null) return;
     // Làm tròn về đầu giờ để giữ nhịp "vài giây/buổi" của Doman.
-    setState(() => _slots[index] = picked.hour);
+    final updated = List<int>.of(slots);
+    updated[index] = picked.hour;
+    setState(() {
+      _slotsByCategory = {
+        ..._slotsByCategory,
+        categoryId: normalizeReminderSlots(updated),
+      };
+    });
     await _saveAndReschedule();
     if (mounted) {
+      final saved = _slotsByCategory[categoryId]!;
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-          content:
-              Text('Buổi ${index + 1} nhắc lúc ${_formatHour(_slots[index])}')));
+        content: Text('$label — nhắc lúc ${saved.map(_formatHour).join(' · ')}'),
+      ));
     }
+  }
+
+  static const _slotEmojis = ['🌅', '☀️', '🌙'];
+  static const _slotHints = ['sáng sớm', 'chiều', 'tối — recommended by Doman'];
+
+  Widget _categorySection(String categoryId, List<int> slots) {
+    final label = kCategoryLabels[categoryId] ?? categoryId;
+    return Card(
+      elevation: 0,
+      margin: const EdgeInsets.only(bottom: 12),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(4, 8, 4, 4),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(12, 4, 12, 4),
+              child: Text(
+                label,
+                style: const TextStyle(
+                    fontSize: 15,
+                    fontWeight: FontWeight.bold,
+                    color: Color(0xFF333333)),
+              ),
+            ),
+            for (var i = 0; i < slots.length; i++)
+              ListTile(
+                dense: true,
+                onTap: _enabled ? () => _pickSlot(categoryId, i) : null,
+                leading: Text(
+                  i < _slotEmojis.length ? _slotEmojis[i] : '⏰',
+                  style: const TextStyle(fontSize: 20),
+                ),
+                title: Text('Buổi ${i + 1}'),
+                subtitle: Text(
+                  i < _slotHints.length ? _slotHints[i] : 'buổi học bổ sung',
+                  style: const TextStyle(fontSize: 12),
+                ),
+                trailing: Text(
+                  _formatHour(slots[i]),
+                  style: TextStyle(
+                      fontSize: 17,
+                      fontWeight: FontWeight.bold,
+                      color:
+                          _enabled ? const Color(0xFF4CAF50) : Colors.grey),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
   }
 
   @override
@@ -98,36 +175,26 @@ class _ScheduleScreenState extends ConsumerState<ScheduleScreen> {
                   activeColor: const Color(0xFF4CAF50),
                   title: const Text('Nhắc nhở học Bits',
                       style: TextStyle(fontWeight: FontWeight.bold)),
-                  subtitle: const Text('3 buổi/ngày theo phương pháp Doman (tr.51)',
+                  subtitle: const Text(
+                      'Mỗi danh mục 3 buổi/ngày theo phương pháp Doman (tr.51)',
                       style: TextStyle(fontSize: 12)),
                 ),
                 const SizedBox(height: 8),
-                for (var i = 0; i < 3; i++)
-                  Card(
+                if (_slotsByCategory.isEmpty)
+                  const Card(
                     elevation: 0,
-                    margin: const EdgeInsets.only(bottom: 8),
                     child: ListTile(
-                      onTap: _enabled ? () => _pickSlot(i) : null,
-                      leading: Text(
-                        ['🌅', '☀️', '🌙'][i],
-                        style: const TextStyle(fontSize: 24),
-                      ),
-                      title: Text('Buổi ${i + 1}'),
+                      leading: Text('📚', style: TextStyle(fontSize: 22)),
+                      title: Text('Chưa có danh mục nào đang học',
+                          style: TextStyle(fontSize: 14)),
                       subtitle: Text(
-                        ['sáng sớm', 'chiều', 'tối — recommended by Doman'][i],
-                        style: const TextStyle(fontSize: 12),
-                      ),
-                      trailing: Text(
-                        _formatHour(_slots[i]),
-                        style: TextStyle(
-                            fontSize: 18,
-                            fontWeight: FontWeight.bold,
-                            color: _enabled
-                                ? const Color(0xFF4CAF50)
-                                : Colors.grey),
-                      ),
+                          'Thêm danh mục ở màn hình chính để đặt giờ nhắc riêng.',
+                          style: TextStyle(fontSize: 12)),
                     ),
-                  ),
+                  )
+                else
+                  for (final entry in _slotsByCategory.entries)
+                    _categorySection(entry.key, entry.value),
                 const SizedBox(height: 8),
                 const Card(
                   elevation: 0,
@@ -135,8 +202,8 @@ class _ScheduleScreenState extends ConsumerState<ScheduleScreen> {
                     padding: EdgeInsets.all(14),
                     child: Text(
                       '"Tốt nhất bạn nên dạy trẻ vào buổi sáng hoặc buổi tối" — Glenn Doman (tr.51)\n\n'
-                      'Khi bấm "Bỏ qua hôm nay" ở màn hình chính, nhắc nhở còn lại '
-                      'trong ngày được tắt — không mất chuỗi 🔥, hẹn gặp bé ngày mai.',
+                      'Mỗi danh mục có 3 giờ nhắc riêng. Khi bấm "Bỏ qua hôm nay" ở màn hình chính, '
+                      'nhắc nhở còn lại trong ngày được tắt — không mất chuỗi 🔥, hẹn gặp bé ngày mai.',
                       style: TextStyle(fontSize: 12, color: Color(0xFF757575)),
                     ),
                   ),
