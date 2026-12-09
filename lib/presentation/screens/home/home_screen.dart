@@ -4,18 +4,9 @@ import 'package:microview/core/constants/realm_data.dart';
 import 'package:microview/core/data/seed_data_service.dart';
 import 'package:microview/data/models/session_config.dart';
 import 'package:microview/domain/tts_service.dart';
+import 'package:microview/presentation/screens/home/category_labels.dart';
 import 'package:microview/domain/session_engine.dart';
 import 'package:microview/presentation/screens/home/home_provider.dart';
-
-/// Nhãn hiển thị tiếng Việt cho categoryId trong starter pack.
-const Map<String, String> _kCategoryLabels = {
-  'insects': 'Côn trùng',
-  'mammals': 'Động vật có vú',
-  'countries_asia': 'Quốc gia châu Á',
-  'instruments': 'Nhạc cụ',
-  'paintings': 'Tác phẩm hội họa',
-  'figures_vietnam': 'Nhân vật lịch sử Việt Nam',
-};
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
@@ -37,6 +28,9 @@ class HomeScreen extends ConsumerWidget {
           IconButton(
               onPressed: () => Navigator.pushNamed(context, '/schedule'),
               icon: const Icon(Icons.schedule, color: Color(0xFF4CAF50))),
+          IconButton(
+              onPressed: () => Navigator.pushNamed(context, '/intelligence'),
+              icon: const Icon(Icons.school, color: Color(0xFF4CAF50))),
           IconButton(
               onPressed: () {
                 ref.read(homeProvider.notifier).refresh();
@@ -448,7 +442,7 @@ class HomeScreen extends ConsumerWidget {
     WidgetRef ref, {
     required CategoryView category,
   }) {
-    final label = _kCategoryLabels[category.categoryId] ?? category.categoryId;
+    final label = kCategoryLabels[category.categoryId] ?? category.categoryId;
     final intel = category.avgIntelLevel;
     final intelText = intel > 1.05
         ? ' • 🌿 Level TB ${intel.toStringAsFixed(1)}/10 🔓'
@@ -500,7 +494,7 @@ class HomeScreen extends ConsumerWidget {
               (category) => ListTile(
                 leading: Text(_realmEmoji(category.realmId),
                     style: const TextStyle(fontSize: 24)),
-                title: Text(_kCategoryLabels[category.categoryId] ??
+                title: Text(kCategoryLabels[category.categoryId] ??
                     category.categoryId),
                 subtitle: Text('${category.bitCount} Bits'),
                 trailing: const Icon(Icons.add),
