@@ -18,7 +18,7 @@ EM NHẬN TEST-004-ENGINE — nhánh arena/1e164320-microview
 | xong test | ⏳ đã push, chờ CI | `4191b04` |
 | sửa theo CI | ⏳ đã push, chờ CI | `e444377` → `00f95be` |
 | CI xanh | ✅ đã push — CI 🟢 (run `48381501062`) | `00f95be` |
-| log + PR | ✅ đã push — CI 🟢 (run `48383380048`) | `552a7f9` |
+| log + PR | ✅ đã push — CI 🟢 (run `48383827054`) | `6f8e2c3` |
 
 ## Ghi chú môi trường
 
@@ -139,7 +139,7 @@ thiết kế repo ("CI thay cho việc chạy SDK cục bộ").
 
 ## CI
 
-- ✅ **CI xanh trên nhánh** (push): run `48383380048` (commit `552a7f9`) — cả 2
+- ✅ **CI xanh trên nhánh** (push): run `48383827054` (commit `552a7f9`) — cả 2
   job `analyze` + `test` đều `success`. (Các run trước cũng xanh:
   `48381501062`, `48381954472`.)
 - **PR #30** → `arena/f249f525-microview`: job `test` **SUCCESS**; job `analyze`
