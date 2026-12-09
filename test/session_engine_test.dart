@@ -15,20 +15,6 @@ import 'package:microview/domain/session_engine.dart';
 /// Engine đọc `progressRepositoryProvider` + `profileRepositoryProvider` trong
 /// `_advance()` khi tự chuyển thẻ ⇒ cần Hive thật (thư mục tạm) giống
 /// `widget_test.dart`. `withAudio: false` để không chạm plugin audio/TTS.
-
-// === TEMP DEBUG (sẽ xoá) ===
-void tt(String name, dynamic Function() body, {Object? skip}) {
-  tt(name, () async {
-    try {
-      await body();
-    } catch (e) {
-      stdout.writeln('::error ::FAILTEST $name :: $e');
-      rethrow;
-    }
-  }, skip: skip);
-}
-// === END TEMP DEBUG ===
-
 void main() {
   late ProviderContainer container;
   late SessionEngine engine;
@@ -64,7 +50,7 @@ void main() {
   });
 
   group('SessionEngine — khởi tạo & cấu hình', () {
-    tt('mới tạo: idle, chưa có thẻ', () {
+    test('mới tạo: idle, chưa có thẻ', () {
       expect(engine.state.state, SessionState.idle);
       expect(engine.state.currentIndex, 0);
       expect(engine.state.totalCards, 0);
@@ -72,14 +58,14 @@ void main() {
       expect(engine.sessionBits, isEmpty);
     });
 
-    tt('startSession với danh sách rỗng: giữ nguyên idle', () {
+    test('startSession với danh sách rỗng: giữ nguyên idle', () {
       engine.startSession(const []);
       expect(engine.state.state, SessionState.idle);
       expect(engine.state.totalCards, 0);
       expect(engine.sessionBits, isEmpty);
     });
 
-    tt('startSession → preparing, totalCards = số bit, currentBit = thẻ đầu', () {
+    test('startSession → preparing, totalCards = số bit, currentBit = thẻ đầu', () {
       engine.startSession(makeBits(8), makeConfig());
 
       expect(engine.state.state, SessionState.preparing);
@@ -89,7 +75,7 @@ void main() {
       expect(engine.state.currentBit, engine.sessionBits.first);
     });
 
-    tt('AC-10: hai lần startSession cho thứ tự khác nhau', () {
+    test('AC-10: hai lần startSession cho thứ tự khác nhau', () {
       final bits = makeBits(12);
       final orders = <String>{};
 
@@ -105,14 +91,14 @@ void main() {
       );
     });
 
-    tt('AC-10: shuffle giữ nguyên tập bit (không mất / thêm thẻ)', () {
+    test('AC-10: shuffle giữ nguyên tập bit (không mất / thêm thẻ)', () {
       final bits = makeBits(10);
       engine.startSession(bits, makeConfig());
 
       expect(engine.sessionBits.map((b) => b.id).toSet(), bits.map((b) => b.id).toSet());
     });
 
-    tt('startSession là bản sao: sửa list gốc không ảnh hưởng session', () {
+    test('startSession là bản sao: sửa list gốc không ảnh hưởng session', () {
       final bits = makeBits(5);
       engine.startSession(bits, makeConfig());
 
@@ -122,7 +108,7 @@ void main() {
       expect(engine.state.totalCards, 5);
     });
 
-    tt('maxCards < số bit: cắt đúng maxCards', () {
+    test('maxCards < số bit: cắt đúng maxCards', () {
       engine.startSession(makeBits(10), makeConfig(maxCards: 4));
 
       expect(engine.sessionBits.length, 4);
@@ -130,14 +116,14 @@ void main() {
       expect(engine.state.currentBit, engine.sessionBits.first);
     });
 
-    tt('maxCards >= số bit: giữ toàn bộ thẻ', () {
+    test('maxCards >= số bit: giữ toàn bộ thẻ', () {
       engine.startSession(makeBits(5), makeConfig(maxCards: 30));
 
       expect(engine.sessionBits.length, 5);
       expect(engine.state.totalCards, 5);
     });
 
-    tt('startPlayback chỉ chạy khi đang preparing', () {
+    test('startPlayback chỉ chạy khi đang preparing', () {
       engine.startPlayback();
       expect(engine.state.state, SessionState.idle);
 
@@ -150,7 +136,7 @@ void main() {
   });
 
   group('SessionEngine — pause / resume / cancel', () {
-    tt('pause giữ currentIndex + hủy timer; resume tiếp tục từ đó', () async {
+    test('pause giữ currentIndex + hủy timer; resume tiếp tục từ đó', () async {
       engine.startSession(makeBits(8), makeConfig(speedMs: 25));
       engine.startPlayback();
       expect(engine.state.state, SessionState.running);
@@ -175,7 +161,7 @@ void main() {
           reason: 'resume phải tiếp tục chuyển thẻ từ currentIndex cũ');
     });
 
-    tt('cancel() về idle + hủy timer', () async {
+    test('cancel() về idle + hủy timer', () async {
       engine.startSession(makeBits(8), makeConfig(speedMs: 25));
       engine.startPlayback();
       expect(await waitFor(() => engine.state.currentIndex >= 1), isTrue,
@@ -194,7 +180,7 @@ void main() {
       expect(engine.state.currentIndex, 0);
     });
 
-    tt('cancel() khi đang preparing cũng về idle', () {
+    test('cancel() khi đang preparing cũng về idle', () {
       engine.startSession(makeBits(5), makeConfig());
       expect(engine.state.state, SessionState.preparing);
 
@@ -204,7 +190,7 @@ void main() {
       expect(engine.sessionBits, isEmpty);
     });
 
-    tt('hết thẻ → completed, currentIndex = totalCards', () async {
+    test('hết thẻ → completed, currentIndex = totalCards', () async {
       engine.startSession(makeBits(3), makeConfig(speedMs: 20));
       engine.startPlayback();
 
