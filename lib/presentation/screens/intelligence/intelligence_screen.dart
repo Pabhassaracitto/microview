@@ -68,7 +68,7 @@ class IntelligenceScreen extends ConsumerWidget {
   ) {
     final bits = bitRepo.getByCategory(categoryId);
     if (bits.isEmpty) return const SizedBox.shrink();
-    final label = _kCategoryLabels[categoryId] ?? categoryId;
+    final label = kCategoryLabels[categoryId] ?? categoryId;
 
     return Card(
       elevation: 0,
