@@ -38,15 +38,18 @@ jobs:
 
       # Xác minh webp thật sự được đóng gói (Flutter asset không đệ quy —
       # từng gây 404 ảnh trên web dù JSON vẫn load được). Đối chiếu trực
-      # tiếp với starter_pack.json.
+      # tiếp với starter_pack.json. Lưu ý: asset 'assets/x' nằm ở
+      # build/web/assets/assets/x.
       - name: Verify bundled webp
         run: |
           python3 - <<'PY'
           import json, glob
           need = {b['image'] for b in json.load(open('assets/data/starter_pack.json'))}
           bundled = set(glob.glob('build/web/assets/**/*.webp', recursive=True))
-          missing = [p for p in sorted(need) if 'build/web/' + p not in bundled]
-          assert not missing, f"Thiếu webp đóng gói: {missing}"
+          missing = [p for p in sorted(need) if 'build/web/assets/' + p not in bundled]
+          if missing:
+              print(f"::error::Thiếu webp đóng gói ({len(missing)}): {missing[:5]}")
+              raise SystemExit(1)
           print(f"OK: {len(need)} webp đều được đóng gói")
           PY
 
