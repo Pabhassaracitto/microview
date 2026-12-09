@@ -1,0 +1,72 @@
+# AGENT-SYNC — Bảng tiến độ liên agent MicroView (một chỗ đọc, không cần mở từng nhánh)
+
+> **Vì sao có file này.** Owner chạy nhiều agent Arena song song nhưng không muốn
+> mở từng nhánh xem "xong chưa". File này là bảng ghi công khai trên **nhánh cổng**
+> `arena/f249f525-microview` — nguồn duy nhất về "ai đang làm gì, tới đâu".
+> Tham khảo từ AGENT-SYNC.md của dự án In4Up (cùng owner).
+
+## Kiến trúc luồng công việc
+
+```
+Agent phụ (mỗi session Arena 1 nhánh riêng, tự sinh)
+   │  làm việc trên NHÁNH CỦA NÓ → push → PR vào nhánh cổng
+   ▼
+Nhánh cổng arena/f249f525-microview  ← CHỈ CỔNG được merge/nghiệm thu ở đây
+   │  chạy CI đầy đủ + xác thực nội dung
+   ▼
+main (deploy web GitHub Pages)
+```
+
+**Lưu ý quan trọng về Arena:** mỗi agent session làm việc trên nhánh riêng của nó
+— KHÔNG agent phụ nào ghi trực tiếp vào nhánh cổng được. Agent phụ push trên
+nhánh của mình; **cổng (session điều phối) fetch nhánh đó về và hợp nhất**.
+Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng luật.
+
+## Luật (rút từ In4Up + điều chỉnh MicroView)
+
+1. **Chỉ ghi dòng log khi ĐÃ push.** Không push ⇒ không có dòng. Bảng phản ánh
+   thứ người khác ĐỌC được, không phải thứ nằm trong máy agent.
+2. **Agent phụ không sửa file "nam châm xung đột"** (xem danh sách dưới) —
+   chỉ CỔNG được sửa. Agent phụ vi phạm ⇒ cổng REJECT PR bất chấp CI xanh.
+3. **Agent phụ giữ log riêng** tại `docs/project/agent-logs/<tên-ngắn>.md`
+   (file của mình — không đụng log agent khác, không sửa AGENT-SYNC.md).
+4. **Không được ghi ✅ khi CI chưa xanh.** CI đỏ ⇒ `🔴 CI đỏ` + tên job đỏ.
+5. Quá **24 giờ** không cập nhật ⇒ cổng đánh dấu `😴 im lặng` — owner coi như
+   chưa nhận việc, không giữ chỗ.
+6. Bị chặn ⇒ ghi `🚫` + **cái gì** chặn (file? card? quyết định owner?).
+
+## Những file CHỈ CỔNG được sửa (nam châm xung đột — agent phụ cấm đụng)
+
+- `kanban.md`
+- `README.md`
+- `pubspec.yaml`
+- `lib/main.dart`, `lib/app.dart`
+- `assets/data/starter_pack.json` (cổng hợp nhất nội dung từ các pack riêng)
+- `lib/core/data/seed_data_service.dart`
+- `.github/workflows/*`
+- `docs/project/AGENT-SYNC.md`, `docs/project/agent-logs/*` (của agent khác)
+- `scripts/*`
+
+## Cách dùng (3 câu)
+
+1. **Agent phụ** nhận việc từ `docs/project/TASK-PACKS.md` (prompt owner paste
+   vào session) → làm trên nhánh của nó → push → mở PR **vào nhánh cổng**
+   `arena/f249f525-microview` → viết log `agent-logs/<tên-ngắn>.md`.
+2. **Cổng** fetch nhánh agent → review + hợp nhất + chạy CI đầy đủ → merge PR
+   → cập nhật AGENT-SYNC + kanban (chỉ cổng được).
+3. **Owner** chỉ đọc file này (hoặc `kanban.md` cho trạng thái sản phẩm).
+
+## Bảng tiến độ (cổng ghi từ log của từng agent)
+
+| Nhánh | Việc (1 mục tiêu) | Trạng thái | Commit đã push | CI | Chặn bởi |
+|---|---|---|---|---|---|
+| `arena/f249f525-microview` (cổng) | Điều phối + hợp nhất + nội dung nền (60 bits, P1-1…P1-10) | ✅ đã push | `977e490` | CI 🟢 · Deploy 🟢 | — |
+| — | *(chờ agent phụ đầu tiên nhận TASK-PACK)* | — | — | — | — |
+
+## Trạng thái backlog để chia việc (đọc từ kanban.md — nguồn chân lý sản phẩm)
+
+- P1-9 phần 2 — nhắc per-category (slot giờ toàn cục hiện tại)
+- AC-25 — parent edit Intelligence levels (IntelligenceScreen có sẵn, đang chỉ xem)
+- Nội dung: 10→20 bits/mục (Doman) + realm mới (Khoa học, Toán học, Giải phẫu…)
+- AC-26 (notes), AC-43 phần 2 (audio cha/mẹ), AC-24 nâng cấp
+- TIER 2 HD (khi >100 bits — quyết định đã ghi kanban)
