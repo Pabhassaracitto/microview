@@ -110,6 +110,24 @@ thiết kế repo ("CI thay cho việc chạy SDK cục bộ").
 - **Đã KHÔNG sửa `lib/`**; test assert đúng `state`/`currentIndex`/
   `totalCards`/`currentBit` và ghi chú hiện trạng.
 
+### `tool/ma_viec_guard.py` phép [6] false-positive khi có nhiều agent
+- **File:** `tool/ma_viec_guard.py` (phép [6] "KHAI BÁO LỆCH NHÁNH PR").
+- **Hành vi:** phép [6] quét **TẤT CẢ** `docs/project/agent-logs/*.md` trong
+  **merge tree** của PR và đòi mọi DECL đều khớp `GITHUB_HEAD_REF`. Khi nhánh
+  cổng đã có log của agent khác (ở đây `rmnd001.md` khai `arena/4da42de3-…`,
+  `intel002.md` khai `arena/75ecb838-…`) thì **mọi PR sau đều đỏ**, kể cả khi
+  log của chính agent đó khai đúng.
+- **Bằng chứng (PR #30):**
+  `[6] KHAI BÁO LỆCH NHÁNH: 'intel002.md' khai báo nhánh
+  'arena/75ecb838-microview' nhưng PR thật chạy trên 'arena/1e164320-microview'`
+  (và tương tự cho `rmnd001.md`) — run `48382253729` job `analyze`.
+- **Kỳ vọng:** phép [6] chỉ nên kiểm tra **log do PR này đêm lại**
+  (`git diff --name-only base...head -- docs/project/agent-logs/`), hoặc
+  checkout nhánh head thay vì merge commit. (`tool/` không nằm trong danh sách
+  nam châm nhưng nằm ngoài scope "chỉ thêm `test/`" của PACK-4 ⇒ **không sửa**,
+  để cổng quyết.)
+- **Đã KHÔNG sửa** gì ngoài `test/` + log của mình.
+
 ### Môi trường test: plain `test()` cần binding
 - `just_audio` (`AudioService._player` → `AudioSession.instance`) và
   `flutter_tts` gọi `MethodChannel.setMethodCallHandler` khi khởi tạo ⇒
@@ -120,13 +138,22 @@ thiết kế repo ("CI thay cho việc chạy SDK cục bộ").
 
 ## CI
 
-- ✅ **CI xanh** trên nhánh: run `48381501062` (commit `00f95be`) — cả 2 job
-  `analyze` + `test` đều `success`.
+- ✅ **CI xanh trên nhánh** (push): run `48381954472` (commit `605c391`) — cả 2
+  job `analyze` + `test` đều `success`. (Trước đó `48381501062` cũng xanh.)
+- **PR #30** → `arena/f249f525-microview`: job `test` **SUCCESS**; job `analyze`
+  **FAILURE** — nhưng **không phải lỗi code**: do guard `ma_viec_guard.py`
+  phép [6] (xem PHÁT HIỆN BUG #4).
 - Lịch sử run: `48374950165` (lỗi compile `.notifier` + import thừa + 1 test
-  sai kỳ vọng) → `48376949624` (sửa dở) → `48381501062` (xanh).
+  sai kỳ vọng) → `48376949624` (sửa dở) → `48381501062` (xanh) →
+  `48381954472` (xanh, SHA cuối).
 - Sandbox chặn `storage.googleapis.com`/`pub.dev` nên không chạy SDK cục bộ;
   đã dùng 1 workflow debug **tạm** trên chính nhánh này để đọc tên test fail,
   **đã xoá** trước khi mở PR (chỉ còn `ci.yml`, `deploy-web.yml`).
+
+## PR
+
+- **#30** — https://github.com/Pabhassaracitto/microview/pull/30
+  (`arena/1e164320-microview` → `arena/f249f525-microview`), `MERGEABLE`.
 
 ## CẦN GATEWAY WIRE
 
