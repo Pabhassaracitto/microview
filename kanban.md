@@ -1,8 +1,9 @@
+- [x] **Khung điều phối đa-agent** (tham chiếu AGENT-SYNC.md dự án In4Up) — `docs/project/AGENT-SYNC.md` (nhánh cổng + luật + bảng tiến độ) + `docs/project/TASK-PACKS.md` (4 pack: P1-9p2 / AC-25 / SCIENCE10 / TESTS) + agent-logs/ — PR #23
 - [x] **P1-7 đợt 6: 60 bits — MỐC Doman cả 6 danh mục ≥10** — +8 bits (Đom đóm, Dế, Gấu Bắc Cực, Ngựa Vằn, Lào, Mông Cổ, Harmonica, Sáo Trúc); `starter_pack_version` 8 — PR #22
 - [x] **P1-7 đợt 5: 52 bits** — paintings 10 + figures_vietnam 10 (mốc Doman ≥10/bộ thẻ) + Đàn tranh; `starter_pack_version` 7 — PR #21
 - [x] **AC-24: Intelligence Program View** — route /intelligence (icon 🎓 AppBar): parent xem Level x/10 + progress bar + lượt xem từng bit (AC-25 edit → P2) — PR #21
 - [x] **P1-5 hoàn thành: Validation Pipeline 6 tiêu chí** *(PRD 2.1 — AC-01/02/03)* — CI gate build-time (`scripts/validate_flashcards.py`: resolution ≥1024 / nền trắng FAIL<75% WARN<90% / tên đặc trưng+unique / contrast FAIL<1.5 WARN<4.5 / tồn tại asset) + `ValidationService` web-safe ([3] tên, [4] MỚI MẺ 7 ngày per-child, AC-02 metadata cho custom bit — UI wiring lúc P2 upload) + 7 unit test; pipeline tự phát hiện + sửa 6 ảnh lỗi (ve sầu flood-fill nền, cờ VN đệm 0.45, sáo ×0.72, 24 ảnh chuẩn hóa viền 0.80) — PR #19
-- [ ] **P1-9 phần 2** *(PRD 6.5)* — nhắc per-category (hiện slot toàn cục); auto-reschedule trong ngày sau skip
+- [ ] **P1-9 phần 2** *(PRD 6.5)* — ĐÃ PHÂN CÔNG agent phụ qua PACK-1 (TASK-PACKS.md) — theo dõi AGENT-SYNC.md
 - [x] **P1-7 phần 2 đợt 1: 18 bits / 5 realm** — +7 bits mới: Nghệ thuật (paintings: Mona Lisa, Đêm đầy sao, Tiếng thét, Cô gái đeo khuyên trân châu) + Lịch sử (figures_vietnam: Hai Bà Trưng, Trần Hưng Đạo, Quang Trung); ảnh AI nền trắng 1024²; `starter_pack_version` 3 — hồ sơ sẵn có TỪ KÍCH HOẠT danh mục mới (AC-22); realm_data thêm music + art — PR #16
 - [x] **P1-6 hoàn chỉnh cho web** — flutter_tts không có bản web (MissingPluginException → im lặng) → `TtsService` facade conditional import: web = Web Speech API (giọng vi ưu tiên, rate 0.8), native = flutter_tts — PR #16
 - [x] Deploy verify webp đối chiếu trực tiếp starter_pack.json (18 ảnh phải nằm đúng trong build) — PR #17
