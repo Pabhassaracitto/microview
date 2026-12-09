@@ -105,6 +105,10 @@ class ProgressRepository {
     if (progress == null) return;
     progress.retiredAt = null;
     if (progress.viewCount > 20) progress.viewCount = 20;
+    // TEST-004 BUG #2: dọn hàng đợi pending — bit vừa được gỡ nghỉ hưu không
+    // được còn nằm trong prompt "Nghỉ hưu?" (tránh đẩy trùng bitId khi học
+    // thêm và nghỉ hưu lần nữa).
+    _pendingRetirement[childId]?.remove(bitId);
     await _box.put(key, progress);
   }
 

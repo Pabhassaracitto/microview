@@ -175,8 +175,8 @@ void main() {
 
     test('học thêm 10 lượt sau extendRetirement → nghỉ hưu lại', () async {
       await recordViews(repo, 'child_1', 'bit_a', 30);
-      // Dọn hàng đợi pending của lần nghỉ hưu đầu (extendRetirement không tự
-      // dọn — xem log mục PHÁT HIỆN BUG).
+      // Dọn hàng đợi pending của lần nghỉ hưu đầu (kịch bản chuẩn UI:
+      // prompt "Nghỉ hưu?" hiện trước rồi user mới chọn extend).
       expect(repo.takePendingRetirements('child_1').single.bitId, 'bit_a');
 
       await repo.extendRetirement('child_1', 'bit_a');
@@ -188,6 +188,25 @@ void main() {
       expect(p.viewCount, 30);
       expect(p.retiredAt, isNotNull);
       expect(repo.takePendingRetirements('child_1').single.bitId, 'bit_a');
+    });
+
+    // TEST-004 BUG #2 — ĐÃ FIX: extendRetirement phải tự dọn hàng đợi pending,
+    // bit vừa gỡ nghỉ hưu không được còn nằm trong prompt "Nghỉ hưu?" (tránh
+    // đẩy trùng bitId khi học thêm và nghỉ hưu lần nữa).
+    test('extendRetirement tự dọn hàng đợi pending (không cần take trước)', () async {
+      await recordViews(repo, 'child_1', 'bit_a', 30);
+      expect(repo.getForBit('child_1', 'bit_a')!.retiredAt, isNotNull);
+
+      await repo.extendRetirement('child_1', 'bit_a');
+
+      // Hàng đợi pending đã được dọn bởi chính extendRetirement.
+      expect(repo.takePendingRetirements('child_1'), isEmpty);
+
+      // Học thêm 10 lượt → nghỉ hưu lại, hàng đợi KHÔNG trùng bitId.
+      await recordViews(repo, 'child_1', 'bit_a', 10);
+      final pending = repo.takePendingRetirements('child_1');
+      expect(pending.length, 1);
+      expect(pending.single.bitId, 'bit_a');
     });
   });
 
