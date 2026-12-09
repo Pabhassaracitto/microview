@@ -5,10 +5,10 @@
 - [x] Deploy verify webp đối chiếu trực tiếp starter_pack.json (18 ảnh phải nằm đúng trong build) — PR #17
 - [x] **P1-6 phần 2 hoàn thành: audio MP3 ghi sẵn giọng Việt** — 26 MP3 (piper vi_VN-vais1000-medium, tổng 103KB); `AudioService` (just_audio) ưu tiên audio ghi sẵn, lỗi → fallback TTS (AC-28); TTS web unlock trong gesture đầu — PR #18. *Firefox Android không có TTS engine → MP3 là đường chính*
 - [x] **P1-7 phần 2 đợt 2: 26 bits / 6 danh mục** — +8 bits (châu chấu, ong mật, gấu trúc, sư tử, Thái Lan, Trung Quốc, violin, trống); `starter_pack_version` 4 — PR #18
-- [ ] **P1-7 phần 2 (tiếp): 36 → 300 bits** — mục tiêu Doman mỗi danh mục ≥10 bits (hiện: insects 7, mammals 7, countries 7, instruments 6, paintings 5, figures 4); realm còn trống: mathematics/anatomy/science/language/literature. Pipeline piper + image AI đã ổn định (~15 phút/bit); cần editorial review (rủi ro #1 của PRD)
+- [ ] **P1-7 phần 2 (tiếp): 42 → 300 bits** — hiện: insects 8, mammals 8, countries 8, instruments 7, paintings 6, figures 5; realm còn trống: mathematics/anatomy/science/language/literature; pipeline ổn định; cần editorial review
 - [ ] **Quyết định kiến trúc asset (2026-12-09)** — bundle hiện 36 bits ≈ 1MB (TB 22KB/ảnh webp q82 + 4KB/mp3); chiếu 300 bits ≈ 8MB — vẫn nhẹ, KHÔNG tối ưu thêm (q70 chỉ tiết kiệm 30%, hỏng chất lượng "đi vào tiềm thức" mà user khen). **Chấp nhận 2 TIER theo đề xuất user:** TIER 1 offline trong app (như hiện tại — session không chờ mạng) + **TIER 2 HD on-demand khi vượt ~100 bits** (webp 1440² q90 ~200KB/ảnh host GitHub Pages `/hd/`, JSON thêm `image_hd`, tải ngầm sau session + cache, mất mạng → TIER 1, cài đặt "Tải HD khi có Wi-Fi"). Trigger triển khai: bundle > ~4-5MB
-- [ ] **P1-8 · Single child profile** *(PRD 10 Phase 1)* — MVP chỉ 1 hồ sơ (multi-child là Phase 2)
-- [ ] **P1-10 · Error Handling cơ bản** *(PRD 8)* — tối thiểu AC-42 (ảnh hỏng → placeholder + tên), AC-43 (audio thiếu → silent + log), AC-46 (interrupt → auto-pause resume)
+- [x] **P1-8 · Single child profile** *(PRD 10 Phase 1)* — createProfile chỉ 1 hồ sơ (đã có → activate lại, không tạo trùng); UI chỉ cho tạo khi chưa có — PR #20
+- [x] **P1-10 · Error Handling cơ bản** *(PRD 8)* — AC-42 ✅ (có sẵn: placeholder + tên), AC-43 ✅ (audio thiếu → TTS fallback → silent, có sẵn + cancel()), AC-46 ✅ (mới: auto-pause khi app ẩn/cuộc gọi → resume khi quay lại; thoát session → cancel() hủy timer+audio) — PR #20
 
 ## 📥 Backlog — P2 (Phase 2+, làm sau MVP)
 
