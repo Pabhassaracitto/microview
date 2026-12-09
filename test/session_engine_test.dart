@@ -40,7 +40,9 @@ void main() {
 
   setUp(() {
     container = ProviderContainer();
-    engine = container.read(sessionEngineProvider);
+    // `sessionEngineProvider` trả về STATE (SessionProgress); `.notifier`
+    // mới trả về engine — giống cách app dùng (`ref.read(provider.notifier)`).
+    engine = container.read(sessionEngineProvider.notifier);
   });
 
   tearDown(() {

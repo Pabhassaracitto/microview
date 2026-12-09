@@ -26,7 +26,7 @@ thiết kế repo ("CI thay cho việc chạy SDK cục bộ").
 
 ## Đã làm — chỉ thêm `test/`, KHÔNG sửa `lib/`
 
-### 1. `test/session_engine_test.dart` (11 test)
+### 1. `test/session_engine_test.dart` (13 test)
 - idle ban đầu; `startSession([])` giữ idle.
 - `startSession` → `preparing`, `totalCards` = số bit, `currentBit` = thẻ đầu.
 - **AC-10:** 12 lần `startSession` cho **>1 thứ tự khác nhau**; giữ nguyên tập
@@ -47,7 +47,7 @@ thiết kế repo ("CI thay cho việc chạy SDK cục bộ").
 - `LifecycleSummary`: `total` + `needsNewContent` (>70% retiring, 70% đúng bằng
   thì không, total = 0 thì không).
 
-### 3. `test/progress_repository_lifecycle_test.dart` (15 test)
+### 3. `test/progress_repository_lifecycle_test.dart` (16 test)
 > ⚠️ **Tên file KHÁC pack (`progress_repository_test.dart`)**: nhánh cổng
 > `arena/f249f525-microview` đã có `test/progress_repository_test.dart` (của
 > INTEL-002, test `setIntelligenceLevel`). Đặt tên khác để **tránh xung đột
@@ -79,6 +79,21 @@ thiết kế repo ("CI thay cho việc chạy SDK cục bộ").
 - **Đã KHÔNG sửa `lib/`** (đúng luật PACK-4). Test kỳ vọng được `skip` lại với
   chú thích trỏ về log này — cổng quyết: sửa code (`viewCount > 30` → archived)
   hay sửa comment enum.
+
+### `ProgressRepository.extendRetirement` không dọn hàng đợi pending nghỉ hưu
+- **File:** `lib/data/repositories/progress_repository.dart` (`extendRetirement`,
+  `_pendingRetirement`).
+- **Hành vi:** `recordView` đúng 30 views → đẩy `bitId` vào `_pendingRetirement`
+  (chờ prompt "Nghỉ hưu?"). Nếu sau đó gọi `extendRetirement` (nhánh "Thêm 10
+  lần nữa"), hàng đợi **không** được xóa → lần nghỉ hưu kế tiếp đẩy trùng
+  `bitId` (hàng đợi `['bit_a', 'bit_a']`).
+- **Kỳ vọng:** `extendRetirement` nên `_pendingRetirement[childId]?.remove(bitId)`
+  (hoặc clear) để không còn prompt cho bit vừa được gỡ nghỉ hưu.
+- **Mức độ:** nhẹ. Trong luồng thật UI thường gọi `takePendingRetirements`
+  (prompt) trước rồi mới `extendRetirement` ⇒ hàng đợi đã dỗn. Chỉ để lộ khi
+  gọi `extendRetirement` mà chưa từng lấy hàng đợi.
+- **Đã KHÔNG sửa `lib/`**; test viết theo đúng hành vi thật (dỗn hàng đợi trước
+  khi extend) để chứng minh việc học thêm 10 lượt vẫn nghỉ hưu lại.
 
 ## CI
 
