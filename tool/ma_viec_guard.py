@@ -13,8 +13,13 @@ mọi bước cần Flutter: đỏ sau ~1 giây thay vì sau 25 phút.
   [4] PROMPT THIẾU CÂU XƯNG DANH — mỗi PACK phải chứa nguyên văn
                    `EM NHẬN <MÃ> — nhánh <...>` (Bước 0 KHAI BÁO DANH TÍNH)
   [5] KANBAN THIẾU CARD — 4 chỗ khớp lệnh: mỗi mã PACK phải có trong kanban.md
-  [6] KHAI BÁO LỆCH NHÁNH PR — trong PR (GITHUB_HEAD_REF), log agent tồn tại
-                   phải chứa `EM NHẬN <MÃ> — nhánh <nhánh-PR-thật>`
+  [6] KHAI BÁO LỆCH NHÁNH PR — trong PR (GITHUB_HEAD_REF), chỉ log do PR NÀY
+      đem về (MA_VIEC_PR_LOGS — ci.yml lấy từ API pulls/files) buộc phải chứa
+      `EM NHẬN <MÃ> — nhánh <nhánh-PR-thật>`; log lịch sử của thợ khác
+      (nhánh đã hấp thụ — struck-through trong AGENT-SYNC) là đúng của nó,
+      KHÔNG phải lỗi của PR này (fix false-positive do TEST-004 phát hiện).
+      Fallback khi không có MA_VIEC_PR_LOGS: mọi DECL phải khớp head_ref hoặc
+      thuộc nhánh đã hấp thụ.
 
 Thiết kế an toàn:
 - File khung (AGENT-SYNC/TASK-PACKS/kanban) KHÔNG tồn tại ở nhánh đó
@@ -114,10 +119,23 @@ def main():
                  f"(khớp lệnh 4 chỗ)")
 
     # [6] KHAI BÁO LỆCH NHÁNH PR — chỉ chạy khi có context PR
+    # Phạm vi chính xác: chỉ log do PR này đem về (MA_VIEC_PR_LOGS, do ci.yml
+    # tính từ API pulls/files) phải khai báo đúng nhánh PR. Log của thợ khác
+    # trong merge tree khai nhánh khác là BÌNH THƯỜNG (họ chạy PR riêng) —
+    # không đỏ oan. Nhánh đã hấp thụ (struck-through trong AGENT-SYNC) = lịch
+    # sử, miễn kiểm.
     head_ref = os.environ.get("GITHUB_HEAD_REF", "").strip()
     if head_ref:
         logs_dir = "docs/project/agent-logs"
         if os.path.isdir(logs_dir):
+            sync_src = docs.get("sync") or ""
+            absorbed = set(re.findall(r"~{2}`(arena/[^`\s]+)`~{2}", sync_src))
+            pr_logs_env = os.environ.get("MA_VIEC_PR_LOGS")
+            pr_logs = (
+                set(s.strip() for s in pr_logs_env.split(",") if s.strip())
+                if pr_logs_env is not None
+                else None
+            )
             for fname in os.listdir(logs_dir):
                 if not fname.endswith(".md") or fname == "README.md":
                     continue
@@ -127,10 +145,24 @@ def main():
                 if not decls:
                     fail(f"[6] LOG KHÔNG XƯNG DANH: '{fname}' không có câu "
                          f"'EM NHẬN <MÃ> — nhánh <...>' nào")
-                for code, branch in decls:
-                    if branch != head_ref:
-                        fail(f"[6] KHAI BÁO LỆCH NHÁNH: '{fname}' khai báo nhánh "
-                             f"'{branch}' nhưng PR thật chạy trên '{head_ref}'")
+                elif pr_logs is not None:
+                    # Danh sách file đổi có mặt ⇒ ngữ cảnh PR thật.
+                    if fname in pr_logs and head_ref not in {
+                        b for _, b in decls
+                    }:
+                        fail(f"[6] KHAI BÁO LỆCH NHÁNH: '{fname}' (log PR này "
+                             f"đem về) khai báo "
+                             f"{sorted(set(b for _, b in decls))} nhưng PR thật "
+                             f"chạy trên '{head_ref}'")
+                else:
+                    # Fallback (không có danh sách file đổi): bảo thủ hơn —
+                    # mọi DECL phải khớp head_ref hoặc là nhánh đã hấp thụ.
+                    for _code, branch in decls:
+                        if branch != head_ref and branch not in absorbed:
+                            fail(f"[6] KHAI BÁO LỆCH NHÁNH: '{fname}' khai báo "
+                                 f"nhánh '{branch}' nhưng PR thật chạy trên "
+                                 f"'{head_ref}'")
+                for code, _branch in decls:
                     if code not in set(pack_titles) and not CODE_STRICT.match(code):
                         fail(f"[6] MÃ RÁC trong log '{fname}': '{code}'")
 
