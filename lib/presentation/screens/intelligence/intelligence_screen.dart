@@ -7,7 +7,7 @@ import 'package:microview/presentation/screens/home/home_provider.dart';
 
 /// Intelligence Program View (AC-24, PRD 6.2): parent xem tiến độ Level
 /// Intelligence từng Bit — Level hiện tại (unlock) / 10 + số facts.
-/// AC-25 (parent edit levels) → P2.
+/// AC-25 (parent edit levels) → làm sau (P2).
 class IntelligenceScreen extends ConsumerWidget {
   const IntelligenceScreen({super.key});
 
