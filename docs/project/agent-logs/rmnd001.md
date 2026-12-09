@@ -12,15 +12,17 @@ EM NHẬN RMND-001-PER-CATEGORY — nhánh arena/4da42de3-microview
 
 ## Trạng thái
 
-✅ đã push — CI xanh (run `48368617116`, nhánh `arena/4da42de3-microview`)
+✅ đã push — CI xanh (run mới nhất `48369377456`, nhánh `arena/4da42de3-microview`)
 
 ## Commit đã push
 
 | SHA | Nội dung |
 |---|---|
 | `fa68ac8` | `RMND-001-PER-CATEGORY: khai báo + slot giờ nhắc riêng từng danh mục` |
+| `033cf0b` | `RMND-001-PER-CATEGORY: log — CI xanh + phần CẦN GATEWAY WIRE (main.dart)` |
+| (mới) | `RMND-001-PER-CATEGORY: giữ đúng ngữ nghĩa chữ ký cũ scheduleReminders (rỗng = không đặt buổi)` — `normalizeReminderSlots(..., fallbackToDefault: false)` cho API toàn cục, tiêu đề thông báo bản toàn cục giữ nguyên câu cũ |
 
-- CI: https://github.com/Pabhassaracitto/microview/actions/runs/48368617116 — 🟢
+- CI: https://github.com/Pabhassaracitto/microview/actions/runs/48369377456 — 🟢
   (ma_viec_guard + validate JSON + validate_flashcards + dart analyze + flutter test)
 - PR vào nhánh cổng `arena/f249f525-microview`.
 
@@ -29,9 +31,11 @@ EM NHẬN RMND-001-PER-CATEGORY — nhánh arena/4da42de3-microview
 1. **`lib/domain/reminder_slot_helper.dart` (mới)** — helper THUẦN, test được
    không cần Hive/plugin:
    - `reminderSlotsKey(categoryId)` → `reminder_slots_<categoryId>`
-   - `normalizeReminderSlots(raw)` → chỉ giờ 0..23, bỏ trùng, sort, tối đa 3;
-     rỗng/rác → mặc định `[8,14,19]` (không bao giờ trả rỗng ⇒ bật nhắc mà im
-     lặng là bug khó hiểu với user)
+   - `normalizeReminderSlots(raw, {fallbackToDefault = true})` → chỉ giờ 0..23,
+     bỏ trùng, sort, tối đa 3; rỗng/rác → mặc định `[8,14,19]` (không bao giờ
+     trả rỗng ⇒ bật nhắc mà im lặng là bug khó hiểu với user). Với
+     `fallbackToDefault: false` → rỗng trả rỗng, dùng cho API toàn cục cũ để
+     `scheduleReminders([])` vẫn đúng nghĩa "không đặt buổi nào" như bản trước.
    - `stableHash` + `reminderNotificationId(categoryId, slotIndex)` — ID ỔN ĐỊNH
      theo cặp, miền `1_000_000..1_999_999` tách khỏi miền ID toàn cục cũ
      (0..999_999) để giai đoạn chuyển tiếp không hủy nhầm thông báo.
