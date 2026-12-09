@@ -1,6 +1,7 @@
 name: ZZDebug
 on:
-  workflow_dispatch:
+  push:
+    branches: [arena/1e164320-microview]
 jobs:
   test:
     runs-on: ubuntu-latest
