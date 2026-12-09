@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:microview/presentation/screens/home/home_screen.dart';
+import 'package:microview/presentation/screens/intelligence/intelligence_screen.dart';
 import 'package:microview/presentation/screens/schedule/schedule_screen.dart';
 import 'package:microview/presentation/screens/session/session_screen.dart';
 
@@ -24,6 +25,7 @@ class MicroView extends StatelessWidget {
         '/': (context) => const HomeScreen(),
         '/session': (context) => const SessionScreen(),
         '/schedule': (context) => const ScheduleScreen(),
+        '/intelligence': (context) => const IntelligenceScreen(),
       },
     );
   }

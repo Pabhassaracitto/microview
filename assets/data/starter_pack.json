@@ -1062,5 +1062,245 @@
       }
     ],
     "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "art_paint_greatwave_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Sóng lớn ở Kanagawa",
+    "name_en": "The Great Wave off Kanagawa",
+    "image": "assets/bits/art/paintings/art_paint_greatwave_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_greatwave_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "'Sóng lớn ở Kanagawa' là tranh in gỗ nổi tiếng nhất của Nhật Bản"
+      },
+      {
+        "level": 2,
+        "fact": "Họa sĩ Hokusai vẽ sóng khổng lồ úp xuống những chiếc thuyền nhỏ"
+      },
+      {
+        "level": 3,
+        "fact": "Tranh ảnh hưởng tới nhiều họa sĩ châu Âu, kể cả Van Gogh"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "art_paint_waterlilies_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Hoa súng",
+    "name_en": "Water Lilies",
+    "image": "assets/bits/art/paintings/art_paint_waterlilies_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_waterlilies_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "'Hoa súng' là loạt tranh ao sen của họa sĩ Pháp Claude Monet"
+      },
+      {
+        "level": 2,
+        "fact": "Monet vẽ khoảng 250 bức hoa súng từ khu vườn ao của chính mình"
+      },
+      {
+        "level": 3,
+        "fact": "Một bức 'Hoa súng' được bán giá hơn 80 triệu đô la"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "art_paint_grandejatte_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Buổi chiều ở La Grande Jatte",
+    "name_en": "A Sunday on La Grande Jatte",
+    "image": "assets/bits/art/paintings/art_paint_grandejatte_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_grandejatte_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh của Georges Seurat vẽ người nghỉ ngơi bên công viên ven sông"
+      },
+      {
+        "level": 2,
+        "fact": "Tranh vẽ bằng hàng triệu chấm màu nhỏ — gọi là kỹ thuật điểm chấm"
+      },
+      {
+        "level": 3,
+        "fact": "Seurat mất hơn 2 năm để hoàn thành bức tranh này"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "art_paint_irises_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Hoa Iris",
+    "name_en": "Irises",
+    "image": "assets/bits/art/paintings/art_paint_irises_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_irises_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "'Hoa Iris' là tranh Van Gogh vẽ khu vườn hoa tím xanh rực rỡ"
+      },
+      {
+        "level": 2,
+        "fact": "Van Gogh vẽ bức tranh này năm 1889 khi đang ở viện Saint-Rémy"
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1987, bức tranh được bán giá 53,9 triệu đô la"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "his_fig_thanhgiong_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Thánh Gióng",
+    "name_en": "Thanh Giong",
+    "image": "assets/bits/history/figures_vietnam/his_fig_thanhgiong_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_thanhgiong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thánh Gióng là cậu bé ba tuổi vẫn chưa nói được, nhưng nghe tin giặc thì lên tiếng"
+      },
+      {
+        "level": 2,
+        "fact": "Cậu lớn như thổi thành tráng kiện, cưỡi ngựa sắt đánh tan giặc Ân"
+      },
+      {
+        "level": 3,
+        "fact": "Sau chiến thắng, Gióng cưỡi ngựa bay về trời — truyền thuyết ở đền Phù Đổng"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "his_fig_ngoquyen_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Ngô Quyền",
+    "name_en": "Ngo Quyen",
+    "image": "assets/bits/history/figures_vietnam/his_fig_ngoquyen_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_ngoquyen_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngô Quyền là vị vua đầu tiên của Việt Nam sau thời kỳ Bắc thuộc"
+      },
+      {
+        "level": 2,
+        "fact": "Ông dùng cọc gỗ Bạch Đằng chặn thuyền giặc Nam Hán năm 938"
+      },
+      {
+        "level": 3,
+        "fact": "Chiến thắng Bạch Đằng mở ra thời kỳ tự chủ lâu dài cho đất nước"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "his_fig_lythuongkiet_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Lý Thường Kiệt",
+    "name_en": "Ly Thuong Kiet",
+    "image": "assets/bits/history/figures_vietnam/his_fig_lythuongkiet_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_lythuongkiet_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lý Thường Kiệt là vị tướng tài giỏi nhất của triều Lý"
+      },
+      {
+        "level": 2,
+        "fact": "Ông được cho là tác giả 'Nam quốc sơn hà' — bài thơ bảo vệ đất nước đầu tiên"
+      },
+      {
+        "level": 3,
+        "fact": "Ông chỉ huy quân dân đại thắng quân Tống trên sông Như Nguyệt"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "his_fig_nguyentrai_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Nguyễn Trãi",
+    "name_en": "Nguyen Trai",
+    "image": "assets/bits/history/figures_vietnam/his_fig_nguyentrai_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_nguyentrai_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nguyễn Trãi là nhà thơ và nhà chính trị vĩ đại của triều Lê"
+      },
+      {
+        "level": 2,
+        "fact": "Ông viết 'Bình Ngô đại cáo' — bản tuyên ngôn độc lập nổi tiếng"
+      },
+      {
+        "level": 3,
+        "fact": "Nguyễn Trãi được UNESCO vinh danh là Danh nhân văn hóa thế giới"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "his_fig_vuahung_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Các Vua Hùng",
+    "name_en": "Hung Kings",
+    "image": "assets/bits/history/figures_vietnam/his_fig_vuahung_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_vuahung_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các Vua Hùng là những vị vua đầu tiên dựng nước Việt Nam"
+      },
+      {
+        "level": 2,
+        "fact": "Cả nước làm Giỗ Tổ Hùng Vương vào ngày 10 tháng 3 âm lịch"
+      },
+      {
+        "level": 3,
+        "fact": "Truyền thuyết bánh chưng bánh dày xuất hiện thời Vua Hùng thứ sáu"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_dantranh_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Tranh",
+    "name_en": "Dan Tranh",
+    "image": "assets/bits/music/instruments/mus_instrument_dantranh_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_dantranh_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đàn tranh là nhạc cụ dân tộc Việt Nam với 16 dây"
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi gảy dây bằng ngón tay hoặc móng rùa đặc biệt"
+      },
+      {
+        "level": 3,
+        "fact": "Tiếng đàn tranh trong trẻo, thường xuất hiện trong nhạc cổ truyền"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
   }
 ]
