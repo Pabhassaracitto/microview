@@ -58,10 +58,22 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 
 ## Bảng tiến độ (cổng ghi từ log của từng agent)
 
-| Nhánh | Việc (1 mục tiêu) | Trạng thái | Commit đã push | CI | Chặn bởi |
-|---|---|---|---|---|---|
-| `arena/f249f525-microview` (cổng) | Điều phối + hợp nhất + nội dung nền (60 bits, P1-1…P1-10) | ✅ đã push | `977e490` | CI 🟢 · Deploy 🟢 | — |
-| — | *(chờ agent phụ đầu tiên nhận TASK-PACK)* | — | — | — | — |
+| Nhánh | Mã việc | Việc (1 mục tiêu) | Trạng thái | Commit đã push | CI | Chặn bởi |
+|---|---|---|---|---|---|---|
+| `arena/f249f525-microview` (cổng) | — | Điều phối + hợp nhất + nội dung nền (60 bits, P1-1…P1-10) | ✅ đã push | `944a984` | CI 🟢 · Deploy 🟢 | — |
+| — | `RMND-001-PER-CATEGORY` | PACK-1: nhắc per-category | 🟡 mới phân công — chờ agent nhận | — | — | — |
+| — | `INTEL-002-EDIT-LEVELS` | PACK-2: parent edit Level | 🟡 mới phân công — chờ agent nhận | — | — | — |
+| — | `SCI-003-SCIENCE-PACK` | PACK-3: 10 bits Khoa học | 🟡 mới phân công — chờ agent nhận | — | — | — |
+| — | `TEST-004-ENGINE` | PACK-4: unit test engine | 🟡 mới phân công — chờ agent nhận | — | — | — |
+
+## Mã việc & quyết định nhận việc
+
+Xem `docs/project/MA-VIEC-KHOP-LENH.md` (chỉ cổng vận hành phần đóng việc).
+Agent phụ trước khi nhận: `grep '<MÃ VIỆC>' docs/project/AGENT-SYNC.md` +
+`git log --oneline --all --grep='<MÃ VIỆC>'` — **không có dòng → nhận ·
+🟡/⏳/🚫 → đã có người làm, KHÔNG nhận · ✅ → đừng làm lại · 😴 → nhận lại được**.
+Bước 0 KHAI BÁO DANH TÍNH bắt buộc: câu đầu của báo cáo đầu tiên phải là
+`EM NHẬN <MÃ VIỆC> — nhánh <nhánh-của-em>` — không khai báo ⇒ REJECT.
 
 ## Trạng thái backlog để chia việc (đọc từ kanban.md — nguồn chân lý sản phẩm)
 
