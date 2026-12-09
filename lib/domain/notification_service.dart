@@ -51,14 +51,14 @@ class NotificationService {
     if (kIsWeb || !_ready) return;
     try {
       await _plugin.cancelAll();
-      final slots = normalizeReminderSlots(slotHours)
-          .where((hour) => hour >= 0 && hour <= 23)
-          .toList();
+      // Chữ ký cũ: danh sách RỖNG nghĩa là "không đặt buổi nào" (đúng hành vi
+      // bản trước) — KHÔNG tự áp mặc định như helper dùng cho per-category.
+      final slots = normalizeReminderSlots(slotHours, fallbackToDefault: false);
       for (var i = 0; i < slots.length && i < kReminderSlotsPerDay; i++) {
         await _scheduleOne(
           id: _idForSlot(i),
           hour: slots[i],
-          title: reminderTitle('bài học'),
+          title: 'MicroView — đến giờ học!',
           body: 'Buổi học Bits số ${i + 1}/3 đang chờ bé ✨',
         );
       }

@@ -26,6 +26,9 @@ void main() {
       expect(normalizeReminderSlots([1, 2, 3, 4, 5]), [1, 2, 3]);
       // Toàn giá trị rác → về mặc định, KHÔNG trả rỗng (bật nhắc mà im lặng).
       expect(normalizeReminderSlots([99, 'x']), [8, 14, 19]);
+      // Ngược lại: API toàn cục cũ giữ hành vi "rỗng = không đặt buổi nào".
+      expect(normalizeReminderSlots([], fallbackToDefault: false), isEmpty);
+      expect(normalizeReminderSlots(null, fallbackToDefault: false), isEmpty);
     });
 
     test('khóa Hive theo danh mục', () {

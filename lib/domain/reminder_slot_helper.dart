@@ -23,11 +23,18 @@ String reminderSlotsKey(String categoryId) =>
     '$kReminderSlotsKeyPrefix$categoryId';
 
 /// Chuẩn hóa danh sách giờ nhắc: chỉ nhận số nguyên 0..23, bỏ trùng, sắp xếp
-/// tăng dần, tối đa [kReminderSlotsPerDay] slot. Rỗng/không hợp lệ → mặc định
-/// `[8, 14, 19]` (không bao giờ trả về danh sách rỗng — nếu rỗng thì "bật nhắc
-/// nhở" sẽ im lặng, user không hiểu vì sao).
-List<int> normalizeReminderSlots(dynamic raw) {
-  if (raw is! List) return List<int>.of(kDefaultReminderSlots);
+/// tăng dần, tối đa [kReminderSlotsPerDay] slot.
+///
+/// [fallbackToDefault] = true (mặc định — dùng cho cấu hình per-category):
+/// rỗng/không hợp lệ → `[8, 14, 19]` (không bao giờ trả rỗng — nếu rỗng thì
+/// "bật nhắc nhở" sẽ im lặng, user không hiểu vì sao). false (dùng cho API
+/// toàn cục cũ): rỗng → rỗng, giữ đúng hành vi `scheduleReminders([])`.
+List<int> normalizeReminderSlots(dynamic raw,
+    {bool fallbackToDefault = true}) {
+  List<int> fallback() =>
+      fallbackToDefault ? List<int>.of(kDefaultReminderSlots) : <int>[];
+
+  if (raw is! List) return fallback();
 
   final seen = <int>{};
   final result = <int>[];
@@ -36,7 +43,7 @@ List<int> normalizeReminderSlots(dynamic raw) {
     if (!seen.add(value)) continue;
     result.add(value);
   }
-  if (result.isEmpty) return List<int>.of(kDefaultReminderSlots);
+  if (result.isEmpty) return fallback();
   result.sort();
   return result.take(kReminderSlotsPerDay).toList();
 }
