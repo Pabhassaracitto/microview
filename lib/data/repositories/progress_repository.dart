@@ -84,6 +84,19 @@ class ProgressRepository {
     return progress.currentIntelligenceProgramLevel;
   }
 
+  /// Đặt level do phụ huynh chọn, không thay đổi lịch sử học hiện có.
+  Future<void> setIntelligenceLevel(String childId, String bitId, int level) async {
+    RangeError.checkValueInInterval(level, 1, 10, 'level');
+    final key = '${childId}_$bitId';
+    final progress = _box.get(key) ?? ChildBitProgress(
+      childId: childId,
+      bitId: bitId,
+      lastViewedAt: DateTime.now(),
+    );
+    progress.currentIntelligenceProgramLevel = level;
+    await _box.put(key, progress);
+  }
+
   /// AC-14 nhánh "Thêm 10 lần nữa": hủy nghỉ hưu, đưa về learning
   /// (viewCount giảm về 20 → học thêm ~10 lượt rồi tự nghỉ hưu lại).
   Future<void> extendRetirement(String childId, String bitId) async {
