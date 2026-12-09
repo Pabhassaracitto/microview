@@ -16,7 +16,21 @@ jobs:
       # CỔNG MÃ VIỆC (kế thừa In4Up) — chạy ĐẦU TIÊN trên mọi push/PR, không
       # lọc path: đỏ sau ~1s thay vì sau 25 phút. Nhánh chưa có file khung → xanh.
       - name: Ma viec guard (cổng điều phối)
-        run: python3 tool/ma_viec_guard.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          # Phép [6] chỉ soi log do PR NÀY đem về (chống đỏ oan log lịch sử
+          # của thợ khác trong merge tree — bug do TEST-004 phát hiện).
+          LOGS=""
+          if [ -n "$PR_NUMBER" ]; then
+            LOGS=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files?per_page=100" \
+              --paginate --jq '.[].filename' \
+              | grep '^docs/project/agent-logs/' | sed 's|.*/||' \
+              | paste -sd, - || true)
+          fi
+          echo "MA_VIEC_PR_LOGS=$LOGS"
+          MA_VIEC_PR_LOGS="$LOGS" python3 tool/ma_viec_guard.py
 
       # Chặn sớm dữ liệu seed hỏng (starter_pack.json từng có conflict marker
       # → JSON không parse được → seed bits âm thầm thất bại trên app).
