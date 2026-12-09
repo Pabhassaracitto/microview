@@ -37,12 +37,18 @@ jobs:
         run: flutter build web --release --base-href "/microview/" --pwa-strategy=none
 
       # Xác minh webp thật sự được đóng gói (Flutter asset không đệ quy —
-      # từng gây 404 ảnh trên web dù JSON vẫn load được).
+      # từng gây 404 ảnh trên web dù JSON vẫn load được). Đối chiếu trực
+      # tiếp với starter_pack.json.
       - name: Verify bundled webp
         run: |
-          N=$(find build/web/assets -name '*.webp' | wc -l)
-          echo "::notice::Số webp đóng gói: $N"
-          [ "$N" -ge 11 ] || { echo "::error::Chỉ $N webp được đóng gói (< 11)"; exit 1; }
+          python3 - <<'PY'
+          import json, glob
+          need = {b['image'] for b in json.load(open('assets/data/starter_pack.json'))}
+          bundled = set(glob.glob('build/web/assets/**/*.webp', recursive=True))
+          missing = [p for p in sorted(need) if 'build/web/' + p not in bundled]
+          assert not missing, f"Thiếu webp đóng gói: {missing}"
+          print(f"OK: {len(need)} webp đều được đóng gói")
+          PY
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

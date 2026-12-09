@@ -8,9 +8,18 @@
     "image": "assets/bits/biology/insects/bio_insect_cicada_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Khi nhiều con ve đập cánh cùng lúc, âm thanh phát ra nghe như tiếng nhạc"},
-      {"level": 2, "fact": "Ve trưởng thành không ăn gì; ở giai đoạn nhộng, chúng uống nhựa từ rễ cây"},
-      {"level": 3, "fact": "Nhộng ve sống trong đất từ 13-17 năm trước khi lên mặt đất"}
+      {
+        "level": 1,
+        "fact": "Khi nhiều con ve đập cánh cùng lúc, âm thanh phát ra nghe như tiếng nhạc"
+      },
+      {
+        "level": 2,
+        "fact": "Ve trưởng thành không ăn gì; ở giai đoạn nhộng, chúng uống nhựa từ rễ cây"
+      },
+      {
+        "level": 3,
+        "fact": "Nhộng ve sống trong đất từ 13-17 năm trước khi lên mặt đất"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -23,9 +32,18 @@
     "image": "assets/bits/biology/insects/bio_insect_ladybug_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Bọ rùa là bạn của nông dân — một con có thể ăn hàng trăm con rầy hại cây trong một ngày"},
-      {"level": 2, "fact": "Bọ rùa chủ yếu ăn rầy mềm và các côn trùng nhỏ gây hại cây trồng"},
-      {"level": 3, "fact": "Khi gặp nguy hiểm, bọ rùa tiết dịch màu vàng có mùi hôi để tự vệ"}
+      {
+        "level": 1,
+        "fact": "Bọ rùa là bạn của nông dân — một con có thể ăn hàng trăm con rầy hại cây trong một ngày"
+      },
+      {
+        "level": 2,
+        "fact": "Bọ rùa chủ yếu ăn rầy mềm và các côn trùng nhỏ gây hại cây trồng"
+      },
+      {
+        "level": 3,
+        "fact": "Khi gặp nguy hiểm, bọ rùa tiết dịch màu vàng có mùi hôi để tự vệ"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -38,9 +56,18 @@
     "image": "assets/bits/biology/insects/bio_insect_monarch_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Bướm vua di cư hơn 4.000 km mỗi năm — hành trình dài nhất trong các loài bướm"},
-      {"level": 2, "fact": "Sâu bướm của bướm vua chỉ ăn một loại cây duy nhất là cây sữa (milkweed)"},
-      {"level": 3, "fact": "Bướm vua có thể sống tới 8 tháng — lâu hơn nhiều so với các loài bướm khác"}
+      {
+        "level": 1,
+        "fact": "Bướm vua di cư hơn 4.000 km mỗi năm — hành trình dài nhất trong các loài bướm"
+      },
+      {
+        "level": 2,
+        "fact": "Sâu bướm của bướm vua chỉ ăn một loại cây duy nhất là cây sữa (milkweed)"
+      },
+      {
+        "level": 3,
+        "fact": "Bướm vua có thể sống tới 8 tháng — lâu hơn nhiều so với các loài bướm khác"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -53,16 +80,46 @@
     "image": "assets/bits/biology/mammals/bio_mammal_elephant_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Voi là động vật có vú lớn nhất trên cạn"},
-      {"level": 2, "fact": "Voi ăn cỏ, lá cây và trái cây"},
-      {"level": 3, "fact": "Voi sống ở châu Phi và châu Á"},
-      {"level": 4, "fact": "Voi có thể cao tới 4 mét"},
-      {"level": 5, "fact": "Voi có ngà làm từ ngà voi"},
-      {"level": 6, "fact": "Voi sống theo đàn do con cái dẫn đầu"},
-      {"level": 7, "fact": "Voi có trí nhớ rất tốt"},
-      {"level": 8, "fact": "Voi có thể dùng vòi để uống nước"},
-      {"level": 9, "fact": "Voi giao tiếp bằng âm thanh tần số thấp"},
-      {"level": 10, "fact": "Lớp: Thú | Bộ: Có vòi | Họ: Elephantidae | Chi: Loxodonta | Loài: L.africana"}
+      {
+        "level": 1,
+        "fact": "Voi là động vật có vú lớn nhất trên cạn"
+      },
+      {
+        "level": 2,
+        "fact": "Voi ăn cỏ, lá cây và trái cây"
+      },
+      {
+        "level": 3,
+        "fact": "Voi sống ở châu Phi và châu Á"
+      },
+      {
+        "level": 4,
+        "fact": "Voi có thể cao tới 4 mét"
+      },
+      {
+        "level": 5,
+        "fact": "Voi có ngà làm từ ngà voi"
+      },
+      {
+        "level": 6,
+        "fact": "Voi sống theo đàn do con cái dẫn đầu"
+      },
+      {
+        "level": 7,
+        "fact": "Voi có trí nhớ rất tốt"
+      },
+      {
+        "level": 8,
+        "fact": "Voi có thể dùng vòi để uống nước"
+      },
+      {
+        "level": 9,
+        "fact": "Voi giao tiếp bằng âm thanh tần số thấp"
+      },
+      {
+        "level": 10,
+        "fact": "Lớp: Thú | Bộ: Có vòi | Họ: Elephantidae | Chi: Loxodonta | Loài: L.africana"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -75,9 +132,18 @@
     "image": "assets/bits/biology/mammals/bio_mammal_tiger_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Mỗi con hổ có bộ sọc lông khác nhau — giống như vân tay của con người"},
-      {"level": 2, "fact": "Hổ là loài thú ăn thịt lớn nhất trong họ mèo"},
-      {"level": 3, "fact": "Hổ chỉ sống ở châu Á, từ rừng Siberia lạnh giá đến rừng nhiệt đới Đông Nam Á"}
+      {
+        "level": 1,
+        "fact": "Mỗi con hổ có bộ sọc lông khác nhau — giống như vân tay của con người"
+      },
+      {
+        "level": 2,
+        "fact": "Hổ là loài thú ăn thịt lớn nhất trong họ mèo"
+      },
+      {
+        "level": 3,
+        "fact": "Hổ chỉ sống ở châu Á, từ rừng Siberia lạnh giá đến rừng nhiệt đới Đông Nam Á"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -90,9 +156,18 @@
     "image": "assets/bits/biology/mammals/bio_mammal_giraffe_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Cổ hươu cao cổ dài tới 2 mét nhưng chỉ có đúng 7 đốt sống cổ — giống con người"},
-      {"level": 2, "fact": "Hươu cao cổ ăn lá trên ngọn cây cao mà không loài nào với tới"},
-      {"level": 3, "fact": "Lưỡi hươu cao cổ dài khoảng 50 cm và có màu xanh thẫm"}
+      {
+        "level": 1,
+        "fact": "Cổ hươu cao cổ dài tới 2 mét nhưng chỉ có đúng 7 đốt sống cổ — giống con người"
+      },
+      {
+        "level": 2,
+        "fact": "Hươu cao cổ ăn lá trên ngọn cây cao mà không loài nào với tới"
+      },
+      {
+        "level": 3,
+        "fact": "Lưỡi hươu cao cổ dài khoảng 50 cm và có màu xanh thẫm"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -105,16 +180,46 @@
     "image": "assets/bits/geography/countries_asia/geo_country_vietnam_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Việt Nam nằm ở Đông Nam Á"},
-      {"level": 2, "fact": "Thủ đô của Việt Nam là Hà Nội"},
-      {"level": 3, "fact": "Việt Nam có bờ biển dài hơn 3.200 km"},
-      {"level": 4, "fact": "Hoa sen là quốc hoa của Việt Nam"},
-      {"level": 5, "fact": "Việt Nam nổi tiếng với phở"},
-      {"level": 6, "fact": "Việt Nam có 54 dân tộc"},
-      {"level": 7, "fact": "Vịnh Hạ Long là di sản thế giới"},
-      {"level": 8, "fact": "Việt Nam giành độc lập năm 1945"},
-      {"level": 9, "fact": "Việt Nam gia nhập ASEAN năm 1995"},
-      {"level": 10, "fact": "Việt Nam là quốc gia thứ 2 ở Đông Nam Á gia nhập Liên Hợp Quốc"}
+      {
+        "level": 1,
+        "fact": "Việt Nam nằm ở Đông Nam Á"
+      },
+      {
+        "level": 2,
+        "fact": "Thủ đô của Việt Nam là Hà Nội"
+      },
+      {
+        "level": 3,
+        "fact": "Việt Nam có bờ biển dài hơn 3.200 km"
+      },
+      {
+        "level": 4,
+        "fact": "Hoa sen là quốc hoa của Việt Nam"
+      },
+      {
+        "level": 5,
+        "fact": "Việt Nam nổi tiếng với phở"
+      },
+      {
+        "level": 6,
+        "fact": "Việt Nam có 54 dân tộc"
+      },
+      {
+        "level": 7,
+        "fact": "Vịnh Hạ Long là di sản thế giới"
+      },
+      {
+        "level": 8,
+        "fact": "Việt Nam giành độc lập năm 1945"
+      },
+      {
+        "level": 9,
+        "fact": "Việt Nam gia nhập ASEAN năm 1995"
+      },
+      {
+        "level": 10,
+        "fact": "Việt Nam là quốc gia thứ 2 ở Đông Nam Á gia nhập Liên Hợp Quốc"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -127,9 +232,18 @@
     "image": "assets/bits/geography/countries_asia/geo_country_japan_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Nhật Bản là quốc đảo gồm hơn 14.000 hòn đảo ở Đông Á"},
-      {"level": 2, "fact": "Thủ đô của Nhật Bản là Tokyo"},
-      {"level": 3, "fact": "Hoa anh đào là biểu tượng của Nhật Bản, nở rộ vào mùa xuân"}
+      {
+        "level": 1,
+        "fact": "Nhật Bản là quốc đảo gồm hơn 14.000 hòn đảo ở Đông Á"
+      },
+      {
+        "level": 2,
+        "fact": "Thủ đô của Nhật Bản là Tokyo"
+      },
+      {
+        "level": 3,
+        "fact": "Hoa anh đào là biểu tượng của Nhật Bản, nở rộ vào mùa xuân"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -142,9 +256,18 @@
     "image": "assets/bits/geography/countries_asia/geo_country_south_korea_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Hàn Quốc nằm trên bán đảo Triều Tiên ở Đông Á"},
-      {"level": 2, "fact": "Thủ đô của Hàn Quốc là Seoul"},
-      {"level": 3, "fact": "Kimchi — món rau cải muối cay — là món ăn truyền thống nổi tiếng của Hàn Quốc"}
+      {
+        "level": 1,
+        "fact": "Hàn Quốc nằm trên bán đảo Triều Tiên ở Đông Á"
+      },
+      {
+        "level": 2,
+        "fact": "Thủ đô của Hàn Quốc là Seoul"
+      },
+      {
+        "level": 3,
+        "fact": "Kimchi — món rau cải muối cay — là món ăn truyền thống nổi tiếng của Hàn Quốc"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -157,9 +280,18 @@
     "image": "assets/bits/music/instruments/mus_instrument_piano_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Đàn piano có 88 phím, gồm phím đen và phím trắng"},
-      {"level": 2, "fact": "Khi nhấn một phím, búa nhỏ bên trong đàn gõ vào dây để tạo âm thanh"},
-      {"level": 3, "fact": "Piano được phát minh tại Ý bởi Bartolomeo Cristofori khoảng năm 1700"}
+      {
+        "level": 1,
+        "fact": "Đàn piano có 88 phím, gồm phím đen và phím trắng"
+      },
+      {
+        "level": 2,
+        "fact": "Khi nhấn một phím, búa nhỏ bên trong đàn gõ vào dây để tạo âm thanh"
+      },
+      {
+        "level": 3,
+        "fact": "Piano được phát minh tại Ý bởi Bartolomeo Cristofori khoảng năm 1700"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   },
@@ -172,9 +304,186 @@
     "image": "assets/bits/music/instruments/mus_instrument_guitar_001.webp",
     "audio_vi": null,
     "intelligence_programs": [
-      {"level": 1, "fact": "Đàn guitar thường có 6 dây, gảy bằng tay hoặc phím gảy"},
-      {"level": 2, "fact": "Âm thanh guitar phát ra từ hộp cộng hưởng khi dây đàn rung động"},
-      {"level": 3, "fact": "Guitar có hai loại phổ biến: guitar cổ dùng dây nylon và guitar điện"}
+      {
+        "level": 1,
+        "fact": "Đàn guitar thường có 6 dây, gảy bằng tay hoặc phím gảy"
+      },
+      {
+        "level": 2,
+        "fact": "Âm thanh guitar phát ra từ hộp cộng hưởng khi dây đàn rung động"
+      },
+      {
+        "level": 3,
+        "fact": "Guitar có hai loại phổ biến: guitar cổ dùng dây nylon và guitar điện"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "art_paint_monalisa_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Bà Mona Lisa",
+    "name_en": "Mona Lisa",
+    "image": "assets/bits/art/paintings/art_paint_monalisa_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bà Mona Lisa là bức tranh nổi tiếng nhất thế giới, do Leonardo da Vinci vẽ"
+      },
+      {
+        "level": 2,
+        "fact": "Bức tranh được trưng bày tại bảo tàng Louvre ở Paris, Pháp"
+      },
+      {
+        "level": 3,
+        "fact": "Nụ cười bí ẩn của bà Mona Lisa khiến hàng triệu người đến ngắm mỗi năm"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "art_paint_starrynight_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Đêm đầy sao",
+    "name_en": "The Starry Night",
+    "image": "assets/bits/art/paintings/art_paint_starrynight_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "'Đêm đầy sao' vẽ bầu trời đêm đầy sao lấp lánh, do họa sĩ Van Gogh vẽ"
+      },
+      {
+        "level": 2,
+        "fact": "Van Gogh vẽ bầu trời nhìn từ căn phòng của mình ở thị trấn Saint-Rémy"
+      },
+      {
+        "level": 3,
+        "fact": "'Đêm đầy sao' hiện được trưng bày ở bảo tàng MoMA, New York, Mỹ"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "art_paint_scream_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Tiếng thét",
+    "name_en": "The Scream",
+    "image": "assets/bits/art/paintings/art_paint_scream_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "'Tiếng thét' là bức tranh nổi tiếng của họa sĩ Na Uy Edvard Munch"
+      },
+      {
+        "level": 2,
+        "fact": "Nhân vật trong tranh ôm mặt như đang kêu lên trên cây cầu trời chiều"
+      },
+      {
+        "level": 3,
+        "fact": "Có 4 phiên bản 'Tiếng thét'; một bản được bán giá gần 120 triệu đô la"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "art_paint_pearlear_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Cô gái đeo khuyên trân châu",
+    "name_en": "Girl with a Pearl Earring",
+    "image": "assets/bits/art/paintings/art_paint_pearlear_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "'Cô gái đeo khuyên trân châu' là kiệt tác của họa sĩ Hà Lan Vermeer"
+      },
+      {
+        "level": 2,
+        "fact": "Bức tranh còn được gọi là 'Mona Lisa phương Bắc'"
+      },
+      {
+        "level": 3,
+        "fact": "Bức tranh trưng bày ở bảo tàng Mauritshuis tại The Hague, Hà Lan"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "his_fig_haibatrung_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Hai Bà Trưng",
+    "name_en": "The Trung Sisters",
+    "image": "assets/bits/history/figures_vietnam/his_fig_haibatrung_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai Bà Trưng là hai chị em lãnh đạo cuộc nổi dậy giành độc lập cho dân tộc"
+      },
+      {
+        "level": 2,
+        "fact": "Năm 40, Hai Bà Trưng kéo quân đánh đuổi giặc và trị vì đất nước"
+      },
+      {
+        "level": 3,
+        "fact": "Hai Bà Trưng là nữ anh hùng đầu tiên của Việt Nam, được thờ ở nhiều đền"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "his_fig_tranhungdao_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Trần Hưng Đạo",
+    "name_en": "Tran Hung Dao",
+    "image": "assets/bits/history/figures_vietnam/his_fig_tranhungdao_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trần Hưng Đạo là vị tướng tài giỏi nhà Trần, ba lần đánh thắng quân xâm lược"
+      },
+      {
+        "level": 2,
+        "fact": "Ông chỉ huy quân dân Đại Việt đánh thắng trên sông Bạch Đằng năm 1288"
+      },
+      {
+        "level": 3,
+        "fact": "Trần Hưng Đạo được nhân dân tôn vinh là Đức Thánh Trần"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "his_fig_quangtrung_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Vua Quang Trung",
+    "name_en": "Emperor Quang Trung",
+    "image": "assets/bits/history/figures_vietnam/his_fig_quangtrung_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vua Quang Trung (Nguyễn Huệ) là hoàng đế nhà Tây Sơn, anh hùng dân tộc"
+      },
+      {
+        "level": 2,
+        "fact": "Quang Trung dẫn quân tiến nhanh ra Bắc đánh tan quân Thanh năm 1789"
+      },
+      {
+        "level": 3,
+        "fact": "Quang Trung nổi tiếng với trận Ngọc Hồi - Đống Đa và tốc hành quân thần tốc"
+      }
     ],
     "created_at": "2024-01-01T00:00:00Z"
   }

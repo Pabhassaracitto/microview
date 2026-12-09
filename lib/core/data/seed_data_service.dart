@@ -17,7 +17,7 @@ class SeedDataService {
 
   /// Phiên bản nội dung starter pack — TĂNG mỗi khi thêm/đổi bits
   /// (P1-7 phần 2, đổi ảnh, sửa facts...) để máy user tự cập nhật dữ liệu.
-  static const int currentPackVersion = 2;
+  static const int currentPackVersion = 3;
 
   SeedDataService(this._bitRepo);
 
@@ -25,12 +25,12 @@ class SeedDataService {
   /// - Box có bits LEGACY (ảnh URL mạng từ bản seed đầu tiên — trỏ link chết)
   ///   → dọn sạch rồi seed lại.
   /// - Box có bits bản cũ hơn (version thấp) → seed ĐÈ (id trùng giữ được
-  ///   progress, bit mới được thêm vào).
+  ///   progress, bit mới được thêm vào) + tự kích hoạt danh mục mới.
   /// - Box trống → seed lần đầu.
   ///
   /// (Bug thật: `isSeeded = totalCount > 0` khiến máy user từng seed 3 bits
   /// legacy bị kẹt mãi — không bao giờ nhận 11 bits mới, ảnh URL chết 404.)
-  Future<void> ensureSeeded() async {
+  Future<void> ensureSeeded([ProfileRepository? profileRepo]) async {
     final settings = Hive.box(HiveSetup.settingsBox);
     final storedVersion =
         settings.get('starter_pack_version', defaultValue: 0) as int;
@@ -51,6 +51,42 @@ class SeedDataService {
     // kế tiếp tự thử lại.
     if (_bitRepo.totalCount > 0) {
       await settings.put('starter_pack_version', currentPackVersion);
+      if (profileRepo != null) {
+        await _syncActiveCategories(profileRepo);
+      }
+    }
+  }
+
+  /// Sau migration nội dung: hồ sơ sẵn có tự nhận DANH MỤC MỚI có bits
+  /// (vd. paintings/figures_vietnam ở version 3) — không cần user bấm thêm;
+  /// đồng thời bỏ danh mục không còn nội dung. Max 10 (AC-22).
+  Future<void> _syncActiveCategories(ProfileRepository profileRepo) async {
+    final profile = profileRepo.getActive();
+    if (profile == null) return;
+    final withContent =
+        _bitRepo.getAll().map((b) => b.categoryId).toSet();
+    final merged = <String>[];
+    for (final id in profile.activeCategoryIds) {
+      if (withContent.contains(id) && !merged.contains(id)) merged.add(id);
+    }
+    for (final id in withContent) {
+      if (merged.length >= 10) break;
+      if (!merged.contains(id)) merged.add(id);
+    }
+    if (merged.join('|') != profile.activeCategoryIds.join('|')) {
+      await profileRepo.update(ChildProfile(
+        id: profile.id,
+        name: profile.name,
+        birthDate: profile.birthDate,
+        avatarEmoji: profile.avatarEmoji,
+        activeCategoryIds: merged,
+        createdAt: profile.createdAt,
+        totalBitsLearned: profile.totalBitsLearned,
+        currentStreakDays: profile.currentStreakDays,
+        lastSessionAt: profile.lastSessionAt,
+        sessionSpeedMs: profile.sessionSpeedMs,
+        cardsPerSession: profile.cardsPerSession,
+      ));
     }
   }
 

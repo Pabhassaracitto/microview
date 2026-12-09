@@ -49,6 +49,7 @@
 - [x] **FIX "web không có bit nào"** — starter_pack.json chứa conflict marker (stash-pop P1-7) → JSON không parse → seed âm thầm thất bại; sửa + CI validate JSON + hiện lỗi seed trên UI — PR #11
 - [x] **FIX "thẻ chuyển nhanh hơn tải ảnh trên web"** — preload toàn bộ ảnh session trước khi auto-play: startSession → state preparing + overlay "Đang chuẩn bị thẻ x/y" → startPlayback() khi ảnh sẵn sàng — PR #12
 - [x] **FIX "vẫn không thấy hình" (nguyên nhân thật)** — Flutter asset KHÔNG đệ quy: pubspec chỉ khai `assets/bits/` → 11 webp lồng sâu 404; khai báo tường minh từng thư mục con + CI validate asset coverage + deploy `--pwa-strategy=none` (bỏ service worker, không cần hard refresh) — PR #13
+- [x] **FIX "máy user kẹt 3 bits legacy"** — `isSeeded = totalCount > 0` khiến box IndexedDB còn 3 bits bản seed đầu (ảnh URL mạng chết) không bao giờ được nạp lại → `ensureSeeded()`: seed đè theo `starter_pack_version` + dọn bits legacy (ảnh http); deploy verify "Số webp đóng gói: 11" từ annotations — PR #15 *(PR #14 chỉ chứa kanban do push bị restore nuốt)*
 - [x] Repo: bỏ image-search/ (ảnh gốc) khỏi git; CI bắt và sửa lỗi conflict-marker + method-duplicate do stash pop
 
 ## 📋 Todo — P0 (làm tiếp)
