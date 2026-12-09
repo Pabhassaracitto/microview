@@ -93,7 +93,7 @@ class ValidationService {
       isSpecific: validateBitName(name),
       isNew: isNewEnough(lastViewedAt, now ?? DateTime.now()),
       isLargeEnough: true, // fullscreen UI
-      isClear: contrast >= 1.5, // AC-03 tinh thần: <4.5 = warn (CI), <1.5 = block
+      isClear: contrast >= 4.5, // [6] WCAG AA — block <4.5:1 (PRD 2.1)
       warningMessage: whiteRatio >= 0.75 && whiteRatio < 0.90
           ? 'AC-03: nền > 10% non-white — chỉ cảnh báo'
           : null,
