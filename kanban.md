@@ -4,7 +4,9 @@
 - [x] **P1-7 phần 2 đợt 1: 18 bits / 5 realm** — +7 bits mới: Nghệ thuật (paintings: Mona Lisa, Đêm đầy sao, Tiếng thét, Cô gái đeo khuyên trân châu) + Lịch sử (figures_vietnam: Hai Bà Trưng, Trần Hưng Đạo, Quang Trung); ảnh AI nền trắng 1024²; `starter_pack_version` 3 — hồ sơ sẵn có TỪ KÍCH HOẠT danh mục mới (AC-22); realm_data thêm music + art — PR #16
 - [x] **P1-6 hoàn chỉnh cho web** — flutter_tts không có bản web (MissingPluginException → im lặng) → `TtsService` facade conditional import: web = Web Speech API (giọng vi ưu tiên, rate 0.8), native = flutter_tts — PR #16
 - [x] Deploy verify webp đối chiếu trực tiếp starter_pack.json (18 ảnh phải nằm đúng trong build) — PR #17
-- [ ] **P1-7 phần 2 (tiếp): 18 → 300 bits** — còn trống: mathematics/anatomy/science/language/literature; mỗi danh mục hướng tới ≥10 bits (Doman); effort từ PRD 9: ~210h content. Cần content creator + editorial review (rủi ro #1 của PRD)
+- [x] **P1-6 phần 2 hoàn thành: audio MP3 ghi sẵn giọng Việt** — 26 MP3 (piper vi_VN-vais1000-medium, tổng 103KB); `AudioService` (just_audio) ưu tiên audio ghi sẵn, lỗi → fallback TTS (AC-28); TTS web unlock trong gesture đầu — PR #18. *Firefox Android không có TTS engine → MP3 là đường chính*
+- [x] **P1-7 phần 2 đợt 2: 26 bits / 6 danh mục** — +8 bits (châu chấu, ong mật, gấu trúc, sư tử, Thái Lan, Trung Quốc, violin, trống); `starter_pack_version` 4 — PR #18
+- [ ] **P1-7 phần 2 (tiếp): 26 → 300 bits** — còn trống: mathematics/anatomy/science/language/literature; mỗi danh mục hướng tới ≥10 bits (Doman); effort từ PRD 9: ~210h content. Cần content creator + editorial review (rủi ro #1 của PRD)
 - [ ] **P1-8 · Single child profile** *(PRD 10 Phase 1)* — MVP chỉ 1 hồ sơ (multi-child là Phase 2)
 - [ ] **P1-10 · Error Handling cơ bản** *(PRD 8)* — tối thiểu AC-42 (ảnh hỏng → placeholder + tên), AC-43 (audio thiếu → silent + log), AC-46 (interrupt → auto-pause resume)
 
