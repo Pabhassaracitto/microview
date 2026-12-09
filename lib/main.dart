@@ -8,6 +8,7 @@ import 'package:microview/core/database/hive_setup.dart';
 import 'package:microview/core/data/seed_data_service.dart';
 import 'package:microview/core/providers/repository_providers.dart';
 import 'package:microview/domain/notification_service.dart';
+import 'package:microview/presentation/screens/home/category_labels.dart';
 
 void main() {
   // Bản release web không hiển thị lỗi runtime (chỉ màn hình trắng/xám).
@@ -80,7 +81,12 @@ class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
       final profileRepo = ref.read(profileRepositoryProvider);
       final profile = profileRepo.getActive();
       if (profile != null && profileRepo.getRemindersEnabled()) {
-        await NotificationService.scheduleReminders(profileRepo.getReminderSlots());
+        // RMND-001 hợp nhất (gateway wire): nhắc PER-CATEGORY — mỗi danh mục
+        // active có 3 slot giờ riêng ( ScheduleScreen chỉnh từng mục).
+        await NotificationService.scheduleRemindersPerCategory(
+          profileRepo.getReminderSlotsByCategory(),
+          categoryLabels: kCategoryLabels,
+        );
       }
     } catch (e) {
       debugPrint('Nhắc lịch lỗi (không chặn): $e');

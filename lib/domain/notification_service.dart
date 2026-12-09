@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
+import 'package:microview/domain/reminder_slot_helper.dart';
 import 'package:timezone/data/latest.dart' as tz;
 import 'package:timezone/timezone.dart' as tz;
 
@@ -8,9 +9,9 @@ import 'package:timezone/timezone.dart' as tz;
 /// không cần network.
 ///
 /// - Web: flutter_local_notifications không có bản web → mọi call no-op.
-/// - MVP: slot giờ là TOÀN CỤC (mặc định 8:00 / 14:00 / 19:00, tùy chỉnh được
-///   qua ScheduleScreen) áp cho tất cả danh mục active — khác PRD "per
-///   category"; ghi chú deviation trong kanban.
+/// - P1-9 phần 2: mỗi danh mục active có slot giờ RIÊNG (mặc định 8:00 / 14:00
+///   / 19:00) qua [scheduleRemindersPerCategory]; [scheduleReminders] (toàn cục)
+///   vẫn giữ cho tương thích và cho các caller chưa chuyển.
 /// - "Bỏ qua hôm nay" (AC-35): cancelAll; lần mở app kế tiếp sẽ tự đặt lại.
 class NotificationService {
   static final FlutterLocalNotificationsPlugin _plugin =
@@ -42,12 +43,7 @@ class NotificationService {
 
   /// ID thông báo ổn định giữa các lần chạy (hashCode của Dart KHÔNG ổn định).
   static int _idForSlot(int slotIndex) {
-    const salt = 'microview_reminder';
-    var sum = 0;
-    for (final c in salt.codeUnits) {
-      sum = (sum * 31 + c) & 0x7FFFFFFF;
-    }
-    return (sum + slotIndex) % 1000000;
+    return stableHash('microview_reminder') + slotIndex;
   }
 
   /// Đặt lại toàn bộ nhắc nhở theo danh sách slot giờ hiện tại.
@@ -55,39 +51,94 @@ class NotificationService {
     if (kIsWeb || !_ready) return;
     try {
       await _plugin.cancelAll();
-      for (var i = 0; i < slotHours.length && i < 3; i++) {
-        final hour = slotHours[i];
-        final now = tz.TZDateTime.now(tz.local);
-        var firstAt =
-            tz.TZDateTime(tz.local, now.year, now.month, now.day, hour);
-        if (!firstAt.isAfter(now)) {
-          firstAt = firstAt.add(const Duration(days: 1));
-        }
-        await _plugin.zonedSchedule(
-          _idForSlot(i),
-          'MicroView — đến giờ học!',
-          'Buổi học Bits số ${i + 1}/3 đang chờ bé ✨',
-          firstAt,
-          const NotificationDetails(
-            android: AndroidNotificationDetails(
-              'session_reminders',
-              'Nhắc buổi học',
-              channelDescription: 'Nhắc 3 buổi học/ngày theo phương pháp Doman',
-              importance: Importance.high,
-              priority: Priority.high,
-            ),
-            iOS: DarwinNotificationDetails(),
-          ),
-          // Lặp lại mỗi ngày cùng giờ.
-          matchDateTimeComponents: DateTimeComponents.time,
-          uiLocalNotificationDateInterpretation:
-              UILocalNotificationDateInterpretation.absoluteTime,
-          androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+      // Chữ ký cũ: danh sách RỖNG nghĩa là "không đặt buổi nào" (đúng hành vi
+      // bản trước) — KHÔNG tự áp mặc định như helper dùng cho per-category.
+      final slots = normalizeReminderSlots(slotHours, fallbackToDefault: false);
+      for (var i = 0; i < slots.length && i < kReminderSlotsPerDay; i++) {
+        await _scheduleOne(
+          id: _idForSlot(i),
+          hour: slots[i],
+          title: 'MicroView — đến giờ học!',
+          body: 'Buổi học Bits số ${i + 1}/3 đang chờ bé ✨',
         );
       }
     } catch (e) {
       debugPrint('scheduleReminders lỗi (không chặn): $e');
     }
+  }
+
+  /// P1-9 phần 2 (PRD 6.5): nhắc nhở PER-CATEGORY.
+  ///
+  /// [slotsByCategory] = categoryId → 3 giờ riêng; [categoryLabels] = categoryId
+  /// → nhãn hiển thị (thiếu nhãn thì dùng luôn categoryId).
+  ///
+  /// - Hủy TOÀN BỘ nhắc cũ trước (bản toàn cục lẫn bản per-category) để chuyển
+  ///   tiếp không bị trùng thông báo, rồi đặt lại theo cấu hình mới.
+  /// - ID ổn định theo (categoryId, slotIndex) qua [reminderNotificationId]
+  ///   — nằm ở miền 1_000_000..1_999_999, tách khỏi ID toàn cục cũ.
+  static Future<void> scheduleRemindersPerCategory(
+    Map<String, List<int>> slotsByCategory, {
+    Map<String, String> categoryLabels = const {},
+  }) async {
+    if (kIsWeb || !_ready) return;
+    try {
+      await _plugin.cancelAll();
+      for (final entry in slotsByCategory.entries) {
+        final categoryId = entry.key;
+        if (categoryId.isEmpty) continue;
+        final slots = normalizeReminderSlots(entry.value);
+        final label = categoryLabels[categoryId] ?? categoryId;
+        for (var i = 0; i < slots.length; i++) {
+          await _scheduleOne(
+            id: reminderNotificationId(categoryId, i),
+            hour: slots[i],
+            title: reminderTitle(label),
+            body: reminderBody(
+              categoryLabel: label,
+              slotIndex: i,
+              totalSlots: slots.length,
+            ),
+          );
+        }
+      }
+    } catch (e) {
+      debugPrint('scheduleRemindersPerCategory lỗi (không chặn): $e');
+    }
+  }
+
+  /// Đặt 1 thông báo lặp lại hằng ngày lúc [hour]:00 (hẹn gần nhất trong tương lai).
+  static Future<void> _scheduleOne({
+    required int id,
+    required int hour,
+    required String title,
+    required String body,
+  }) async {
+    final now = tz.TZDateTime.now(tz.local);
+    var firstAt = tz.TZDateTime(tz.local, now.year, now.month, now.day, hour);
+    if (!firstAt.isAfter(now)) {
+      firstAt = firstAt.add(const Duration(days: 1));
+    }
+    await _plugin.zonedSchedule(
+      id,
+      title,
+      body,
+      firstAt,
+      const NotificationDetails(
+        android: AndroidNotificationDetails(
+          'session_reminders',
+          'Nhắc buổi học',
+          channelDescription: 'Nhắc buổi học/ngày theo phương pháp Doman',
+          importance: Importance.high,
+          priority: Priority.high,
+        ),
+        iOS: DarwinNotificationDetails(),
+      ),
+      // Lặp lại mỗi ngày cùng giờ.
+      matchDateTimeComponents: DateTimeComponents.time,
+      uiLocalNotificationDateInterpretation:
+          UILocalNotificationDateInterpretation.absoluteTime,
+      androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+    );
   }
 
   /// AC-35: "Bỏ qua hôm nay" → hủy nhắc còn lại; lần mở app kế tiếp tự đặt lại.

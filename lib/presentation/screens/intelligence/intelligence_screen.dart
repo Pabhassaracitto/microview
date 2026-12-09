@@ -2,12 +2,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:microview/core/constants/realm_data.dart';
 import 'package:microview/core/providers/repository_providers.dart';
+import 'package:microview/data/repositories/bit_repository.dart';
+import 'package:microview/data/repositories/progress_repository.dart';
 import 'package:microview/presentation/screens/home/category_labels.dart';
 import 'package:microview/presentation/screens/home/home_provider.dart';
 
 /// Intelligence Program View (AC-24, PRD 6.2): parent xem tiến độ Level
 /// Intelligence từng Bit — Level hiện tại (unlock) / 10 + số facts.
-/// AC-25 (parent edit levels) → làm sau (P2).
+/// AC-25: phụ huynh có thể chỉnh level của từng bit.
 class IntelligenceScreen extends ConsumerWidget {
   const IntelligenceScreen({super.key});
 
@@ -47,6 +49,8 @@ class IntelligenceScreen extends ConsumerWidget {
                 const SizedBox(height: 8),
                 ...home.activeCategories.map(
                   (category) => _categorySection(
+                    context,
+                    ref,
                     profile.id,
                     category.categoryId,
                     category.realmId,
@@ -60,11 +64,13 @@ class IntelligenceScreen extends ConsumerWidget {
   }
 
   Widget _categorySection(
+    BuildContext context,
+    WidgetRef ref,
     String childId,
     String categoryId,
     String realmId,
-    dynamic bitRepo,
-    dynamic progressRepo,
+    BitRepository bitRepo,
+    ProgressRepository progressRepo,
   ) {
     final bits = bitRepo.getByCategory(categoryId);
     if (bits.isEmpty) return const SizedBox.shrink();
@@ -98,7 +104,10 @@ class IntelligenceScreen extends ConsumerWidget {
               final level = progress?.currentIntelligenceProgramLevel ?? 1;
               final totalFacts = bit.intelligencePrograms.length;
               final views = progress?.viewCount ?? 0;
-              return Padding(
+              return InkWell(
+                onTap: () => _editLevel(context, ref, progressRepo,
+                    childId, bit.id, bit.nameVi, level),
+                child: Padding(
                 padding: const EdgeInsets.symmetric(vertical: 5),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -141,12 +150,63 @@ class IntelligenceScreen extends ConsumerWidget {
                     ),
                   ],
                 ),
+                ),
               );
             }),
           ],
         ),
       ),
     );
+  }
+
+  Future<void> _editLevel(BuildContext context, WidgetRef ref,
+      ProgressRepository progressRepo, String childId, String bitId,
+      String bitName, int currentLevel) async {
+    var selected = currentLevel.clamp(1, 10);
+    final level = await showDialog<int>(
+      context: context,
+      builder: (dialogContext) => StatefulBuilder(
+        builder: (context, setDialogState) => AlertDialog(
+          title: Text('Chỉnh Level: $bitName'),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text('Level $selected/10'),
+              Slider(
+                value: selected.toDouble(),
+                min: 1,
+                max: 10,
+                divisions: 9,
+                label: '$selected',
+                onChanged: (value) => setDialogState(() => selected = value.round()),
+              ),
+            ],
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext),
+              child: const Text('Hủy'),
+            ),
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, selected),
+              child: const Text('Lưu'),
+            ),
+          ],
+        ),
+      ),
+    );
+    if (level == null || !context.mounted) return;
+    final homeNotifier = ref.read(homeProvider.notifier);
+    try {
+      await progressRepo.setIntelligenceLevel(childId, bitId, level);
+      await homeNotifier.refresh();
+    } catch (_) {
+      if (context.mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('Không thể lưu Level. Vui lòng thử lại.')),
+        );
+      }
+    }
   }
 
   String _realmEmoji(String realmId) {
