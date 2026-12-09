@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:flutter_test/flutter_test.dart';
 import 'package:microview/core/constants/doman_constants.dart';
 import 'package:microview/data/models/bit.dart';
@@ -9,46 +7,32 @@ import 'package:microview/domain/bit_lifecycle_service.dart';
 ///
 /// Phase map (theo `enum BitPhase`): 0-10 🌱 · 11-25 📖 · 26-30 🎓 ·
 /// `retiredAt != null` → ✅ archived.
-
-// === TEMP DEBUG (sẽ xoá) ===
-void tt(String name, dynamic Function() body, {Object? skip}) {
-  tt(name, () async {
-    try {
-      await body();
-    } catch (e) {
-      stdout.writeln('::error ::FAILTEST $name :: $e');
-      rethrow;
-    }
-  }, skip: skip);
-}
-// === END TEMP DEBUG ===
-
 void main() {
   final service = BitLifecycleService();
 
   group('BitLifecycleService.shouldRetire', () {
-    tt('ngưỡng nghỉ hưu 30 views: 29 chưa, 30 thì retire', () {
+    test('ngưỡng nghỉ hưu 30 views: 29 chưa, 30 thì retire', () {
       expect(service.shouldRetire(0), isFalse);
       expect(service.shouldRetire(29), isFalse);
       expect(service.shouldRetire(30), isTrue);
       expect(service.shouldRetire(31), isTrue);
     });
 
-    tt('fastMode: ngưỡng 15 views', () {
+    test('fastMode: ngưỡng 15 views', () {
       expect(service.shouldRetire(14, fastMode: true), isFalse);
       expect(service.shouldRetire(15, fastMode: true), isTrue);
       expect(service.shouldRetire(15), isFalse,
           reason: 'chế độ thường vẫn là 30 views');
     });
 
-    tt('hằng số khớp spec (30 / 15)', () {
+    test('hằng số khớp spec (30 / 15)', () {
       expect(DomanConstants.defaultViewsToRetire, 30);
       expect(DomanConstants.fastLearnerViewsToRetire, 15);
     });
   });
 
   group('BitLifecycleService.getPhase', () {
-    tt('phase map: 0-10 🌱 / 11-25 📖 / 26-30 🎓', () {
+    test('phase map: 0-10 🌱 / 11-25 📖 / 26-30 🎓', () {
       expect(service.getPhase(0, null), BitPhase.newBit);
       expect(service.getPhase(10, null), BitPhase.newBit);
       expect(service.getPhase(11, null), BitPhase.learning);
@@ -57,7 +41,7 @@ void main() {
       expect(service.getPhase(30, null), BitPhase.retiring);
     });
 
-    tt('✅ archived khi retiredAt != null (bit đã nghỉ hưu)', () {
+    test('✅ archived khi retiredAt != null (bit đã nghỉ hưu)', () {
       final retiredAt = DateTime(2026, 1, 1);
       expect(service.getPhase(31, retiredAt), BitPhase.archived);
       expect(service.getPhase(50, retiredAt), BitPhase.archived);
@@ -70,7 +54,7 @@ void main() {
     // archived khi retiredAt != null. Test này kỳ vọng đúng enum doc; hiện
     // code trả `retiring` nên SKIP để CI xanh, chờ cổng quyết sửa code hay sửa
     // comment.
-    tt(
+    test(
       'BUG: getPhase(31, null) theo enum doc là archived (31+)',
       () {
         expect(service.getPhase(31, null), BitPhase.archived);
@@ -80,7 +64,7 @@ void main() {
   });
 
   group('LifecycleSummary', () {
-    tt('total = tổng 4 phase', () {
+    test('total = tổng 4 phase', () {
       const s = LifecycleSummary(
         newCount: 1,
         learningCount: 2,
@@ -90,7 +74,7 @@ void main() {
       expect(s.total, 10);
     });
 
-    tt('needsNewContent: chỉ đúng khi >70% retiring', () {
+    test('needsNewContent: chỉ đúng khi >70% retiring', () {
       const mostlyRetiring = LifecycleSummary(
         newCount: 0,
         learningCount: 0,
