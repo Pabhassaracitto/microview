@@ -1494,5 +1494,245 @@
       }
     ],
     "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "sci_con_sun_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Mặt Trời",
+    "name_en": "The Sun",
+    "image": "assets/bits/science/concepts/sci_con_sun_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_sun_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mặt Trời là ngôi sao gần Trái Đất nhất."
+      },
+      {
+        "level": 2,
+        "fact": "Ánh sáng Mặt Trời mất khoảng 8 phút 20 giây để đến Trái Đất."
+      },
+      {
+        "level": 3,
+        "fact": "Mặt Trời chứa hơn 99% tổng khối lượng của Hệ Mặt Trời."
+      }
+    ],
+    "created_at": "2026-12-09T00:00:00Z"
+  },
+  {
+    "id": "sci_con_earth_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Trái Đất",
+    "name_en": "Earth",
+    "image": "assets/bits/science/concepts/sci_con_earth_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_earth_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trái Đất là hành tinh chúng ta đang sống."
+      },
+      {
+        "level": 2,
+        "fact": "Trái Đất tự quay một vòng quanh trục trong khoảng 24 giờ."
+      },
+      {
+        "level": 3,
+        "fact": "Khoảng 71% bề mặt Trái Đất được nước bao phủ."
+      }
+    ],
+    "created_at": "2026-12-09T00:00:00Z"
+  },
+  {
+    "id": "sci_con_moon_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Mặt Trăng",
+    "name_en": "The Moon",
+    "image": "assets/bits/science/concepts/sci_con_moon_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_moon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mặt Trăng là vệ tinh tự nhiên của Trái Đất."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt Trăng quay một vòng quanh Trái Đất trong khoảng 27 ngày."
+      },
+      {
+        "level": 3,
+        "fact": "Mặt Trăng luôn hướng gần như cùng một mặt về phía Trái Đất."
+      }
+    ],
+    "created_at": "2026-12-09T00:00:00Z"
+  },
+  {
+    "id": "sci_con_rainbow_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Cầu vồng",
+    "name_en": "Rainbow",
+    "image": "assets/bits/science/concepts/sci_con_rainbow_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_rainbow_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cầu vồng có thể xuất hiện khi ánh nắng chiếu qua những giọt nước trong không khí."
+      },
+      {
+        "level": 2,
+        "fact": "Trong giọt nước, ánh sáng bị bẻ cong và tách thành nhiều màu."
+      },
+      {
+        "level": 3,
+        "fact": "Ở cầu vồng chính, màu đỏ nằm phía ngoài còn màu tím nằm phía trong."
+      }
+    ],
+    "created_at": "2026-12-09T00:00:00Z"
+  },
+  {
+    "id": "sci_con_volcano_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Núi lửa",
+    "name_en": "Volcano",
+    "image": "assets/bits/science/concepts/sci_con_volcano_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_volcano_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Núi lửa là nơi đá nóng chảy từ bên trong Trái Đất có thể phun ra ngoài."
+      },
+      {
+        "level": 2,
+        "fact": "Đá nóng chảy trào lên mặt đất được gọi là dung nham."
+      },
+      {
+        "level": 3,
+        "fact": "Dung nham nguội đi và đông cứng có thể tạo thêm đất đá mới."
+      }
+    ],
+    "created_at": "2026-12-09T00:00:00Z"
+  },
+  {
+    "id": "sci_con_seedling_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Hạt đậu nảy mầm",
+    "name_en": "Germinating Bean Seed",
+    "image": "assets/bits/science/concepts/sci_con_seedling_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_seedling_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hạt đậu có thể nảy mầm khi có đủ nước, không khí và độ ấm thích hợp."
+      },
+      {
+        "level": 2,
+        "fact": "Khi hạt đậu nảy mầm, rễ non thường mọc ra trước chồi non."
+      },
+      {
+        "level": 3,
+        "fact": "Lá non dùng ánh sáng để tạo thức ăn cho cây qua quá trình quang hợp."
+      }
+    ],
+    "created_at": "2026-12-09T00:00:00Z"
+  },
+  {
+    "id": "sci_con_butterfly_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Bướm",
+    "name_en": "Butterfly",
+    "image": "assets/bits/science/concepts/sci_con_butterfly_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_butterfly_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bướm bắt đầu vòng đời từ một quả trứng nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Sâu bướm lột xác nhiều lần khi lớn lên."
+      },
+      {
+        "level": 3,
+        "fact": "Trong nhộng, sâu bướm biến đổi thành bướm trưởng thành."
+      }
+    ],
+    "created_at": "2026-12-09T00:00:00Z"
+  },
+  {
+    "id": "sci_con_heart_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Trái tim",
+    "name_en": "The Heart",
+    "image": "assets/bits/science/concepts/sci_con_heart_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_heart_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trái tim là một khối cơ co bóp để đẩy máu đi khắp cơ thể."
+      },
+      {
+        "level": 2,
+        "fact": "Trái tim người có bốn ngăn để nhận và bơm máu."
+      },
+      {
+        "level": 3,
+        "fact": "Nửa phải của tim đưa máu đến phổi còn nửa trái bơm máu giàu ô-xy đi khắp cơ thể."
+      }
+    ],
+    "created_at": "2026-12-09T00:00:00Z"
+  },
+  {
+    "id": "sci_con_magnet_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Nam châm móng ngựa",
+    "name_en": "Horseshoe Magnet",
+    "image": "assets/bits/science/concepts/sci_con_magnet_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_magnet_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nam châm có thể hút một số kim loại như sắt."
+      },
+      {
+        "level": 2,
+        "fact": "Hai cực khác tên của nam châm hút nhau còn hai cực cùng tên đẩy nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Lực hút từ thường mạnh nhất ở hai đầu nam châm, gọi là các cực từ."
+      }
+    ],
+    "created_at": "2026-12-09T00:00:00Z"
+  },
+  {
+    "id": "sci_con_water_cycle_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Vòng tuần hoàn của nước",
+    "name_en": "Water Cycle",
+    "image": "assets/bits/science/concepts/sci_con_water_cycle_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_water_cycle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nước có thể tồn tại ở thể lỏng, thể rắn là băng và thể khí là hơi nước."
+      },
+      {
+        "level": 2,
+        "fact": "Khi được làm ấm, nước lỏng bay hơi và hòa vào không khí."
+      },
+      {
+        "level": 3,
+        "fact": "Hơi nước nguội đi, ngưng tụ thành giọt nhỏ trong mây rồi có thể rơi xuống thành mưa."
+      }
+    ],
+    "created_at": "2026-12-09T00:00:00Z"
   }
 ]
