@@ -5,7 +5,7 @@
 > `arena/f249f525-microview` — nguồn duy nhất về "ai đang làm gì, tới đâu".
 > Tham khảo từ AGENT-SYNC.md của dự án In4Up (cùng owner).
 
-## Kiến trúc luồng công việc
+## Kiến trúc luồng công việc (main TUYẾN TÍNH — PR vào main chỉ --rebase)
 
 ```
 Agent phụ (mỗi session Arena 1 nhánh riêng, tự sinh)
@@ -61,8 +61,8 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | Nhánh | Mã việc | Việc (1 mục tiêu) | Trạng thái | Commit đã push | CI | Chặn bởi |
 |---|---|---|---|---|---|---|
 | `arena/f249f525-microview` (cổng) | — | Điều phối + hợp nhất + nội dung nền (60 bits, P1-1…P1-10) | ✅ đã push | `944a984` | CI 🟢 · Deploy 🟢 | — |
-| `arena/4da42de3-microview` | `RMND-001-PER-CATEGORY` | PACK-1: nhắc per-category (12 test; gateway wire main.dart xong) | ✅ đã nghiệm thu vào cổng | `199db7e` + wire cổng | 🟢 analyze+test (run 48369726897) | — |
-| `arena/75ecb838-microview` | `INTEL-002-EDIT-LEVELS` | PACK-2: parent edit Intelligence Level (AC-25) | ✅ đã nghiệm thu vào cổng | `36243c0`/`4cac787` | 🟢 analyze+test | — |
+| ~~`arena/4da42de3-microview`~~ (đã xóa remote — hấp thụ trọn) | `RMND-001-PER-CATEGORY` | PACK-1: nhắc per-category (12 test; gateway wire main.dart xong) | ✅ đã nghiệm thu vào cổng | `199db7e` + wire cổng | 🟢 analyze+test (run 48369726897) | — |
+| ~~`arena/75ecb838-microview`~~ (đã xóa remote — hấp thụ trọn) | `INTEL-002-EDIT-LEVELS` | PACK-2: parent edit Intelligence Level (AC-25) | ✅ đã nghiệm thu vào cổng | `36243c0`/`4cac787` | 🟢 analyze+test | — |
 | — | `SCI-003-SCIENCE-PACK` | PACK-3: 10 bits Khoa học | 🟡 mới phân công — chờ agent nhận | — | — | — |
 | — | `TEST-004-ENGINE` | PACK-4: unit test engine | 🟡 mới phân công — chờ agent nhận | — | — | — |
 
