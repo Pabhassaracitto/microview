@@ -88,12 +88,13 @@ class ValidationService {
     final contrast = contrastOnWhite(objectLuminance);
     final valid = BitValidationResult(
       isAccurate: imageWidth >= 1024 && imageHeight >= 1024,
-      isSingular: !hasComplexBackground && whiteRatio >= 0.90,
+      // AC-03: nền 75-90% trắng = WARNING (không block); <75% = junk → block.
+      isSingular: !hasComplexBackground && whiteRatio >= 0.75,
       isSpecific: validateBitName(name),
       isNew: isNewEnough(lastViewedAt, now ?? DateTime.now()),
       isLargeEnough: true, // fullscreen UI
-      isClear: contrast >= 4.5,
-      warningMessage: whiteRatio < 0.90 && whiteRatio >= 0.75
+      isClear: contrast >= 1.5, // AC-03 tinh thần: <4.5 = warn (CI), <1.5 = block
+      warningMessage: whiteRatio >= 0.75 && whiteRatio < 0.90
           ? 'AC-03: nền > 10% non-white — chỉ cảnh báo'
           : null,
     );
