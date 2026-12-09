@@ -9,21 +9,38 @@
 ## Quy ước chung đã nhúng trong từng PACK (agent phụ không cần đọc file khác)
 
 - Trả lời user bằng tiếng Việt. Không dùng Linear (đã dừng); GitHub + kanban.md.
-- BẮT BUỘC đọc `docs/project/AGENT-SYNC.md` ở turn đầu — tuân thủ luật.
+- **BƯỚC 0 — KHAI BÁO DANH TÍNH** (mỗi PACK đều có ở đầu): câu báo cáo ĐẦU TIÊN
+  bắt buộc nguyên văn `EM NHẬN <MÃ VIỆC> — nhánh <nhánh-của-em>`. Lý do: cổng
+  đối chiếu nhánh ↔ mã việc khi nghiệm thu; không khai báo đúng ⇒ REJECT bất
+  chấp CI xanh (xem `docs/project/MA-VIEC-KHOP-LENH.md`).
+- Trước khi nhận việc, chạy 2 lệnh kiểm mã trùng (bảng quyết định trong
+  MA-VIEC-KHOP-LENH.md) — có người làm rồi thì KHÔNG nhận.
+- Đọc `docs/project/AGENT-SYNC.md` ở turn đầu — tuân thủ luật liên-agent.
 - CẤM sửa file nam châm xung đột (danh sách trong AGENT-SYNC) — vi phạm ⇒ REJECT.
-- Ghi log: `docs/project/agent-logs/<tên-ngắn>.md` (file RIÊNG của mình) —
-  tạo ngay khi nhận việc với trạng thái `🟡 mới nhận — chưa có commit`, cập nhật
-  mỗi turn khi có commit đã push, đổi `✅ đã push` chỉ khi CI xanh.
+- Ghi log: `docs/project/agent-logs/<tên-ngắn>.md` (file RIÊNG của mình) — tạo
+  ngay khi nhận việc `🟡 mới nhận — chưa có commit`, cập nhật mỗi turn khi có
+  commit đã push, `✅ đã push` chỉ khi CI xanh. Subject commit đầu tiên phải
+  chứa mã việc.
 - Kết thúc: `gh pr create --base arena/f249f525-microview --head <nhánh-của-mình>`.
 
 ---
 
-## PACK-1 · "P1-9P2" — Nhắc nhở per-category (PRD 6.5)
+## PACK-1 · MÃ VIỆC `RMND-001-PER-CATEGORY` — Nhắc nhở per-category (PRD 6.5)
 
 ```
+EM NHẬN RMND-001-PER-CATEGORY — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu — không khai
+báo đúng định dạng thì PR bị REJECT bất chấp CI xanh.)
+
 Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
-Intelligence Bits cho trẻ, deploy web GitHub Pages). Đọc docs/project/AGENT-SYNC.md
-trước khi làm — tuân thủ luật liên-agent.
+Intelligence Bits cho trẻ, deploy web GitHub Pages).
+
+TRƯỚC KHI NHẬN: chạy 2 lệnh kiểm mã trùng (xem MA-VIEC-KHOP-LENH.md):
+  grep 'RMND-001-PER-CATEGORY' docs/project/AGENT-SYNC.md
+  git log --oneline --all --grep='RMND-001-PER-CATEGORY'
+Có 🟡/⏳/🚫 ⇒ KHÔNG nhận. ✅ ⇒ đừng làm lại. Không có dòng ⇒ nhận.
+
+Rồi đọc docs/project/AGENT-SYNC.md — tuân thủ luật liên-agent.
 
 NHIỆM VỤ (P1-9 phần 2): nâng nhắc nhở từ slot giờ TOÀN CỤC thành PER-CATEGORY.
 Hiện trạng: ProfileRepository.getReminderSlots() trả 3 giờ dùng chung;
@@ -41,15 +58,24 @@ Yêu cầu:
    khi hợp nhất — ghi chú rõ trong log phần "CẦN GATEWAY WIRE"), kanban.md,
    pubspec.yaml, starter_pack.json, lib/app.dart.
 5. Thêm ít nhất 2 unit test cho helper slot giờ mới (test/).
-6. Ghi log agent-logs/p19p2.md theo luật AGENT-SYNC; PR vào nhánh cổng
-   arena/f249f525-microview. CI (analyze + test) phải xanh trước khi ghi ✅.
+6. Ghi log agent-logs/rmnd001.md theo luật AGENT-SYNC; subject commit ĐẦU
+   TIÊN phải là "RMND-001-PER-CATEGORY: ..."; PR vào nhánh cổng
+   arena/f249f525-microview. CI (analyze + test) xanh trước khi ghi ✅.
 ```
 
-## PACK-2 · "AC25" — Parent edit Intelligence Levels (PRD 3.3)
+## PACK-2 · MÃ VIỆC `INTEL-002-EDIT-LEVELS` — Parent edit Intelligence Levels (PRD 3.3)
 
 ```
+EM NHẬN INTEL-002-EDIT-LEVELS — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu — không khai
+báo đúng định dạng thì PR bị REJECT bất chấp CI xanh.)
+
+TRƯỚC KHI NHẬN: grep 'INTEL-002-EDIT-LEVELS' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='INTEL-002-EDIT-LEVELS' — có người làm rồi thì
+KHÔNG nhận. Rồi đọc docs/project/AGENT-SYNC.md — tuân thủ luật liên-agent.
+
 Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
-Intelligence Bits). Đọc docs/project/AGENT-SYNC.md trước khi làm.
+Intelligence Bits).
 
 NHIỆM VỤ (AC-25): trong màn "Chương trình thông minh"
 (lib/presentation/screens/intelligence/intelligence_screen.dart — hiện chỉ XEM),
@@ -62,15 +88,23 @@ thêm cho parent CHỈNH SỬA Level Intelligence của từng bit:
    progress → tạo mới).
 4. CẤM sửa: main.dart, lib/app.dart (route đã có), kanban.md, pubspec.yaml,
    starter_pack.json, file của màn Home.
-5. Ghi log agent-logs/ac25.md theo luật AGENT-SYNC; PR vào nhánh cổng
-   arena/f249f525-microview. CI xanh trước khi ghi ✅.
+5. Ghi log agent-logs/intel002.md; subject commit đầu "INTEL-002-EDIT-LEVELS: ...";
+   PR vào nhánh cổng arena/f249f525-microview. CI xanh trước khi ghi ✅.
 ```
 
-## PACK-3 · "SCIENCE10" — Nội dung 10 bits Khoa học (pack riêng, không đụng JSON chính)
+## PACK-3 · MÃ VIỆC `SCI-003-SCIENCE-PACK` — Nội dung 10 bits Khoa học (pack riêng)
 
 ```
+EM NHẬN SCI-003-SCIENCE-PACK — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu — không khai
+báo đúng định dạng thì PR bị REJECT bất chấp CI xanh.)
+
+TRƯỚC KHI NHẬN: grep 'SCI-003-SCIENCE-PACK' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='SCI-003-SCIENCE-PACK' — có người làm rồi thì
+KHÔNG nhận. Rồi đọc docs/project/AGENT-SYNC.md — tuân thủ luật liên-agent.
+
 Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
-Intelligence Bits). Đọc docs/project/AGENT-SYNC.md trước khi làm.
+Intelligence Bits).
 
 NHIỆM VỤ (P1-7 — pack nội dung mới): tạo 10 Bits realm "science" chất lượng
 cao theo đúng phương pháp Doman.
@@ -92,15 +126,23 @@ cao theo đúng phương pháp Doman.
 6. Chạy python3 scripts/validate_flashcards.py sẽ chưa thấy pack riêng — tự
    viết script check nhỏ cho pack của mình (JSON valid + đủ ảnh + tên không
    trùng starter_pack) vào scripts/agent_check_science.py và chạy pass.
-7. Ghi log agent-logs/science10.md theo luật AGENT-SYNC; PR vào nhánh cổng
-   arena/f249f525-microview. CI xanh trước khi ghi ✅.
+7. Ghi log agent-logs/sci003.md; subject commit đầu "SCI-003-SCIENCE-PACK: ...";
+   PR vào nhánh cổng arena/f249f525-microview. CI xanh trước khi ghi ✅.
 ```
 
-## PACK-4 · "TESTS" — Bao phủ unit test engine & lifecycle
+## PACK-4 · MÃ VIỆC `TEST-004-ENGINE` — Bao phủ unit test engine & lifecycle
 
 ```
+EM NHẬN TEST-004-ENGINE — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu — không khai
+báo đúng định dạng thì PR bị REJECT bất chấp CI xanh.)
+
+TRƯỚC KHI NHẬN: grep 'TEST-004-ENGINE' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='TEST-004-ENGINE' — có người làm rồi thì
+KHÔNG nhận. Rồi đọc docs/project/AGENT-SYNC.md — tuân thủ luật liên-agent.
+
 Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
-Intelligence Bits). Đọc docs/project/AGENT-SYNC.md trước khi làm.
+Intelligence Bits).
 
 NHIỆM VỤ: tăng bao phủ unit test cho phần engine/lifecycle (hiện chỉ có
 widget_test smoke + validation_service_test):
@@ -116,13 +158,16 @@ widget_test smoke + validation_service_test):
 4. KHÔNG sửa bất kỳ file lib/ nào — chỉ thêm test/. Nếu test phát hiện BUG
    thật: KHÔNG sửa code — ghi rõ vào log phần "PHÁT HIỆN BUG" (kèm file +
    hành vi kỳ vọng vs thực tế) để gateway quyết.
-5. Ghi log agent-logs/tests.md theo luật AGENT-SYNC; PR vào nhánh cổng
-   arena/f249f525-microview. CI xanh trước khi ghi ✅.
+5. Ghi log agent-logs/test004.md; subject commit đầu "TEST-004-ENGINE: ...";
+   PR vào nhánh cổng arena/f249f525-microview. CI xanh trước khi ghi ✅.
 ```
 
 ## Sau khi agent phụ xong — quy trình nghiệm thu của cổng (tham chiếu owner)
 
-1. `gh pr list --base arena/f249f525-microview` → review PR từng agent.
+1. `gh pr list --base arena/f249f525-microview` → review PR từng agent —
+   đối chiếu mã việc (Bước 0 + subject commit đầu + log) ↔ nhánh, theo
+   `docs/project/MA-VIEC-KHOP-LENH.md` mục 4.
 2. Cổng merge PR → hợp nhất (pack nội dung → starter_pack.json + synth audio
    + version bump; wire main.dart nếu pack cần) → CI đầy đủ → deploy web.
-3. Cổng cập nhật AGENT-SYNC + kanban + comment nghiệm thu trên PR.
+3. Cổng cập nhật AGENT-SYNC (đổi ✅ + SHA + CI run) + kanban + comment
+   nghiệm thu trên PR. Chống nhiễu: quét nhánh stale 48h ⇒ 😴.
