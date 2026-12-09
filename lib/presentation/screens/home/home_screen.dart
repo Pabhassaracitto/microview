@@ -13,6 +13,7 @@ const Map<String, String> _kCategoryLabels = {
   'countries_asia': 'Quốc gia châu Á',
   'instruments': 'Nhạc cụ',
   'paintings': 'Tác phẩm hội họa',
+  'figures_vietnam': 'Nhân vật lịch sử Việt Nam',
 };
 
 class HomeScreen extends ConsumerWidget {

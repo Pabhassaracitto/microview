@@ -65,9 +65,10 @@ class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
     //    legacy (ảnh URL mạng chết) rồi nạp lại — máy user tự chữa lành.
     try {
       final bitRepo = ref.read(bitRepositoryProvider);
+      final profileRepo = ref.read(profileRepositoryProvider);
       final seedService = SeedDataService(bitRepo);
-      await seedService.ensureSeeded();
-      await seedService.seedProfileIfEmpty(ref.read(profileRepositoryProvider));
+      await seedService.ensureSeeded(profileRepo);
+      await seedService.seedProfileIfEmpty(profileRepo);
     } catch (e, s) {
       debugPrint('Seed lỗi (không chặn): $e\n$s');
       SeedDataService.lastError ??= '$e';

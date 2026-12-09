@@ -40,5 +40,19 @@ const List<RealmInfo> kAllRealms = [
     availableInMvp: true,
     defaultCategories: ['Châu lục', 'Quốc kỳ', 'Núi sông'],
   ),
+  RealmInfo(
+    id: RealmId.music,
+    nameVi: 'Âm nhạc',
+    emoji: '🎵',
+    availableInMvp: true,
+    defaultCategories: ['Nhạc cụ'],
+  ),
+  RealmInfo(
+    id: RealmId.art,
+    nameVi: 'Nghệ thuật',
+    emoji: '🎨',
+    availableInMvp: true,
+    defaultCategories: ['Tác phẩm hội họa'],
+  ),
   // ... Các realm khác có thể thêm sau dựa trên PRD
 ];
