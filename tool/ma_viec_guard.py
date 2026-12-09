@@ -36,7 +36,10 @@ CODE_STRICT = re.compile(r"^[A-Z]{2,10}-\d{3}-[A-Z0-9-]+$")
 CODE_LOOSE = re.compile(r"(?<![\w/@-])([A-Za-z]{2,10}-\d{1,4}-[A-Za-z0-9\-]{1,40})")
 PACK_TITLE = re.compile(r"^## PACK-\d+ · MÃ VIỆC `([A-Za-z0-9-]+)`", re.M)
 DECL = re.compile(r"EM NHẬN ([A-Za-z0-9-]+) — nhánh (\S+)")
-TABLE_CODE = re.compile(r"^\|\s*(?:`arena/[^`]*`|—)\s*\|\s*`([A-Za-z0-9-]+)`\s*\|", re.M)
+TABLE_CODE = re.compile(
+    r"^\|\s*(?:~{2}`arena/[^`]*`~{2}|`arena/[^`]*`|—)[^|]*\|\s*`([A-Za-z0-9-]+)`\s*\|",
+    re.M,
+)
 
 errors = []
 
