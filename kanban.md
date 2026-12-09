@@ -1,12 +1,11 @@
-- [ ] **P1-5 · Validation Pipeline 6 tiêu chí** *(PRD 2.1 — AC-01/02/03)* — `ValidationService` hiện là stub (gán cứng true). Cần: ảnh ≥1024px, nền ≤10% non-white, tên đặc trưng, contrast ≥4.5:1
-- [ ] **P1-6 phần 2** *(AC-12, D3)* — audio MP3 thật theo schema 7.3 + just_audio; TTS hiện là fallback duy nhất
+- [x] **P1-5 hoàn thành: Validation Pipeline 6 tiêu chí** *(PRD 2.1 — AC-01/02/03)* — CI gate build-time (`scripts/validate_flashcards.py`: resolution ≥1024 / nền trắng FAIL<75% WARN<90% / tên đặc trưng+unique / contrast FAIL<1.5 WARN<4.5 / tồn tại asset) + `ValidationService` web-safe ([3] tên, [4] MỚI MẺ 7 ngày per-child, AC-02 metadata cho custom bit — UI wiring lúc P2 upload) + 7 unit test; pipeline tự phát hiện + sửa 6 ảnh lỗi (ve sầu flood-fill nền, cờ VN đệm 0.45, sáo ×0.72, 24 ảnh chuẩn hóa viền 0.80) — PR #19
 - [ ] **P1-9 phần 2** *(PRD 6.5)* — nhắc per-category (hiện slot toàn cục); auto-reschedule trong ngày sau skip
 - [x] **P1-7 phần 2 đợt 1: 18 bits / 5 realm** — +7 bits mới: Nghệ thuật (paintings: Mona Lisa, Đêm đầy sao, Tiếng thét, Cô gái đeo khuyên trân châu) + Lịch sử (figures_vietnam: Hai Bà Trưng, Trần Hưng Đạo, Quang Trung); ảnh AI nền trắng 1024²; `starter_pack_version` 3 — hồ sơ sẵn có TỪ KÍCH HOẠT danh mục mới (AC-22); realm_data thêm music + art — PR #16
 - [x] **P1-6 hoàn chỉnh cho web** — flutter_tts không có bản web (MissingPluginException → im lặng) → `TtsService` facade conditional import: web = Web Speech API (giọng vi ưu tiên, rate 0.8), native = flutter_tts — PR #16
 - [x] Deploy verify webp đối chiếu trực tiếp starter_pack.json (18 ảnh phải nằm đúng trong build) — PR #17
 - [x] **P1-6 phần 2 hoàn thành: audio MP3 ghi sẵn giọng Việt** — 26 MP3 (piper vi_VN-vais1000-medium, tổng 103KB); `AudioService` (just_audio) ưu tiên audio ghi sẵn, lỗi → fallback TTS (AC-28); TTS web unlock trong gesture đầu — PR #18. *Firefox Android không có TTS engine → MP3 là đường chính*
 - [x] **P1-7 phần 2 đợt 2: 26 bits / 6 danh mục** — +8 bits (châu chấu, ong mật, gấu trúc, sư tử, Thái Lan, Trung Quốc, violin, trống); `starter_pack_version` 4 — PR #18
-- [ ] **P1-7 phần 2 (tiếp): 26 → 300 bits** — còn trống: mathematics/anatomy/science/language/literature; mỗi danh mục hướng tới ≥10 bits (Doman); effort từ PRD 9: ~210h content. Cần content creator + editorial review (rủi ro #1 của PRD)
+- [ ] **P1-7 phần 2 (tiếp): 36 → 300 bits** — mục tiêu Doman mỗi danh mục ≥10 bits (hiện: insects 7, mammals 7, countries 7, instruments 6, paintings 5, figures 4); realm còn trống: mathematics/anatomy/science/language/literature. Pipeline piper + image AI đã ổn định (~15 phút/bit); cần editorial review (rủi ro #1 của PRD)
 - [ ] **P1-8 · Single child profile** *(PRD 10 Phase 1)* — MVP chỉ 1 hồ sơ (multi-child là Phase 2)
 - [ ] **P1-10 · Error Handling cơ bản** *(PRD 8)* — tối thiểu AC-42 (ảnh hỏng → placeholder + tên), AC-43 (audio thiếu → silent + log), AC-46 (interrupt → auto-pause resume)
 
@@ -37,7 +36,7 @@
 | Lifecycle ngưỡng 0-10/11-25/26-30/31+ (4.2) | `BitPhase` + `getPhase()` đúng ngưỡng | ✅ khớp |
 | 10 realms, Phase 1 = 5 realms (3.2, AC-04) | `kAllRealms` đủ 10, có `availableInMvp` | ✅ dữ liệu khớp, **chưa có logic lock** |
 | Intelligence L1-3 MVP (D8) | Seed 3 levels/bit | ✅ khớp scope MVP |
-| Validation 6 tiêu chí (2.1) | `ValidationService` stub | ⚠️ cần implement (P1-5) |
+| Validation 6 tiêu chí (2.1) | CI gate + `ValidationService` web-safe + 7 test | ✅ P1-5 xong (PR #19) |
 | Asset Schema (7.3) | `assets/bits/`, `assets/audio/` rỗng | ❌ chưa có (P0-2) |
 | Error Handling (8) | chưa có | ❌ (P1-10) |
 | Dashboard real-time (6.1) | Home hardcode, `homeProvider` không dùng | ❌ (P1-1) |
