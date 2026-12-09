@@ -1,0 +1,22 @@
+name: ZZDebug
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - name: Test expanded + fail lines
+        run: |
+          set +e
+          flutter test --reporter expanded > /tmp/t.log 2>&1
+          code=$?
+          echo "EXITCODE=$code"
+          grep -nE '\[E\]|Failed to load|Expected:|Actual:|Which:|The following|TimeoutException' /tmp/t.log | head -150 | while IFS= read -r l; do
+            echo "::error ::$l"
+          done
+          exit $code

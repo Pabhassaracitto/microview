@@ -14,20 +14,6 @@ import 'package:microview/data/repositories/progress_repository.dart';
 /// add/add khi cổng hợp nhất; nội dung vẫn đúng phạm vi PACK-4.
 ///
 /// Hive tạm (thư mục temp) giống `widget_test.dart`.
-
-// === TEMP DEBUG (sẽ xoá) ===
-void tt(String name, dynamic Function() body, {Object? skip}) {
-  tt(name, () async {
-    try {
-      await body();
-    } catch (e) {
-      stdout.writeln('::error ::FAILTEST $name :: $e');
-      rethrow;
-    }
-  }, skip: skip);
-}
-// === END TEMP DEBUG ===
-
 void main() {
   late ProgressRepository repo;
 
@@ -53,7 +39,7 @@ void main() {
   });
 
   group('ProgressRepository.recordView', () {
-    tt('lần đầu: viewCount = 1, lastViewedAt gần thời điểm gọi', () async {
+    test('lần đầu: viewCount = 1, lastViewedAt gần thời điểm gọi', () async {
       await repo.recordView('child_1', 'bit_a');
 
       final p = repo.getForBit('child_1', 'bit_a')!;
@@ -66,7 +52,7 @@ void main() {
       );
     });
 
-    tt('viewCount tăng dần + lastViewedAt cập nhật', () async {
+    test('viewCount tăng dần + lastViewedAt cập nhật', () async {
       await repo.recordView('child_1', 'bit_a');
       final first = repo.getForBit('child_1', 'bit_a')!.lastViewedAt;
 
@@ -78,7 +64,7 @@ void main() {
       expect(second.lastViewedAt.isAfter(first), isTrue);
     });
 
-    tt('mỗi (child, bit) một bản ghi riêng', () async {
+    test('mỗi (child, bit) một bản ghi riêng', () async {
       await repo.recordView('child_1', 'bit_a');
       await repo.recordView('child_1', 'bit_b');
       await repo.recordView('child_2', 'bit_a');
@@ -92,21 +78,21 @@ void main() {
   });
 
   group('ProgressRepository — nghỉ hưu (30 views)', () {
-    tt('29 views: chưa nghỉ hưu', () async {
+    test('29 views: chưa nghỉ hưu', () async {
       await recordViews(repo, 'child_1', 'bit_a', 29);
       final p = repo.getForBit('child_1', 'bit_a')!;
       expect(p.viewCount, 29);
       expect(p.retiredAt, isNull);
     });
 
-    tt('30 views: nghỉ hưu (retiredAt != null)', () async {
+    test('30 views: nghỉ hưu (retiredAt != null)', () async {
       await recordViews(repo, 'child_1', 'bit_a', 30);
       final p = repo.getForBit('child_1', 'bit_a')!;
       expect(p.viewCount, 30);
       expect(p.retiredAt, isNotNull);
     });
 
-    tt('retiredAt chỉ ghi 1 lần — view 31, 32 không ghi đè', () async {
+    test('retiredAt chỉ ghi 1 lần — view 31, 32 không ghi đè', () async {
       await recordViews(repo, 'child_1', 'bit_a', 30);
       final retiredAt = repo.getForBit('child_1', 'bit_a')!.retiredAt;
       expect(retiredAt, isNotNull);
@@ -123,7 +109,7 @@ void main() {
       );
     });
 
-    tt('takePendingRetirements: trả bit vừa nghỉ hưu rồi xóa hàng đợi', () async {
+    test('takePendingRetirements: trả bit vừa nghỉ hưu rồi xóa hàng đợi', () async {
       await recordViews(repo, 'child_1', 'bit_a', 31);
 
       final pending = repo.takePendingRetirements('child_1');
@@ -135,7 +121,7 @@ void main() {
           reason: 'takePendingRetirements phải xóa hàng đợi');
     });
 
-    tt('getNeedingRetirement: bit đủ 30 views nhưng retiredAt còn null', () async {
+    test('getNeedingRetirement: bit đủ 30 views nhưng retiredAt còn null', () async {
       await Hive.box<ChildBitProgress>(HiveSetup.progressBox).put(
         'child_1_bit_x',
         ChildBitProgress(
@@ -161,7 +147,7 @@ void main() {
   });
 
   group('ProgressRepository.extendRetirement', () {
-    tt('hủy nghỉ hưu: retiredAt = null, viewCount về 20', () async {
+    test('hủy nghỉ hưu: retiredAt = null, viewCount về 20', () async {
       await recordViews(repo, 'child_1', 'bit_a', 30);
       expect(repo.getForBit('child_1', 'bit_a')!.retiredAt, isNotNull);
 
@@ -172,7 +158,7 @@ void main() {
       expect(p.viewCount, 20);
     });
 
-    tt('viewCount <= 20: giữ nguyên viewCount', () async {
+    test('viewCount <= 20: giữ nguyên viewCount', () async {
       await recordViews(repo, 'child_1', 'bit_a', 15);
 
       await repo.extendRetirement('child_1', 'bit_a');
@@ -182,12 +168,12 @@ void main() {
       expect(p.retiredAt, isNull);
     });
 
-    tt('bit chưa có tiến độ: no-op, không throw', () async {
+    test('bit chưa có tiến độ: no-op, không throw', () async {
       await repo.extendRetirement('child_1', 'missing');
       expect(repo.getForBit('child_1', 'missing'), isNull);
     });
 
-    tt('học thêm 10 lượt sau extendRetirement → nghỉ hưu lại', () async {
+    test('học thêm 10 lượt sau extendRetirement → nghỉ hưu lại', () async {
       await recordViews(repo, 'child_1', 'bit_a', 30);
       // Dọn hàng đợi pending của lần nghỉ hưu đầu (extendRetirement không tự
       // dọn — xem log mục PHÁT HIỆN BUG).
@@ -206,7 +192,7 @@ void main() {
   });
 
   group('ProgressRepository.unlockNextIntelligenceLevel', () {
-    tt('1 → 10 dần, trần 10', () async {
+    test('1 → 10 dần, trần 10', () async {
       await repo.recordView('child_1', 'bit_a');
       expect(repo.getForBit('child_1', 'bit_a')!.currentIntelligenceProgramLevel, 1);
 
@@ -224,13 +210,13 @@ void main() {
       expect(repo.getForBit('child_1', 'bit_a')!.currentIntelligenceProgramLevel, 10);
     });
 
-    tt('bit chưa có tiến độ: trả 0', () async {
+    test('bit chưa có tiến độ: trả 0', () async {
       expect(await repo.unlockNextIntelligenceLevel('child_1', 'missing'), 0);
     });
   });
 
   group('ProgressRepository — helper còn lại', () {
-    tt('getReintroducible: chỉ bit nghỉ hưu quá 30 ngày', () async {
+    test('getReintroducible: chỉ bit nghỉ hưu quá 30 ngày', () async {
       final now = DateTime.now();
       await Hive.box<ChildBitProgress>(HiveSetup.progressBox).put(
         'child_1_old',
@@ -257,7 +243,7 @@ void main() {
       expect(reintroducible.single.bitId, 'old');
     });
 
-    tt('getSummary: đếm đúng 4 phase', () {
+    test('getSummary: đếm đúng 4 phase', () {
       final summary = repo.getSummary([
         ChildBitProgress(
           childId: 'c',
