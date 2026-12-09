@@ -5,7 +5,6 @@ import 'package:hive_flutter/hive_flutter.dart';
 import 'package:microview/core/database/hive_setup.dart';
 import 'package:microview/data/models/child_bit_progress.dart';
 import 'package:microview/data/repositories/progress_repository.dart';
-import 'package:microview/domain/bit_lifecycle_service.dart';
 
 /// Unit test cho `ProgressRepository` — phần lifecycle (PACK-4 / TEST-004-ENGINE).
 ///
@@ -176,6 +175,10 @@ void main() {
 
     test('học thêm 10 lượt sau extendRetirement → nghỉ hưu lại', () async {
       await recordViews(repo, 'child_1', 'bit_a', 30);
+      // Dọn hàng đợi pending của lần nghỉ hưu đầu (extendRetirement không tự
+      // dọn — xem log mục PHÁT HIỆN BUG).
+      expect(repo.takePendingRetirements('child_1').single.bitId, 'bit_a');
+
       await repo.extendRetirement('child_1', 'bit_a');
       expect(repo.getForBit('child_1', 'bit_a')!.viewCount, 20);
 
