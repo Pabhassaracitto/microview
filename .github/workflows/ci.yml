@@ -46,6 +46,11 @@ jobs:
           print(f"OK: {len(bits)} bits hợp lệ, asset + audio coverage đủ")
           PY
 
+      - name: Validate chất lượng flashcard (PRD 2.1)
+        run: |
+          pip3 install --quiet pillow || pip3 install --quiet --break-system-packages pillow
+          python3 scripts/validate_flashcards.py
+
       - uses: subosito/flutter-action@v2
         with:
           channel: stable

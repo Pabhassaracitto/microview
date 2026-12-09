@@ -678,5 +678,245 @@
       }
     ],
     "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_dragonfly_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Chuồn chuồn",
+    "name_en": "Dragonfly",
+    "image": "assets/bits/biology/insects/bio_insect_dragonfly_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_dragonfly_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chuồn chuồn có 4 cánh trong suốt và bay rất nhanh"
+      },
+      {
+        "level": 2,
+        "fact": "Mắt chuồn chuồn rất to, nhìn được gần như mọi hướng"
+      },
+      {
+        "level": 3,
+        "fact": "Ưa trùng chuồn chuồn sống dưới nước có thể nhiều năm trước khi bay lên"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_ant_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Kiến",
+    "name_en": "Ant",
+    "image": "assets/bits/biology/insects/bio_insect_ant_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_ant_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kiến sống theo đàn trong tổ dưới đất"
+      },
+      {
+        "level": 2,
+        "fact": "Một tổ kiến có thể có hàng trăm nghìn con"
+      },
+      {
+        "level": 3,
+        "fact": "Kiến nâng được vật nặng gấp hàng chục lần cơ thể mình"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_kangaroo_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Chuột túi",
+    "name_en": "Kangaroo",
+    "image": "assets/bits/biology/mammals/bio_mammal_kangaroo_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_kangaroo_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chuột túi mẹ có túi da để nuôi con nhỏ"
+      },
+      {
+        "level": 2,
+        "fact": "Chuột túi nhảy rất xa bằng hai chân sau khỏe mạnh"
+      },
+      {
+        "level": 3,
+        "fact": "Chuột túi sống ở Úc và ăn cỏ"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_dolphin_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Cá heo",
+    "name_en": "Dolphin",
+    "image": "assets/bits/biology/mammals/bio_mammal_dolphin_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_dolphin_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá heo rất thông minh và bơi theo đàn ở biển"
+      },
+      {
+        "level": 2,
+        "fact": "Cá heo 'trò chuyện' bằng tiếng kêu và tiếng lách nhấp nhô"
+      },
+      {
+        "level": 3,
+        "fact": "Cá heo thở bằng lỗ thở ở trên đỉnh đầu"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "geo_country_singapore_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Singapore",
+    "name_en": "Singapore",
+    "image": "assets/bits/geography/countries_asia/geo_country_singapore_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_singapore_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Singapore là quốc đảo nhỏ ở Đông Nam Á"
+      },
+      {
+        "level": 2,
+        "fact": "Thành phố Singapore vừa là thủ đô vừa là cảng biển lớn"
+      },
+      {
+        "level": 3,
+        "fact": "Singapore nổi tiếng sạch sẽ và có vườn chim Gardens by the Bay rực rỡ"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "geo_country_india_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Ấn Độ",
+    "name_en": "India",
+    "image": "assets/bits/geography/countries_asia/geo_country_india_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_india_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ấn Độ là một trong những nước đông dân nhất thế giới"
+      },
+      {
+        "level": 2,
+        "fact": "Thủ đô của Ấn Độ là New Delhi"
+      },
+      {
+        "level": 3,
+        "fact": "Sông Hằng là dòng sông thiêng của người dân Ấn Độ"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_flute_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Sáo Flute",
+    "name_en": "Flute",
+    "image": "assets/bits/music/instruments/mus_instrument_flute_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_flute_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sáo flute là ống kim loại có lỗ, chơi bằng cách thổi hơi"
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi bấm vào các phím trên ống để đổi cao độ âm thanh"
+      },
+      {
+        "level": 3,
+        "fact": "Sáo là một trong những nhạc cụ cổ xưa nhất của nhân loại"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_trumpet_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Kèn Trumpet",
+    "name_en": "Trumpet",
+    "image": "assets/bits/music/instruments/mus_instrument_trumpet_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_trumpet_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kèn trumpet làm bằng đồng sáng vàng, có 3 phím bấm"
+      },
+      {
+        "level": 2,
+        "fact": "Tiếng kèn tạo ra từ đôi môi người chơi rung động trong miệng kèn"
+      },
+      {
+        "level": 3,
+        "fact": "Trumpet là nhạc cụ đồng có cao độ cao nhất trong dàn nhạc"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "art_paint_lastsupper_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Bữa tối cuối cùng",
+    "name_en": "The Last Supper",
+    "image": "assets/bits/art/paintings/art_paint_lastsupper_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_lastsupper_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "'Bữa tối cuối cùng' là bức tranh nổi tiếng của Leonardo da Vinci"
+      },
+      {
+        "level": 2,
+        "fact": "Tranh vẽ bữa ăn cuối cùng của Chúa Giêsu cùng 12 môn đồ"
+      },
+      {
+        "level": 3,
+        "fact": "Tranh được vẽ trực tiếp trên tường của tu viện tại thành phố Milan, Ý"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "his_fig_leloi_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Vua Lê Lợi",
+    "name_en": "King Le Loi",
+    "image": "assets/bits/history/figures_vietnam/his_fig_leloi_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_leloi_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lê Lợi là người lãnh đạo khởi nghĩa Lam Sơn đánh đuổi giặc Minh"
+      },
+      {
+        "level": 2,
+        "fact": "Sau chiến thắng, Lê Lợi trở thành vua đầu tiên của triều Lê"
+      },
+      {
+        "level": 3,
+        "fact": "Truyền thuyết trả gươm ở Hồ Gươm gắn với vua Lê Lợi"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
   }
 ]
