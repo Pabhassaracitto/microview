@@ -41,12 +41,23 @@ git log --oneline --all --grep='<MÃ VIỆC>'
 
 **Bảng quyết định nhận việc:**
 
-| Kết quả grep | Ý nghĩa | Hành động |
+| Kết quả grep / dòng bảng | Ý nghĩa | Hành động |
 |---|---|---|
 | Không có dòng ở đâu cả | Việc còn trống | **NHẬN** |
-| 🟡 mới nhận / ⏳ đang làm / 🚫 bị chặn | Đã có người làm | **KHÔNG nhận** |
+| 🟡 **chờ agent nhận** (cổng vừa phân công, CHƯA ai nhận) | Việc đang được GIAO — còn trống | **NHẬN** — khai Bước 0 rồi bắt đầu |
+| ⏳ đã có thợ nhận — đang làm / 🚫 bị chặn | Đã có người làm | **KHÔNG nhận** |
 | ✅ đã push (CI xanh) | Đã xong | **Đừng làm lại** |
 | 😴 im lặng quá 24h | Bỏ dở | **Nhận lại được** (ghi đè dòng, giữ mã) |
+
+> ⚠️ Bài học SCI-003 (2026-12-03): thợ đọc thấy `🟡 mới phân công — chờ agent
+> nhận` rồi tự rút khai báo vì hiểu bảng cũ ("🟡 = không nhận"). SAI — 🟡 có 2
+> nghĩa, dòng `chờ agent nhận` nghĩa là **NHẬN được ngay**. Thợ tự rút khai
+> báo vì lý do này ⇒ cổng xác nhận khai báo cũ vẫn có hiệu lực, không cần
+> khai lại.
+
+**Thứ tự đúng:** Bước 0 khai báo TRƯỚC, rồi mới chạy 2 lệnh kiểm — khai trước
+kiểm là **ĐÚNG** giao thức (mục 2 đã quy định khai trước cả khi đọc
+AGENT-SYNC), KHÔNG phải "sai thứ tự".
 
 ## 4. Quy trình đóng việc (CHỈ CỔNG được làm — agent phụ không mở/đóng nhánh)
 
@@ -60,8 +71,18 @@ git log --oneline --all --grep='<MÃ VIỆC>'
    hoặc quá 48h không hoạt động ⇒ cổng ghi `😴/✅` vào AGENT-SYNC rồi **xóa
    nhánh remote** (`git push origin --delete <nhánh>`). PR stale đã nằm trọn
    trong nhánh cổng ⇒ đóng.
+   **Thứ tự bắt buộc (bài học MicroGems):** ghi trạng thái ✅/😴 vào
+   AGENT-SYNC **TRƯỚC**, xoá nhánh **SAU** — xoá trước là mất dấu vết duy nhất
+   chứng minh nhánh từng tồn tại. TRƯỚC khi xoá nhánh stale còn phải **đối
+   chiếu khai báo nhánh trong log thợ ↔ nhánh thật** (guard phép [6]):
+   "stale 48h" một mình không phân biệt được *thợ đã push nhưng chưa khai* với
+   *đã khai nhưng quên push* — xoá nhầm là mất việc thật.
 4. Mọi thay đổi trạng thái bảng AGENT-SYNC **chỉ do cổng ghi** — agent phụ
    chỉ ghi file log của mình.
+5. Tự kiểm cổng: `python3 tool/test_ma_viec_guard.py` — 12 ca phá (kế thừa
+   MicroGems), chạy TRƯỚC guard trong CI. Cổng đổi phép kiểm nào phải chạy
+   12 ca trước khi push. Số hiệu phép kiểm [1]–[6] khóa chặt với MicroGems;
+   thêm phép [7]+ phải báo nhau để dãy số không lệch.
 
 ## 5. MAIN LUÔN TUYẾN TÍNH (quy tắc cứng — 2026-12-09)
 
@@ -75,3 +96,12 @@ git log --oneline --all --grep='<MÃ VIỆC>'
   delta commit, nội dung main == nội dung nhánh cổng (đối chiếu bằng diff).
 - Kiểm nhanh tuyến tính: `git log origin/main --oneline --graph` — phải là
   một cột `*` duy nhất, không có `|\`.
+- **Quy trình bắt buộc trước khi merge PR cổng→main (bài học PR #31/#32,
+  2026-12-03):** GitHub rebase-merge luôn tạo SHA mới trên main ⇒ cổng luôn
+  lệch lịch sử dù nội dung trùng khớp ⇒ PR sẽ báo
+  `mergeable: CONFLICTING` — đó là trạng thái BÌNH THƯỜNG, không phải xung
+  đột thật (kiểm: `git merge-tree --write-tree origin/main HEAD` = sạch).
+  Cách xử lý trước mỗi lần merge:
+  `git fetch origin main && git rebase origin/main && git push --force-with-lease`
+  — các commit đã replay lên main sẽ tự bị skip theo patch-id; chỉ delta thật
+  còn lại. Sau đó PR mergeable=true, mới chạy `gh pr merge --rebase`.
