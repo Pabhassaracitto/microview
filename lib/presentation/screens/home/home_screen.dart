@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:microview/core/constants/realm_data.dart';
 import 'package:microview/core/data/seed_data_service.dart';
 import 'package:microview/data/models/session_config.dart';
+import 'package:microview/domain/tts_service.dart';
 import 'package:microview/domain/session_engine.dart';
 import 'package:microview/presentation/screens/home/home_provider.dart';
 
@@ -310,6 +311,8 @@ class HomeScreen extends ConsumerWidget {
 
   Future<void> _startSession(BuildContext context, WidgetRef ref,
       {String? onlyCategoryId}) async {
+    // Web Speech API cần user activation: mở khóa TTS trong chính gesture tap.
+    await TtsService.unlock();
     final notifier = ref.read(homeProvider.notifier);
     final plan = await notifier.prepareSession(onlyCategoryId: onlyCategoryId);
     final profile = plan == null ? null : ref.read(homeProvider).activeProfile;

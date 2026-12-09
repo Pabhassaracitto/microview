@@ -44,13 +44,16 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, glob
-          need = {b['image'] for b in json.load(open('assets/data/starter_pack.json'))}
-          bundled = set(glob.glob('build/web/assets/**/*.webp', recursive=True))
+          bits = json.load(open('assets/data/starter_pack.json'))
+          need = {b['image'] for b in bits}
+          need |= {b['audio_vi'] for b in bits if b.get('audio_vi')}
+          bundled = set(glob.glob('build/web/assets/**/*.webp', recursive=True)) | \
+                    set(glob.glob('build/web/assets/**/*.mp3', recursive=True))
           missing = [p for p in sorted(need) if 'build/web/assets/' + p not in bundled]
           if missing:
-              print(f"::error::Thiếu webp đóng gói ({len(missing)}): {missing[:5]}")
+              print(f"::error::Thiếu asset đóng gói ({len(missing)}): {missing[:5]}")
               raise SystemExit(1)
-          print(f"OK: {len(need)} webp đều được đóng gói")
+          print(f"OK: {len(need)} ảnh + audio đều được đóng gói")
           PY
 
       - name: Upload Pages artifact

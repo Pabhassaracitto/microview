@@ -15,4 +15,10 @@ class TtsService {
   static Future<void> speak(String text) => impl.TtsPlatform.speak(text);
 
   static Future<void> stop() => impl.TtsPlatform.stop();
+
+  /// GỌI TRONG GESTURE CHẤM ĐẦU TIÊN (tap BẮT ĐẦU NGAY): làm ấm Web Speech
+  /// API — trình duyệt chặn speechSynthesis nếu không có user activation;
+  /// phát một utterance cực ngắn trong gesture sẽ mở khóa các lần đọc sau.
+  /// Native: không cần (no-op).
+  static Future<void> unlock() => impl.TtsPlatform.unlock();
 }

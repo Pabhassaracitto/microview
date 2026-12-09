@@ -27,18 +27,23 @@ jobs:
           for b in bits:
               assert b['name_vi'] and b['realm'] and b['category'], f"Thiếu trường: {b['id']}"
               assert b['intelligence_programs'], f"Thiếu intelligence_programs: {b['id']}"
-          assert os.path.exists(b['image']), f"Thiếu file ảnh: {b['image']}"
-          # Flutter asset KHÔNG đệ quy: mỗi ảnh phải nằm TRỰC TIẾP trong một
-          # thư mục được khai báo trong pubspec.yaml.
+              assert os.path.exists(b['image']), f"Thiếu file ảnh: {b['image']}"
+              av = b.get('audio_vi')
+              if av:
+                  assert os.path.exists(av), f"Thiếu file audio: {av}"
+          # Flutter asset KHÔNG đệ quy: mỗi ảnh/audio phải nằm TRỰC TIẾP trong
+          # một thư mục được khai báo trong pubspec.yaml.
           pub = open('pubspec.yaml').read()
           m = re.search(r'^  assets:\n((?:    - .+\n)+)', pub, re.M)
           assert m, 'Không tìm thấy khối assets trong pubspec.yaml'
           entries = [l.strip()[2:].strip() for l in m.group(1).splitlines()]
-          missing = [b['image'] for b in bits
-                     if os.path.dirname(b['image']) + '/' not in entries]
-          assert not missing, ('Ảnh chưa được khai báo assets trong pubspec '
+          assets_list = [b['image'] for b in bits] + \
+                        [b['audio_vi'] for b in bits if b.get('audio_vi')]
+          missing = [p for p in assets_list
+                     if os.path.dirname(p) + '/' not in entries]
+          assert not missing, ('Asset chưa được khai báo trong pubspec '
                                '(Flutter không đệ quy thư mục!): ' + str(missing))
-          print(f"OK: {len(bits)} bits hợp lệ, asset coverage đủ")
+          print(f"OK: {len(bits)} bits hợp lệ, asset + audio coverage đủ")
           PY
 
       - uses: subosito/flutter-action@v2

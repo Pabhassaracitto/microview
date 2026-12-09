@@ -5,6 +5,7 @@ import 'package:microview/core/constants/doman_constants.dart';
 import 'package:microview/core/providers/repository_providers.dart';
 import 'package:microview/data/models/bit.dart';
 import 'package:microview/data/models/session_config.dart';
+import 'package:microview/domain/audio_service.dart';
 import 'package:microview/domain/tts_service.dart';
 
 enum SessionState { idle, preparing, running, paused, completed }
@@ -76,11 +77,16 @@ class SessionEngine extends StateNotifier<SessionProgress> {
   }
 
   /// AC-12: audio đồng thời với thẻ xuất hiện (fire-and-forget, ≤50ms).
-  /// TTS là fallback theo AC-28 — ghi âm giọng cha/mẹ sẽ làm sau (P2).
+  /// Ưu tiên audio ghi sẵn (AC-28 — assets/audio/bits/{id}.mp3), không có
+  /// → TTS fallback (Web Speech API trên web / flutter_tts trên native).
   void _speakCurrent() {
     if (_config?.withAudio != true) return;
     final bit = state.currentBit;
-    if (bit != null) {
+    if (bit == null) return;
+    final audioPath = bit.audioPathVi;
+    if (audioPath != null && audioPath.isNotEmpty) {
+      AudioService.play(audioPath, fallbackText: bit.nameVi);
+    } else {
       TtsService.speak(bit.nameVi);
     }
   }
@@ -91,6 +97,7 @@ class SessionEngine extends StateNotifier<SessionProgress> {
     if (state.state != SessionState.running) return;
     _timer?.cancel();
     TtsService.stop();
+    AudioService.stop();
     state = SessionProgress(
       currentIndex: state.currentIndex,
       totalCards: state.totalCards,
@@ -121,6 +128,7 @@ class SessionEngine extends StateNotifier<SessionProgress> {
 
   void _advance() async {
     TtsService.stop();
+    AudioService.stop();
     final currentBit = state.currentBit;
     final config = _config;
 
@@ -143,6 +151,7 @@ class SessionEngine extends StateNotifier<SessionProgress> {
         state: SessionState.completed,
       );
       TtsService.stop();
+      AudioService.stop();
       return;
     }
 
@@ -160,6 +169,7 @@ class SessionEngine extends StateNotifier<SessionProgress> {
   void dispose() {
     _timer?.cancel();
     TtsService.stop();
+    AudioService.stop();
     super.dispose();
   }
 }
