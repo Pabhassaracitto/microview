@@ -918,5 +918,149 @@
       }
     ],
     "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_swallowtail_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bướm phượng",
+    "name_en": "Swallowtail Butterfly",
+    "image": "assets/bits/biology/insects/bio_insect_swallowtail_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_swallowtail_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bướm phượng có cánh vàng đen với đuôi dài như đuôi chim"
+      },
+      {
+        "level": 2,
+        "fact": "Bướm phượng là họ bướm lớn nhất, có hơn 550 loài"
+      },
+      {
+        "level": 3,
+        "fact": "Sâu bướm của bướm phượng có lông màu xanh và đỏ để báo hiệu độc"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_bluewhale_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Cá voi xanh",
+    "name_en": "Blue Whale",
+    "image": "assets/bits/biology/mammals/bio_mammal_bluewhale_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_bluewhale_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá voi xanh là con vật lớn nhất từng sống trên Trái Đất"
+      },
+      {
+        "level": 2,
+        "fact": "Tim cá voi xanh to bằng một chiếc xe hơi nhỏ"
+      },
+      {
+        "level": 3,
+        "fact": "Cá voi xanh ăn krill nhỏ và có thể ăn 4 tấn mỗi ngày"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "geo_country_indonesia_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Indonesia",
+    "name_en": "Indonesia",
+    "image": "assets/bits/geography/countries_asia/geo_country_indonesia_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_indonesia_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Indonesia là quốc đảo gồm hơn 17.000 hòn đảo ở Đông Nam Á"
+      },
+      {
+        "level": 2,
+        "fact": "Thủ đô của Indonesia là Jakarta"
+      },
+      {
+        "level": 3,
+        "fact": "Indonesia có nhiều núi lửa hơn bất kỳ nước nào khác"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_saxophone_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Kèn Saxophone",
+    "name_en": "Saxophone",
+    "image": "assets/bits/music/instruments/mus_instrument_saxophone_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_saxophone_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kèn saxophone làm bằng đồng màu vàng óng, uốn cong như chữ J"
+      },
+      {
+        "level": 2,
+        "fact": "Saxophone là nhạc cụ jazz nổi tiếng với âm thanh ấm và sâu"
+      },
+      {
+        "level": 3,
+        "fact": "Saxophone được phát minh ở Bỉ bởi Adolphe Sax năm 1846"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "art_paint_sunflowers_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Hoa hướng dương",
+    "name_en": "Sunflowers",
+    "image": "assets/bits/art/paintings/art_paint_sunflowers_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_sunflowers_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "'Hoa hướng dương' là loạt tranh nổi tiếng của Van Gogh"
+      },
+      {
+        "level": 2,
+        "fact": "Van Gogh vẽ hoa hướng dương để trang trí phòng cho bạn họa sĩ Gauguin"
+      },
+      {
+        "level": 3,
+        "fact": "Một bức 'Hoa hướng dương' được bán giá gần 40 triệu đô la năm 1987"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "his_fig_batrieu_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Bà Triệu",
+    "name_en": "Lady Trieu",
+    "image": "assets/bits/history/figures_vietnam/his_fig_batrieu_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_batrieu_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bà Triệu là nữ anh hùng cưỡi voi chiến đánh giặc Đông Ngô"
+      },
+      {
+        "level": 2,
+        "fact": "Năm 248, Bà Triệu nổi dậy ở vùng Quảng Nam và thắng nhiều trận"
+      },
+      {
+        "level": 3,
+        "fact": "Bà Triệu muốn cưỡi gió mạnh xóa sạch giặc — câu nói nổi tiếng của bà"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
   }
 ]
