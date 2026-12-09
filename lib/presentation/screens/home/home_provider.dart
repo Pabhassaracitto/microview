@@ -173,8 +173,15 @@ class HomeNotifier extends StateNotifier<HomeViewState> {
     await _loadData(profile);
   }
 
-  /// Tạo hồ sơ mới từ màn hình Home và đặt làm hồ sơ active.
+  /// Tạo hồ sơ mới (P1-8, PRD 10 Phase 1: MVP CHỈ 1 hồ sơ) — nếu đã có hồ sơ
+  /// thì đặt hồ sơ đó làm active, KHÔNG tạo trùng.
   Future<void> createProfile(String name, int ageMonths) async {
+    final existing = _profileRepo.getAll();
+    if (existing.isNotEmpty) {
+      await _profileRepo.setActive(existing.first.id);
+      await _loadData(existing.first);
+      return;
+    }
     final trimmed = name.trim();
     final profile = ChildProfile(
       id: 'child_${DateTime.now().millisecondsSinceEpoch}',

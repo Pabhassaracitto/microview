@@ -17,15 +17,44 @@ class SessionScreen extends ConsumerStatefulWidget {
   ConsumerState<SessionScreen> createState() => _SessionScreenState();
 }
 
-class _SessionScreenState extends ConsumerState<SessionScreen> {
+class _SessionScreenState extends ConsumerState<SessionScreen>
+    with WidgetsBindingObserver {
   int _preloadDone = 0;
   bool _preloadStarted = false;
 
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     // Post-frame: cần context đã mount cho precacheImage.
     WidgetsBinding.instance.addPostFrameCallback((_) => _preloadImages());
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    // P1-10: thoát session giữa chừng → dừng timer + audio (AC-43/46).
+    ref.read(sessionEngineProvider.notifier).cancel();
+    super.dispose();
+  }
+
+  /// AC-46: bị ngắt (cuộc gọi, app ẩn xuống) → TỰ ĐỘNG tạm dừng;
+  /// quay lại → tự tiếp tục. Hands-free vẫn chỉ có nút pause (PRD 4.3).
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    final session = ref.read(sessionEngineProvider);
+    final engine = ref.read(sessionEngineProvider.notifier);
+    if (state == AppLifecycleState.paused ||
+        state == AppLifecycleState.hidden ||
+        state == AppLifecycleState.inactive) {
+      if (session.state == SessionState.running) {
+        engine.pause();
+      }
+    } else if (state == AppLifecycleState.resumed) {
+      if (session.state == SessionState.paused) {
+        engine.resume();
+      }
+    }
   }
 
   Future<void> _preloadImages() async {

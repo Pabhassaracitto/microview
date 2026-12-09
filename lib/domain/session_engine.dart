@@ -172,6 +172,20 @@ class SessionEngine extends StateNotifier<SessionProgress> {
     AudioService.stop();
     super.dispose();
   }
+
+  /// P1-10 (AC-46 tinh thần): dừng hẳn session khi user thoát giữa chừng —
+  /// hủy timer + audio; view/dữ liệu đã ghi vẫn giữ. Trả engine về idle.
+  void cancel() {
+    _timer?.cancel();
+    TtsService.stop();
+    AudioService.stop();
+    state = const SessionProgress(
+      currentIndex: 0,
+      totalCards: 0,
+      currentBit: null,
+      state: SessionState.idle,
+    );
+  }
 }
 
 final sessionEngineProvider =
