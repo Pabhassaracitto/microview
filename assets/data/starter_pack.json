@@ -1302,5 +1302,197 @@
       }
     ],
     "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_firefly_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Đom đóm",
+    "name_en": "Firefly",
+    "image": "assets/bits/biology/insects/bio_insect_firefly_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_firefly_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đom đóm là con bọ có thể tự phát sáng vào ban đêm"
+      },
+      {
+        "level": 2,
+        "fact": "Ánh sáng đom đóm nhấp nháy để gửi tín hiệu cho đồng loại"
+      },
+      {
+        "level": 3,
+        "fact": "Ánh sáng của đom đóm gần như không tỏa nhiệt — hiệu quả gần 100%"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_cricket_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Con Dế",
+    "name_en": "Cricket",
+    "image": "assets/bits/biology/insects/bio_insect_cricket_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_cricket_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dế kêu râm ran bằng cách cọ hai cánh vào nhau"
+      },
+      {
+        "level": 2,
+        "fact": "Chỉ dế đực mới kêu để gọi bạn và báo lãnh địa"
+      },
+      {
+        "level": 3,
+        "fact": "Nhịp kêu của dế nhanh hay chậm phụ thuộc nhiệt độ không khí"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_polarbear_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Gấu Bắc Cực",
+    "name_en": "Polar Bear",
+    "image": "assets/bits/biology/mammals/bio_mammal_polarbear_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_polarbear_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gấu Bắc Cực sống ở vùng băng tuyết quanh Bắc Cực"
+      },
+      {
+        "level": 2,
+        "fact": "Lông của gấu Bắc Cực thực ra không màu, chỉ trông trắng vì ánh sáng"
+      },
+      {
+        "level": 3,
+        "fact": "Gấu Bắc Cực là gấu lớn nhất thế giới và bơi rất giỏi"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_zebra_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Ngựa Vằn",
+    "name_en": "Zebra",
+    "image": "assets/bits/biology/mammals/bio_mammal_zebra_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_zebra_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngựa vằn có sọc đen trắng đặc trưng ở châu Phi"
+      },
+      {
+        "level": 2,
+        "fact": "Vằn sọc của mỗi con ngựa vằn khác nhau như vân tay của người"
+      },
+      {
+        "level": 3,
+        "fact": "Sọc đen trắng giúp ngựa vằn ngụy trang trong cả đàn khi chạy trốn"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "geo_country_laos_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Lào",
+    "name_en": "Laos",
+    "image": "assets/bits/geography/countries_asia/geo_country_laos_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_laos_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lào là nước láng giềng phía tây của Việt Nam"
+      },
+      {
+        "level": 2,
+        "fact": "Thủ đô của Lào là Vientiane bên dòng sông Mekong"
+      },
+      {
+        "level": 3,
+        "fact": "Lào là nước không có biển duy nhất ở Đông Nam Á"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "geo_country_mongolia_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Mông Cổ",
+    "name_en": "Mongolia",
+    "image": "assets/bits/geography/countries_asia/geo_country_mongolia_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_mongolia_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mông Cổ là xứ sở của thảo nguyên rộng lớn và ngựa hoang"
+      },
+      {
+        "level": 2,
+        "fact": "Thủ đô của Mông Cổ là Ulaanbaatar"
+      },
+      {
+        "level": 3,
+        "fact": "Mông Cổ từng là trung tâm của Đế quốc Mông Cổ lớn nhất lịch sử"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_harmonica_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Kèn Harmonica",
+    "name_en": "Harmonica",
+    "image": "assets/bits/music/instruments/mus_instrument_harmonica_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_harmonica_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kèn harmonica nhỏ gọn, chơi bằng cách thổi và hút hơi vào lỗ"
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi lỗ của kèn có 2 thanh sắt nhỏ rung để tạo âm thanh"
+      },
+      {
+        "level": 3,
+        "fact": "Harmonica có thể bỏ túi mang theo — nhạc cụ đồng hành mọi hành trình"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_saotruc_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Sáo Trúc",
+    "name_en": "Bamboo Flute",
+    "image": "assets/bits/music/instruments/mus_instrument_saotruc_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_saotruc_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sáo trúc là ống tre ngắn có lỗ thổi, nhạc cụ dân tộc Việt Nam"
+      },
+      {
+        "level": 2,
+        "fact": "Tiếng sáo trúc trong vang, thường gắn với hình ảnh cậu bé chăn trâu"
+      },
+      {
+        "level": 3,
+        "fact": "Sáo trúc chơi được cả giai điệu vui tươi lẫn tha thiết"
+      }
+    ],
+    "created_at": "2024-01-01T00:00:00Z"
   }
 ]
