@@ -13,6 +13,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # CỔNG MÃ VIỆC (kế thừa In4Up) — chạy ĐẦU TIÊN trên mọi push/PR, không
+      # lọc path: đỏ sau ~1s thay vì sau 25 phút. Nhánh chưa có file khung → xanh.
+      - name: Ma viec guard (cổng điều phối)
+        run: python3 tool/ma_viec_guard.py
+
       # Chặn sớm dữ liệu seed hỏng (starter_pack.json từng có conflict marker
       # → JSON không parse được → seed bits âm thầm thất bại trên app).
       - name: Validate JSON dữ liệu
