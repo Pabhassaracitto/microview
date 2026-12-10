@@ -1,0 +1,242 @@
+[
+  {
+    "id": "tra_veh_bicycle_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe đạp",
+    "name_en": "Bicycle",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_bicycle_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe đạp chạy bằng sức đạp của đôi chân, không cần xăng."
+      },
+      {
+        "level": 2,
+        "fact": "Bàn đạp nối với xích, xích kéo bánh sau quay nên xe chạy về phía trước."
+      },
+      {
+        "level": 3,
+        "fact": "Người lái giữ thăng bằng bằng cách nghiêng người và đánh tay lái, nên xe đạp không bị đổ khi đang chạy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_car_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe ô tô",
+    "name_en": "Car",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_car_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe ô tô có bốn bánh và chở được cả gia đình đi chơi."
+      },
+      {
+        "level": 2,
+        "fact": "Động cơ làm quay bánh xe, còn vô lăng giúp người lái rẽ sang trái hay sang phải."
+      },
+      {
+        "level": 3,
+        "fact": "Dây an toàn giữ người ngồi chắc lại khi xe phanh gấp, nên ai lên xe cũng phải cài dây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_bus_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe buýt",
+    "name_en": "City Bus",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_bus_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe buýt to lớn chở được rất nhiều người cùng một lúc."
+      },
+      {
+        "level": 2,
+        "fact": "Xe buýt dừng ở trạm cho khách lên xuống rồi chạy tiếp theo tuyến đường quen thuộc."
+      },
+      {
+        "level": 3,
+        "fact": "Một chuyến xe buýt chở được nhiều người nên đường phố bớt đông xe và bớt khói hơn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_airplane_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Máy bay",
+    "name_en": "Airplane",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_airplane_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy bay bay trên trời cao và chở người đi rất xa."
+      },
+      {
+        "level": 2,
+        "fact": "Đôi cánh tạo lực nâng khi không khí thổi qua, còn động cơ đẩy máy bay về phía trước."
+      },
+      {
+        "level": 3,
+        "fact": "Máy bay chở khách thường bay cao khoảng mười ki-lô-mét, nơi không khí loãng nên bay êm hơn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_helicopter_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Trực thăng",
+    "name_en": "Helicopter",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_helicopter_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trực thăng có cánh quạt quay trên đỉnh nên bay được mà không cần đường băng."
+      },
+      {
+        "level": 2,
+        "fact": "Cánh quạt lớn nâng trực thăng lên, cánh quạt nhỏ ở đuôi giữ cho thân máy khỏi xoay tròn."
+      },
+      {
+        "level": 3,
+        "fact": "Trực thăng bay lên thẳng, đứng yên một chỗ và hạ xuống mái nhà nên hay được dùng để cứu người."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_train_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Tàu hỏa",
+    "name_en": "Steam Train",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_train_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tàu hỏa chạy trên hai thanh đường ray dài và kéo theo nhiều toa chở người."
+      },
+      {
+        "level": 2,
+        "fact": "Bánh tàu có vành kẹp vào ray nên tàu không bị trượt ra ngoài khi chạy."
+      },
+      {
+        "level": 3,
+        "fact": "Đầu máy xe lửa xưa đốt than để đun nước sôi thành hơi, hơi nước đẩy bánh xe quay."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_sailboat_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Thuyền buồm",
+    "name_en": "Sailboat",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_sailboat_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thuyền buồm đi nhờ gió thổi căng cánh buồm."
+      },
+      {
+        "level": 2,
+        "fact": "Người lái xoay cánh buồm theo hướng gió để thuyền đi tới."
+      },
+      {
+        "level": 3,
+        "fact": "Thuyền buồm lớn có nhiều cánh buồm và sống thuyền dưới đáy giúp thuyền nổi và đi thẳng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_firetruck_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe cứu hỏa",
+    "name_en": "Fire Truck",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_firetruck_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe cứu hỏa màu đỏ, chở nước và vòi phun để dập lửa."
+      },
+      {
+        "level": 2,
+        "fact": "Xe có chiếc thang dài vươn lên cao để lính cứu hỏa tới gần cửa sổ tầng trên."
+      },
+      {
+        "level": 3,
+        "fact": "Xe cứu hỏa hú còi to để mọi người nhường đường và bơm nước mạnh từ bể nước trên xe qua vòi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_ambulance_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe cứu thương",
+    "name_en": "Ambulance",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_ambulance_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe cứu thương chở người bị ốm hoặc bị thương tới bệnh viện."
+      },
+      {
+        "level": 2,
+        "fact": "Trong xe có giường nằm và nhân viên y tế chăm sóc người bệnh trên đường đi."
+      },
+      {
+        "level": 3,
+        "fact": "Xe cứu thương bật đèn nháy và còi hú để đi nhanh, vì người bệnh cần được giúp càng sớm càng tốt."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_submarine_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Tàu ngầm",
+    "name_en": "Submarine",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_submarine_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tàu ngầm lặn xuống dưới mặt biển để đi."
+      },
+      {
+        "level": 2,
+        "fact": "Tàu ngầm có khoang chứa nước: bơm nước vào thì tàu chìm, đẩy nước ra thì tàu nổi lên."
+      },
+      {
+        "level": 3,
+        "fact": "Khi lặn sâu, tàu ngầm dùng sóng âm để nghe đường đi vì ở dưới nước tối lắm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
