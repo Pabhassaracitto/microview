@@ -2694,5 +2694,1205 @@
       }
     ],
     "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_cambodia_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Campuchia",
+    "name_en": "Cambodia",
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_cambodia_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_cambodia_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Campuchia nằm ở Đông Nam Á, giáp với Việt Nam, Lào và Thái Lan."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Campuchia có màu đỏ và xanh dương với hình đền Angkor Wat trắng ở giữa."
+      },
+      {
+        "level": 3,
+        "fact": "Angkor Wat là ngôi đền cổ lớn nhất thế giới, nằm ở Campuchia."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_myanmar_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Myanmar",
+    "name_en": "Myanmar",
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_myanmar_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_myanmar_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Myanmar nằm ở Đông Nam Á, giáp Thái Lan, Lào, Trung Quốc và Ấn Độ."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Myanmar có ba dải màu vàng, xanh lá cây và đỏ với ngôi sao trắng ở giữa."
+      },
+      {
+        "level": 3,
+        "fact": "Thành phố Bagan ở Myanmar có hàng nghìn ngôi đền cổ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_philippines_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Philippines",
+    "name_en": "Philippines",
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_philippines_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_philippines_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Philippines là quốc đảo ở Đông Nam Á với hơn 7.000 hòn đảo."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Philippines có dải xanh và đỏ cùng tam giác trắng chứa mặt trời vàng."
+      },
+      {
+        "level": 3,
+        "fact": "Philippines nổi tiếng với những bãi biển cát trắng và làn nước trong xanh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_malaysia_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Malaysia",
+    "name_en": "Malaysia",
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_malaysia_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_malaysia_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Malaysia nằm ở Đông Nam Á, gồm một phần trên bán đảo và một phần trên đảo Borneo."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Malaysia có 14 sọc đỏ trắng cùng lưỡi liềm và ngôi sao vàng."
+      },
+      {
+        "level": 3,
+        "fact": "Tháp đôi Petronas ở Malaysia từng là tòa nhà cao nhất thế giới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_nepal_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Nepal",
+    "name_en": "Nepal",
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_nepal_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_nepal_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nepal nằm ở Nam Á, dưới chân dãy Himalaya, giáp Ấn Độ và Trung Quốc."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Nepal gồm hai tam giác đỏ chồng lên nhau, có hình dạng độc nhất thế giới."
+      },
+      {
+        "level": 3,
+        "fact": "Núi Everest, đỉnh núi cao nhất thế giới, nằm trên lãnh thổ Nepal."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_sri_lanka_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Sri Lanka",
+    "name_en": "Sri Lanka",
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_sri_lanka_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_sri_lanka_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sri Lanka là hòn đảo nằm ngoài bờ biển phía nam Ấn Độ."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Sri Lanka có hình sư tử vàng cầm kiếm trên nền đỏ sẫm."
+      },
+      {
+        "level": 3,
+        "fact": "Sri Lanka được gọi là đảo ngọc và nổi tiếng với trà."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_bangladesh_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Bangladesh",
+    "name_en": "Bangladesh",
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_bangladesh_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_bangladesh_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bangladesh nằm ở Nam Á, bên bờ vịnh Bengal."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Bangladesh có nền xanh lá cây và một vòng tròn đỏ ở giữa."
+      },
+      {
+        "level": 3,
+        "fact": "Bangladesh có những cánh đồng lúa xanh mướt trải dài khắp đất nước."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_pakistan_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Pakistan",
+    "name_en": "Pakistan",
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_pakistan_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_pakistan_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Pakistan nằm ở Nam Á, giáp Ấn Độ, Trung Quốc và Afghanistan."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Pakistan có nền xanh lá cây với lưỡi liềm và ngôi sao trắng."
+      },
+      {
+        "level": 3,
+        "fact": "Pakistan có núi K2, đỉnh núi cao thứ hai thế giới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_kazakhstan_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Kazakhstan",
+    "name_en": "Kazakhstan",
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_kazakhstan_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_kazakhstan_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kazakhstan là quốc gia lớn nhất Trung Á và không giáp biển."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Kazakhstan có nền xanh trời với mặt trời vàng và hình đại bàng."
+      },
+      {
+        "level": 3,
+        "fact": "Kazakhstan có những thảo nguyên bao la, nơi ngựa của người dân chạy tự do."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_uzbekistan_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Uzbekistan",
+    "name_en": "Uzbekistan",
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_uzbekistan_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_uzbekistan_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Uzbekistan nằm ở Trung Á và không giáp biển."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Uzbekistan có ba dải màu xanh, trắng và xanh lá cây với mặt trăng lưỡi liềm."
+      },
+      {
+        "level": 3,
+        "fact": "Thành phố Samarkand cổ nằm trên Con đường Tơ lụa nổi tiếng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_auco_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Âu Cơ",
+    "name_en": "Au Co",
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_auco_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_auco_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Âu Cơ là người mẹ trong truyền thuyết, sinh ra bọc trăm trứng — tổ tiên của người Việt"
+      },
+      {
+        "level": 2,
+        "fact": "Nàng Âu Cơ kết duyên cùng Lạc Long Quân, sinh ra bọc trăm trứng nở thành một trăm người con trai"
+      },
+      {
+        "level": 3,
+        "fact": "Truyền thuyết Con Rồng cháu Tiên kể rằng người Việt gọi nhau là đồng bào — nghĩa là cùng một bọc"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_laclongquan_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Lạc Long Quân",
+    "name_en": "Lac Long Quan",
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_laclongquan_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_laclongquan_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lạc Long Quân là vị vua rồng trong truyền thuyết, người cha của dân tộc Việt"
+      },
+      {
+        "level": 2,
+        "fact": "Lạc Long Quân dạy dân trồng lúa, đánh cá, rồi đưa năm mươi người con xuống biển sinh sống"
+      },
+      {
+        "level": 3,
+        "fact": "Người con trai cả của Lạc Long Quân và Âu Cơ sau này trở thành Vua Hùng đầu tiên"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_anduongvuong_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "An Dương Vương",
+    "name_en": "King An Duong Vuong",
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_anduongvuong_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_anduongvuong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "An Dương Vương là vị vua nước Âu Lạc, người cho xây thành Cổ Loa hình xoáy trôn ốc"
+      },
+      {
+        "level": 2,
+        "fact": "Ông cho chế tạo nỏ thần, bắn một lần ra rất nhiều mũi tên để giữ yên bờ cõi"
+      },
+      {
+        "level": 3,
+        "fact": "Thành Cổ Loa ở Hà Nội ngày nay còn dấu tích ba vòng tường đất — kinh đô cổ của nước Âu Lạc"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_dinhbolinh_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Đinh Bộ Lĩnh",
+    "name_en": "Dinh Bo Linh",
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_dinhbolinh_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_dinhbolinh_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đinh Bộ Lĩnh là cậu bé chăn trâu lấy cờ lau tập trận, lớn lên dẹp loạn rồi lên làm vua"
+      },
+      {
+        "level": 2,
+        "fact": "Ông dẹp loạn mười hai sứ quân, lên ngôi năm 968 và đặt tên nước là Đại Cồ Việt"
+      },
+      {
+        "level": 3,
+        "fact": "Đinh Bộ Lĩnh là vị vua đầu tiên của triều Đinh, đóng đô ở Hoa Lư — Ninh Bình ngày nay"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_trannhantong_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Trần Nhân Tông",
+    "name_en": "King Tran Nhan Tong",
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_trannhantong_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_trannhantong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trần Nhân Tông là vị vua nhà Trần, sau khi nhường ngôi đã đi tu và lập ra Thiền phái Trúc Lâm"
+      },
+      {
+        "level": 2,
+        "fact": "Ông là vua trong hai lần cả nước đánh thắng quân Nguyên — Mông vào năm 1285 và 1288"
+      },
+      {
+        "level": 3,
+        "fact": "Nhân dân tôn gọi ông là Phật hoàng, người sáng lập Thiền phái Trúc Lâm ở núi Yên Tử"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_tranquoctoan_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Trần Quốc Toản",
+    "name_en": "Tran Quoc Toan",
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_tranquoctoan_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_tranquoctoan_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trần Quốc Toản là thiếu niên anh hùng nhà Trần, nổi tiếng với chuyện bóp nát quả cam"
+      },
+      {
+        "level": 2,
+        "fact": "Cậu còn nhỏ nên không được dự họp bàn đánh giặc, tức giận bóp nát quả cam trong tay rồi tự lập đội quân ra trận"
+      },
+      {
+        "level": 3,
+        "fact": "Trần Quốc Toản đã lập chiến công và được vua phong tước Hoài Văn Hầu khi mới mười mấy tuổi"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_yetkieu_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Yết Kiêu",
+    "name_en": "Yet Kieu",
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_yetkieu_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_yetkieu_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Yết Kiêu là vị tướng nhà Trần nổi tiếng bơi lặn giỏi như rái cá"
+      },
+      {
+        "level": 2,
+        "fact": "Ông lặn xuống đáy thuyền giặc, dùng dùi sắt đục thủng thuyền để đánh đắm"
+      },
+      {
+        "level": 3,
+        "fact": "Yết Kiêu là danh tướng dưới trướng Trần Hưng Đạo, cùng người bạn thân Dã Tượng"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_lethanhtong_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Lê Thánh Tông",
+    "name_en": "King Le Thanh Tong",
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_lethanhtong_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_lethanhtong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lê Thánh Tông là vị vua hiền nhà Lê, rất chăm học và hết lòng lo cho dân"
+      },
+      {
+        "level": 2,
+        "fact": "Ông cho soạn bộ luật Hồng Đức, mở mang trường học và khuyến khích người tài đi thi"
+      },
+      {
+        "level": 3,
+        "fact": "Thời Lê Thánh Tông bắt đầu dựng bia tiến sĩ ở Văn Miếu; ngày nay 82 bia là Di sản tư liệu thế giới"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_nguyendu_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Nguyễn Du",
+    "name_en": "Nguyen Du",
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_nguyendu_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_nguyendu_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nguyễn Du là đại thi hào của dân tộc, tác giả truyện thơ Truyện Kiều"
+      },
+      {
+        "level": 2,
+        "fact": "Ông viết Truyện Kiều bằng chữ Nôm, kể về nàng Thúy Kiều tài sắc mà long đong"
+      },
+      {
+        "level": 3,
+        "fact": "Truyện Kiều có 3254 câu thơ lục bát, được dịch ra nhiều thứ tiếng và UNESCO vinh danh năm 1965"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_phandinhphung_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Phan Đình Phùng",
+    "name_en": "Phan Dinh Phung",
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_phandinhphung_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_phandinhphung_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Phan Đình Phùng là nhà lãnh đạo phong trào Cần Vương chống Pháp cuối thế kỷ 19"
+      },
+      {
+        "level": 2,
+        "fact": "Ông cùng Cao Thắng lập căn cứ ở vùng núi Hương Khê, Hà Tĩnh và cho nghĩa quân tự chế súng"
+      },
+      {
+        "level": 3,
+        "fact": "Khởi nghĩa Hương Khê kéo dài khoảng mười năm, là phong trào bền bỉ nhất trong phong trào Cần Vương"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_mantis_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bọ ngựa",
+    "name_en": "Praying Mantis",
+    "image": "assets/tier2/bits/biology/insects/bio_insect_mantis_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_mantis_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bọ ngựa có hai chân trước gập lại trước ngực như đang cầu nguyện."
+      },
+      {
+        "level": 2,
+        "fact": "Bọ ngựa có thể quay đầu gần như tròn một vòng mà không cần di chuyển chân."
+      },
+      {
+        "level": 3,
+        "fact": "Bọ ngựa vung hai chân trước nhanh như tia chớp để bắt ruồi và châu chấu."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_rhino_beetle_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bọ hung tê giác",
+    "name_en": "Rhinoceros Beetle",
+    "image": "assets/tier2/bits/biology/insects/bio_insect_rhino_beetle_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_rhino_beetle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bọ hung tê giác có một cái sừng dài ở đầu trông giống sừng tê giác."
+      },
+      {
+        "level": 2,
+        "fact": "Bọ hung tê giác dùng cặp cánh cứng che kín đôi cánh mỏng bên trong."
+      },
+      {
+        "level": 3,
+        "fact": "Khi tranh giành, hai con bọ hung húc nhau bằng sừng và cố lật đối thủ xuống đất."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_luna_moth_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bướm đêm Luna",
+    "name_en": "Luna Moth",
+    "image": "assets/tier2/bits/biology/insects/bio_insect_luna_moth_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_luna_moth_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bướm đêm Luna có đôi cánh xanh lá nhạt mịn màng như nhung."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi cánh sau của bướm đêm Luna có một chiếc đuôi dài như dải ruy băng."
+      },
+      {
+        "level": 3,
+        "fact": "Bướm đêm Luna trưởng thành không có miệng nên chỉ sống khoảng một tuần để đẻ trứng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_caterpillar_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Sâu bướm",
+    "name_en": "Caterpillar",
+    "image": "assets/tier2/bits/biology/insects/bio_insect_caterpillar_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_caterpillar_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sâu bướm chui ra từ trứng và mê ăn lá cây cả ngày."
+      },
+      {
+        "level": 2,
+        "fact": "Sâu bướm lột da nhiều lần vì cơ thể lớn nhanh, da cũ không còn vừa."
+      },
+      {
+        "level": 3,
+        "fact": "Sâu bướm nằm yên trong kén vài tuần, khi chui ra đã biến thành bướm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_wasp_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Ong bắp cày",
+    "name_en": "Paper Wasp",
+    "image": "assets/tier2/bits/biology/insects/bio_insect_wasp_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_wasp_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ong bắp cày làm tổ bằng giấy, trông như một chiếc túi nhỏ treo lơ lửng."
+      },
+      {
+        "level": 2,
+        "fact": "Ong bắp cày tạo giấy bằng cách nhai gỗ nhỏ và trộn với nước bọt."
+      },
+      {
+        "level": 3,
+        "fact": "Ong bắp cày có thể bay đi hàng trăm mét để kiếm thức ăn mang về tổ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_hornet_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Ong vò vẽ",
+    "name_en": "Hornet",
+    "image": "assets/tier2/bits/biology/insects/bio_insect_hornet_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_hornet_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ong vò vẽ là loài ong to với phần đầu màu cam nổi bật."
+      },
+      {
+        "level": 2,
+        "fact": "Tổ ong vò vẽ làm bằng giấy, có thể to bằng quả bóng bầu dục."
+      },
+      {
+        "level": 3,
+        "fact": "Ong vò vẽ bảo vệ tổ rất mạnh, nhưng chúng cũng bắt sâu bọ giúp vườn cây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_mosquito_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Muỗi",
+    "name_en": "Mosquito",
+    "image": "assets/tier2/bits/biology/insects/bio_insect_mosquito_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_mosquito_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Muỗi là côn trùng nhỏ có cánh, bay vo ve xung quanh chúng ta."
+      },
+      {
+        "level": 2,
+        "fact": "Chỉ muỗi cái mới đốt người; muỗi đực chỉ uống nhựa cây và mật hoa."
+      },
+      {
+        "level": 3,
+        "fact": "Muỗi tìm thấy người bằng cách ngửi hơi thở và mùi mồ hôi từ xa."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_stinkbug_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bọ xít",
+    "name_en": "Stink Bug",
+    "image": "assets/tier2/bits/biology/insects/bio_insect_stinkbug_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_stinkbug_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bọ xít có hình dạng chiếc khiên nhỏ trên lưng."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bị đe dọa, bọ xít xịt ra mùi hôi khó chịu để dọa kẻ thù."
+      },
+      {
+        "level": 3,
+        "fact": "Bọ xít dùng chiếc vòi dài như ống hút để hút nhựa cây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_aphid_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Rệp cây",
+    "name_en": "Aphid",
+    "image": "assets/tier2/bits/biology/insects/bio_insect_aphid_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_aphid_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rệp cây là những con bọ tí hon màu xanh, sống thành từng đàn trên lá cây."
+      },
+      {
+        "level": 2,
+        "fact": "Rệp cây hút nhựa cây bằng vòi hút dài, làm cho lá cây quăn queo."
+      },
+      {
+        "level": 3,
+        "fact": "Kiến bảo vệ rệp cây khỏi kẻ thù rồi lấy chất ngọt mà rệp thải ra."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_hoverfly_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Ruồi vàng",
+    "name_en": "Hoverfly",
+    "image": "assets/tier2/bits/biology/insects/bio_insect_hoverfly_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_hoverfly_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ruồi vàng có thể bay lơ lửng một chỗ rồi bất ngờ lao đi thật nhanh."
+      },
+      {
+        "level": 2,
+        "fact": "Ruồi vàng có vằn vàng đen trông như ong nhưng hoàn toàn không có ngòi đốt."
+      },
+      {
+        "level": 3,
+        "fact": "Ruồi vàng giả dạng ong để kẻ thù sợ, thật ra nó rất vô hại với người."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_rabbit_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Thỏ nâu",
+    "name_en": "Brown Rabbit",
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_rabbit_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_rabbit_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thỏ có bộ lông dày và hai tai dài luôn vểnh lên nghe tiếng động"
+      },
+      {
+        "level": 2,
+        "fact": "Thỏ dùng hai chân sau mạnh mẽ để bật nhảy đi rất xa"
+      },
+      {
+        "level": 3,
+        "fact": "Răng cửa của thỏ luôn mọc dài nên chúng phải nhai cỏ cả ngày để mài răng"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_squirrel_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Sóc đỏ",
+    "name_en": "Red Squirrel",
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_squirrel_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_squirrel_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sóc có chiếc đuôi to và xù dùng để giữ thăng bằng khi nhảy trên cành"
+      },
+      {
+        "level": 2,
+        "fact": "Sóc gom hạt và quả khô giấu vào hốc cây để ăn dần qua mùa đông"
+      },
+      {
+        "level": 3,
+        "fact": "Sóc chôn giấu rất nhiều hạt nhưng nhớ không hết, những hạt quên sẽ nảy thành cây"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_monkey_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Khỉ nâu",
+    "name_en": "Monkey",
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_monkey_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_monkey_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khỉ có hai tay hai chân linh hoạt, bám chắc vào cành cây để leo trèo"
+      },
+      {
+        "level": 2,
+        "fact": "Khỉ thường bắt chấy cho nhau để giữ vệ sinh và gắn bó với bầy"
+      },
+      {
+        "level": 3,
+        "fact": "Một số loài khỉ biết dùng que hoặc hòn đá để lấy thức ăn khó với tới"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_brownbear_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Gấu nâu",
+    "name_en": "Brown Bear",
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_brownbear_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_brownbear_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gấu nâu có bộ lông dày và chiếc mũi thính ngửi được thức ăn từ rất xa"
+      },
+      {
+        "level": 2,
+        "fact": "Gấu nâu ăn quả mọng, cá và côn trùng, ăn thật nhiều để tích mỡ dự trữ"
+      },
+      {
+        "level": 3,
+        "fact": "Mùa đông gấu ngủ đông trong hang, nhịn ăn vài tháng nhờ mỡ tích trong người"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_fox_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Cáo đỏ",
+    "name_en": "Red Fox",
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_fox_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_fox_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cáo đỏ có bộ lông cam rực và chiếc đuôi dài xù rất đẹp"
+      },
+      {
+        "level": 2,
+        "fact": "Cáo nghe thấy con mồi chạy dưới tuyết rồi nhảy vút lên bắt gọn"
+      },
+      {
+        "level": 3,
+        "fact": "Cáo đỏ sống được ở rừng, đồng cỏ và cả gần làng mạc của con người"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_hippo_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Hà mã",
+    "name_en": "Hippopotamus",
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_hippo_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_hippo_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hà mã có thân to, miệng rộng và thích ngâm mình dưới nước cho mát"
+      },
+      {
+        "level": 2,
+        "fact": "Hà mã có thể đứng dưới nước lâu lắm, chỉ nhô mắt và lỗ mũi lên thở"
+      },
+      {
+        "level": 3,
+        "fact": "Da hà mã tiết ra chất nhờn giống kem chống nắng tự nhiên giúp chống nắng"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_rhino_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Tê giác",
+    "name_en": "Rhinoceros",
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_rhino_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_rhino_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tê giác có chiếc sừng cứng trên mũi và thân mình to lớn như chiếc xe nhỏ"
+      },
+      {
+        "level": 2,
+        "fact": "Tê giác tuy nặng nề nhưng chạy nhanh hơn người, có thể lên hơn 40 km mỗi giờ"
+      },
+      {
+        "level": 3,
+        "fact": "Tê giác lăn mình trong bùn để làm mát da và đuổi côn trùng khỏi người"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_deer_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Nai",
+    "name_en": "Deer",
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_deer_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_deer_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nai có đôi chân dài mảnh giúp chạy nhanh khi thấy kẻ thù"
+      },
+      {
+        "level": 2,
+        "fact": "Sừng của nai đực rụng đi rồi mọc lại to hơn mỗi năm"
+      },
+      {
+        "level": 3,
+        "fact": "Nai nhai lại thức ăn đã nuốt mấy lần để tiêu hóa cỏ và lá tốt hơn"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_horse_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Ngựa",
+    "name_en": "Horse",
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_horse_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_horse_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngựa có thân khỏe, bờm dài và chạy nhanh trên đồng cỏ"
+      },
+      {
+        "level": 2,
+        "fact": "Ngựa đứng thăng bằng mà ngủ được, không cần nằm xuống"
+      },
+      {
+        "level": 3,
+        "fact": "Ngựa con có thể đứng và đi được ngay sau khi chào đời vài giờ"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_pig_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Lợn",
+    "name_en": "Pig",
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_pig_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_pig_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lợn có chiếc mũi tròn dày, dùng mũi đào bới tìm thức ăn"
+      },
+      {
+        "level": 2,
+        "fact": "Lợn là động vật thông minh, có thể học được nhiều trò khi được dạy"
+      },
+      {
+        "level": 3,
+        "fact": "Lợn không có tuyến mồ hôi nên thường lăn trong bùn để mát người"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_thekiss_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Nụ hôn",
+    "name_en": "The Kiss",
+    "image": "assets/tier2/bits/art/paintings/art_paint_thekiss_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_thekiss_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Nụ hôn' là kiệt tác nổi tiếng nhất của họa sĩ người Áo Gustav Klimt."
+      },
+      {
+        "level": 2,
+        "fact": "Klimt vẽ bức tranh sơn dầu này trong hai năm 1907 và 1908 tại thành phố Viên, nước Áo."
+      },
+      {
+        "level": 3,
+        "fact": "Họa sĩ đã dát những lá vàng thật lấp lánh cùng nhiều hình vuông, hình tròn lên áo choàng của hai nhân vật."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_sower_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Người gieo hạt",
+    "name_en": "The Sower",
+    "image": "assets/tier2/bits/art/paintings/art_paint_sower_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_sower_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Người gieo hạt' do họa sĩ người Pháp Jean-François Millet vẽ năm 1850."
+      },
+      {
+        "level": 2,
+        "fact": "Tranh vẽ bác nông dân sải bước mạnh mẽ trên cánh đồng chiều và vung tay gieo hạt giống xuống đất."
+      },
+      {
+        "level": 3,
+        "fact": "Tác phẩm này nổi tiếng đến mức họa sĩ Van Gogh đã vẽ lại nhiều bức tranh lấy cảm hứng từ người gieo hạt của Millet."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_milkmaid_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Cô gái rót sữa",
+    "name_en": "The Milkmaid",
+    "image": "assets/tier2/bits/art/paintings/art_paint_milkmaid_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_milkmaid_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Cô gái rót sữa' là tác phẩm sơn dầu nổi tiếng của họa sĩ Hà Lan Johannes Vermeer."
+      },
+      {
+        "level": 2,
+        "fact": "Tranh được vẽ vào khoảng năm 1658, khắc họa cô hầu bếp đang chăm chú rót dòng sữa trắng bên khung cửa sổ ngập nắng."
+      },
+      {
+        "level": 3,
+        "fact": "Vermeer đã nghiền đá lưu ly quý hiếm để tạo nên màu xanh dương rực rỡ cho chiếc tạp dề trong bức tranh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_threemusicians_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Ba nhạc công",
+    "name_en": "Three Musicians",
+    "image": "assets/tier2/bits/art/paintings/art_paint_threemusicians_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_threemusicians_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Ba nhạc công' do danh họa người Tây Ban Nha Pablo Picasso sáng tác năm 1921."
+      },
+      {
+        "level": 2,
+        "fact": "Picasso vẽ ba nghệ sĩ chơi kèn clarinet, đàn guitar và hát bằng những mảng hình phẳng đầy màu sắc theo trường phái Lập thể."
+      },
+      {
+        "level": 3,
+        "fact": "Nhìn thật kỹ dưới gầm bàn trong tranh, bé còn có thể phát hiện hình bóng một chú chó nâu đang nằm nghe nhạc."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_basketofapples_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Giỏ táo",
+    "name_en": "The Basket of Apples",
+    "image": "assets/tier2/bits/art/paintings/art_paint_basketofapples_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_basketofapples_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh tĩnh vật 'Giỏ táo' là tác phẩm nổi tiếng của họa sĩ người Pháp Paul Cézanne."
+      },
+      {
+        "level": 2,
+        "fact": "Được vẽ vào khoảng năm 1893, bức tranh miêu tả chiếc giỏ nghiêng làm những quả táo đỏ vàng lăn ra trên khăn trải bàn trắng."
+      },
+      {
+        "level": 3,
+        "fact": "Cézanne cố tình vẽ mặt bàn và chiếc chai hơi lệch nhau như nhìn từ nhiều góc độ, mở đường cho hội họa hiện đại."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_sonofman_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Con trai của người đàn ông",
+    "name_en": "The Son of Man",
+    "image": "assets/tier2/bits/art/paintings/art_paint_sonofman_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_sonofman_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Con trai của người đàn ông' do họa sĩ người Bỉ René Magritte vẽ năm 1964."
+      },
+      {
+        "level": 2,
+        "fact": "Trong tranh, một người đàn ông đội mũ quả dưa đứng trước biển xanh và bầu trời đầy mây."
+      },
+      {
+        "level": 3,
+        "fact": "Điểm thú vị nhất là một quả táo xanh lơ lửng ngay trước khuôn mặt, khiến người xem tò mò về điều ẩn giấu phía sau."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_persistence_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Sự dai dẳng của ký ức",
+    "name_en": "The Persistence of Memory",
+    "image": "assets/tier2/bits/art/paintings/art_paint_persistence_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_persistence_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Sự dai dẳng của ký ức' là tác phẩm nổi tiếng nhất của họa sĩ Tây Ban Nha Salvador Dalí, vẽ năm 1931."
+      },
+      {
+        "level": 2,
+        "fact": "Tranh vẽ những chiếc đồng hồ quả quýt mềm oặt như đang tan chảy dưới nắng bên vách đá ven biển."
+      },
+      {
+        "level": 3,
+        "fact": "Dù rất nổi tiếng và được trưng bày tại bảo tàng MoMA ở New York, bức tranh ngoài đời lại nhỏ chỉ bằng một tờ giấy lớn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_mondrian_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Bố cục Đỏ, Xanh và Vàng",
+    "name_en": "Composition with Red, Blue and Yellow",
+    "image": "assets/tier2/bits/art/paintings/art_paint_mondrian_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_mondrian_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Bố cục Đỏ, Xanh và Vàng' do họa sĩ người Hà Lan Piet Mondrian sáng tác năm 1930."
+      },
+      {
+        "level": 2,
+        "fact": "Mondrian chỉ dùng những đường kẻ đen thẳng tắp chia mặt tranh trắng thành các ô vuông và chữ nhật với ba màu đỏ, xanh dương, vàng."
+      },
+      {
+        "level": 3,
+        "fact": "Dù nhìn rất giản dị, cách sắp xếp hài hòa các mảng màu của ông đã truyền cảm hứng cho kiến trúc, đồ chơi và thời trang hiện đại."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_kandinsky_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Những vòng tròn đồng tâm",
+    "name_en": "Squares with Concentric Circles",
+    "image": "assets/tier2/bits/art/paintings/art_paint_kandinsky_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_kandinsky_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Những vòng tròn đồng tâm' là tác phẩm màu sắc nổi tiếng của họa sĩ người Nga Wassily Kandinsky, vẽ năm 1913."
+      },
+      {
+        "level": 2,
+        "fact": "Tranh gồm 12 ô vuông nhỏ, mỗi ô chứa những vòng tròn nhiều màu lồng vào nhau bằng màu nước, bột màu và sáp màu."
+      },
+      {
+        "level": 3,
+        "fact": "Kandinsky yêu âm nhạc và vẽ bức tranh này để khám phá xem các màu sắc đặt cạnh nhau sẽ ngân vang tươi vui như thế nào."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_rousseau_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Con hổ trong bão nhiệt đới",
+    "name_en": "Tiger in a Tropical Storm",
+    "image": "assets/tier2/bits/art/paintings/art_paint_rousseau_001.webp",
+    "audio_vi": "assets/audio/bits/art_paint_rousseau_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Con hổ trong bão nhiệt đới' do họa sĩ người Pháp Henri Rousseau vẽ năm 1891."
+      },
+      {
+        "level": 2,
+        "fact": "Tranh miêu tả một chú hổ vằn cam rực rỡ đang rình bước giữa khu rừng xanh mướt dưới cơn mưa gió và tia chớp sáng lóa."
+      },
+      {
+        "level": 3,
+        "fact": "Điều thú vị là Rousseau chưa từng đi tới rừng nhiệt đới thật mà vẽ nên khu rừng kỳ diệu nhờ ngắm cây cối ở vườn bách thảo Paris."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
   }
 ]
