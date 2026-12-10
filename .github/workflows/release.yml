@@ -40,7 +40,7 @@ jobs:
       # đọc được — log raw của runner bị chặn từ sandbox).
       - name: Build APK release
         run: |
-          flutter build apk --release --stacktrace 2>&1 | tee /tmp/apk_build.log || true
+          flutter build apk --release 2>&1 | tee /tmp/apk_build.log || true
           if [ ! -f build/app/outputs/flutter-apk/app-release.apk ]; then
             echo "::error::Build APK thất bại — 45 dòng cuối của log:"
             tail -45 /tmp/apk_build.log | while IFS= read -r line; do
