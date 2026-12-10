@@ -1,0 +1,242 @@
+[
+  {
+    "id": "lit_tal_tam_cam_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Tấm Cám",
+    "name_en": "Tam and Cam",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_tam_cam_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tấm là cô gái hiền lành, chăm chỉ, sống cùng dì ghẻ và em gái Cám độc ác."
+      },
+      {
+        "level": 2,
+        "fact": "Nhờ lòng tốt, Tấm được Bụt giúp đỡ, có quần áo đẹp đi hội và trở thành hoàng hậu."
+      },
+      {
+        "level": 3,
+        "fact": "Dù bị hại nhiều lần, Tấm vẫn sống lại và tìm được hạnh phúc; câu chuyện dạy rằng thiện lành sẽ được đền đáp."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_thach_sanh_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Thạch Sanh",
+    "name_en": "Thach Sanh",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_thach_sanh_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thạch Sanh là chàng trai mồ côi sống hiền lành trong túp lều dưới gốc đa."
+      },
+      {
+        "level": 2,
+        "fact": "Thạch Sanh dùng sức mạnh và lòng dũng cảm để cứu công chúa khỏi quái vật và giúp người bị nạn."
+      },
+      {
+        "level": 3,
+        "fact": "Tiếng đàn của Thạch Sanh hóa giải chiến tranh, mang lại hòa bình; truyện dạy rằng người tốt và dũng cảm sẽ chiến thắng điều ác."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_cay_khe_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Cây khế",
+    "name_en": "The Star Fruit Tree",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_cay_khe_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai anh em chia gia tài, người em chỉ nhận được một cây khế."
+      },
+      {
+        "level": 2,
+        "fact": "Chim lạ ăn khế rồi trả ơn bằng vàng, còn người anh tham lam đòi nhiều quá nên bị rơi xuống biển."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện dạy rằng lòng tham sẽ gây họa, còn sự hiền lành và chăm chỉ sẽ được đền đáp."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_ca_chep_hoa_rong_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Cá chép hóa rồng",
+    "name_en": "The Carp Becomes a Dragon",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_ca_chep_hoa_rong_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá chép nhỏ bé bơi ngược dòng và vượt qua thác nước cao để hóa thành rồng."
+      },
+      {
+        "level": 2,
+        "fact": "Truyền thuyết kể rằng chỉ cá chép kiên trì vượt Vũ Môn mới hóa rồng, biểu tượng của sự vượt khó."
+      },
+      {
+        "level": 3,
+        "fact": "Câu chuyện dạy trẻ em về ý chí kiên trì và nỗ lực không bỏ cuộc để đạt ước mơ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_nang_tien_ca_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Nàng tiên cá",
+    "name_en": "The Little Mermaid",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_nang_tien_ca_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nàng tiên cá là cô gái biển cả xinh đẹp, tốt bụng và yêu thích thế giới con người."
+      },
+      {
+        "level": 2,
+        "fact": "Nàng đã cứu một hoàng tử khỏi sóng biển và dũng cảm đánh đổi để có đôi chân bước lên bờ."
+      },
+      {
+        "level": 3,
+        "fact": "Câu chuyện dạy về lòng nhân ái, sự hy sinh và ước mơ dám theo đuổi điều tốt đẹp."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_so_dua_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sọ Dừa",
+    "name_en": "So Dua (Coconut Skull)",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_so_dua_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sọ Dừa là nhân vật kỳ lạ trong truyện cổ tích, tuy hình dáng khác thường nhưng rất hiền lành và giỏi giang."
+      },
+      {
+        "level": 2,
+        "fact": "Nhờ chăm chỉ và thật thà, Sọ Dừa cưới được cô út hiền hậu và sau đó hiện nguyên hình là chàng trai tuấn tú, học giỏi."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện dạy rằng không nên đánh giá người khác qua vẻ ngoài mà hãy nhìn vào tấm lòng và tài năng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_cay_tre_tram_dot_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Cây tre trăm đốt",
+    "name_en": "The Hundred-Knot Bamboo",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_cay_tre_tram_dot_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chàng trai nghèo tên Khoai bị phú ông lừa hứa gả con gái rồi tìm cách nuốt lời."
+      },
+      {
+        "level": 2,
+        "fact": "Nhờ câu thần chú \"khắc nhập, khắc xuất\", Khoai gọi được cây tre trăm đốt và khiến phú ông phải giữ lời hứa."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện dạy rằng sự thông minh, trung thực và công bằng sẽ giúp người lương thiện vượt qua kẻ gian dối."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_banh_chung_banh_giay_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Bánh chưng bánh giầy",
+    "name_en": "Square and Round Rice Cakes",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_banh_chung_banh_giay_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lang Liêu là con vua Hùng thứ Sáu, đã làm ra bánh chưng vuông và bánh giầy tròn để dâng vua cha."
+      },
+      {
+        "level": 2,
+        "fact": "Bánh chưng tượng trưng cho Đất, bánh giầy tượng trưng cho Trời, thể hiện lòng biết ơn trời đất và cha mẹ."
+      },
+      {
+        "level": 3,
+        "fact": "Câu chuyện dạy về lòng hiếu thảo, sự sáng tạo và giá trị của hạt gạo trong văn hóa Việt Nam."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_con_rong_chau_tien_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Con Rồng cháu Tiên",
+    "name_en": "Children of the Dragon and the Fairy",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_con_rong_chau_tien_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lạc Long Quân thuộc dòng Rồng và Âu Cơ thuộc dòng Tiên kết duyên và sinh ra bọc trăm trứng."
+      },
+      {
+        "level": 2,
+        "fact": "Trăm trứng nở ra trăm người con; năm mươi con theo cha xuống biển, năm mươi con theo mẹ lên núi."
+      },
+      {
+        "level": 3,
+        "fact": "Truyền thuyết giải thích nguồn gốc người Việt và nhắc nhở con cháu đồng bào phải yêu thương, đoàn kết."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_mi_chau_trong_thuy_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Mị Châu - Trọng Thủy",
+    "name_en": "Mi Chau and Trong Thuy",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_mi_chau_trong_thuy_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mị Châu là con gái An Dương Vương, người có nỏ thần bảo vệ thành Cổ Loa."
+      },
+      {
+        "level": 2,
+        "fact": "Mị Châu tin Trọng Thủy nên vô tình để lộ bí mật nỏ thần, khiến quân Triệu Đà đánh bại Âu Lạc."
+      },
+      {
+        "level": 3,
+        "fact": "Câu chuyện dạy bài học về lòng cảnh giác, trách nhiệm bảo vệ đất nước và nỗi đau của sự cả tin."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
