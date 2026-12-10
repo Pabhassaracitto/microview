@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_insect_mantis_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bọ ngựa",
+    "name_en": "Praying Mantis",
+    "image": "assets/bits/biology/insects/bio_insect_mantis_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bọ ngựa có hai chân trước gập lại trước ngực như đang cầu nguyện."
+      },
+      {
+        "level": 2,
+        "fact": "Bọ ngựa có thể quay đầu gần như tròn một vòng mà không cần di chuyển chân."
+      },
+      {
+        "level": 3,
+        "fact": "Bọ ngựa vung hai chân trước nhanh như tia chớp để bắt ruồi và châu chấu."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_rhino_beetle_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bọ hung tê giác",
+    "name_en": "Rhinoceros Beetle",
+    "image": "assets/bits/biology/insects/bio_insect_rhino_beetle_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bọ hung tê giác có một cái sừng dài ở đầu trông giống sừng tê giác."
+      },
+      {
+        "level": 2,
+        "fact": "Bọ hung tê giác dùng cặp cánh cứng che kín đôi cánh mỏng bên trong."
+      },
+      {
+        "level": 3,
+        "fact": "Khi tranh giành, hai con bọ hung húc nhau bằng sừng và cố lật đối thủ xuống đất."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_luna_moth_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bướm đêm Luna",
+    "name_en": "Luna Moth",
+    "image": "assets/bits/biology/insects/bio_insect_luna_moth_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bướm đêm Luna có đôi cánh xanh lá nhạt mịn màng như nhung."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi cánh sau của bướm đêm Luna có một chiếc đuôi dài như dải ruy băng."
+      },
+      {
+        "level": 3,
+        "fact": "Bướm đêm Luna trưởng thành không có miệng nên chỉ sống khoảng một tuần để đẻ trứng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_caterpillar_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Sâu bướm",
+    "name_en": "Caterpillar",
+    "image": "assets/bits/biology/insects/bio_insect_caterpillar_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sâu bướm chui ra từ trứng và mê ăn lá cây cả ngày."
+      },
+      {
+        "level": 2,
+        "fact": "Sâu bướm lột da nhiều lần vì cơ thể lớn nhanh, da cũ không còn vừa."
+      },
+      {
+        "level": 3,
+        "fact": "Sâu bướm nằm yên trong kén vài tuần, khi chui ra đã biến thành bướm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_wasp_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Ong bắp cày",
+    "name_en": "Paper Wasp",
+    "image": "assets/bits/biology/insects/bio_insect_wasp_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ong bắp cày làm tổ bằng giấy, trông như một chiếc túi nhỏ treo lơ lửng."
+      },
+      {
+        "level": 2,
+        "fact": "Ong bắp cày tạo giấy bằng cách nhai gỗ nhỏ và trộn với nước bọt."
+      },
+      {
+        "level": 3,
+        "fact": "Ong bắp cày có thể bay đi hàng trăm mét để kiếm thức ăn mang về tổ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_hornet_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Ong vò vẽ",
+    "name_en": "Hornet",
+    "image": "assets/bits/biology/insects/bio_insect_hornet_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ong vò vẽ là loài ong to với phần đầu màu cam nổi bật."
+      },
+      {
+        "level": 2,
+        "fact": "Tổ ong vò vẽ làm bằng giấy, có thể to bằng quả bóng bầu dục."
+      },
+      {
+        "level": 3,
+        "fact": "Ong vò vẽ bảo vệ tổ rất mạnh, nhưng chúng cũng bắt sâu bọ giúp vườn cây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_mosquito_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Muỗi",
+    "name_en": "Mosquito",
+    "image": "assets/bits/biology/insects/bio_insect_mosquito_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Muỗi là côn trùng nhỏ có cánh, bay vo ve xung quanh chúng ta."
+      },
+      {
+        "level": 2,
+        "fact": "Chỉ muỗi cái mới đốt người; muỗi đực chỉ uống nhựa cây và mật hoa."
+      },
+      {
+        "level": 3,
+        "fact": "Muỗi tìm thấy người bằng cách ngửi hơi thở và mùi mồ hôi từ xa."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_stinkbug_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Bọ xít",
+    "name_en": "Stink Bug",
+    "image": "assets/bits/biology/insects/bio_insect_stinkbug_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bọ xít có hình dạng chiếc khiên nhỏ trên lưng."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bị đe dọa, bọ xít xịt ra mùi hôi khó chịu để dọa kẻ thù."
+      },
+      {
+        "level": 3,
+        "fact": "Bọ xít dùng chiếc vòi dài như ống hút để hút nhựa cây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_aphid_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Rệp cây",
+    "name_en": "Aphid",
+    "image": "assets/bits/biology/insects/bio_insect_aphid_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rệp cây là những con bọ tí hon màu xanh, sống thành từng đàn trên lá cây."
+      },
+      {
+        "level": 2,
+        "fact": "Rệp cây hút nhựa cây bằng vòi hút dài, làm cho lá cây quăn queo."
+      },
+      {
+        "level": 3,
+        "fact": "Kiến bảo vệ rệp cây khỏi kẻ thù rồi lấy chất ngọt mà rệp thải ra."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_insect_hoverfly_001",
+    "realm": "biology",
+    "category": "insects",
+    "name_vi": "Ruồi vàng",
+    "name_en": "Hoverfly",
+    "image": "assets/bits/biology/insects/bio_insect_hoverfly_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ruồi vàng có thể bay lơ lửng một chỗ rồi bất ngờ lao đi thật nhanh."
+      },
+      {
+        "level": 2,
+        "fact": "Ruồi vàng có vằn vàng đen trông như ong nhưng hoàn toàn không có ngòi đốt."
+      },
+      {
+        "level": 3,
+        "fact": "Ruồi vàng giả dạng ong để kẻ thù sợ, thật ra nó rất vô hại với người."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]

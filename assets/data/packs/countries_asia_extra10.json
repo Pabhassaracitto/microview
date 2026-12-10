@@ -1,0 +1,242 @@
+[
+  {
+    "id": "geo_country_cambodia_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Campuchia",
+    "name_en": "Cambodia",
+    "image": "assets/bits/geography/countries_asia/geo_country_cambodia_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Campuchia nằm ở Đông Nam Á, giáp với Việt Nam, Lào và Thái Lan."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Campuchia có màu đỏ và xanh dương với hình đền Angkor Wat trắng ở giữa."
+      },
+      {
+        "level": 3,
+        "fact": "Angkor Wat là ngôi đền cổ lớn nhất thế giới, nằm ở Campuchia."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_myanmar_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Myanmar",
+    "name_en": "Myanmar",
+    "image": "assets/bits/geography/countries_asia/geo_country_myanmar_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Myanmar nằm ở Đông Nam Á, giáp Thái Lan, Lào, Trung Quốc và Ấn Độ."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Myanmar có ba dải màu vàng, xanh lá cây và đỏ với ngôi sao trắng ở giữa."
+      },
+      {
+        "level": 3,
+        "fact": "Thành phố Bagan ở Myanmar có hàng nghìn ngôi đền cổ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_philippines_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Philippines",
+    "name_en": "Philippines",
+    "image": "assets/bits/geography/countries_asia/geo_country_philippines_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Philippines là quốc đảo ở Đông Nam Á với hơn 7.000 hòn đảo."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Philippines có dải xanh và đỏ cùng tam giác trắng chứa mặt trời vàng."
+      },
+      {
+        "level": 3,
+        "fact": "Philippines nổi tiếng với những bãi biển cát trắng và làn nước trong xanh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_malaysia_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Malaysia",
+    "name_en": "Malaysia",
+    "image": "assets/bits/geography/countries_asia/geo_country_malaysia_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Malaysia nằm ở Đông Nam Á, gồm một phần trên bán đảo và một phần trên đảo Borneo."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Malaysia có 14 sọc đỏ trắng cùng lưỡi liềm và ngôi sao vàng."
+      },
+      {
+        "level": 3,
+        "fact": "Tháp đôi Petronas ở Malaysia từng là tòa nhà cao nhất thế giới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_nepal_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Nepal",
+    "name_en": "Nepal",
+    "image": "assets/bits/geography/countries_asia/geo_country_nepal_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nepal nằm ở Nam Á, dưới chân dãy Himalaya, giáp Ấn Độ và Trung Quốc."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Nepal gồm hai tam giác đỏ chồng lên nhau, có hình dạng độc nhất thế giới."
+      },
+      {
+        "level": 3,
+        "fact": "Núi Everest, đỉnh núi cao nhất thế giới, nằm trên lãnh thổ Nepal."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_sri_lanka_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Sri Lanka",
+    "name_en": "Sri Lanka",
+    "image": "assets/bits/geography/countries_asia/geo_country_sri_lanka_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sri Lanka là hòn đảo nằm ngoài bờ biển phía nam Ấn Độ."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Sri Lanka có hình sư tử vàng cầm kiếm trên nền đỏ sẫm."
+      },
+      {
+        "level": 3,
+        "fact": "Sri Lanka được gọi là đảo ngọc và nổi tiếng với trà."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_bangladesh_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Bangladesh",
+    "name_en": "Bangladesh",
+    "image": "assets/bits/geography/countries_asia/geo_country_bangladesh_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bangladesh nằm ở Nam Á, bên bờ vịnh Bengal."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Bangladesh có nền xanh lá cây và một vòng tròn đỏ ở giữa."
+      },
+      {
+        "level": 3,
+        "fact": "Bangladesh có những cánh đồng lúa xanh mướt trải dài khắp đất nước."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_pakistan_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Pakistan",
+    "name_en": "Pakistan",
+    "image": "assets/bits/geography/countries_asia/geo_country_pakistan_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Pakistan nằm ở Nam Á, giáp Ấn Độ, Trung Quốc và Afghanistan."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Pakistan có nền xanh lá cây với lưỡi liềm và ngôi sao trắng."
+      },
+      {
+        "level": 3,
+        "fact": "Pakistan có núi K2, đỉnh núi cao thứ hai thế giới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_kazakhstan_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Kazakhstan",
+    "name_en": "Kazakhstan",
+    "image": "assets/bits/geography/countries_asia/geo_country_kazakhstan_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kazakhstan là quốc gia lớn nhất Trung Á và không giáp biển."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Kazakhstan có nền xanh trời với mặt trời vàng và hình đại bàng."
+      },
+      {
+        "level": 3,
+        "fact": "Kazakhstan có những thảo nguyên bao la, nơi ngựa của người dân chạy tự do."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_country_uzbekistan_001",
+    "realm": "geography",
+    "category": "countries_asia",
+    "name_vi": "Uzbekistan",
+    "name_en": "Uzbekistan",
+    "image": "assets/bits/geography/countries_asia/geo_country_uzbekistan_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Uzbekistan nằm ở Trung Á và không giáp biển."
+      },
+      {
+        "level": 2,
+        "fact": "Cờ Uzbekistan có ba dải màu xanh, trắng và xanh lá cây với mặt trăng lưỡi liềm."
+      },
+      {
+        "level": 3,
+        "fact": "Thành phố Samarkand cổ nằm trên Con đường Tơ lụa nổi tiếng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]

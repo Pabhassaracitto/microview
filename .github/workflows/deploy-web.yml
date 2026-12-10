@@ -39,22 +39,33 @@ jobs:
       # Xác minh webp thật sự được đóng gói (Flutter asset không đệ quy —
       # từng gây 404 ảnh trên web dù JSON vẫn load được). Đối chiếu trực
       # tiếp với starter_pack.json. Lưu ý: asset 'assets/x' nằm ở
-      # build/web/assets/assets/x.
+      # build/web/assets/assets/x. Ảnh TIER 2 (assets/tier2/…) KHÔNG bundle
+      # — được copy thủ công ở bước kế tiếp và tải on-demand (PACK-15).
       - name: Verify bundled webp
         run: |
           python3 - <<'PY'
           import json, glob
           bits = json.load(open('assets/data/starter_pack.json'))
-          need = {b['image'] for b in bits}
+          need = {b['image'] for b in bits if not b['image'].startswith('assets/tier2/')}
           need |= {b['audio_vi'] for b in bits if b.get('audio_vi')}
           bundled = set(glob.glob('build/web/assets/**/*.webp', recursive=True)) | \
                     set(glob.glob('build/web/assets/**/*.mp3', recursive=True))
           missing = [p for p in sorted(need) if 'build/web/assets/' + p not in bundled]
+          tier2 = [b['image'] for b in bits if b['image'].startswith('assets/tier2/')]
           if missing:
               print(f"::error::Thiếu asset đóng gói ({len(missing)}): {missing[:5]}")
               raise SystemExit(1)
-          print(f"OK: {len(need)} ảnh + audio đều được đóng gói")
+          print(f"OK: {len(need)} ảnh + audio TIER 1 được đóng gói; {len(tier2)} ảnh TIER 2 sẽ copy thủ công")
           PY
+
+      # PACK-15 TIER2-015: ảnh HD on-demand — copy nguyên thư mục tier2 vào
+      # build web để GitHub Pages phục vụ (URL: /microview/assets/tier2/…).
+      # KHÔNG khai báo trong pubspec ⇒ không vào bundle app.
+      - name: Copy TIER 2 images
+        run: |
+          mkdir -p build/web/assets
+          cp -r assets/tier2 build/web/assets/tier2
+          echo "TIER 2: $(find assets/tier2 -name '*.webp' | wc -l) ảnh sẵn sàng on-demand"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

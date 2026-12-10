@@ -1,0 +1,242 @@
+[
+  {
+    "id": "his_fig_auco_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Âu Cơ",
+    "name_en": "Au Co",
+    "image": "assets/bits/history/figures_vietnam/his_fig_auco_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Âu Cơ là người mẹ trong truyền thuyết, sinh ra bọc trăm trứng — tổ tiên của người Việt"
+      },
+      {
+        "level": 2,
+        "fact": "Nàng Âu Cơ kết duyên cùng Lạc Long Quân, sinh ra bọc trăm trứng nở thành một trăm người con trai"
+      },
+      {
+        "level": 3,
+        "fact": "Truyền thuyết Con Rồng cháu Tiên kể rằng người Việt gọi nhau là đồng bào — nghĩa là cùng một bọc"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_laclongquan_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Lạc Long Quân",
+    "name_en": "Lac Long Quan",
+    "image": "assets/bits/history/figures_vietnam/his_fig_laclongquan_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lạc Long Quân là vị vua rồng trong truyền thuyết, người cha của dân tộc Việt"
+      },
+      {
+        "level": 2,
+        "fact": "Lạc Long Quân dạy dân trồng lúa, đánh cá, rồi đưa năm mươi người con xuống biển sinh sống"
+      },
+      {
+        "level": 3,
+        "fact": "Người con trai cả của Lạc Long Quân và Âu Cơ sau này trở thành Vua Hùng đầu tiên"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_anduongvuong_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "An Dương Vương",
+    "name_en": "King An Duong Vuong",
+    "image": "assets/bits/history/figures_vietnam/his_fig_anduongvuong_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "An Dương Vương là vị vua nước Âu Lạc, người cho xây thành Cổ Loa hình xoáy trôn ốc"
+      },
+      {
+        "level": 2,
+        "fact": "Ông cho chế tạo nỏ thần, bắn một lần ra rất nhiều mũi tên để giữ yên bờ cõi"
+      },
+      {
+        "level": 3,
+        "fact": "Thành Cổ Loa ở Hà Nội ngày nay còn dấu tích ba vòng tường đất — kinh đô cổ của nước Âu Lạc"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_dinhbolinh_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Đinh Bộ Lĩnh",
+    "name_en": "Dinh Bo Linh",
+    "image": "assets/bits/history/figures_vietnam/his_fig_dinhbolinh_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đinh Bộ Lĩnh là cậu bé chăn trâu lấy cờ lau tập trận, lớn lên dẹp loạn rồi lên làm vua"
+      },
+      {
+        "level": 2,
+        "fact": "Ông dẹp loạn mười hai sứ quân, lên ngôi năm 968 và đặt tên nước là Đại Cồ Việt"
+      },
+      {
+        "level": 3,
+        "fact": "Đinh Bộ Lĩnh là vị vua đầu tiên của triều Đinh, đóng đô ở Hoa Lư — Ninh Bình ngày nay"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_trannhantong_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Trần Nhân Tông",
+    "name_en": "King Tran Nhan Tong",
+    "image": "assets/bits/history/figures_vietnam/his_fig_trannhantong_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trần Nhân Tông là vị vua nhà Trần, sau khi nhường ngôi đã đi tu và lập ra Thiền phái Trúc Lâm"
+      },
+      {
+        "level": 2,
+        "fact": "Ông là vua trong hai lần cả nước đánh thắng quân Nguyên — Mông vào năm 1285 và 1288"
+      },
+      {
+        "level": 3,
+        "fact": "Nhân dân tôn gọi ông là Phật hoàng, người sáng lập Thiền phái Trúc Lâm ở núi Yên Tử"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_tranquoctoan_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Trần Quốc Toản",
+    "name_en": "Tran Quoc Toan",
+    "image": "assets/bits/history/figures_vietnam/his_fig_tranquoctoan_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trần Quốc Toản là thiếu niên anh hùng nhà Trần, nổi tiếng với chuyện bóp nát quả cam"
+      },
+      {
+        "level": 2,
+        "fact": "Cậu còn nhỏ nên không được dự họp bàn đánh giặc, tức giận bóp nát quả cam trong tay rồi tự lập đội quân ra trận"
+      },
+      {
+        "level": 3,
+        "fact": "Trần Quốc Toản đã lập chiến công và được vua phong tước Hoài Văn Hầu khi mới mười mấy tuổi"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_yetkieu_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Yết Kiêu",
+    "name_en": "Yet Kieu",
+    "image": "assets/bits/history/figures_vietnam/his_fig_yetkieu_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Yết Kiêu là vị tướng nhà Trần nổi tiếng bơi lặn giỏi như rái cá"
+      },
+      {
+        "level": 2,
+        "fact": "Ông lặn xuống đáy thuyền giặc, dùng dùi sắt đục thủng thuyền để đánh đắm"
+      },
+      {
+        "level": 3,
+        "fact": "Yết Kiêu là danh tướng dưới trướng Trần Hưng Đạo, cùng người bạn thân Dã Tượng"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_lethanhtong_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Lê Thánh Tông",
+    "name_en": "King Le Thanh Tong",
+    "image": "assets/bits/history/figures_vietnam/his_fig_lethanhtong_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lê Thánh Tông là vị vua hiền nhà Lê, rất chăm học và hết lòng lo cho dân"
+      },
+      {
+        "level": 2,
+        "fact": "Ông cho soạn bộ luật Hồng Đức, mở mang trường học và khuyến khích người tài đi thi"
+      },
+      {
+        "level": 3,
+        "fact": "Thời Lê Thánh Tông bắt đầu dựng bia tiến sĩ ở Văn Miếu; ngày nay 82 bia là Di sản tư liệu thế giới"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_nguyendu_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Nguyễn Du",
+    "name_en": "Nguyen Du",
+    "image": "assets/bits/history/figures_vietnam/his_fig_nguyendu_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nguyễn Du là đại thi hào của dân tộc, tác giả truyện thơ Truyện Kiều"
+      },
+      {
+        "level": 2,
+        "fact": "Ông viết Truyện Kiều bằng chữ Nôm, kể về nàng Thúy Kiều tài sắc mà long đong"
+      },
+      {
+        "level": 3,
+        "fact": "Truyện Kiều có 3254 câu thơ lục bát, được dịch ra nhiều thứ tiếng và UNESCO vinh danh năm 1965"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_fig_phandinhphung_001",
+    "realm": "history",
+    "category": "figures_vietnam",
+    "name_vi": "Phan Đình Phùng",
+    "name_en": "Phan Dinh Phung",
+    "image": "assets/bits/history/figures_vietnam/his_fig_phandinhphung_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Phan Đình Phùng là nhà lãnh đạo phong trào Cần Vương chống Pháp cuối thế kỷ 19"
+      },
+      {
+        "level": 2,
+        "fact": "Ông cùng Cao Thắng lập căn cứ ở vùng núi Hương Khê, Hà Tĩnh và cho nghĩa quân tự chế súng"
+      },
+      {
+        "level": 3,
+        "fact": "Khởi nghĩa Hương Khê kéo dài khoảng mười năm, là phong trào bền bỉ nhất trong phong trào Cần Vương"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]

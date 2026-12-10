@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:microview/data/models/bit.dart';
+import 'package:microview/domain/tier2_service.dart';
+import 'package:microview/presentation/shared/tier2_image.dart';
 
 /// Thẻ Bit full-screen, nền trắng theo Doman (PRD 2.2).
 /// Hỗ trợ cả asset cục bộ (Asset Schema 7.3) và URL mạng (web preview).
+/// Ảnh TIER 2 (`assets/tier2/…`, PACK-15) đi qua [Tier2Image]: tải
+/// on-demand, placeholder emoji realm khi đang tải/offline (AC-42).
 class BitCardWidget extends StatelessWidget {
   final Bit bit;
   const BitCardWidget({super.key, required this.bit});
@@ -13,17 +17,22 @@ class BitCardWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final image = _isNetwork
-        ? Image.network(
-            bit.imagePath,
-            fit: BoxFit.contain,
-            errorBuilder: (_, __, ___) => const _PlaceholderIcon(),
-          )
-        : Image.asset(
-            bit.imagePath,
-            fit: BoxFit.contain,
-            errorBuilder: (_, __, ___) => const _PlaceholderIcon(),
-          );
+    final Widget image;
+    if (Tier2Service.isTier2Path(bit.imagePath)) {
+      image = Tier2Image(imagePath: bit.imagePath);
+    } else if (_isNetwork) {
+      image = Image.network(
+        bit.imagePath,
+        fit: BoxFit.contain,
+        errorBuilder: (_, __, ___) => const _PlaceholderIcon(),
+      );
+    } else {
+      image = Image.asset(
+        bit.imagePath,
+        fit: BoxFit.contain,
+        errorBuilder: (_, __, ___) => const _PlaceholderIcon(),
+      );
+    }
 
     return Center(
       child: Column(
