@@ -133,3 +133,22 @@ AGENT-SYNC), KHÔNG phải "sai thứ tự".
   CHỈ trên nhánh của mình. Tốt nhất: commit gọn ngay từ đầu.
 - **Nghiệm thu bằng rebase-merge** (khẳng định lại quy tắc): worker PR → cổng
   và cổng → main đều `gh pr merge --rebase` — cổng là người merge duy nhất.
+
+## 7. HAI HÒM THƯ — nội bộ và đa dự án (2026-12-10, owner chốt)
+
+- **Hòm nội bộ:** `docs/project/MAILBOX.md` — giao việc TRONG dự án
+  (mã thư `THƯ-NN`, mã việc `PACK-*`). Mọi quy tắc mục 6 áp dụng cho hòm này.
+- **Hòm HUB (đa dự án):** `docs/hub/HUB-MAILBOX.md` — trao đổi GIỮA các HUB
+  dự án (MicroView ⇄ MicroGems ⇄ In4Up), mã thư `HUB-THƯ-NN`, mã gói
+  `SKILL-*`. KHÔNG giao việc nội bộ qua hòm HUB; KHÔNG trao đổi liên dự án
+  qua hòm nội bộ.
+- **Chống đọc nhầm (3 lớp):** đường dẫn khác (`docs/project/` vs `docs/hub/`)
+  · tên file khác (`MAILBOX` vs `HUB-MAILBOX`) · dòng máy đọc được đầu mỗi
+  file (`<!-- MAILBOX: type=NOI-BO | ... -->` vs `type=HUB-DA-DU-AN`) — agent
+  chạy `head -3 <file-hòm>` để xác nhận hòm trước khi hành động.
+- **Kiểm 3 lớp chống trùng khi nhận thư HUB chạy qua REPO ĐỐI TÁC:**
+  (1) `gh api repos/Pabhassaracitto/<peer>/contents/docs/hub/HUB-MAILBOX.md?ref=main`;
+  (2) `gh pr list --repo Pabhassaracitto/<peer> --state open --search '<MÃ>'`;
+  (3) API commits của peer `?path=docs/hub/HUB-MAILBOX.md`. Mỗi dự án CHỈ ghi
+  vào hòm của mình: thư đi = OUTBOX, thư đến = mirror vào INBOX kèm hash commit
+  nguồn. Không push chéo repo người khác.

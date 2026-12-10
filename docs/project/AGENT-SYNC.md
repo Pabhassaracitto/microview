@@ -3,6 +3,9 @@
 > **Agent mới nhận việc ở đâu:** đọc `docs/project/MAILBOX.md` (hòm thư —
 > nhận thư 📬, làm liên tục nhiều thư/session, quy trình 7 bước mục 6
 > MA-VIEC-KHOP-LENH). Bảng dưới đây là nguồn NGHIỆM THU (cổng ghi).
+> **Thư ĐA DỰ ÁN (HUB):** mã `HUB-THƯ-NN` / `SKILL-*` → đọc
+> `docs/hub/HUB-MAILBOX.md` (MicroView ⇄ MicroGems ⇄ In4Up) — KHÔNG nhầm với
+> hòm nội bộ phía trên.
 
 > **Vì sao có file này.** Owner chạy nhiều agent Arena song song nhưng không muốn
 > mở từng nhánh xem "xong chưa". File này là bảng ghi công khai trên **nhánh cổng**

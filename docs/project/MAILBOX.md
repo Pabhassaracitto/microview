@@ -1,4 +1,12 @@
-# 📮 MAILBOX — Hòm thư nhận việc (agent mới đọc file này ĐẦU TIÊN)
+<!-- MAILBOX: type=NOI-BO | repo=Pabhassaracitto/microview | pham-vi=giao-viec-trong-du-an | thu=THƯ-NN | ma-viec=PACK-* | moi-nhat-tren-cung | chi-cong-duoc-sua -->
+
+# 📮 MAILBOX — Hòm thư NỘI BỘ nhận việc (agent mới đọc file này ĐẦU TIÊN)
+
+> ⚠️ **Có 2 hòm thư — đừng đọc nhầm.** File này = hòm NỘI BỘ (giao việc trong
+> dự án MicroView, mã thư `THƯ-NN`, mã việc `PACK-*`). Hòm ĐA DỰ ÁN (trao đổi
+> giữa các HUB, mã `HUB-THƯ-NN` / `SKILL-*`) nằm ở `docs/hub/HUB-MAILBOX.md`.
+> Sai hòm ⇒ dừng, mở đúng hòm theo mã việc được giao. Kiểm nhanh: `head -3`
+> dòng máy đọc được đầu mỗi file — `type=NOI-BO` hay `type=HUB-DA-DU-AN`.
 
 > **Cách gọi (owner chỉ cần 1 câu):** mở session Arena agent mới và nói
 > **"Vào hòm thư nhận việc"** (agent tự đọc trang này, tự nhận thư, làm cho tới
