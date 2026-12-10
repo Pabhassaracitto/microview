@@ -73,7 +73,7 @@
 | THƯ-09 | `INS-009-INSECTS20` | Côn trùng 10→20 (PACK-9) | ✅ ĐÃ ĐÓNG (hấp thụ PR #46) |
 | THƯ-10 | `MAM-010-MAMMALS20` | ĐV có vú 10→20 (PACK-10) | ✅ ĐÃ ĐÓNG (hấp thụ PR #49) |
 | THƯ-11 | `GEO-011-COUNTRIES20` | Quốc gia châu Á 10→20 (PACK-11) | ✅ ĐÃ ĐÓNG (hấp thụ PR #47) |
-| THƯ-12 | `MUS-012-INSTR20` | Nhạc cụ 10→20 (PACK-12) | 🔨 ĐANG LÀM (thợ arena/20690bda — PR #48 khai báo) |
+| THƯ-12 | `MUS-012-INSTR20` | Nhạc cụ 10→20 (PACK-12) | ✅ ĐÃ ĐÓNG (hấp thụ PR #48) |
 | THƯ-13 | `ART-013-PAINT20` | Hội họa 10→20 (PACK-13) | ✅ ĐÃ ĐÓNG (hấp thụ PR #51) |
 | THƯ-14 | `HIS-014-FIGURES20` | Nhân vật lịch sử VN 10→20 (PACK-14) | ✅ ĐÃ ĐÓNG (hấp thụ PR #50) |
 | THƯ-15 | `TIER2-015-ONDEMAND` | Ảnh HD on-demand + cache (PACK-15 — code task) | ✅ ĐÃ ĐÓNG (hấp thụ PR #45) |
