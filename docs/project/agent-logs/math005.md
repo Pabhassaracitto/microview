@@ -1,8 +1,8 @@
 # MATH-005-NUMBERS — Agent log
 
 - Khai báo: EM NHẬN MATH-005-NUMBERS — nhánh arena/39d684aa-microview
-- Trạng thái: ✅ đã push; PR [#40](https://github.com/Pabhassaracitto/microview/pull/40) vào nhánh cổng `arena/f249f525-microview`; CI xanh 🟢 analyze + test trên commit cuối `66b1889` tại run [48509362681](https://github.com/Pabhassaracitto/microview/actions/runs/48509362681) (push run [48509355105](https://github.com/Pabhassaracitto/microview/actions/runs/48509355105) cũng xanh; run PR trước đó [48508154261](https://github.com/Pabhassaracitto/microview/actions/runs/48508154261) xanh).
-- Commit đầu: `2e77483` — `MATH-005-NUMBERS: khai báo + khung log agent`; commit nội dung: `bce679a`; commit log chờ CI: `65c45e3`; commit log chốt: `66b1889`.
+- Trạng thái: ✅ đã push; PR [#40](https://github.com/Pabhassaracitto/microview/pull/40) vào nhánh cổng `arena/f249f525-microview`; CI xanh 🟢 analyze + test trên các run [48509362681](https://github.com/Pabhassaracitto/microview/actions/runs/48509362681) (`66b1889`) và [48511048133](https://github.com/Pabhassaracitto/microview/actions/runs/48511048133) (`0b7ed4b`); run của các commit log sau đó theo dõi tại PR checks #40.
+- Commit đầu: `2e77483` — `MATH-005-NUMBERS: khai báo + khung log agent`; commit nội dung: `bce679a`; các commit log: `65c45e3`, `66b1889`, `0b7ed4b`.
 - Kiểm mã trùng: `grep 'MATH-005-NUMBERS' docs/project/AGENT-SYNC.md` → dòng `🟡 mới phân công — chờ agent nhận`; `git log --oneline --all --grep='MATH-005-NUMBERS'` → không có commit nào ⇒ theo bảng quyết định được nhận ngay.
 - Đã đọc `docs/project/AGENT-SYNC.md` và `docs/project/MA-VIEC-KHOP-LENH.md`: agent phụ chỉ tạo file riêng, không đụng file nam châm xung đột; ✅ chỉ ghi sau khi CI xanh.
 - Nội dung đã push: `assets/data/packs/math_10.json` (10 bits `mathematics` / `numbers_shapes`, 3 facts level 1–3/bit, `audio_vi: null`, `created_at` 2026-12-10) + 10 ảnh WebP 1024×1024 trong `assets/bits/mathematics/numbers_shapes/`.
