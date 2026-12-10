@@ -1150,3 +1150,613 @@ toàn bộ 170 bits trên main (assets/data/starter_pack.json):
 6. Ghi log agent-logs/aud029.md (dòng đầu = Bước 0). Subject commit đầu
    "AUDIT-029-DATAQA: ..."; PR vào arena/f249f525-microview; CI xanh.
 ```
+## PACK-30 · MÃ VIỆC `GEO-030-EUROPE20` — Quốc gia châu Âu (10 bits TIER 2 — pack riêng)
+
+```
+EM NHẬN GEO-030-EUROPE20 — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-30 theo quy trình
+7 bước (kiểm 3 lớp chống trùng, bỏ qua thư 🟡 đã có người giữ). Kiểm nhanh:
+grep 'GEO-030-EUROPE20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='GEO-030-EUROPE20'. Row 📬 / không ai giữ ⇒ NHẬN;
+⏳/🚫 ⇒ KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md —
+tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits, hiện 220 bits / v16). NHIỆM VỤ (đợt thư 4): 10 Bits
+Quốc gia châu Âu — category MỚI "europe_countries" (realm "geography" đã có).
+
+GỢI Ý 10 chủ đề (tự chọn 10, nước châu Âu thật, cờ/biểu tượng trẻ nhận ra được): Pháp, Đức, Ý, Tây Ban Nha, Hà Lan, Anh, Thụy Sĩ, Hy Lạp, Bồ Đào Nha, Nga.
+10 nước châu Á đã có (Trung Quốc, Ấn Độ, Nhật Bản...) — KHÔNG chọn lại; phải là nước CHÂU ÂU. Mỗi bit 3 facts tầng 1-3 (tầng 1 nhận biết, tầng 2 chi tiết thú
+vị, tầng 3 sâu hơn), mỗi fact 1 câu, dữ kiện CHUẨN XÁC (chuẩn PRD D8), tiếng
+Việt chuẩn chính tả, giọng thân thiện trẻ 0-6.
+
+1. Kiểm trùng tên bằng one-off (chạy trực tiếp, KHÔNG lưu file):
+   python3 - <<'EOF'
+import json, glob
+mine = {'Pháp', 'Đức', 'Ý', 'Tây Ban Nha', 'Hà Lan', 'Anh', 'Thụy Sĩ', 'Hy Lạp', 'Bồ Đào Nha', 'Nga'}
+existing = set()
+for f in ['assets/data/starter_pack.json'] + glob.glob('assets/data/packs/*.json'):
+    existing |= {b['name_vi'] for b in json.load(open(f))}
+print('TRÙNG TÊN:', mine & existing or 'KHÔNG ✓')
+EOF
+2. Ảnh: AI generate — QUY TẮC OWNER "CHỈ ẢNH ĐẸP THÔI": đẹp, sạch, dễ thương,
+   KHÔNG watermark, KHÔNG chữ trên ảnh, NỀN TRẮNG THUẦN, chủ đề chiếm ~60-65%
+   chiều cao khung, viền trắng RỘNG. webp 1024×1024 (quality ~85-90 — KHÔNG
+   nén giảm chất lượng). Lưu assets/tier2/bits/geography/europe_countries/geo_eur_<slug>_001.webp
+   (TIER 2 — on-demand, KHÔNG bundle vào APK).
+3. Pack RIÊNG: assets/data/packs/europe_countries_10.json — schema starter_pack.json
+   (id/realm/category/name_vi/name_en/image/audio_vi/intelligence_programs/
+   created_at); id geo_eur_<slug>_001 (slug không dấu, KHÁC hoàn toàn
+   bits đã có); realm "geography"; category "europe_countries"; image
+   "assets/tier2/bits/geography/europe_countries/<id>.webp"; audio_vi: null (cổng synth piper khi hợp nhất);
+   created_at "2026-12-10T00:00:00Z". KHÔNG sửa starter_pack.json.
+4. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml, kanban.md,
+   README.md, lib/ (toàn bộ), scripts/, .github/workflows/*,
+   docs/project/AGENT-SYNC.md, docs/project/MAILBOX.md,
+   docs/project/TASK-PACKS.md, agent-logs của người khác. Việc
+   "CẦN GATEWAY" (hợp nhất + synth 10 MP3 + label "europe_countries" (RealmInfo geography đã có) + bump version) là việc cổng — chỉ ghi chú trong log.
+5. Ghi log agent-logs/geo030.md theo luật AGENT-SYNC (dòng đầu = Bước 0).
+   Subject commit đầu "GEO-030-EUROPE20: ..."; gom ≤5 commit chính trước khi gửi; PR
+   vào nhánh cổng arena/f249f525-microview; CI (analyze + test) xanh trước
+   khi ghi ✅.
+```
+## PACK-31 · MÃ VIỆC `LIT-031-WORLDTALES` — Truyện cổ tích thế giới (10 bits TIER 2 — pack riêng)
+
+```
+EM NHẬN LIT-031-WORLDTALES — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-31 theo quy trình
+7 bước (kiểm 3 lớp chống trùng, bỏ qua thư 🟡 đã có người giữ). Kiểm nhanh:
+grep 'LIT-031-WORLDTALES' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='LIT-031-WORLDTALES'. Row 📬 / không ai giữ ⇒ NHẬN;
+⏳/🚫 ⇒ KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md —
+tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits, hiện 220 bits / v16). NHIỆM VỤ (đợt thư 4): 10 Bits
+Truyện cổ tích thế giới — category MỚI "world_fairy_tales" (realm "literature" đã có).
+
+GỢI Ý 10 chủ đề (tự chọn 10, câu chuyện quen thuộc, tích cực, phù hợp trẻ 0-6; facts = tóm tắt cốt truyện + bài học): Bạch Tuyết và bảy chú lùn, Cô bé quàng khăn đỏ, Hansel và Gretel, Jack và cây đậu thần, Công chúa ngủ trong rừng, Chú lính chì kiên cường, Pinocchio, Aladdin và cây đèn thần, Ali Baba và bốn mươi tên cướp, Ba chú heo con.
+Truyện VN đã có (Tấm Cám, Thạch Sanh, Nàng tiên cá...) — KHÔNG chọn lại kể cả cùng chuyện dưới tên khác; mỗi truyện thế giới phải có nguồn gốc rõ (Andersen, Grimm, nghìn lẻ một đêm...). Mỗi bit 3 facts tầng 1-3 (tầng 1 nhận biết, tầng 2 chi tiết thú
+vị, tầng 3 sâu hơn), mỗi fact 1 câu, dữ kiện CHUẨN XÁC (chuẩn PRD D8), tiếng
+Việt chuẩn chính tả, giọng thân thiện trẻ 0-6.
+
+1. Kiểm trùng tên bằng one-off (chạy trực tiếp, KHÔNG lưu file):
+   python3 - <<'EOF'
+import json, glob
+mine = {'Bạch Tuyết và bảy chú lùn', 'Cô bé quàng khăn đỏ', 'Hansel và Gretel', 'Jack và cây đậu thần', 'Công chúa ngủ trong rừng', 'Chú lính chì kiên cường', 'Pinocchio', 'Aladdin và cây đèn thần', 'Ali Baba và bốn mươi tên cướp', 'Ba chú heo con'}
+existing = set()
+for f in ['assets/data/starter_pack.json'] + glob.glob('assets/data/packs/*.json'):
+    existing |= {b['name_vi'] for b in json.load(open(f))}
+print('TRÙNG TÊN:', mine & existing or 'KHÔNG ✓')
+EOF
+2. Ảnh: AI generate — QUY TẮC OWNER "CHỈ ẢNH ĐẸP THÔI": đẹp, sạch, dễ thương,
+   KHÔNG watermark, KHÔNG chữ trên ảnh, NỀN TRẮNG THUẦN, chủ đề chiếm ~60-65%
+   chiều cao khung, viền trắng RỘNG. webp 1024×1024 (quality ~85-90 — KHÔNG
+   nén giảm chất lượng). Lưu assets/tier2/bits/literature/world_fairy_tales/lit_wta_<slug>_001.webp
+   (TIER 2 — on-demand, KHÔNG bundle vào APK).
+3. Pack RIÊNG: assets/data/packs/world_fairy_tales_10.json — schema starter_pack.json
+   (id/realm/category/name_vi/name_en/image/audio_vi/intelligence_programs/
+   created_at); id lit_wta_<slug>_001 (slug không dấu, KHÁC hoàn toàn
+   bits đã có); realm "literature"; category "world_fairy_tales"; image
+   "assets/tier2/bits/literature/world_fairy_tales/<id>.webp"; audio_vi: null (cổng synth piper khi hợp nhất);
+   created_at "2026-12-10T00:00:00Z". KHÔNG sửa starter_pack.json.
+4. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml, kanban.md,
+   README.md, lib/ (toàn bộ), scripts/, .github/workflows/*,
+   docs/project/AGENT-SYNC.md, docs/project/MAILBOX.md,
+   docs/project/TASK-PACKS.md, agent-logs của người khác. Việc
+   "CẦN GATEWAY" (hợp nhất + synth 10 MP3 + label "world_fairy_tales" + bump version) là việc cổng — chỉ ghi chú trong log.
+5. Ghi log agent-logs/lit031.md theo luật AGENT-SYNC (dòng đầu = Bước 0).
+   Subject commit đầu "LIT-031-WORLDTALES: ..."; gom ≤5 commit chính trước khi gửi; PR
+   vào nhánh cổng arena/f249f525-microview; CI (analyze + test) xanh trước
+   khi ghi ✅.
+```
+## PACK-32 · MÃ VIỆC `HIS-032-WORLDFIG` — Nhân vật nổi tiếng thế giới (10 bits TIER 2 — pack riêng)
+
+```
+EM NHẬN HIS-032-WORLDFIG — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-32 theo quy trình
+7 bước (kiểm 3 lớp chống trùng, bỏ qua thư 🟡 đã có người giữ). Kiểm nhanh:
+grep 'HIS-032-WORLDFIG' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='HIS-032-WORLDFIG'. Row 📬 / không ai giữ ⇒ NHẬN;
+⏳/🚫 ⇒ KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md —
+tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits, hiện 220 bits / v16). NHIỆM VỤ (đợt thư 4): 10 Bits
+Nhân vật nổi tiếng thế giới — category MỚI "world_figures" (realm "history" đã có).
+
+GỢI Ý 10 chủ đề (tự chọn 10, người thật có cống hiến cho nhân loại, sự kiện trẻ 0-6 hiểu được, giọng tôn trọng): Albert Einstein, Marie Curie, Isaac Newton, Thomas Edison, Leonardo da Vinci, Wolfgang Amadeus Mozart, Ludwig van Beethoven, Louis Pasteur, Christopher Columbus, Charles Darwin.
+Nhân vật VN đã có (Bà Triệu, Hai Bà Trưng, Quang Trung...) — KHÔNG chọn lại; chỉ chọn người THẬT có đóng góp rõ ràng. Mỗi bit 3 facts tầng 1-3 (tầng 1 nhận biết, tầng 2 chi tiết thú
+vị, tầng 3 sâu hơn), mỗi fact 1 câu, dữ kiện CHUẨN XÁC (chuẩn PRD D8), tiếng
+Việt chuẩn chính tả, giọng thân thiện trẻ 0-6.
+
+1. Kiểm trùng tên bằng one-off (chạy trực tiếp, KHÔNG lưu file):
+   python3 - <<'EOF'
+import json, glob
+mine = {'Albert Einstein', 'Marie Curie', 'Isaac Newton', 'Thomas Edison', 'Leonardo da Vinci', 'Wolfgang Amadeus Mozart', 'Ludwig van Beethoven', 'Louis Pasteur', 'Christopher Columbus', 'Charles Darwin'}
+existing = set()
+for f in ['assets/data/starter_pack.json'] + glob.glob('assets/data/packs/*.json'):
+    existing |= {b['name_vi'] for b in json.load(open(f))}
+print('TRÙNG TÊN:', mine & existing or 'KHÔNG ✓')
+EOF
+2. Ảnh: AI generate — QUY TẮC OWNER "CHỈ ẢNH ĐẸP THÔI": đẹp, sạch, dễ thương,
+   KHÔNG watermark, KHÔNG chữ trên ảnh, NỀN TRẮNG THUẦN, chủ đề chiếm ~60-65%
+   chiều cao khung, viền trắng RỘNG. webp 1024×1024 (quality ~85-90 — KHÔNG
+   nén giảm chất lượng). Lưu assets/tier2/bits/history/world_figures/his_wfig_<slug>_001.webp
+   (TIER 2 — on-demand, KHÔNG bundle vào APK).
+3. Pack RIÊNG: assets/data/packs/world_figures_10.json — schema starter_pack.json
+   (id/realm/category/name_vi/name_en/image/audio_vi/intelligence_programs/
+   created_at); id his_wfig_<slug>_001 (slug không dấu, KHÁC hoàn toàn
+   bits đã có); realm "history"; category "world_figures"; image
+   "assets/tier2/bits/history/world_figures/<id>.webp"; audio_vi: null (cổng synth piper khi hợp nhất);
+   created_at "2026-12-10T00:00:00Z". KHÔNG sửa starter_pack.json.
+4. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml, kanban.md,
+   README.md, lib/ (toàn bộ), scripts/, .github/workflows/*,
+   docs/project/AGENT-SYNC.md, docs/project/MAILBOX.md,
+   docs/project/TASK-PACKS.md, agent-logs của người khác. Việc
+   "CẦN GATEWAY" (hợp nhất + synth 10 MP3 + label "world_figures" + bump version) là việc cổng — chỉ ghi chú trong log.
+5. Ghi log agent-logs/his032.md theo luật AGENT-SYNC (dòng đầu = Bước 0).
+   Subject commit đầu "HIS-032-WORLDFIG: ..."; gom ≤5 commit chính trước khi gửi; PR
+   vào nhánh cổng arena/f249f525-microview; CI (analyze + test) xanh trước
+   khi ghi ✅.
+```
+## PACK-33 · MÃ VIỆC `SCI-033-SPACE` — Vũ trụ & không gian (10 bits TIER 2 — pack riêng)
+
+```
+EM NHẬN SCI-033-SPACE — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-33 theo quy trình
+7 bước (kiểm 3 lớp chống trùng, bỏ qua thư 🟡 đã có người giữ). Kiểm nhanh:
+grep 'SCI-033-SPACE' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='SCI-033-SPACE'. Row 📬 / không ai giữ ⇒ NHẬN;
+⏳/🚫 ⇒ KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md —
+tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits, hiện 220 bits / v16). NHIỆM VỤ (đợt thư 4): 10 Bits
+Vũ trụ & không gian — category MỚI "space" (realm "science" đã có).
+
+GỢI Ý 10 chủ đề (tự chọn 10, vật thể/hiện tượng vũ trụ trực quan, dữ kiện thiên văn CHUẨN XÁC): Hệ Mặt Trời, Sao Hỏa, Sao Thổ, Sao chổi Halley, Thiên hà Andromeda, Vệ tinh nhân tạo, Tàu vũ trụ Apollo 11, Trạm không gian ISS, Vành đai tiểu hành tinh, Phi hành gia.
+science/concepts đã có Mặt Trời, Mặt Trăng, Trái Đất, Cầu vồng, Núi lửa; nature/weather đã có Dải Ngân Hà, Sao băng — KHÔNG chọn lại các tên đó. Mỗi bit 3 facts tầng 1-3 (tầng 1 nhận biết, tầng 2 chi tiết thú
+vị, tầng 3 sâu hơn), mỗi fact 1 câu, dữ kiện CHUẨN XÁC (chuẩn PRD D8), tiếng
+Việt chuẩn chính tả, giọng thân thiện trẻ 0-6.
+
+1. Kiểm trùng tên bằng one-off (chạy trực tiếp, KHÔNG lưu file):
+   python3 - <<'EOF'
+import json, glob
+mine = {'Hệ Mặt Trời', 'Sao Hỏa', 'Sao Thổ', 'Sao chổi Halley', 'Thiên hà Andromeda', 'Vệ tinh nhân tạo', 'Tàu vũ trụ Apollo 11', 'Trạm không gian ISS', 'Vành đai tiểu hành tinh', 'Phi hành gia'}
+existing = set()
+for f in ['assets/data/starter_pack.json'] + glob.glob('assets/data/packs/*.json'):
+    existing |= {b['name_vi'] for b in json.load(open(f))}
+print('TRÙNG TÊN:', mine & existing or 'KHÔNG ✓')
+EOF
+2. Ảnh: AI generate — QUY TẮC OWNER "CHỈ ẢNH ĐẸP THÔI": đẹp, sạch, dễ thương,
+   KHÔNG watermark, KHÔNG chữ trên ảnh, NỀN TRẮNG THUẦN, chủ đề chiếm ~60-65%
+   chiều cao khung, viền trắng RỘNG. webp 1024×1024 (quality ~85-90 — KHÔNG
+   nén giảm chất lượng). Lưu assets/tier2/bits/science/space/sci_spa_<slug>_001.webp
+   (TIER 2 — on-demand, KHÔNG bundle vào APK).
+3. Pack RIÊNG: assets/data/packs/space_10.json — schema starter_pack.json
+   (id/realm/category/name_vi/name_en/image/audio_vi/intelligence_programs/
+   created_at); id sci_spa_<slug>_001 (slug không dấu, KHÁC hoàn toàn
+   bits đã có); realm "science"; category "space"; image
+   "assets/tier2/bits/science/space/<id>.webp"; audio_vi: null (cổng synth piper khi hợp nhất);
+   created_at "2026-12-10T00:00:00Z". KHÔNG sửa starter_pack.json.
+4. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml, kanban.md,
+   README.md, lib/ (toàn bộ), scripts/, .github/workflows/*,
+   docs/project/AGENT-SYNC.md, docs/project/MAILBOX.md,
+   docs/project/TASK-PACKS.md, agent-logs của người khác. Việc
+   "CẦN GATEWAY" (hợp nhất + synth 10 MP3 + label "space" + bump version) là việc cổng — chỉ ghi chú trong log.
+5. Ghi log agent-logs/sci033.md theo luật AGENT-SYNC (dòng đầu = Bước 0).
+   Subject commit đầu "SCI-033-SPACE: ..."; gom ≤5 commit chính trước khi gửi; PR
+   vào nhánh cổng arena/f249f525-microview; CI (analyze + test) xanh trước
+   khi ghi ✅.
+```
+## PACK-34 · MÃ VIỆC `BIO-034-REPTILES` — Bò sát (10 bits TIER 2 — pack riêng)
+
+```
+EM NHẬN BIO-034-REPTILES — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-34 theo quy trình
+7 bước (kiểm 3 lớp chống trùng, bỏ qua thư 🟡 đã có người giữ). Kiểm nhanh:
+grep 'BIO-034-REPTILES' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='BIO-034-REPTILES'. Row 📬 / không ai giữ ⇒ NHẬN;
+⏳/🚫 ⇒ KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md —
+tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits, hiện 220 bits / v16). NHIỆM VỤ (đợt thư 4): 10 Bits
+Bò sát — category MỚI "reptiles" (realm "biology" đã có).
+
+GỢI Ý 10 chủ đề (tự chọn 10, loài bò sát thật, ảnh đẹp dễ thương, facts thân thiện trẻ): Cá sấu, Thằn lằn bóng, Rùa đất, Tắc kè hoa, Kỳ đà, Rùa hộp, Thằn lằn gáy quạt, Rắn đầu rìu (facts nhẹ nhàng, không rùng rợn)... tự chọn đủ 10 loài bò sát.
+Rùa biển/Rùa xanh đang được THƯ-16 giữ (động vật biển) — tránh chọn; Ếch/Cóc/Ễnh ương là LƯỠNG CƯ không phải bò sát; côn trùng thuộc category insects riêng. Mỗi bit 3 facts tầng 1-3 (tầng 1 nhận biết, tầng 2 chi tiết thú
+vị, tầng 3 sâu hơn), mỗi fact 1 câu, dữ kiện CHUẨN XÁC (chuẩn PRD D8), tiếng
+Việt chuẩn chính tả, giọng thân thiện trẻ 0-6.
+
+1. Kiểm trùng tên bằng one-off (chạy trực tiếp, KHÔNG lưu file):
+   python3 - <<'EOF'
+import json, glob
+mine = {'Cá sấu', 'Thằn lằn bóng', 'Rùa đất', 'Tắc kè hoa', 'Kỳ đà', 'Rùa hộp', 'Thằn lằn gáy quạt', 'Rắn đầu rìu (facts nhẹ nhàng', 'không rùng rợn)', 'tự chọn đủ 10 loài bò sát'}
+existing = set()
+for f in ['assets/data/starter_pack.json'] + glob.glob('assets/data/packs/*.json'):
+    existing |= {b['name_vi'] for b in json.load(open(f))}
+print('TRÙNG TÊN:', mine & existing or 'KHÔNG ✓')
+EOF
+2. Ảnh: AI generate — QUY TẮC OWNER "CHỈ ẢNH ĐẸP THÔI": đẹp, sạch, dễ thương,
+   KHÔNG watermark, KHÔNG chữ trên ảnh, NỀN TRẮNG THUẦN, chủ đề chiếm ~60-65%
+   chiều cao khung, viền trắng RỘNG. webp 1024×1024 (quality ~85-90 — KHÔNG
+   nén giảm chất lượng). Lưu assets/tier2/bits/biology/reptiles/bio_rep_<slug>_001.webp
+   (TIER 2 — on-demand, KHÔNG bundle vào APK).
+3. Pack RIÊNG: assets/data/packs/reptiles_10.json — schema starter_pack.json
+   (id/realm/category/name_vi/name_en/image/audio_vi/intelligence_programs/
+   created_at); id bio_rep_<slug>_001 (slug không dấu, KHÁC hoàn toàn
+   bits đã có); realm "biology"; category "reptiles"; image
+   "assets/tier2/bits/biology/reptiles/<id>.webp"; audio_vi: null (cổng synth piper khi hợp nhất);
+   created_at "2026-12-10T00:00:00Z". KHÔNG sửa starter_pack.json.
+4. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml, kanban.md,
+   README.md, lib/ (toàn bộ), scripts/, .github/workflows/*,
+   docs/project/AGENT-SYNC.md, docs/project/MAILBOX.md,
+   docs/project/TASK-PACKS.md, agent-logs của người khác. Việc
+   "CẦN GATEWAY" (hợp nhất + synth 10 MP3 + label "reptiles" + bump version) là việc cổng — chỉ ghi chú trong log.
+5. Ghi log agent-logs/bio034.md theo luật AGENT-SYNC (dòng đầu = Bước 0).
+   Subject commit đầu "BIO-034-REPTILES: ..."; gom ≤5 commit chính trước khi gửi; PR
+   vào nhánh cổng arena/f249f525-microview; CI (analyze + test) xanh trước
+   khi ghi ✅.
+```
+## PACK-35 · MÃ VIỆC `GEO-035-LANDMARKS` — Công trình nổi tiếng thế giới (10 bits TIER 2 — pack riêng)
+
+```
+EM NHẬN GEO-035-LANDMARKS — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-35 theo quy trình
+7 bước (kiểm 3 lớp chống trùng, bỏ qua thư 🟡 đã có người giữ). Kiểm nhanh:
+grep 'GEO-035-LANDMARKS' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='GEO-035-LANDMARKS'. Row 📬 / không ai giữ ⇒ NHẬN;
+⏳/🚫 ⇒ KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md —
+tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits, hiện 220 bits / v16). NHIỆM VỤ (đợt thư 4): 10 Bits
+Công trình nổi tiếng thế giới — category MỚI "landmarks" (realm "geography" đã có).
+
+GỢI Ý 10 chủ đề (tự chọn 10, công trình nổi tiếng, trẻ nhìn hình nhận ra được; facts = nước, thành phố, chi tiết thú vị): Tháp Eiffel, Tháp nghiêng Pisa, Vạn Lý Trường Thành, Tượng Nhân Sư, Kim tự tháp Giza, Taj Mahal, Cầu Golden Gate, Big Ben, Đấu trường Colosseum, Nữ thần Tự do.
+Tranh hội họa đã có (Mona Lisa, Đêm đầy sao...) — không trùng; đây là CÔNG TRÌNH/kiến trúc thật ở địa điểm thật. Mỗi bit 3 facts tầng 1-3 (tầng 1 nhận biết, tầng 2 chi tiết thú
+vị, tầng 3 sâu hơn), mỗi fact 1 câu, dữ kiện CHUẨN XÁC (chuẩn PRD D8), tiếng
+Việt chuẩn chính tả, giọng thân thiện trẻ 0-6.
+
+1. Kiểm trùng tên bằng one-off (chạy trực tiếp, KHÔNG lưu file):
+   python3 - <<'EOF'
+import json, glob
+mine = {'Tháp Eiffel', 'Tháp nghiêng Pisa', 'Vạn Lý Trường Thành', 'Tượng Nhân Sư', 'Kim tự tháp Giza', 'Taj Mahal', 'Cầu Golden Gate', 'Big Ben', 'Đấu trường Colosseum', 'Nữ thần Tự do'}
+existing = set()
+for f in ['assets/data/starter_pack.json'] + glob.glob('assets/data/packs/*.json'):
+    existing |= {b['name_vi'] for b in json.load(open(f))}
+print('TRÙNG TÊN:', mine & existing or 'KHÔNG ✓')
+EOF
+2. Ảnh: AI generate — QUY TẮC OWNER "CHỈ ẢNH ĐẸP THÔI": đẹp, sạch, dễ thương,
+   KHÔNG watermark, KHÔNG chữ trên ảnh, NỀN TRẮNG THUẦN, chủ đề chiếm ~60-65%
+   chiều cao khung, viền trắng RỘNG. webp 1024×1024 (quality ~85-90 — KHÔNG
+   nén giảm chất lượng). Lưu assets/tier2/bits/geography/landmarks/geo_land_<slug>_001.webp
+   (TIER 2 — on-demand, KHÔNG bundle vào APK).
+3. Pack RIÊNG: assets/data/packs/landmarks_10.json — schema starter_pack.json
+   (id/realm/category/name_vi/name_en/image/audio_vi/intelligence_programs/
+   created_at); id geo_land_<slug>_001 (slug không dấu, KHÁC hoàn toàn
+   bits đã có); realm "geography"; category "landmarks"; image
+   "assets/tier2/bits/geography/landmarks/<id>.webp"; audio_vi: null (cổng synth piper khi hợp nhất);
+   created_at "2026-12-10T00:00:00Z". KHÔNG sửa starter_pack.json.
+4. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml, kanban.md,
+   README.md, lib/ (toàn bộ), scripts/, .github/workflows/*,
+   docs/project/AGENT-SYNC.md, docs/project/MAILBOX.md,
+   docs/project/TASK-PACKS.md, agent-logs của người khác. Việc
+   "CẦN GATEWAY" (hợp nhất + synth 10 MP3 + label "landmarks" + bump version) là việc cổng — chỉ ghi chú trong log.
+5. Ghi log agent-logs/geo035.md theo luật AGENT-SYNC (dòng đầu = Bước 0).
+   Subject commit đầu "GEO-035-LANDMARKS: ..."; gom ≤5 commit chính trước khi gửi; PR
+   vào nhánh cổng arena/f249f525-microview; CI (analyze + test) xanh trước
+   khi ghi ✅.
+```
+## PACK-36 · MÃ VIỆC `LAN-036-ALPHABET2` — Chữ cái Việt (phần 2) (10 bits TIER 2 — pack riêng)
+
+```
+EM NHẬN LAN-036-ALPHABET2 — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-36 theo quy trình
+7 bước (kiểm 3 lớp chống trùng, bỏ qua thư 🟡 đã có người giữ). Kiểm nhanh:
+grep 'LAN-036-ALPHABET2' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='LAN-036-ALPHABET2'. Row 📬 / không ai giữ ⇒ NHẬN;
+⏳/🚫 ⇒ KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md —
+tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits, hiện 220 bits / v16). NHIỆM VỤ (đợt thư 4): 10 Bits
+Chữ cái Việt (phần 2) — category GIỮ NGUYÊN "vietnamese_alphabet" mở 10→20 (mốc Doman đầy đủ).
+
+GỢI Ý 10 chủ đề (tự chọn 10, mỗi bit 1 chữ + ví dụ đúng chính tả): Chữ H, Chữ I, Chữ K, Chữ L, Chữ M, Chữ N, Chữ O, Chữ Ô, Chữ Ơ, Chữ P — 10 chữ kế tiếp bảng chữ cái tiếng Việt.
+Đã có Chữ A, Ă, Â, B, C, D, Đ, E, Ê, G — KHÔNG chọn lại; fact gắn từ ví dụ dễ thương CÓ chữ đó và PHẢI chính xác (bài học PACK-7). Mỗi bit 3 facts tầng 1-3 (tầng 1 nhận biết, tầng 2 chi tiết thú
+vị, tầng 3 sâu hơn), mỗi fact 1 câu, dữ kiện CHUẨN XÁC (chuẩn PRD D8), tiếng
+Việt chuẩn chính tả, giọng thân thiện trẻ 0-6.
+
+1. Kiểm trùng tên bằng one-off (chạy trực tiếp, KHÔNG lưu file):
+   python3 - <<'EOF'
+import json, glob
+mine = {'Chữ H', 'Chữ I', 'Chữ K', 'Chữ L', 'Chữ M', 'Chữ N', 'Chữ O', 'Chữ Ô', 'Chữ Ơ', 'Chữ P — 10 chữ kế tiếp bảng chữ cái tiếng Việt'}
+existing = set()
+for f in ['assets/data/starter_pack.json'] + glob.glob('assets/data/packs/*.json'):
+    existing |= {b['name_vi'] for b in json.load(open(f))}
+print('TRÙNG TÊN:', mine & existing or 'KHÔNG ✓')
+EOF
+2. Ảnh: AI generate — QUY TẮC OWNER "CHỈ ẢNH ĐẸP THÔI": đẹp, sạch, dễ thương,
+   KHÔNG watermark, KHÔNG chữ trên ảnh, NỀN TRẮNG THUẦN, chủ đề chiếm ~60-65%
+   chiều cao khung, viền trắng RỘNG. webp 1024×1024 (quality ~85-90 — KHÔNG
+   nén giảm chất lượng). Lưu assets/tier2/bits/language/vietnamese_alphabet/lan_alp_<slug>_001.webp
+   (TIER 2 — on-demand, KHÔNG bundle vào APK).
+3. Pack RIÊNG: assets/data/packs/vietnamese_alphabet_10.json — schema starter_pack.json
+   (id/realm/category/name_vi/name_en/image/audio_vi/intelligence_programs/
+   created_at); id lan_alp_<slug>_001 (slug không dấu, KHÁC hoàn toàn
+   bits đã có); realm "language"; category "vietnamese_alphabet"; image
+   "assets/tier2/bits/language/vietnamese_alphabet/<id>.webp"; audio_vi: null (cổng synth piper khi hợp nhất);
+   created_at "2026-12-10T00:00:00Z". KHÔNG sửa starter_pack.json.
+4. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml, kanban.md,
+   README.md, lib/ (toàn bộ), scripts/, .github/workflows/*,
+   docs/project/AGENT-SYNC.md, docs/project/MAILBOX.md,
+   docs/project/TASK-PACKS.md, agent-logs của người khác. Việc
+   "CẦN GATEWAY" (hợp nhất + synth 10 MP3 + bump version (realm + category đã có, không thêm label)) là việc cổng — chỉ ghi chú trong log.
+5. Ghi log agent-logs/lan036.md theo luật AGENT-SYNC (dòng đầu = Bước 0).
+   Subject commit đầu "LAN-036-ALPHABET2: ..."; gom ≤5 commit chính trước khi gửi; PR
+   vào nhánh cổng arena/f249f525-microview; CI (analyze + test) xanh trước
+   khi ghi ✅.
+```
+## PACK-37 · MÃ VIỆC `SETT-037-SETTINGS` — Màn Cài đặt cho phụ huynh (code task — file mới)
+
+```
+EM NHẬN SETT-037-SETTINGS — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-37 theo quy trình
+7 bước. Kiểm nhanh: grep 'SETT-037-SETTINGS' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='SETT-037-SETTINGS'. Row 📬 ⇒ NHẬN; ⏳/🚫 ⇒
+KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ (code task): Màn Cài đặt cho phụ huynh — chỉ TẠO
+FILE MỚI, không sửa file hiện có:
+
+1. ĐỌC TRƯỚC: lib/core/constants/doman_constants.dart (tốc độ thẻ mặc định
+   800ms, range PRD 1.1 là 500-2000), lib/data/repositories/profile_repository.dart
+   (settingsBox Hive đã có), lib/domain/audio_service.dart (đổ audio).
+2. lib/domain/settings_service.dart (FILE MỚI): đọc/ghi Hive settingsBox ĐÃ
+   CÓ — key card_display_ms (int, mặc định 800, clamp 500-2000) và
+   sound_enabled (bool, mặc định true); getter/setter + stream nếu tiện.
+3. lib/presentation/screens/settings/settings_screen.dart (FILE MỚI): slider
+   tốc độ thẻ 500-2000ms + toggle âm thanh, style khớp lib/core/theme, nhãn
+   tiếng Việt thân thiện.
+4. test/settings_service_test.dart (FILE MỚI): persist đúng giá trị, clamp
+   500-2000, mặc định 800 khi chưa đặt.
+5. Wire vào app = "CẦN GATEWAY" (lib/app.dart route + nút Home nam châm;
+   SessionEngine đọc card_display_ms khi phiên bắt đầu) — chỉ ghi chú trong
+   log phần "CẦN GATEWAY", KHÔNG tự wire.
+6. CẤM sửa BẤT KỲ file lib/ hiện có; không đụng pubspec/workflows/kanban/
+   README/AGENT-SYNC/MAILBOX/TASK-PACKS/agent-logs người khác.
+7. Ghi log agent-logs/set037.md (dòng đầu = Bước 0). Subject commit đầu
+   "SETT-037-SETTINGS: ..."; gom ≤5 commit; PR vào arena/f249f525-microview;
+   CI xanh trước khi ghi ✅.
+```
+
+## PACK-38 · MÃ VIỆC `STAT-038-STATS` — Dashboard thống kê thật (code task — P1-1, file mới)
+
+```
+EM NHẬN STAT-038-STATS — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-38 theo quy trình
+7 bước. Kiểm nhanh: grep 'STAT-038-STATS' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='STAT-038-STATS'. Row 📬 ⇒ NHẬN; ⏳/🚫 ⇒
+KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ (code task — backlog P1-1 "Dashboard real-time,
+Home hardcode, homeProvider không dùng"): panel thống kê ĐỌC-TỪ-DỮ-LIỆU-THẬT
+— chỉ TẠO FILE MỚI:
+
+1. ĐỌC TRƯỚC: lib/data/repositories/progress_repository.dart +
+   lib/domain/bit_lifecycle_service.dart (phase 0-10🌱/11-25📖/26-30🎓/31+✅)
+   + lib/presentation/screens/home/home_provider.dart — KHÔNG sửa.
+2. lib/presentation/screens/dashboard/stats_panel.dart + stats_provider.dart
+   (FILE MỚI): tổng lượt xem, đếm bits theo phase (🌱📖🎓✅), nhóm theo realm
+   nếu tiện — tính từ Hive progress + bitsBox thật, KHÔNG hardcode số.
+3. test/stats_provider_test.dart (FILE MỚI): aggregate từ dữ liệu giả — đếm
+   phase đúng ngưỡng, tổng lượt xem đúng, hộp rỗng không crash.
+4. Chèn vào Home = "CẦN GATEWAY" (home_screen nam châm) — chỉ ghi chú trong
+   log, KHÔNG tự chèn.
+5. CẤM sửa BẤT KỲ file lib/ hiện có (kể cả home_provider). Không đụng file
+   nam châm khác.
+6. Ghi log agent-logs/sta038.md (dòng đầu = Bước 0). Subject commit đầu
+   "STAT-038-STATS: ..."; gom ≤5 commit; PR vào arena/f249f525-microview;
+   CI xanh trước khi ghi ✅.
+```
+
+## PACK-39 · MÃ VIỆC `APPI-039-APPICON` — Icon app MicroView (code task — asset)
+
+```
+EM NHẬN APPI-039-APPICON — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-39 theo quy trình
+7 bước. Kiểm nhanh: grep 'APPI-039-APPICON' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='APPI-039-APPICON'. Row 📬 ⇒ NHẬN; ⏳/🚫 ⇒
+KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ (code task — backlog "App icon thay mặc định
+Flutter"): thiết kế icon app MicroView:
+
+1. AI generate 1 icon 1024×1024 PNG: hình liên quan trẻ em học qua thẻ
+   (sách/thẻ học/mặt cười trẻ), ĐẸP, nhận diện được ở cỡ nhỏ (kiểm lại khi
+   thu nhỏ 48px), KHÔNG chữ, KHÔNG watermark. Icon KHÔNG cần nền trắng như
+   ảnh bit — nền màu riêng được, ưu tiên đơn giản tinh tươm. Lưu
+   assets/app_icon/app_icon.png.
+2. Lưu thêm assets/app_icon/app_icon_foreground.png (cùng hình, nền TRONG
+   SUỚT, chủ thể thu ~66% giữa — cho adaptive icon Android) nếu công cụ
+   hỗ trợ PNG trong suốt; không được thì ghi chú vào log.
+3. Kiểm one-off bằng PIL (kích thước 1024×1024, chạy trực tiếp không lưu
+   scripts/).
+4. Wire icon vào build = "CẦN GATEWAY" (pubspec.yaml thêm dev_dependencies
+   flutter_launcher_icons + config, chạy generate — nam châm) — chỉ ghi chú
+   trong log, KHÔNG tự sửa pubspec.
+5. CẤM sửa pubspec.yaml, android/, workflows, lib/, starter_pack.json,
+   kanban/README/AGENT-SYNC/MAILBOX/TASK-PACKS, agent-logs người khác. Chỉ
+   tạo thư mục assets/app_icon/ + log riêng.
+6. Ghi log agent-logs/app039.md (dòng đầu = Bước 0). Subject commit đầu
+   "APPI-039-APPICON: ..."; gom ≤5 commit; PR vào arena/f249f525-microview;
+   CI xanh trước khi ghi ✅.
+```
+
+## PACK-40 · MÃ VIỆC `EXPO-040-BACKUP` — Xuất dữ liệu backup JSON (code task — file mới)
+
+```
+EM NHẬN EXPO-040-BACKUP — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-40 theo quy trình
+7 bước. Kiểm nhanh: grep 'EXPO-040-BACKUP' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='EXPO-040-BACKUP'. Row 📬 ⇒ NHẬN; ⏳/🚫 ⇒
+KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ (code task): service xuất dữ liệu backup — chỉ
+TẠO FILE MỚI:
+
+1. ĐỌC TRƯỚC: lib/core/database/hive_setup.dart (tên các box) +
+   lib/data/models/*.dart (schema ChildProfile / ChildBitProgress).
+2. lib/domain/backup_service.dart (FILE MỚI): exportToJson() gom profiles +
+   progress + settings thành một Map JSON có schemaVersion + exportedAt +
+   child + per-bit progress; không có dữ liệu ⇒ JSON rỗng hợp lệ, KHÔNG crash.
+   KHÔNG thêm dependency mới (share/network) — export trả chuỗi/ghi file tạm
+   qua path_provider ĐÃ CÓ trong project.
+3. test/backup_service_test.dart (FILE MỚI): box có dữ liệu → JSON đủ field,
+   box rỗng → hợp lệ, schemaVersion có mặt.
+4. Nút "Xuất dữ liệu" trên UI + chia sẻ file = "CẦN GATEWAY" (đích đến màn
+   Cài đặt SETT-037 khi hợp nhất) — chỉ ghi chú trong log.
+5. CẤM sửa BẤT KỲ file lib/ hiện có, không đụng pubspec/workflows/kanban/
+   README/AGENT-SYNC/MAILBOX/TASK-PACKS, agent-logs người khác.
+6. Ghi log agent-logs/exp040.md (dòng đầu = Bước 0). Subject commit đầu
+   "EXPO-040-BACKUP: ..."; gom ≤5 commit; PR vào arena/f249f525-microview;
+   CI xanh trước khi ghi ✅.
+```
+
+## PACK-41 · MÃ VIỆC `DOC-041-DATAGUIDE` — Hướng dẫn soạn pack nội dung cho người mới (docs-only)
+
+```
+EM NHẬN DOC-041-DATAGUIDE — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-41 theo quy trình
+7 bước. Kiểm nhanh: grep 'DOC-041-DATAGUIDE' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='DOC-041-DATAGUIDE'. Row 📬 ⇒ NHẬN; ⏳/🚫 ⇒
+KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ (docs-only): tạo
+docs/project/HUONG-DAN-SOAN-PACK.md — hướng dẫn NGƯỜI MỚI soạn 1 pack
+10 bits đúng chuẩn (tổng hợp kinh nghiệm đợt thư 3 — 5 pack đạt nghiệm thu):
+
+1. Quy trình hòm thư: nhận THƯ, kiểm 3 lớp, PR khai báo sớm, Bước 0 xưng
+   danh, gom commit, PR vào nhánh cổng.
+2. Schema JSON 9 field (lấy 1 bit thật trong assets/data/packs làm ví dụ
+   trích dẫn — KHÔNG dán cả file).
+3. Ảnh: AI generate nền trắng thuần, chủ thể ~60-65% khung, viền trắng rộng,
+   webp 1024×1024, KHÔNG chữ/watermark, quy tắc "chỉ ảnh đẹp" — KHÔNG nén.
+4. Facts tầng 1-3: mỗi fact 1 câu, dữ kiện chuẩn PRD D8, kiểm chính xác.
+5. Kiểm trùng tên/id bằng one-off; lỗi hay gặp (trùng tên, ảnh sai kích
+   thước, đường dẫn ảnh lệch, xưng danh sai định dạng).
+6. Nguồn tham chiếu: docs/project/TASK-PACKS.md (đọc thôi — KHÔNG sửa) +
+   docs/project/MAILBOX.md. CẤM sửa mọi file khác — chỉ tạo đúng 1 file
+   docs mới này.
+7. Ghi log agent-logs/doc041.md (dòng đầu = Bước 0). Subject commit đầu
+   "DOC-041-DATAGUIDE: ..."; PR vào arena/f249f525-microview; CI xanh.
+```
+
+## PACK-42 · MÃ VIỆC `AUDIT-042-IMGQA` — Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo)
+
+```
+EM NHẬN AUDIT-042-IMGQA — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-42 theo quy trình
+7 bước. Kiểm nhanh: grep 'AUDIT-042-IMGQA' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='AUDIT-042-IMGQA'. Row 📬 ⇒ NHẬN; ⏳/🚫 ⇒
+KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ (audit — BÁO CÁO, không sửa ảnh): kiểm duyệt
+TOÀN BỘ ảnh TIER 2 trong assets/tier2/bits/ (110 webp — 60 đợt cũ + 50 đợt
+thư 3):
+
+1. Bằng PIL one-off (chạy trực tiếp, KHÔNG lưu scripts/): kích thước
+   1024×1024, tỉ lệ nền trắng (khung viền), ước lượng tỉ lệ chủ thể, phát
+   hiện ảnh tối/vằn. Nối mỗi ảnh với tên bit qua starter_pack.json.
+2. Đánh giá theo nguyên tắc OWNER "CHỈ ẢNH ĐẸP THÔI" + nguyên tắc đạo cụ v3
+   (đọc docs/project/agent-logs/his014.md): ảnh có đạo cụ đặc trưng khớp
+   fact, đa dạng tư thế/góc, không chữ/watermark (khiểm bằng mô tả — không
+   đọc được ảnh thì ghi phương pháp).
+3. Output: docs/project/audit/BAO-CAO-ANH-TIER2.md — thống kê tổng + bảng
+   phát hiện (ảnh → vấn đề → đề nghị → mức CAO/TRUNG BÌNH/NHẸ). KHÔNG sửa
+   ảnh, KHÔNG sửa JSON — đề nghị để cổng quyết.
+4. CẤM sửa dữ liệu/ảnh/lib/mọi file khác — chỉ tạo đúng 1 file báo cáo trong
+   docs/project/audit/.
+5. Ghi log agent-logs/aud042.md (dòng đầu = Bước 0). Subject commit đầu
+   "AUDIT-042-IMGQA: ..."; PR vào arena/f249f525-microview; CI xanh.
+```
+
+## PACK-43 · MÃ VIỆC `DOC-043-RUNBOOK` — Runbook phát hành phiên bản mới vN (docs-only)
+
+```
+EM NHẬN DOC-043-RUNBOOK — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu. Câu khai
+văn bản thuần, không backtick.)
+
+TRƯỚC KHI NHẬN: đọc docs/project/MAILBOX.md — nhận THƯ-43 theo quy trình
+7 bước. Kiểm nhanh: grep 'DOC-043-RUNBOOK' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='DOC-043-RUNBOOK'. Row 📬 ⇒ NHẬN; ⏳/🚫 ⇒
+KHÔNG; ✅ ⇒ ĐỪNG LÀM LẠI. Rồi đọc docs/project/AGENT-SYNC.md.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ (docs-only): tạo docs/project/RELEASE-RUNBOOK.md —
+sổ tay phát hành phiên bản mới, dựa trên trải nghiệm thật của v0.1.0 (ngày
+2026-12-10) và .github/workflows/release.yml (ĐỌC THÔI — KHÔNG sửa):
+
+1. Các bước: (1) main tuyến tính + CI xanh; (2) bump pubspec version
+   X.Y.Z+n; (3) PR cổng→main merge rebase; (4) push tag vX.Y.Z → release.yml
+   tự build APK + tạo Release; (5) verify release (asset, kích thước,
+   release notes); (6) cập nhật kanban + bản tin thư; (7) quét nhánh stale.
+2. Bài học v0.1.0: Flutter stable mới nhất đòi Gradle mới ⇒ release.yml pin
+   Flutter 3.35.5; log Actions sandbox không đọc được ⇒ đọc annotations;
+   APK universal ~54MB — ghi nợ --split-per-abi; ký debug key — cài trực
+   tiếp được, lên store cần keystore riêng.
+3. Checklist cài lại cho LẦN PHÁT HÀNH TIẾP (checkbox trống).
+4. CẤM sửa README/workflows/lib/mọi file khác — chỉ tạo đúng 1 file docs
+   mới này.
+5. Ghi log agent-logs/doc043.md (dòng đầu = Bước 0). Subject commit đầu
+   "DOC-043-RUNBOOK: ..."; PR vào arena/f249f525-microview; CI xanh.
+```

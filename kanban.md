@@ -49,6 +49,23 @@
 
 - [x] **Hợp nhất đợt thư 3 phần 1 (2026-12-10): 220 bits / v16** — 5 pack TIER 2 hấp thụ (+50 bits mới) + synth 50 MP3 + 4 realm mới (transport/nature/food/people) + 5 category label + ci.yml dump tên test đỏ qua annotations
 
+## 📬 Đợt thư 4 — 14 thư xuất 2026-12-10 — chờ thợ nhận
+
+- [ ] `GEO-030-EUROPE20` (THƯ-30) — PACK-30: Quốc gia châu Âu (10 bits TIER 2 — geography/europe_countries)
+- [ ] `LIT-031-WORLDTALES` (THƯ-31) — PACK-31: Truyện cổ tích thế giới (10 bits TIER 2 — literature/world_fairy_tales)
+- [ ] `HIS-032-WORLDFIG` (THƯ-32) — PACK-32: Nhân vật nổi tiếng thế giới (10 bits TIER 2 — history/world_figures)
+- [ ] `SCI-033-SPACE` (THƯ-33) — PACK-33: Vũ trụ & không gian (10 bits TIER 2 — science/space)
+- [ ] `BIO-034-REPTILES` (THƯ-34) — PACK-34: Bò sát (10 bits TIER 2 — biology/reptiles)
+- [ ] `GEO-035-LANDMARKS` (THƯ-35) — PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks)
+- [ ] `LAN-036-ALPHABET2` (THƯ-36) — PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet)
+- [ ] `SETT-037-SETTINGS` (THƯ-37) — PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway)
+- [ ] `STAT-038-STATS` (THƯ-38) — PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway)
+- [ ] `APPI-039-APPICON` (THƯ-39) — PACK-39: Icon app MicroView (code task — asset icon + wire gateway)
+- [ ] `EXPO-040-BACKUP` (THƯ-40) — PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway)
+- [ ] `DOC-041-DATAGUIDE` (THƯ-41) — PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs)
+- [ ] `AUDIT-042-IMGQA` (THƯ-42) — PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs)
+- [ ] `DOC-043-RUNBOOK` (THƯ-43) — PACK-43: Runbook phát hành phiên bản mới vN (docs)
+
 ## 📥 Backlog — P2 (Phase 2+, làm sau MVP)
 
 - [ ] **Problem Solving Mode** *(PRD 5 — AC-16…20)* — celebration bất kể chọn gì, KHÔNG lưu đúng/sai *(PRD 10 xếp Phase 2)*
