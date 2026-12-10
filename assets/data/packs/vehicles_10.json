@@ -1,0 +1,242 @@
+[
+  {
+    "id": "tra_veh_bicycle_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe đạp",
+    "name_en": "Bicycle",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_bicycle_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe đạp có hai bánh và người đi dùng bàn đạp để làm xe chạy."
+      },
+      {
+        "level": 2,
+        "fact": "Dây xích nối bàn đạp với bánh sau và truyền lực để bánh xe quay."
+      },
+      {
+        "level": 3,
+        "fact": "Khi người đi xoay tay lái, bánh trước đổi hướng để dẫn xe rẽ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_car_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe ô tô",
+    "name_en": "Car",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_car_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ô tô có bốn bánh và chở người hoặc đồ vật trên đường."
+      },
+      {
+        "level": 2,
+        "fact": "Động cơ tạo lực làm các bánh xe quay để đưa ô tô tiến lên."
+      },
+      {
+        "level": 3,
+        "fact": "Ở ô tô điện, pin cấp điện cho mô-tơ làm quay bánh xe."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_bus_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe buýt",
+    "name_en": "Bus",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_bus_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe buýt là xe lớn chở nhiều hành khách trên đường."
+      },
+      {
+        "level": 2,
+        "fact": "Xe buýt thường dừng ở các điểm đón để hành khách lên và xuống."
+      },
+      {
+        "level": 3,
+        "fact": "Một số xe buýt điện dùng pin để cấp năng lượng cho mô-tơ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_airplane_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Máy bay",
+    "name_en": "Airplane",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_airplane_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy bay chở người hoặc hàng hóa và có thể bay trên không."
+      },
+      {
+        "level": 2,
+        "fact": "Động cơ đẩy máy bay về phía trước trong khi cánh tạo lực nâng."
+      },
+      {
+        "level": 3,
+        "fact": "Hình dạng của cánh giúp luồng không khí tạo lực nâng khi máy bay bay tới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_helicopter_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Trực thăng",
+    "name_en": "Helicopter",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_helicopter_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trực thăng bay nhờ cánh quạt lớn quay phía trên thân."
+      },
+      {
+        "level": 2,
+        "fact": "Cánh quạt ở đuôi của nhiều trực thăng giúp giữ thân không quay theo cánh quạt lớn."
+      },
+      {
+        "level": 3,
+        "fact": "Phi công đổi hướng lực nâng của cánh quạt chính để trực thăng bay tiến, lùi hoặc sang bên."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_train_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Tàu hỏa",
+    "name_en": "Train",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_train_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tàu hỏa chở người hoặc hàng hóa và chạy trên đường ray."
+      },
+      {
+        "level": 2,
+        "fact": "Các toa nối với nhau thành đoàn tàu, còn đầu máy kéo hoặc đẩy các toa."
+      },
+      {
+        "level": 3,
+        "fact": "Gờ ở mép bánh sắt giúp bánh tàu đi theo hai thanh ray."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_sailboat_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Thuyền buồm",
+    "name_en": "Sailboat",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_sailboat_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thuyền buồm dùng sức gió tác động lên buồm để di chuyển trên nước."
+      },
+      {
+        "level": 2,
+        "fact": "Người lái điều chỉnh buồm và bánh lái để thay đổi hướng đi."
+      },
+      {
+        "level": 3,
+        "fact": "Khi muốn đi gần ngược chiều gió, thuyền buồm phải đổi hướng qua lại thay vì chạy thẳng vào gió."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_firetruck_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe cứu hỏa",
+    "name_en": "Fire Engine",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_firetruck_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe cứu hỏa chở nhân viên cứu hỏa và thiết bị đến nơi cần giúp đỡ."
+      },
+      {
+        "level": 2,
+        "fact": "Vòi và máy bơm giúp xe đưa nước đến chỗ có đám cháy."
+      },
+      {
+        "level": 3,
+        "fact": "Máy bơm có thể lấy nước từ bồn trên xe hoặc từ nguồn nước bên ngoài rồi đẩy qua vòi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_ambulance_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe cứu thương",
+    "name_en": "Ambulance",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_ambulance_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe cứu thương đưa người bệnh hoặc người bị thương đến nơi chăm sóc y tế."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong xe có cáng và dụng cụ để chăm sóc người bệnh trên đường."
+      },
+      {
+        "level": 3,
+        "fact": "Nhân viên y tế có thể theo dõi dấu hiệu sinh tồn và hỗ trợ người bệnh trước khi xe đến bệnh viện."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_submarine_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Tàu ngầm",
+    "name_en": "Submarine",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_submarine_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tàu ngầm là con tàu có thể lặn và di chuyển dưới mặt nước."
+      },
+      {
+        "level": 2,
+        "fact": "Két dằn nhận nước để tàu ngầm lặn xuống, rồi được thổi khí để tàu nổi lên."
+      },
+      {
+        "level": 3,
+        "fact": "Áp suất nước tăng khi lặn sâu, nên vỏ tàu ngầm phải rất chắc để bảo vệ bên trong."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
