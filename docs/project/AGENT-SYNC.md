@@ -96,6 +96,20 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | — | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | 🟡 thợ đang làm (PR #80 khai báo — chờ file test) | — | — | — |
 | ~~`arena/c19da3d8-microview`~~ (hấp thụ PR #78) | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | ✅ đã nghiệm thu vào cổng | docs/project/HUONG-DAN-CAI-DAT-APK.md | 🟢 analyze+test trên nhánh thợ | — |
 | — | `QA-028-CHECKLIST` | PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
+| — | `GEO-030-EUROPE20` | PACK-30: Quốc gia châu Âu (10 bits TIER 2 — geography/europe_countries) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `LIT-031-WORLDTALES` | PACK-31: Truyện cổ tích thế giới (10 bits TIER 2 — literature/world_fairy_tales) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `HIS-032-WORLDFIG` | PACK-32: Nhân vật nổi tiếng thế giới (10 bits TIER 2 — history/world_figures) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `SCI-033-SPACE` | PACK-33: Vũ trụ & không gian (10 bits TIER 2 — science/space) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `BIO-034-REPTILES` | PACK-34: Bò sát (10 bits TIER 2 — biology/reptiles) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `GEO-035-LANDMARKS` | PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `LAN-036-ALPHABET2` | PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `SETT-037-SETTINGS` | PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `APPI-039-APPICON` | PACK-39: Icon app MicroView (code task — asset icon + wire gateway) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `EXPO-040-BACKUP` | PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `DOC-041-DATAGUIDE` | PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| — | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
 | — | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | 🟡 thợ đang làm (PR #79 khai báo — chờ báo cáo audit) | — | — | — |
 
 ## Mã việc & quyết định nhận việc

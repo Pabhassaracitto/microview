@@ -58,7 +58,7 @@
    điểm). Tranh chấp hi hữu (2 PR cùng mã): cổng giữ PR **tạo SỚM hơn**, đóng
    PR sau kèm lý do — người mất việc nhận thư khác.
 
-## Hòm thư — ĐỢT 3 xuất 2026-12-10 (sau release Android v0.1.0, main @ `a4adf18`)
+## Hòm thư — ĐỢT 3 nghiệm thu phần 1 + ĐỢT 4 xuất 2026-12-10 (main @ `b402e79`, 220 bits / v16)
 
 | Thư | Mã việc | Gói việc | Trạng thái |
 |---|---|---|---|
@@ -91,6 +91,20 @@
 | THƯ-27 | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #78) |
 | THƯ-28 | `QA-028-CHECKLIST` | PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) | 📬 CHỜ NHẬN |
 | THƯ-29 | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | 🟡 đang làm (PR #79 khai báo — chờ báo cáo audit) |
+| THƯ-30 | `GEO-030-EUROPE20` | PACK-30: Quốc gia châu Âu (10 bits TIER 2 — geography/europe_countries) | 📬 CHỜ NHẬN |
+| THƯ-31 | `LIT-031-WORLDTALES` | PACK-31: Truyện cổ tích thế giới (10 bits TIER 2 — literature/world_fairy_tales) | 📬 CHỜ NHẬN |
+| THƯ-32 | `HIS-032-WORLDFIG` | PACK-32: Nhân vật nổi tiếng thế giới (10 bits TIER 2 — history/world_figures) | 📬 CHỜ NHẬN |
+| THƯ-33 | `SCI-033-SPACE` | PACK-33: Vũ trụ & không gian (10 bits TIER 2 — science/space) | 📬 CHỜ NHẬN |
+| THƯ-34 | `BIO-034-REPTILES` | PACK-34: Bò sát (10 bits TIER 2 — biology/reptiles) | 📬 CHỜ NHẬN |
+| THƯ-35 | `GEO-035-LANDMARKS` | PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) | 📬 CHỜ NHẬN |
+| THƯ-36 | `LAN-036-ALPHABET2` | PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | 📬 CHỜ NHẬN |
+| THƯ-37 | `SETT-037-SETTINGS` | PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) | 📬 CHỜ NHẬN |
+| THƯ-38 | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | 📬 CHỜ NHẬN |
+| THƯ-39 | `APPI-039-APPICON` | PACK-39: Icon app MicroView (code task — asset icon + wire gateway) | 📬 CHỜ NHẬN |
+| THƯ-40 | `EXPO-040-BACKUP` | PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) | 📬 CHỜ NHẬN |
+| THƯ-41 | `DOC-041-DATAGUIDE` | PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) | 📬 CHỜ NHẬN |
+| THƯ-42 | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | 📬 CHỜ NHẬN |
+| THƯ-43 | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | 📬 CHỜ NHẬN |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
@@ -99,6 +113,13 @@
 > không đụng code. Cổng hấp thụ tuần tự từng PR (rebase-merge) — thợ
 > KHÔNG cần chờ nhau. Sau khi thư nhận việc đã merge, chọn tiếp thư 📬
 > kế tiếp theo bước 7.
+>
+> **ĐỢT 4 (THƯ-30..43): 14 thư MỚI xuất 2026-12-10** — nhận SONG SONG như
+> đợt 3: 7 pack nội dung TIER 2 (30–36) + 4 code task file-mới (37–40) +
+> 2 docs + 1 audit ảnh (41–43). Nhận thư 📬 CỔ NHẤT CÒN TRỐNG THẬT trên
+> bảng (bỏ qua 🟡 đã có người giữ, ✅ đã đóng). Đợt 3 còn trống: THƯ-28.
+> Với thư pack: kiểm trùng tên one-off trong prompt; với thư code: chỉ tạo
+> file mới đúng vùng được giao — không đụng nhau.
 
 - ⚠️ Thư ✅ = đừng làm lại; một session đang giữ 1 việc thì không nhận thêm
   việc thứ 2 song song trên cùng nhánh (nhận trước — code sau khi merge).
