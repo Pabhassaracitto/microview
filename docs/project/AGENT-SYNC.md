@@ -80,7 +80,7 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/3397ec61-microview`~~ (hấp thụ PR #47) | `GEO-011-COUNTRIES20` | PACK-11: Quốc gia châu Á 10→20 | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + ảnh → TIER 2 (không bundle) | 🟢 analyze+test trên nhánh thợ | — |
 | `arena/20690bda-microview` | `MUS-012-INSTR20` | PACK-12: Nhạc cụ 10→20 | 🔨 thợ đang làm (khai báo PR #48) | — | — | — |
 | ~~`arena/833b933b-microview`~~ (hấp thụ PR #51) | `ART-013-PAINT20` | PACK-13: Hội họa 10→20 | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + ảnh → TIER 2 (không bundle) | 🟢 analyze+test trên nhánh thợ | — |
-| ~~`arena/1eff77c9-microview`~~ (hấp thụ PR #50) | `HIS-014-FIGURES20` | PACK-14: Nhân vật lịch sử VN 10→20 | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + ảnh → TIER 2 (không bundle) | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/1eff77c9-microview`~~ (hấp thụ PR #50 + v3 #56) | `HIS-014-FIGURES20` | PACK-14: Nhân vật lịch sử VN 10→20 | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + ảnh TIER 2; v3 đạo cụ đặc trưng từng nhân vật | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/33630e4e-microview`~~ (hấp thụ PR #45) | `TIER2-015-ONDEMAND` | PACK-15: ảnh HD on-demand + cache (code task — 110 bits đã vượt ngưỡng TIER 2) | ✅ đã nghiệm thu vào cổng | Tier2Service + Tier2Image + 163-line test + wire BitCard + deploy-web copy tier2 | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/5285dd75-microview`~~ (đã xóa remote — hấp thụ trọn) | `SCI-003-SCIENCE-PACK` | PACK-3: 10 bits Khoa học (70 bits tổng, v8) | ✅ đã nghiệm thu vào cổng | `183db4f`→rebase `d213073` + hợp nhất + synth | 🟢 analyze+test (run 48409902730) | — |
 
