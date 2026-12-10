@@ -3,7 +3,8 @@
 EM NHẬN LANG-007-ALPHABET — nhánh arena/f95ba7fb-microview
 
 - Kiểm mã trùng trước khi nhận: grep AGENT-SYNC (🟡 mới phân công — chờ agent nhận ⇒ NHẬN) + git log --all --grep (không có commit) — bảng quyết định: NHẬN.
-- Trạng thái: ⏳ đã push — chờ CI xanh.
+- Trạng thái: ✅ đã push; PR CI xanh (analyze + test, run [48501915459](https://github.com/Pabhassaracitto/microview/actions/runs/48501915459)).
+- PR vào nhánh cổng: [#39](https://github.com/Pabhassaracitto/microview/pull/39).
 - Nội dung: pack riêng `assets/data/packs/language_10.json` — 10 bits realm "language", category "vietnamese_alphabet" (A, Ă, Â, B, C, D, Đ, E, Ê, G), mỗi bit 3 facts tầng 1–3 gắn từ ví dụ dễ thương và chính xác từng chữ: A: Áo · Ă: Ăn · Â: Âm nhạc · B: Bánh · C: Cam · D: Dâu · Đ: Đào · E: Em bé · Ê: Ếch · G: Gà (L1 mở đầu theo dạng "X: Từ — …"); `audio_vi: null` đúng quy ước; KHÔNG sửa starter_pack.json.
 - Ảnh: 10 ảnh AI generate chữ in hoa nổi bật trên nền trắng thuần + 1 hình minh họa từ ví dụ nhỏ góc dưới phải, webp 1024×1024 tại `assets/bits/language/vietnamese_alphabet/lan_alp_<slug>_001.webp` (slug a/aw/acirc/b/c/d/dd/e/ecirc/g đúng bảng ASCII giao). Chữ chiếm 56% khung (trong khoảng 55–60%), viền trắng rộng; letterform kiểm tra mắt từng chữ — Ă dấu breve, Â/Ê dấu mũ, Đ gạch ngang đều đúng.
 - Kiểm tra pack riêng (script one-off chạy trực tiếp, KHÔNG lưu vào scripts/): PASS — JSON/schema đúng thứ tự trường starter_pack, 10 id `lan_alp_<slug>_001` không trùng (trong pack lẫn starter), tên "Chữ X" đặc trưng không trùng starter, ảnh tồn tại đúng path, định dạng webp 1024×1024, audio null, levels [1,2,3] đủ và mỗi fact gắn từ ví dụ; metric nền trắng/contrast theo đúng thuật toán validate_flashcards.py.
