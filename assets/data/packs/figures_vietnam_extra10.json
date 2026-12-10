@@ -5,8 +5,8 @@
     "category": "figures_vietnam",
     "name_vi": "Âu Cơ",
     "name_en": "Au Co",
-    "image": "assets/bits/history/figures_vietnam/his_fig_auco_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_auco_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_auco_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -29,8 +29,8 @@
     "category": "figures_vietnam",
     "name_vi": "Lạc Long Quân",
     "name_en": "Lac Long Quan",
-    "image": "assets/bits/history/figures_vietnam/his_fig_laclongquan_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_laclongquan_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_laclongquan_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -53,8 +53,8 @@
     "category": "figures_vietnam",
     "name_vi": "An Dương Vương",
     "name_en": "King An Duong Vuong",
-    "image": "assets/bits/history/figures_vietnam/his_fig_anduongvuong_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_anduongvuong_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_anduongvuong_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -77,8 +77,8 @@
     "category": "figures_vietnam",
     "name_vi": "Đinh Bộ Lĩnh",
     "name_en": "Dinh Bo Linh",
-    "image": "assets/bits/history/figures_vietnam/his_fig_dinhbolinh_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_dinhbolinh_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_dinhbolinh_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -101,8 +101,8 @@
     "category": "figures_vietnam",
     "name_vi": "Trần Nhân Tông",
     "name_en": "King Tran Nhan Tong",
-    "image": "assets/bits/history/figures_vietnam/his_fig_trannhantong_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_trannhantong_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_trannhantong_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -125,8 +125,8 @@
     "category": "figures_vietnam",
     "name_vi": "Trần Quốc Toản",
     "name_en": "Tran Quoc Toan",
-    "image": "assets/bits/history/figures_vietnam/his_fig_tranquoctoan_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_tranquoctoan_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_tranquoctoan_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -149,8 +149,8 @@
     "category": "figures_vietnam",
     "name_vi": "Yết Kiêu",
     "name_en": "Yet Kieu",
-    "image": "assets/bits/history/figures_vietnam/his_fig_yetkieu_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_yetkieu_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_yetkieu_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -173,8 +173,8 @@
     "category": "figures_vietnam",
     "name_vi": "Lê Thánh Tông",
     "name_en": "King Le Thanh Tong",
-    "image": "assets/bits/history/figures_vietnam/his_fig_lethanhtong_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_lethanhtong_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_lethanhtong_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -197,8 +197,8 @@
     "category": "figures_vietnam",
     "name_vi": "Nguyễn Du",
     "name_en": "Nguyen Du",
-    "image": "assets/bits/history/figures_vietnam/his_fig_nguyendu_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_nguyendu_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_nguyendu_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -221,8 +221,8 @@
     "category": "figures_vietnam",
     "name_vi": "Phan Đình Phùng",
     "name_en": "Phan Dinh Phung",
-    "image": "assets/bits/history/figures_vietnam/his_fig_phandinhphung_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/history/figures_vietnam/his_fig_phandinhphung_001.webp",
+    "audio_vi": "assets/audio/bits/his_fig_phandinhphung_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
