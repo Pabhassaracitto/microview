@@ -25,7 +25,11 @@ jobs:
 
       - uses: subosito/flutter-action@v2
         with:
+          # Flutter stable mới nhất (12/2026) đòi Gradle ≥ 9.3.1 trong khi
+          # template android của project dùng Gradle 8.14 + AGP 8.11.1 — pin
+          # đúng SDK khớp template (min gradle 8.12) thay vì nâng cả android/.
           channel: stable
+          flutter-version: 3.35.5
           cache: true
 
       - name: Pub get
