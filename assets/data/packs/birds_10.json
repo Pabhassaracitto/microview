@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_bird_chim_se_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim sẻ",
+    "name_en": "Eurasian Tree Sparrow",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_se_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim sẻ nhỏ bé, có bộ lông nâu ấm và đôi má trắng điểm đốm đen rất dễ nhận ra"
+      },
+      {
+        "level": 2,
+        "fact": "Chim sẻ thường sống thành đàn gần nhà người và nhảy lò cò trên mặt đất để tìm hạt"
+      },
+      {
+        "level": 3,
+        "fact": "Chim sẻ giúp nông dân bắt sâu bọ để nuôi chim non vào mùa sinh sản"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_cong_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim công",
+    "name_en": "Indian Peafowl",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_cong_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim công nổi tiếng với bộ lông đuôi xòe rộng như chiếc quạt khổng lồ nhiều màu sắc"
+      },
+      {
+        "level": 2,
+        "fact": "Chỉ chim công trống mới có đuôi dài lấp lánh với những hoa văn hình mắt tròn"
+      },
+      {
+        "level": 3,
+        "fact": "Dù có bộ lông đuôi rất dài, chim công vẫn có thể bay lên cành cây cao để ngủ tránh thú dữ"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_con_cu_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Con cú",
+    "name_en": "Barn Owl",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_con_cu_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Con cú có đôi mắt to tròn nhìn rất rõ vào ban đêm và khuôn mặt hình trái tim đáng yêu"
+      },
+      {
+        "level": 2,
+        "fact": "Lông cánh của con cú có mép mềm mịn nên khi bay gần như không phát ra tiếng động"
+      },
+      {
+        "level": 3,
+        "fact": "Con cú có thể xoay đầu tới 270 độ để quan sát xung quanh mà không cần xoay thân"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_dai_bang_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Đại bàng",
+    "name_en": "Golden Eagle",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_dai_bang_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đại bàng là loài chim săn mồi to lớn với đôi cánh rộng và chiếc mỏ khoằm chắc khỏe"
+      },
+      {
+        "level": 2,
+        "fact": "Đôi mắt của đại bàng tinh tường gấp nhiều lần mắt người, giúp nhìn thấy con mồi từ rất xa"
+      },
+      {
+        "level": 3,
+        "fact": "Đại bàng thường làm tổ lớn bằng cành cây trên vách núi cao hoặc ngọn cây cổ thụ"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_canh_cut_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim cánh cụt",
+    "name_en": "Emperor Penguin",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_canh_cut_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim cánh cụt có bộ lông đen trắng như mặc áo khoác và dáng đi lạch bạch rất dễ thương"
+      },
+      {
+        "level": 2,
+        "fact": "Chim cánh cụt không biết bay nhưng lại bơi và lặn dưới biển lạnh cực kỳ giỏi"
+      },
+      {
+        "level": 3,
+        "fact": "Chim cánh cụt hoàng đế sống ở Nam Cực và bố thường giữ trứng ấm trên đôi chân của mình"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_vet_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Vẹt",
+    "name_en": "Scarlet Macaw",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_vet_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vẹt có bộ lông sặc sỡ nhiều màu đỏ, vàng, xanh và chiếc mỏ cong rất khỏe"
+      },
+      {
+        "level": 2,
+        "fact": "Vẹt là loài chim rất thông minh và có khả năng bắt chước âm thanh, tiếng nói của con người"
+      },
+      {
+        "level": 3,
+        "fact": "Chân vẹt có hai ngón hướng trước và hai ngón hướng sau giúp chúng cầm nắm thức ăn rất khéo"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_hac_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim hạc",
+    "name_en": "Red-crowned Crane",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_hac_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim hạc có thân hình thanh mảnh, bộ lông trắng muốt, đôi chân dài và chỏm đỏ trên đầu"
+      },
+      {
+        "level": 2,
+        "fact": "Chim hạc nổi tiếng với những điệu múa duyên dáng khi vỗ cánh và nhảy cao cùng nhau"
+      },
+      {
+        "level": 3,
+        "fact": "Chim hạc sống ở vùng đất ngập nước và có thể bay di cư hàng nghìn kilômét mỗi năm"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_bo_cau_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim bồ câu",
+    "name_en": "Rock Dove",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_bo_cau_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim bồ câu có bộ lông mềm mượt màu xám xanh hoặc trắng và tính cách rất hiền lành"
+      },
+      {
+        "level": 2,
+        "fact": "Chim bồ câu có khả năng định hướng tuyệt vời nên có thể tìm đường bay về tổ từ rất xa"
+      },
+      {
+        "level": 3,
+        "fact": "Ngày xưa con người từng nhờ chim bồ câu đưa thư và coi chúng là biểu tượng của hòa bình"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_da_dieu_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Đà điểu",
+    "name_en": "Common Ostrich",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_da_dieu_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đà điểu là loài chim lớn nhất thế giới với chiếc cổ cao và đôi chân rất dài khỏe"
+      },
+      {
+        "level": 2,
+        "fact": "Đà điểu không biết bay nhưng chạy nhanh nhất trong các loài chim, đạt tới 70 kilômét mỗi giờ"
+      },
+      {
+        "level": 3,
+        "fact": "Trứng đà điểu là loại trứng chim lớn nhất thế giới, nặng tương đương khoảng hai chục quả trứng gà"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_hong_hoang_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim hồng hoàng",
+    "name_en": "Great Hornbill",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_hong_hoang_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim hồng hoàng có chiếc mỏ màu vàng cong lớn và phần mũ sừng nổi bật trên đầu"
+      },
+      {
+        "level": 2,
+        "fact": "Chim hồng hoàng sống trong rừng nhiệt đới và rất thích ăn các loại quả chín trên cây cao"
+      },
+      {
+        "level": 3,
+        "fact": "Khi làm tổ trong hốc cây, chim bố cần mẫn mang thức ăn về đút cho chim mẹ và chim non qua khe nhỏ"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
