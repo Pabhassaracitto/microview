@@ -1,0 +1,242 @@
+[
+  {
+    "id": "nat_wea_rain_shower_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Mưa rào",
+    "name_en": "Rain Shower",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_rain_shower_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mưa rào là những giọt nước mát rơi xuống từ đám mây xám trên trời."
+      },
+      {
+        "level": 2,
+        "fact": "Nước ao hồ bốc hơi bay lên thành mây, rồi khi mây nặng quá thì nước rơi xuống thành mưa."
+      },
+      {
+        "level": 3,
+        "fact": "Mưa rào thường đến rất nhanh và chỉ kéo dài vài phút, sau đó trời lại hửng nắng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_snowfall_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Tuyết trắng",
+    "name_en": "Snowfall",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_snowfall_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tuyết là những bông trắng nhỏ xíu rơi xuống khi trời rất lạnh."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi bông tuyết đều có sáu cánh, và gần như không có hai bông tuyết nào giống hệt nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Tuyết sinh ra khi hơi nước gặp lạnh sâu trên cao và kết lại thành tinh thể băng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_thunder_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Sấm và chớp",
+    "name_en": "Thunder and Lightning",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_thunder_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chớp là ánh sáng lóe lên trên trời, còn sấm là tiếng nổ lớn vang đến sau đó."
+      },
+      {
+        "level": 2,
+        "fact": "Tia chớp nóng hơn bề mặt Mặt Trời, làm không khí xung quanh nở bung ra và tạo ra tiếng sấm."
+      },
+      {
+        "level": 3,
+        "fact": "Ánh sáng đi nhanh hơn âm thanh, nên ta luôn thấy chớp trước rồi mới nghe thấy tiếng sấm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_clouds_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Đám mây",
+    "name_en": "Clouds",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_clouds_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đám mây là hơi nước tụ lại thành những cục bông mềm lơ lửng trên trời."
+      },
+      {
+        "level": 2,
+        "fact": "Mây trắng thường mỏng nhẹ, còn mây xám dày hơn và chứa nhiều nước hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Một đám mây lớn có thể nặng hàng trăm tấn nhưng vẫn bay được vì nước trong mây chỉ là những giọt li ti."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_wind_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Gió",
+    "name_en": "Wind",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_wind_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gió là không khí đang chuyển động, ta cảm nhận được khi gió thổi mát vào mặt."
+      },
+      {
+        "level": 2,
+        "fact": "Người ta dùng phong kế để đo sức gió, và gió còn giúp diều bay cao, cánh quạt quay đều."
+      },
+      {
+        "level": 3,
+        "fact": "Gió có được vì Mặt Trời sưởi ấm mặt đất không đều: chỗ nóng thì không khí bốc lên, chỗ mát hơn tràn về."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_fog_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Sương mù",
+    "name_en": "Fog",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_fog_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sương mù là hơi nước lơ lửng sát mặt đất, làm mọi vật trông mờ mờ."
+      },
+      {
+        "level": 2,
+        "fact": "Sương mù thường có vào sáng sớm, khi trời ẩm và lạnh, rồi tan dần khi Mặt Trời lên."
+      },
+      {
+        "level": 3,
+        "fact": "Sương mù thật ra là một đám mây ở rất thấp, nên đi trong sương cũng là đi trong mây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_storm_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Cơn bão",
+    "name_en": "Storm",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_storm_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cơn bão là khi trời mưa to, gió thổi mạnh và mây đen phủ kín bầu trời."
+      },
+      {
+        "level": 2,
+        "fact": "Gió trong bão mạnh đến mức có thể làm nghiêng cây và cuộn sóng cao trên mặt biển."
+      },
+      {
+        "level": 3,
+        "fact": "Bão thường sinh ra trên biển, xoay tròn quanh vùng gió xoáy ở giữa rồi di chuyển vào đất liền."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_solar_eclipse_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Nhật thực",
+    "name_en": "Solar Eclipse",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_solar_eclipse_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhật thực là khi Mặt Trăng đi qua trước Mặt Trời và che bớt ánh sáng."
+      },
+      {
+        "level": 2,
+        "fact": "Khi Mặt Trăng che kín Mặt Trời, quanh Mặt Trời hiện lên một vòng sáng như chiếc nhẫn vàng."
+      },
+      {
+        "level": 3,
+        "fact": "Nhật thực chỉ xảy ra vào ngày đầu tháng âm lịch, và ta không được nhìn thẳng lên Mặt Trời khi xem."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_shooting_star_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Sao băng",
+    "name_en": "Shooting Star",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_shooting_star_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao băng là một vệt sáng dài vụt ngang trời đêm rồi tắt đi."
+      },
+      {
+        "level": 2,
+        "fact": "Thật ra đó là một mẩu đá nhỏ từ vũ trụ lao vào không khí Trái Đất và cháy sáng."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi năm có những đêm sao băng rơi nhiều như mưa, vì Trái Đất đi qua vùng bụi của sao chổi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_milky_way_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Dải Ngân Hà",
+    "name_en": "Milky Way",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_milky_way_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dải Ngân Hà là một dải sáng mờ vắt ngang trời đêm, trông như dòng sông bằng sao."
+      },
+      {
+        "level": 2,
+        "fact": "Đó chính là một phần thiên hà chứa Trái Đất, nhìn từ bên trong ra ngoài."
+      },
+      {
+        "level": 3,
+        "fact": "Dải Ngân Hà có hàng trăm tỉ ngôi sao, và Mặt Trời của chúng ta chỉ là một ngôi trong số đó."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
