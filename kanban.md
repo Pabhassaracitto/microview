@@ -11,13 +11,13 @@
 - [x] `LIT-008-STORIES` — PACK-8 10 bits Truyện cổ tích VN — thợ PR #38 nghiệm thu ✅ (v9; 4 ảnh đệm trắng + cay_tre tối vùng chủ đề ×0.65 cho contrast)
 - [x] `MATH-005-NUMBERS` — PACK-5 10 bits Toán học số & hình — thợ PR #40 nghiệm thu ✅ (v9)
 - **Hợp nhất 4 pack (PR #37–#40): 110 bits / v9** — cổng synth 40 MP3 piper + RealmInfo 4 realm mới (🧮 Toán học / 🧍 Cơ thể người / 🔤 Tiếng Việt / 📖 Văn học) + 4 label + pubspec 4 dir + bump v8→9
-- [ ] `INS-009-INSECTS20` — PACK-9 Côn trùng 10→20 *(🟡 chờ agent nhận)*
-- [ ] `MAM-010-MAMMALS20` — PACK-10 Động vật có vú 10→20 *(🟡 chờ agent nhận)*
-- [ ] `GEO-011-COUNTRIES20` — PACK-11 Quốc gia châu Á 10→20 *(🟡 chờ agent nhận)*
-- [ ] `MUS-012-INSTR20` — PACK-12 Nhạc cụ 10→20 *(🟡 chờ agent nhận)*
-- [ ] `ART-013-PAINT20` — PACK-13 Hội họa 10→20 *(🟡 chờ agent nhận)*
-- [ ] `HIS-014-FIGURES20` — PACK-14 Nhân vật lịch sử VN 10→20 *(🟡 chờ agent nhận)*
-- [ ] `TIER2-015-ONDEMAND` — PACK-15 ảnh HD on-demand + cache *(🟡 chờ agent nhận — code task; bundle assets 4.2MB đã vượt ngưỡng ~4-5MB chốt PR #20/#22; 110 bits hiện có GIỮ TIER 1 nguyên trạng, chỉ nội dung MỚI dùng tier2)*
+- [x] `INS-009-INSECTS20` — PACK-9 Côn trùng 10→20 *(✅ nghiệm thu (hấp thụ PR #46))*
+- [x] `MAM-010-MAMMALS20` — PACK-10 Động vật có vú 10→20 *(✅ nghiệm thu (hấp thụ PR #49))*
+- [x] `GEO-011-COUNTRIES20` — PACK-11 Quốc gia châu Á 10→20 *(✅ nghiệm thu (hấp thụ PR #47))*
+- [ ] `MUS-012-INSTR20` — PACK-12 Nhạc cụ 10→20 *(🔨 thợ đang làm (PR #48 khai báo))*
+- [x] `ART-013-PAINT20` — PACK-13 Hội họa 10→20 *(✅ nghiệm thu (hấp thụ PR #51))*
+- [x] `HIS-014-FIGURES20` — PACK-14 Nhân vật lịch sử VN 10→20 *(✅ nghiệm thu (hấp thụ PR #50))*
+- [x] `TIER2-015-ONDEMAND` — PACK-15 ảnh HD on-demand + cache *(✅ nghiệm thu (hấp thụ PR #45 — wire BitCard + deploy-web))*
 - [x] `TEST-004-ENGINE` — PACK-4 unit test engine/lifecycle — thợ PR #30 nghiệm thu ✅ (37 test; 4 bug nhẹ: [1] getPhase 31+ archived — ĐÃ FIX khớp enum doc + un-skip test, [2] extendRetirement dọn hàng đợi pending — ĐÃ FIX + test mới, [3] cancel() giữ `_bits` — quyết giữ nguyên + ghi chú code, [4] guard [6] false-positive — ĐÃ FIX `8e270bb` scope log-PR-dem-ve)
 - [x] **P1-9 phần 2 hoàn thành** *(PRD 6.5)* — nhắc per-category: thợ RMND-001 (PR #26) + gateway wire (PR #28) — slot giờ từng danh mục, ScheduleScreen chỉnh riêng
 - [x] **P1-7 phần 2 đợt 1: 18 bits / 5 realm** — +7 bits mới: Nghệ thuật (paintings: Mona Lisa, Đêm đầy sao, Tiếng thét, Cô gái đeo khuyên trân châu) + Lịch sử (figures_vietnam: Hai Bà Trưng, Trần Hưng Đạo, Quang Trung); ảnh AI nền trắng 1024²; `starter_pack_version` 3 — hồ sơ sẵn có TỪ KÍCH HOẠT danh mục mới (AC-22); realm_data thêm music + art — PR #16
