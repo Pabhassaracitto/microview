@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """test_ma_viec_guard — TỰ KIỂM CỔNG TRƯỚC KHI TIN CỔNG (kế thừa MicroGems).
 
-12 ca: bản sạch · thiếu file AGENT-SYNC · thiếu file TASK-PACKS · 6 kiểu phá
+14 ca: bản sạch · thiếu file AGENT-SYNC · thiếu file TASK-PACKS · 6 kiểu phá
 ([1] mã lệch 1 ký tự, [2] nhân đôi tiêu đề PACK, [2] nhân đôi dòng bảng,
 [3] mồ côi, [4] xoá câu xưng danh, [5] xoá card kanban) · khai sai nhánh [6] ·
-khai đúng + log lịch sử absorbed được miễn · cổng không được tự tạo file.
+khai đúng + log lịch sử absorbed được miễn (2 mode) · cổng không tự tạo file ·
+log lịch sử absorbed trong PR cổng→main (mode PR logs) · log sai nhánh không
+absorbed (mode PR logs).
 
 "Cổng chỉ xanh trên bản sạch là cổng chưa được kiểm" — chạy TRƯỚC cổng trong
 CI (bước ngay sau checkout), đúng pattern MicroGems chia lại 2026-12-03.
@@ -189,6 +191,26 @@ def main():
         assert r.returncode == 0, r.stdout + r.stderr
         assert os.listdir(ws) == [], f"guard tự tạo file: {os.listdir(ws)}"
 
+    @t("13 log lịch sử absorbed trong PR cổng→main (mode PR logs) → xanh")
+    def _(ws):
+        # PR cổng→main đem log thợ cũ khai nhánh ĐÃ HẤP THỤ — là lịch sử
+        # (bằng chứng thật: PR #41 đỏ oan 4 log PACK-5..8).
+        build(ws, old_absorbed=True)
+        os.remove(os.path.join(ws, "docs", "project", "agent-logs", "test004.md"))
+        r = run_guard(ws, {"GITHUB_HEAD_REF": "arena/gateway-branch",
+                           "MA_VIEC_PR_LOGS": "rmnd001.md"})
+        assert r.returncode == 0, r.stdout + r.stderr
+        assert "::error::" not in r.stdout, r.stdout
+
+    @t("14 log khai nhánh KHÔNG absorbed + khác head_ref (mode PR logs) → ĐỎ")
+    def _(ws):
+        build(ws, old_absorbed=False)
+        os.remove(os.path.join(ws, "docs", "project", "agent-logs", "test004.md"))
+        r = run_guard(ws, {"GITHUB_HEAD_REF": "arena/gateway-branch",
+                           "MA_VIEC_PR_LOGS": "rmnd001.md"})
+        assert r.returncode == 1, r.stdout + r.stderr
+        assert "[6]" in r.stdout and "KHAI BÁO LỆCH NHÁNH" in r.stdout, r.stdout
+
     tmp_root = tempfile.mkdtemp(prefix="guard_selftest_")
     try:
         for i, (name, fn) in enumerate(cases, 1):
@@ -196,18 +218,18 @@ def main():
             os.makedirs(ws)
             try:
                 fn(ws)
-                print(f"PASS {i:02d}/12 — {name}")
+                print(f"PASS {i:02d}/{len(cases)} — {name}")
             except AssertionError as e:
                 msg = str(e).strip()[:400]
                 failures.append(f"{name}: {msg}")
-                print(f"FAIL {i:02d}/12 — {name}\n    {msg}")
+                print(f"FAIL {i:02d}/{len(cases)} — {name}\n    {msg}")
     finally:
         shutil.rmtree(tmp_root, ignore_errors=True)
 
     if failures:
         print(f"--- test_ma_viec_guard: {len(failures)} ca FAIL")
         return 1
-    print("--- test_ma_viec_guard: 12/12 PASS")
+    print(f"--- test_ma_viec_guard: {len(cases)}/{len(cases)} PASS")
     return 0
 
 
