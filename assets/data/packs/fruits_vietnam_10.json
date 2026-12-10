@@ -1,0 +1,242 @@
+[
+  {
+    "id": "foo_fru_mango_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Xoài",
+    "name_en": "Mango",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_mango_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều giống xoài khi chín có thịt vàng thơm."
+      },
+      {
+        "level": 2,
+        "fact": "Giữa quả xoài có một hạt to và dẹt."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa xoài nhỏ, mọc thành chùm ở đầu cành."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_longan_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Nhãn",
+    "name_en": "Longan",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_longan_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả nhãn tròn nhỏ, có vỏ mỏng màu nâu nhạt."
+      },
+      {
+        "level": 2,
+        "fact": "Bóc vỏ nhãn sẽ thấy lớp cùi trắng trong."
+      },
+      {
+        "level": 3,
+        "fact": "Hạt nhãn nâu đen bóng hiện qua lớp cùi trong, trông như một con mắt."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_lychee_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Vải thiều",
+    "name_en": "Lychee",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_lychee_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vải thiều chín có vỏ hồng đỏ hơi sần."
+      },
+      {
+        "level": 2,
+        "fact": "Dưới lớp vỏ sần là phần cùi trắng, mềm và mọng nước."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi quả vải thiều thường có một hạt nâu bóng nằm giữa lớp cùi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_mangosteen_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Măng cụt",
+    "name_en": "Mangosteen",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_mangosteen_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả măng cụt chín có vỏ tím sẫm và một chiếc đài xanh như cái mũ."
+      },
+      {
+        "level": 2,
+        "fact": "Trong lớp vỏ dày, phần thịt trắng chia thành nhiều múi."
+      },
+      {
+        "level": 3,
+        "fact": "Ở đáy quả măng cụt có một dấu hình hoa, là vết còn lại của nhụy hoa."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_durian_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Sầu riêng",
+    "name_en": "Durian",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_durian_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vỏ sầu riêng có nhiều gai cứng và nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Múi sầu riêng chín mềm, thường có màu vàng và mùi rất đặc trưng."
+      },
+      {
+        "level": 3,
+        "fact": "Bên trong quả sầu riêng có nhiều ngăn, mỗi ngăn có thể chứa vài múi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_watermelon_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Dưa hấu",
+    "name_en": "Watermelon",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_watermelon_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dưa hấu thường có vỏ xanh, nhiều quả còn có sọc xanh đậm."
+      },
+      {
+        "level": 2,
+        "fact": "Dưa hấu ruột đỏ có thịt mọng nước và nhiều giống có hạt sẫm màu."
+      },
+      {
+        "level": 3,
+        "fact": "Dưa hấu mọc trên dây bò sát mặt đất chứ không treo trên cành cây cao."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_banana_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Chuối",
+    "name_en": "Banana",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_banana_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều giống chuối có quả cong và vỏ vàng khi chín."
+      },
+      {
+        "level": 2,
+        "fact": "Các quả chuối mọc thành nải, nhiều nải tạo thành một buồng chuối."
+      },
+      {
+        "level": 3,
+        "fact": "Phần trông như thân cây chuối thật ra do các bẹ lá ôm sát nhau tạo thành."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_papaya_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Đu đủ",
+    "name_en": "Papaya",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_papaya_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều quả đu đủ chín có phần thịt màu cam."
+      },
+      {
+        "level": 2,
+        "fact": "Bổ dọc quả đu đủ chín sẽ thấy một khoang chứa nhiều hạt đen tròn."
+      },
+      {
+        "level": 3,
+        "fact": "Quả đu đủ mọc sát thân cây, ngay dưới tán lá."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_avocado_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Bơ",
+    "name_en": "Avocado",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_avocado_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả bơ thường có vỏ xanh và một hạt lớn ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Thịt bơ chín mềm mịn và thường xanh hơn ở sát vỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Thịt bơ có nhiều chất béo tự nhiên nên khi chín có vị béo ngậy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_guava_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Ổi",
+    "name_en": "Guava",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_guava_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả ổi thường có vỏ xanh hoặc xanh ngả vàng."
+      },
+      {
+        "level": 2,
+        "fact": "Tùy giống, ruột ổi có thể trắng hoặc hồng và thường có nhiều hạt nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Ổi là một nguồn vitamin C, chất giúp cơ thể hấp thu sắt từ thức ăn thực vật."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
