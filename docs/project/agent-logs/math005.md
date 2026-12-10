@@ -1,10 +1,10 @@
 # MATH-005-NUMBERS — Agent log
 
 - Khai báo: EM NHẬN MATH-005-NUMBERS — nhánh arena/39d684aa-microview
-- Trạng thái: ⏳ đã push commit nội dung `bce679a` — chờ CI xanh trên PR.
-- Commit đầu: `2e77483` — `MATH-005-NUMBERS: khai báo + khung log agent`.
+- Trạng thái: ✅ đã push; PR [#40](https://github.com/Pabhassaracitto/microview/pull/40) vào nhánh cổng `arena/f249f525-microview`; CI xanh 🟢 analyze + test tại run [48508154261](https://github.com/Pabhassaracitto/microview/actions/runs/48508154261).
+- Commit đầu: `2e77483` — `MATH-005-NUMBERS: khai báo + khung log agent`; commit nội dung: `bce679a`; commit log chờ CI: `65c45e3`.
 - Kiểm mã trùng: `grep 'MATH-005-NUMBERS' docs/project/AGENT-SYNC.md` → dòng `🟡 mới phân công — chờ agent nhận`; `git log --oneline --all --grep='MATH-005-NUMBERS'` → không có commit nào ⇒ theo bảng quyết định được nhận ngay.
-- Đã đọc `docs/project/AGENT-SYNC.md` và `docs/project/MA-VIEC-KHOP-LENH.md`: agent phụ chỉ tạo file riêng, không đụng file nam châm xung đột; không ghi ✅ khi CI chưa xanh.
+- Đã đọc `docs/project/AGENT-SYNC.md` và `docs/project/MA-VIEC-KHOP-LENH.md`: agent phụ chỉ tạo file riêng, không đụng file nam châm xung đột; ✅ chỉ ghi sau khi CI xanh.
 - Nội dung đã push: `assets/data/packs/math_10.json` (10 bits `mathematics` / `numbers_shapes`, 3 facts level 1–3/bit, `audio_vi: null`, `created_at` 2026-12-10) + 10 ảnh WebP 1024×1024 trong `assets/bits/mathematics/numbers_shapes/`.
 - Ảnh: nền trắng thuần (4 góc `#FFFFFF`), chủ thể ~61,9–64,1% chiều cao khung, nền trắng 91,5–96,8%, contrast 12,9–13,2:1 — vượt gate AC-03 (bài học 78% khung ở đợt trước không lặp lại). 9 ảnh sinh AI trực tiếp; ảnh `mat_num_square_001.webp` được dựng lại theo cùng pipeline nét đậm/ruột trắng từ chính ô vuông trong ảnh AI `Số 4` vì lượt này chạm hạn mức 10 lượt generate. Nếu cổng muốn ảnh AI chuyên biệt cho `Hình vuông`, em sẽ sinh thay ở lượt tiếp theo.
 - Kiểm chất lượng one-off (chạy trực tiếp, KHÔNG lưu vào `scripts/`): PASS — JSON/schema đúng starter_pack, 10 id dạng `mat_num_<slug>_001`, đường dẫn ảnh khớp id, không trùng id/tên với `starter_pack.json` và `science_10.json`, đúng 3 levels, mỗi fact đúng 1 câu, đủ 10 ảnh WebP 1024×1024, nền/contrast/tỉ lệ chủ thể đạt AC-03.
