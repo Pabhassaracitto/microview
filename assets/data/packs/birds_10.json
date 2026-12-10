@@ -6,7 +6,7 @@
     "name_vi": "Chim sẻ",
     "name_en": "Eurasian Tree Sparrow",
     "image": "assets/tier2/bits/biology/birds/bio_bird_chim_se_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_bird_chim_se_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -30,7 +30,7 @@
     "name_vi": "Chim công",
     "name_en": "Indian Peafowl",
     "image": "assets/tier2/bits/biology/birds/bio_bird_chim_cong_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_bird_chim_cong_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -54,7 +54,7 @@
     "name_vi": "Con cú",
     "name_en": "Barn Owl",
     "image": "assets/tier2/bits/biology/birds/bio_bird_con_cu_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_bird_con_cu_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -78,7 +78,7 @@
     "name_vi": "Đại bàng",
     "name_en": "Golden Eagle",
     "image": "assets/tier2/bits/biology/birds/bio_bird_dai_bang_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_bird_dai_bang_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -102,7 +102,7 @@
     "name_vi": "Chim cánh cụt",
     "name_en": "Emperor Penguin",
     "image": "assets/tier2/bits/biology/birds/bio_bird_chim_canh_cut_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_bird_chim_canh_cut_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -126,7 +126,7 @@
     "name_vi": "Vẹt",
     "name_en": "Scarlet Macaw",
     "image": "assets/tier2/bits/biology/birds/bio_bird_vet_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_bird_vet_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -150,7 +150,7 @@
     "name_vi": "Chim hạc",
     "name_en": "Red-crowned Crane",
     "image": "assets/tier2/bits/biology/birds/bio_bird_chim_hac_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_bird_chim_hac_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -174,7 +174,7 @@
     "name_vi": "Chim bồ câu",
     "name_en": "Rock Dove",
     "image": "assets/tier2/bits/biology/birds/bio_bird_chim_bo_cau_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_bird_chim_bo_cau_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -198,7 +198,7 @@
     "name_vi": "Đà điểu",
     "name_en": "Common Ostrich",
     "image": "assets/tier2/bits/biology/birds/bio_bird_da_dieu_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_bird_da_dieu_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -222,7 +222,7 @@
     "name_vi": "Chim hồng hoàng",
     "name_en": "Great Hornbill",
     "image": "assets/tier2/bits/biology/birds/bio_bird_chim_hong_hoang_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_bird_chim_hong_hoang_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,

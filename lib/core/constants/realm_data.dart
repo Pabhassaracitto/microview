@@ -1,5 +1,6 @@
 enum RealmId {
   biology, history, geography, music, art, mathematics, anatomy, science, language, literature,
+  transport, nature, food, people,
 }
 
 class RealmInfo {
@@ -88,6 +89,34 @@ const List<RealmInfo> kAllRealms = [
     emoji: '📖',
     availableInMvp: true,
     defaultCategories: ['Truyện cổ tích Việt Nam'],
+  ),
+  RealmInfo(
+    id: RealmId.transport,
+    nameVi: 'Xe cộ & giao thông',
+    emoji: '🚗',
+    availableInMvp: true,
+    defaultCategories: ['Xe cộ & giao thông'],
+  ),
+  RealmInfo(
+    id: RealmId.nature,
+    nameVi: 'Thời tiết & bầu trời',
+    emoji: '🌦️',
+    availableInMvp: true,
+    defaultCategories: ['Thời tiết & bầu trời'],
+  ),
+  RealmInfo(
+    id: RealmId.food,
+    nameVi: 'Trái cây Việt Nam',
+    emoji: '🍎',
+    availableInMvp: true,
+    defaultCategories: ['Trái cây Việt Nam'],
+  ),
+  RealmInfo(
+    id: RealmId.people,
+    nameVi: 'Nghề nghiệp',
+    emoji: '🧑‍🍳',
+    availableInMvp: true,
+    defaultCategories: ['Nghề nghiệp'],
   ),
   // ... Các realm khác có thể thêm sau dựa trên PRD
 ];

@@ -4134,5 +4134,1205 @@
       }
     ],
     "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_mango_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Xoài",
+    "name_en": "Mango",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_mango_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_mango_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều giống xoài khi chín có thịt vàng thơm."
+      },
+      {
+        "level": 2,
+        "fact": "Giữa quả xoài có một hạt to và dẹt."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa xoài nhỏ, mọc thành chùm ở đầu cành."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_longan_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Nhãn",
+    "name_en": "Longan",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_longan_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_longan_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả nhãn tròn nhỏ, có vỏ mỏng màu nâu nhạt."
+      },
+      {
+        "level": 2,
+        "fact": "Bóc vỏ nhãn sẽ thấy lớp cùi trắng trong."
+      },
+      {
+        "level": 3,
+        "fact": "Hạt nhãn nâu đen bóng hiện qua lớp cùi trong, trông như một con mắt."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_lychee_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Vải thiều",
+    "name_en": "Lychee",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_lychee_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_lychee_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vải thiều chín có vỏ hồng đỏ hơi sần."
+      },
+      {
+        "level": 2,
+        "fact": "Dưới lớp vỏ sần là phần cùi trắng, mềm và mọng nước."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi quả vải thiều thường có một hạt nâu bóng nằm giữa lớp cùi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_mangosteen_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Măng cụt",
+    "name_en": "Mangosteen",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_mangosteen_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_mangosteen_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả măng cụt chín có vỏ tím sẫm và một chiếc đài xanh như cái mũ."
+      },
+      {
+        "level": 2,
+        "fact": "Trong lớp vỏ dày, phần thịt trắng chia thành nhiều múi."
+      },
+      {
+        "level": 3,
+        "fact": "Ở đáy quả măng cụt có một dấu hình hoa, là vết còn lại của nhụy hoa."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_durian_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Sầu riêng",
+    "name_en": "Durian",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_durian_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_durian_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vỏ sầu riêng có nhiều gai cứng và nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Múi sầu riêng chín mềm, thường có màu vàng và mùi rất đặc trưng."
+      },
+      {
+        "level": 3,
+        "fact": "Bên trong quả sầu riêng có nhiều ngăn, mỗi ngăn có thể chứa vài múi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_watermelon_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Dưa hấu",
+    "name_en": "Watermelon",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_watermelon_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_watermelon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dưa hấu thường có vỏ xanh, nhiều quả còn có sọc xanh đậm."
+      },
+      {
+        "level": 2,
+        "fact": "Dưa hấu ruột đỏ có thịt mọng nước và nhiều giống có hạt sẫm màu."
+      },
+      {
+        "level": 3,
+        "fact": "Dưa hấu mọc trên dây bò sát mặt đất chứ không treo trên cành cây cao."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_banana_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Chuối",
+    "name_en": "Banana",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_banana_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_banana_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều giống chuối có quả cong và vỏ vàng khi chín."
+      },
+      {
+        "level": 2,
+        "fact": "Các quả chuối mọc thành nải, nhiều nải tạo thành một buồng chuối."
+      },
+      {
+        "level": 3,
+        "fact": "Phần trông như thân cây chuối thật ra do các bẹ lá ôm sát nhau tạo thành."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_papaya_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Đu đủ",
+    "name_en": "Papaya",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_papaya_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_papaya_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều quả đu đủ chín có phần thịt màu cam."
+      },
+      {
+        "level": 2,
+        "fact": "Bổ dọc quả đu đủ chín sẽ thấy một khoang chứa nhiều hạt đen tròn."
+      },
+      {
+        "level": 3,
+        "fact": "Quả đu đủ mọc sát thân cây, ngay dưới tán lá."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_avocado_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Bơ",
+    "name_en": "Avocado",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_avocado_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_avocado_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả bơ thường có vỏ xanh và một hạt lớn ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Thịt bơ chín mềm mịn và thường xanh hơn ở sát vỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Thịt bơ có nhiều chất béo tự nhiên nên khi chín có vị béo ngậy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_guava_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Ổi",
+    "name_en": "Guava",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_guava_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_guava_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả ổi thường có vỏ xanh hoặc xanh ngả vàng."
+      },
+      {
+        "level": 2,
+        "fact": "Tùy giống, ruột ổi có thể trắng hoặc hồng và thường có nhiều hạt nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Ổi là một nguồn vitamin C, chất giúp cơ thể hấp thu sắt từ thức ăn thực vật."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_doctor_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Bác sĩ",
+    "name_en": "Doctor",
+    "image": "assets/tier2/bits/people/jobs/job_pro_doctor_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_doctor_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bác sĩ khám bệnh và giúp mọi người chăm sóc sức khỏe."
+      },
+      {
+        "level": 2,
+        "fact": "Ống nghe giúp bác sĩ nghe tiếng tim đập và tiếng thở."
+      },
+      {
+        "level": 3,
+        "fact": "Bác sĩ có thể dựa vào việc khám và kết quả xét nghiệm để tìm nguyên nhân gây bệnh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_teacher_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Giáo viên",
+    "name_en": "Teacher",
+    "image": "assets/tier2/bits/people/jobs/job_pro_teacher_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_teacher_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Giáo viên hướng dẫn học sinh học những điều mới."
+      },
+      {
+        "level": 2,
+        "fact": "Giáo viên có thể dùng tranh ảnh và trò chơi để giúp học sinh hiểu bài."
+      },
+      {
+        "level": 3,
+        "fact": "Giáo viên theo dõi sự tiến bộ của học sinh để điều chỉnh cách dạy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_firefighter_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Lính cứu hỏa",
+    "name_en": "Firefighter",
+    "image": "assets/tier2/bits/people/jobs/job_pro_firefighter_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_firefighter_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lính cứu hỏa dập lửa và cứu người gặp nạn."
+      },
+      {
+        "level": 2,
+        "fact": "Lính cứu hỏa mặc quần áo bảo hộ để giảm nguy cơ bị bỏng."
+      },
+      {
+        "level": 3,
+        "fact": "Bình khí thở cung cấp không khí cho lính cứu hỏa khi làm việc ở nơi có nhiều khói."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_farmer_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nông dân",
+    "name_en": "Farmer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_farmer_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_farmer_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nông dân trồng cây hoặc chăn nuôi để làm ra thực phẩm."
+      },
+      {
+        "level": 2,
+        "fact": "Nông dân chăm sóc cây bằng cách tưới nước và theo dõi sâu bệnh."
+      },
+      {
+        "level": 3,
+        "fact": "Luân phiên trồng các loại cây trên cùng một mảnh đất có thể giúp hạn chế một số sâu bệnh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_pilot_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Phi công",
+    "name_en": "Pilot",
+    "image": "assets/tier2/bits/people/jobs/job_pro_pilot_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_pilot_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Phi công điều khiển máy bay."
+      },
+      {
+        "level": 2,
+        "fact": "Trước chuyến bay, phi công kiểm tra thông tin thời tiết và kế hoạch bay."
+      },
+      {
+        "level": 3,
+        "fact": "Phi công dùng bảng kiểm để thực hiện các bước kiểm tra an toàn theo đúng trình tự."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_chef_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Đầu bếp",
+    "name_en": "Chef",
+    "image": "assets/tier2/bits/people/jobs/job_pro_chef_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_chef_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đầu bếp chế biến món ăn."
+      },
+      {
+        "level": 2,
+        "fact": "Đầu bếp rửa tay và làm sạch dụng cụ để giữ vệ sinh khi nấu ăn."
+      },
+      {
+        "level": 3,
+        "fact": "Đầu bếp để riêng thực phẩm sống và thức ăn chín để tránh lây nhiễm vi khuẩn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_painter_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Họa sĩ",
+    "name_en": "Painter",
+    "image": "assets/tier2/bits/people/jobs/job_pro_painter_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_painter_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Họa sĩ dùng đường nét và màu sắc để tạo nên bức tranh."
+      },
+      {
+        "level": 2,
+        "fact": "Họa sĩ có thể pha các màu để tạo ra màu mới."
+      },
+      {
+        "level": 3,
+        "fact": "Họa sĩ có thể dùng những vùng sáng và tối để làm vật trong tranh trông có chiều sâu."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_singer_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Ca sĩ",
+    "name_en": "Singer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_singer_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_singer_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ca sĩ dùng giọng hát để thể hiện bài hát."
+      },
+      {
+        "level": 2,
+        "fact": "Ca sĩ luyện cách lấy hơi để hát những câu dài."
+      },
+      {
+        "level": 3,
+        "fact": "Khi hát, luồng hơi từ phổi làm các nếp thanh âm trong thanh quản rung lên để tạo ra âm thanh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_traffic_officer_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Cảnh sát giao thông",
+    "name_en": "Traffic Police Officer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_traffic_officer_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_traffic_officer_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cảnh sát giao thông hướng dẫn người và xe đi lại an toàn."
+      },
+      {
+        "level": 2,
+        "fact": "Cảnh sát giao thông có thể dùng hiệu lệnh bằng tay để điều khiển xe qua đường."
+      },
+      {
+        "level": 3,
+        "fact": "Khi hiệu lệnh của người điều khiển giao thông khác với đèn tín hiệu, người đi đường phải tuân theo hiệu lệnh của người điều khiển."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_engineer_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Kỹ sư",
+    "name_en": "Engineer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_engineer_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_engineer_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kỹ sư dùng kiến thức khoa học để thiết kế và giải quyết vấn đề."
+      },
+      {
+        "level": 2,
+        "fact": "Kỹ sư xây dựng tham gia thiết kế những công trình như nhà và cầu."
+      },
+      {
+        "level": 3,
+        "fact": "Kỹ sư tính toán khả năng chịu lực để giúp công trình đứng vững khi được sử dụng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_bicycle_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe đạp",
+    "name_en": "Bicycle",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_bicycle_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_bicycle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe đạp chạy bằng sức đạp của đôi chân, không cần xăng."
+      },
+      {
+        "level": 2,
+        "fact": "Bàn đạp nối với xích, xích kéo bánh sau quay nên xe chạy về phía trước."
+      },
+      {
+        "level": 3,
+        "fact": "Người lái giữ thăng bằng bằng cách nghiêng người và đánh tay lái, nên xe đạp không bị đổ khi đang chạy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_car_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe ô tô",
+    "name_en": "Car",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_car_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_car_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe ô tô có bốn bánh và chở được cả gia đình đi chơi."
+      },
+      {
+        "level": 2,
+        "fact": "Động cơ làm quay bánh xe, còn vô lăng giúp người lái rẽ sang trái hay sang phải."
+      },
+      {
+        "level": 3,
+        "fact": "Dây an toàn giữ người ngồi chắc lại khi xe phanh gấp, nên ai lên xe cũng phải cài dây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_bus_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe buýt",
+    "name_en": "City Bus",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_bus_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_bus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe buýt to lớn chở được rất nhiều người cùng một lúc."
+      },
+      {
+        "level": 2,
+        "fact": "Xe buýt dừng ở trạm cho khách lên xuống rồi chạy tiếp theo tuyến đường quen thuộc."
+      },
+      {
+        "level": 3,
+        "fact": "Một chuyến xe buýt chở được nhiều người nên đường phố bớt đông xe và bớt khói hơn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_airplane_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Máy bay",
+    "name_en": "Airplane",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_airplane_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_airplane_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy bay bay trên trời cao và chở người đi rất xa."
+      },
+      {
+        "level": 2,
+        "fact": "Đôi cánh tạo lực nâng khi không khí thổi qua, còn động cơ đẩy máy bay về phía trước."
+      },
+      {
+        "level": 3,
+        "fact": "Máy bay chở khách thường bay cao khoảng mười ki-lô-mét, nơi không khí loãng nên bay êm hơn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_helicopter_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Trực thăng",
+    "name_en": "Helicopter",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_helicopter_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_helicopter_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trực thăng có cánh quạt quay trên đỉnh nên bay được mà không cần đường băng."
+      },
+      {
+        "level": 2,
+        "fact": "Cánh quạt lớn nâng trực thăng lên, cánh quạt nhỏ ở đuôi giữ cho thân máy khỏi xoay tròn."
+      },
+      {
+        "level": 3,
+        "fact": "Trực thăng bay lên thẳng, đứng yên một chỗ và hạ xuống mái nhà nên hay được dùng để cứu người."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_train_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Tàu hỏa",
+    "name_en": "Steam Train",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_train_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_train_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tàu hỏa chạy trên hai thanh đường ray dài và kéo theo nhiều toa chở người."
+      },
+      {
+        "level": 2,
+        "fact": "Bánh tàu có vành kẹp vào ray nên tàu không bị trượt ra ngoài khi chạy."
+      },
+      {
+        "level": 3,
+        "fact": "Đầu máy xe lửa xưa đốt than để đun nước sôi thành hơi, hơi nước đẩy bánh xe quay."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_sailboat_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Thuyền buồm",
+    "name_en": "Sailboat",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_sailboat_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_sailboat_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thuyền buồm đi nhờ gió thổi căng cánh buồm."
+      },
+      {
+        "level": 2,
+        "fact": "Người lái xoay cánh buồm theo hướng gió để thuyền đi tới."
+      },
+      {
+        "level": 3,
+        "fact": "Thuyền buồm lớn có nhiều cánh buồm và sống thuyền dưới đáy giúp thuyền nổi và đi thẳng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_firetruck_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe cứu hỏa",
+    "name_en": "Fire Truck",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_firetruck_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_firetruck_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe cứu hỏa màu đỏ, chở nước và vòi phun để dập lửa."
+      },
+      {
+        "level": 2,
+        "fact": "Xe có chiếc thang dài vươn lên cao để lính cứu hỏa tới gần cửa sổ tầng trên."
+      },
+      {
+        "level": 3,
+        "fact": "Xe cứu hỏa hú còi to để mọi người nhường đường và bơm nước mạnh từ bể nước trên xe qua vòi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_ambulance_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe cứu thương",
+    "name_en": "Ambulance",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_ambulance_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_ambulance_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe cứu thương chở người bị ốm hoặc bị thương tới bệnh viện."
+      },
+      {
+        "level": 2,
+        "fact": "Trong xe có giường nằm và nhân viên y tế chăm sóc người bệnh trên đường đi."
+      },
+      {
+        "level": 3,
+        "fact": "Xe cứu thương bật đèn nháy và còi hú để đi nhanh, vì người bệnh cần được giúp càng sớm càng tốt."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_submarine_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Tàu ngầm",
+    "name_en": "Submarine",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_submarine_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_submarine_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tàu ngầm lặn xuống dưới mặt biển để đi."
+      },
+      {
+        "level": 2,
+        "fact": "Tàu ngầm có khoang chứa nước: bơm nước vào thì tàu chìm, đẩy nước ra thì tàu nổi lên."
+      },
+      {
+        "level": 3,
+        "fact": "Khi lặn sâu, tàu ngầm dùng sóng âm để nghe đường đi vì ở dưới nước tối lắm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_rain_shower_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Mưa rào",
+    "name_en": "Rain Shower",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_rain_shower_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_rain_shower_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mưa rào là những giọt nước mát rơi xuống từ đám mây xám trên trời."
+      },
+      {
+        "level": 2,
+        "fact": "Nước ao hồ bốc hơi bay lên thành mây, rồi khi mây nặng quá thì nước rơi xuống thành mưa."
+      },
+      {
+        "level": 3,
+        "fact": "Mưa rào thường đến rất nhanh và chỉ kéo dài vài phút, sau đó trời lại hửng nắng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_snowfall_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Tuyết trắng",
+    "name_en": "Snowfall",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_snowfall_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_snowfall_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tuyết là những bông trắng nhỏ xíu rơi xuống khi trời rất lạnh."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi bông tuyết đều có sáu cánh, và gần như không có hai bông tuyết nào giống hệt nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Tuyết sinh ra khi hơi nước gặp lạnh sâu trên cao và kết lại thành tinh thể băng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_thunder_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Sấm và chớp",
+    "name_en": "Thunder and Lightning",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_thunder_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_thunder_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chớp là ánh sáng lóe lên trên trời, còn sấm là tiếng nổ lớn vang đến sau đó."
+      },
+      {
+        "level": 2,
+        "fact": "Tia chớp nóng hơn bề mặt Mặt Trời, làm không khí xung quanh nở bung ra và tạo ra tiếng sấm."
+      },
+      {
+        "level": 3,
+        "fact": "Ánh sáng đi nhanh hơn âm thanh, nên ta luôn thấy chớp trước rồi mới nghe thấy tiếng sấm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_clouds_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Đám mây",
+    "name_en": "Clouds",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_clouds_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_clouds_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đám mây là hơi nước tụ lại thành những cục bông mềm lơ lửng trên trời."
+      },
+      {
+        "level": 2,
+        "fact": "Mây trắng thường mỏng nhẹ, còn mây xám dày hơn và chứa nhiều nước hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Một đám mây lớn có thể nặng hàng trăm tấn nhưng vẫn bay được vì nước trong mây chỉ là những giọt li ti."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_wind_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Gió",
+    "name_en": "Wind",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_wind_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_wind_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gió là không khí đang chuyển động, ta cảm nhận được khi gió thổi mát vào mặt."
+      },
+      {
+        "level": 2,
+        "fact": "Người ta dùng phong kế để đo sức gió, và gió còn giúp diều bay cao, cánh quạt quay đều."
+      },
+      {
+        "level": 3,
+        "fact": "Gió có được vì Mặt Trời sưởi ấm mặt đất không đều: chỗ nóng thì không khí bốc lên, chỗ mát hơn tràn về."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_fog_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Sương mù",
+    "name_en": "Fog",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_fog_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_fog_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sương mù là hơi nước lơ lửng sát mặt đất, làm mọi vật trông mờ mờ."
+      },
+      {
+        "level": 2,
+        "fact": "Sương mù thường có vào sáng sớm, khi trời ẩm và lạnh, rồi tan dần khi Mặt Trời lên."
+      },
+      {
+        "level": 3,
+        "fact": "Sương mù thật ra là một đám mây ở rất thấp, nên đi trong sương cũng là đi trong mây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_storm_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Cơn bão",
+    "name_en": "Storm",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_storm_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_storm_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cơn bão là khi trời mưa to, gió thổi mạnh và mây đen phủ kín bầu trời."
+      },
+      {
+        "level": 2,
+        "fact": "Gió trong bão mạnh đến mức có thể làm nghiêng cây và cuộn sóng cao trên mặt biển."
+      },
+      {
+        "level": 3,
+        "fact": "Bão thường sinh ra trên biển, xoay tròn quanh vùng gió xoáy ở giữa rồi di chuyển vào đất liền."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_solar_eclipse_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Nhật thực",
+    "name_en": "Solar Eclipse",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_solar_eclipse_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_solar_eclipse_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhật thực là khi Mặt Trăng đi qua trước Mặt Trời và che bớt ánh sáng."
+      },
+      {
+        "level": 2,
+        "fact": "Khi Mặt Trăng che kín Mặt Trời, quanh Mặt Trời hiện lên một vòng sáng như chiếc nhẫn vàng."
+      },
+      {
+        "level": 3,
+        "fact": "Nhật thực chỉ xảy ra vào ngày đầu tháng âm lịch, và ta không được nhìn thẳng lên Mặt Trời khi xem."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_shooting_star_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Sao băng",
+    "name_en": "Shooting Star",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_shooting_star_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_shooting_star_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao băng là một vệt sáng dài vụt ngang trời đêm rồi tắt đi."
+      },
+      {
+        "level": 2,
+        "fact": "Thật ra đó là một mẩu đá nhỏ từ vũ trụ lao vào không khí Trái Đất và cháy sáng."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi năm có những đêm sao băng rơi nhiều như mưa, vì Trái Đất đi qua vùng bụi của sao chổi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_milky_way_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Dải Ngân Hà",
+    "name_en": "Milky Way",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_milky_way_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_milky_way_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dải Ngân Hà là một dải sáng mờ vắt ngang trời đêm, trông như dòng sông bằng sao."
+      },
+      {
+        "level": 2,
+        "fact": "Đó chính là một phần thiên hà chứa Trái Đất, nhìn từ bên trong ra ngoài."
+      },
+      {
+        "level": 3,
+        "fact": "Dải Ngân Hà có hàng trăm tỉ ngôi sao, và Mặt Trời của chúng ta chỉ là một ngôi trong số đó."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_se_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim sẻ",
+    "name_en": "Eurasian Tree Sparrow",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_se_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_se_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim sẻ nhỏ bé, có bộ lông nâu ấm và đôi má trắng điểm đốm đen rất dễ nhận ra"
+      },
+      {
+        "level": 2,
+        "fact": "Chim sẻ thường sống thành đàn gần nhà người và nhảy lò cò trên mặt đất để tìm hạt"
+      },
+      {
+        "level": 3,
+        "fact": "Chim sẻ giúp nông dân bắt sâu bọ để nuôi chim non vào mùa sinh sản"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_cong_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim công",
+    "name_en": "Indian Peafowl",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_cong_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_cong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim công nổi tiếng với bộ lông đuôi xòe rộng như chiếc quạt khổng lồ nhiều màu sắc"
+      },
+      {
+        "level": 2,
+        "fact": "Chỉ chim công trống mới có đuôi dài lấp lánh với những hoa văn hình mắt tròn"
+      },
+      {
+        "level": 3,
+        "fact": "Dù có bộ lông đuôi rất dài, chim công vẫn có thể bay lên cành cây cao để ngủ tránh thú dữ"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_con_cu_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Con cú",
+    "name_en": "Barn Owl",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_con_cu_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_con_cu_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Con cú có đôi mắt to tròn nhìn rất rõ vào ban đêm và khuôn mặt hình trái tim đáng yêu"
+      },
+      {
+        "level": 2,
+        "fact": "Lông cánh của con cú có mép mềm mịn nên khi bay gần như không phát ra tiếng động"
+      },
+      {
+        "level": 3,
+        "fact": "Con cú có thể xoay đầu tới 270 độ để quan sát xung quanh mà không cần xoay thân"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_dai_bang_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Đại bàng",
+    "name_en": "Golden Eagle",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_dai_bang_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_dai_bang_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đại bàng là loài chim săn mồi to lớn với đôi cánh rộng và chiếc mỏ khoằm chắc khỏe"
+      },
+      {
+        "level": 2,
+        "fact": "Đôi mắt của đại bàng tinh tường gấp nhiều lần mắt người, giúp nhìn thấy con mồi từ rất xa"
+      },
+      {
+        "level": 3,
+        "fact": "Đại bàng thường làm tổ lớn bằng cành cây trên vách núi cao hoặc ngọn cây cổ thụ"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_canh_cut_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim cánh cụt",
+    "name_en": "Emperor Penguin",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_canh_cut_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_canh_cut_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim cánh cụt có bộ lông đen trắng như mặc áo khoác và dáng đi lạch bạch rất dễ thương"
+      },
+      {
+        "level": 2,
+        "fact": "Chim cánh cụt không biết bay nhưng lại bơi và lặn dưới biển lạnh cực kỳ giỏi"
+      },
+      {
+        "level": 3,
+        "fact": "Chim cánh cụt hoàng đế sống ở Nam Cực và bố thường giữ trứng ấm trên đôi chân của mình"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_vet_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Vẹt",
+    "name_en": "Scarlet Macaw",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_vet_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_vet_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vẹt có bộ lông sặc sỡ nhiều màu đỏ, vàng, xanh và chiếc mỏ cong rất khỏe"
+      },
+      {
+        "level": 2,
+        "fact": "Vẹt là loài chim rất thông minh và có khả năng bắt chước âm thanh, tiếng nói của con người"
+      },
+      {
+        "level": 3,
+        "fact": "Chân vẹt có hai ngón hướng trước và hai ngón hướng sau giúp chúng cầm nắm thức ăn rất khéo"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_hac_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim hạc",
+    "name_en": "Red-crowned Crane",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_hac_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_hac_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim hạc có thân hình thanh mảnh, bộ lông trắng muốt, đôi chân dài và chỏm đỏ trên đầu"
+      },
+      {
+        "level": 2,
+        "fact": "Chim hạc nổi tiếng với những điệu múa duyên dáng khi vỗ cánh và nhảy cao cùng nhau"
+      },
+      {
+        "level": 3,
+        "fact": "Chim hạc sống ở vùng đất ngập nước và có thể bay di cư hàng nghìn kilômét mỗi năm"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_bo_cau_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim bồ câu",
+    "name_en": "Rock Dove",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_bo_cau_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_bo_cau_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim bồ câu có bộ lông mềm mượt màu xám xanh hoặc trắng và tính cách rất hiền lành"
+      },
+      {
+        "level": 2,
+        "fact": "Chim bồ câu có khả năng định hướng tuyệt vời nên có thể tìm đường bay về tổ từ rất xa"
+      },
+      {
+        "level": 3,
+        "fact": "Ngày xưa con người từng nhờ chim bồ câu đưa thư và coi chúng là biểu tượng của hòa bình"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_da_dieu_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Đà điểu",
+    "name_en": "Common Ostrich",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_da_dieu_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_da_dieu_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đà điểu là loài chim lớn nhất thế giới với chiếc cổ cao và đôi chân rất dài khỏe"
+      },
+      {
+        "level": 2,
+        "fact": "Đà điểu không biết bay nhưng chạy nhanh nhất trong các loài chim, đạt tới 70 kilômét mỗi giờ"
+      },
+      {
+        "level": 3,
+        "fact": "Trứng đà điểu là loại trứng chim lớn nhất thế giới, nặng tương đương khoảng hai chục quả trứng gà"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_hong_hoang_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim hồng hoàng",
+    "name_en": "Great Hornbill",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_hong_hoang_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_hong_hoang_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim hồng hoàng có chiếc mỏ màu vàng cong lớn và phần mũ sừng nổi bật trên đầu"
+      },
+      {
+        "level": 2,
+        "fact": "Chim hồng hoàng sống trong rừng nhiệt đới và rất thích ăn các loại quả chín trên cây cao"
+      },
+      {
+        "level": 3,
+        "fact": "Khi làm tổ trong hốc cây, chim bố cần mẫn mang thức ăn về đút cho chim mẹ và chim non qua khe nhỏ"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
   }
 ]
