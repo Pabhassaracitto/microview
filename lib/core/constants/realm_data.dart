@@ -61,8 +61,33 @@ const List<RealmInfo> kAllRealms = [
     availableInMvp: true,
     defaultCategories: ['Khái niệm khoa học'],
   ),
-  // mathematics / anatomy / language / literature: thêm RealmInfo khi có
-  // bits thật (gateway wire khi hợp nhất PACK 5–8) — realm trống không được
-  // "available" trên UI.
+  RealmInfo(
+    id: RealmId.mathematics,
+    nameVi: 'Toán học',
+    emoji: '🧮',
+    availableInMvp: true,
+    defaultCategories: ['Số và hình học'],
+  ),
+  RealmInfo(
+    id: RealmId.anatomy,
+    nameVi: 'Cơ thể người',
+    emoji: '🧍',
+    availableInMvp: true,
+    defaultCategories: ['Bộ phận cơ thể'],
+  ),
+  RealmInfo(
+    id: RealmId.language,
+    nameVi: 'Tiếng Việt',
+    emoji: '🔤',
+    availableInMvp: true,
+    defaultCategories: ['Chữ cái tiếng Việt'],
+  ),
+  RealmInfo(
+    id: RealmId.literature,
+    nameVi: 'Văn học',
+    emoji: '📖',
+    availableInMvp: true,
+    defaultCategories: ['Truyện cổ tích Việt Nam'],
+  ),
   // ... Các realm khác có thể thêm sau dựa trên PRD
 ];

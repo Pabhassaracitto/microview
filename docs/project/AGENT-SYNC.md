@@ -60,14 +60,14 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 
 | Nhánh | Mã việc | Việc (1 mục tiêu) | Trạng thái | Commit đã push | CI | Chặn bởi |
 |---|---|---|---|---|---|---|
-| `arena/f249f525-microview` (cổng) | — | Điều phối + hợp nhất + nội dung nền (70 bits / v8, P1-1…P1-10) + TEST-004 + SCI-003 hấp thụ trọn (PR #31/#34) | ✅ đã push | `2f710b9` (main) | CI 🟢 · Deploy 🟢 | — |
+| `arena/f249f525-microview` (cổng) | — | Điều phối + hợp nhất + nội dung nền (**110 bits / v9**, P1-1…P1-10) + 6 pack nội dung hấp thụ trọn (PR #31/#34/#37–#40) | ✅ đã push | `82cfad6` (cổng) | CI 🟢 · Deploy 🟢 | — |
 | ~~`arena/4da42de3-microview`~~ (đã xóa remote — hấp thụ trọn) | `RMND-001-PER-CATEGORY` | PACK-1: nhắc per-category (12 test; gateway wire main.dart xong) | ✅ đã nghiệm thu vào cổng | `199db7e` + wire cổng | 🟢 analyze+test (run 48369726897) | — |
 | ~~`arena/75ecb838-microview`~~ (đã xóa remote — hấp thụ trọn) | `INTEL-002-EDIT-LEVELS` | PACK-2: parent edit Intelligence Level (AC-25) | ✅ đã nghiệm thu vào cổng | `36243c0`/`4cac787` | 🟢 analyze+test | — |
 | ~~`arena/1e164320-microview`~~ (đã xóa remote — hấp thụ trọn) | `TEST-004-ENGINE` | PACK-4: unit test engine (37 test + 4 bug nhẹ phát hiện, cổng đã xử lý) | ✅ đã nghiệm thu vào cổng | `cd4c733`→rebase `5b64dcd` + fix cổng | 🟢 analyze+test (push run 48384274636; PR-run đỏ do guard [6] false-positive — cổng đã sửa `8e270bb`) | — |
-| — | `MATH-005-NUMBERS` | PACK-5: 10 bits Toán học — số & hình | 🟡 mới phân công — chờ agent nhận | — | — | — |
-| — | `ANAT-006-BODY` | PACK-6: 10 bits Cơ thể người | 🟡 mới phân công — chờ agent nhận | — | — | — |
-| — | `LANG-007-ALPHABET` | PACK-7: 10 bits Chữ cái Việt | 🟡 mới phân công — chờ agent nhận | — | — | — |
-| — | `LIT-008-STORIES` | PACK-8: 10 bits Truyện cổ tích VN | 🟡 mới phân công — chờ agent nhận | — | — | — |
+| ~~`arena/4e9650a7-microview`~~ (đã xóa remote — hấp thụ trọn) | `ANAT-006-BODY` | PACK-6: 10 bits Cơ thể người | ✅ đã nghiệm thu vào cổng | `c8fbaef`→rebase (PR #37) + hợp nhất + synth | 🟢 analyze+test (run 48498624317) | — |
+| ~~`arena/62992eff-microview`~~ (đã xóa remote — hấp thụ trọn) | `LIT-008-STORIES` | PACK-8: 10 bits Truyện cổ tích VN | ✅ đã nghiệm thu vào cổng | `b3c11eb`→rebase (PR #38) + hợp nhất + synth | 🟢 analyze+test | — |
+| ~~`arena/f95ba7fb-microview`~~ (đã xóa remote — hấp thụ trọn) | `LANG-007-ALPHABET` | PACK-7: 10 bits Chữ cái Việt | ✅ đã nghiệm thu vào cổng | `33fddd9`→rebase (PR #39) + hợp nhất + synth | 🟢 analyze+test (run 48501915459) | — |
+| ~~`arena/39d684aa-microview`~~ (đã xóa remote — hấp thụ trọn) | `MATH-005-NUMBERS` | PACK-5: 10 bits Toán học — số & hình | ✅ đã nghiệm thu vào cổng | `ac4500a`→rebase `82cfad6` (PR #40) + hợp nhất + synth | 🟢 analyze+test (run 48509362681/48511048133) | — |
 | ~~`arena/5285dd75-microview`~~ (đã xóa remote — hấp thụ trọn) | `SCI-003-SCIENCE-PACK` | PACK-3: 10 bits Khoa học (70 bits tổng, v8) | ✅ đã nghiệm thu vào cổng | `183db4f`→rebase `d213073` + hợp nhất + synth | 🟢 analyze+test (run 48409902730) | — |
 
 ## Mã việc & quyết định nhận việc

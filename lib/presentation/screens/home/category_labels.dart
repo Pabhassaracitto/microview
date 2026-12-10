@@ -8,4 +8,8 @@ const Map<String, String> kCategoryLabels = {
   'paintings': 'Tác phẩm hội họa',
   'figures_vietnam': 'Nhân vật lịch sử Việt Nam',
   'concepts': 'Khái niệm khoa học',
+  'numbers_shapes': 'Số và hình học',
+  'body_parts': 'Bộ phận cơ thể',
+  'vietnamese_alphabet': 'Chữ cái tiếng Việt',
+  'vietnamese_fairy_tales': 'Truyện cổ tích Việt Nam',
 };
