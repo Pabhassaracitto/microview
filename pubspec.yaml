@@ -37,6 +37,10 @@ flutter:
     - assets/bits/art/paintings/
     - assets/bits/history/figures_vietnam/
     - assets/bits/science/concepts/
+    - assets/bits/mathematics/numbers_shapes/
+    - assets/bits/anatomy/body_parts/
+    - assets/bits/language/vietnamese_alphabet/
+    - assets/bits/literature/vietnamese_fairy_tales/
     - assets/audio/
     - assets/audio/bits/
     - assets/data/

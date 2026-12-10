@@ -1734,5 +1734,965 @@
       }
     ],
     "created_at": "2026-12-09T00:00:00Z"
+  },
+  {
+    "id": "ana_body_eye_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Mắt người",
+    "name_en": "Human Eye",
+    "image": "assets/bits/anatomy/body_parts/ana_body_eye_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_eye_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mắt giúp chúng ta nhìn thấy người, đồ vật và những màu sắc quanh mình."
+      },
+      {
+        "level": 2,
+        "fact": "Ánh sáng đi qua đồng tử và thủy tinh thể rồi được võng mạc tiếp nhận."
+      },
+      {
+        "level": 3,
+        "fact": "Võng mạc biến ánh sáng thành tín hiệu để dây thần kinh thị giác đưa đến não."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_ear_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Tai người",
+    "name_en": "Human Ear",
+    "image": "assets/bits/anatomy/body_parts/ana_body_ear_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_ear_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tai giúp chúng ta nghe tiếng nói, tiếng nhạc và âm thanh quanh mình."
+      },
+      {
+        "level": 2,
+        "fact": "Âm thanh làm màng nhĩ rung lên, rồi những xương nhỏ trong tai giữa truyền rung động đi tiếp."
+      },
+      {
+        "level": 3,
+        "fact": "Ốc tai biến rung động thành tín hiệu thần kinh để não nhận ra âm thanh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_nose_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Mũi người",
+    "name_en": "Human Nose",
+    "image": "assets/bits/anatomy/body_parts/ana_body_nose_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_nose_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mũi giúp chúng ta ngửi mùi thức ăn, hoa và không khí quanh mình."
+      },
+      {
+        "level": 2,
+        "fact": "Khi hít vào, mùi theo không khí đến những tế bào cảm nhận mùi ở trong mũi."
+      },
+      {
+        "level": 3,
+        "fact": "Lông mũi và lớp nhầy giữ lại một phần bụi trong không khí chúng ta hít vào."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_tooth_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Răng hàm",
+    "name_en": "Molar Tooth",
+    "image": "assets/bits/anatomy/body_parts/ana_body_tooth_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_tooth_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Răng giúp chúng ta cắn và nhai thức ăn thành những miếng nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Lớp men răng cứng ở bên ngoài giúp bảo vệ phần bên trong của răng."
+      },
+      {
+        "level": 3,
+        "fact": "Răng sữa thường rụng để nhường chỗ cho răng vĩnh viễn lớn lên."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_hand_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Bàn tay",
+    "name_en": "Human Hand",
+    "image": "assets/bits/anatomy/body_parts/ana_body_hand_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_hand_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn tay giúp chúng ta cầm nắm và khám phá đồ vật."
+      },
+      {
+        "level": 2,
+        "fact": "Ngón cái có thể chạm vào các đầu ngón tay khác để cầm đồ vật thật khéo."
+      },
+      {
+        "level": 3,
+        "fact": "Đầu ngón tay có nhiều thụ thể cảm giác giúp ta nhận biết vật mềm, cứng hay sần sùi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_foot_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Bàn chân",
+    "name_en": "Human Foot",
+    "image": "assets/bits/anatomy/body_parts/ana_body_foot_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_foot_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn chân nâng đỡ cơ thể khi chúng ta đứng và bước đi."
+      },
+      {
+        "level": 2,
+        "fact": "Các ngón chân cùng lòng bàn chân giúp chúng ta giữ thăng bằng khi đi."
+      },
+      {
+        "level": 3,
+        "fact": "Vòm bàn chân giúp phân bố lực và làm cho mỗi bước đi êm hơn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_heart_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Các ngăn tim",
+    "name_en": "Heart Chambers",
+    "image": "assets/bits/anatomy/body_parts/ana_body_heart_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_heart_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tim có bốn ngăn: hai ngăn nhận máu và hai ngăn đẩy máu đi."
+      },
+      {
+        "level": 2,
+        "fact": "Hai tâm nhĩ ở trên nhận máu, còn hai tâm thất ở dưới đẩy máu ra khỏi tim."
+      },
+      {
+        "level": 3,
+        "fact": "Các van tim đóng mở theo nhịp để máu chảy một chiều qua các ngăn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_lungs_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Hai lá phổi",
+    "name_en": "Human Lungs",
+    "image": "assets/bits/anatomy/body_parts/ana_body_lungs_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_lungs_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai lá phổi giúp chúng ta hít thở."
+      },
+      {
+        "level": 2,
+        "fact": "Khi hít vào, phổi nở ra để đón không khí đi qua khí quản."
+      },
+      {
+        "level": 3,
+        "fact": "Trong các túi khí nhỏ ở phổi, ô-xi đi vào máu và khí các-bô-níc rời khỏi máu."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_brain_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Bộ não",
+    "name_en": "Human Brain",
+    "image": "assets/bits/anatomy/body_parts/ana_body_brain_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_brain_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bộ não giúp chúng ta suy nghĩ, ghi nhớ, cảm nhận và điều khiển cơ thể."
+      },
+      {
+        "level": 2,
+        "fact": "Não nhận thông tin từ các giác quan và gửi tín hiệu qua dây thần kinh đến cơ thể."
+      },
+      {
+        "level": 3,
+        "fact": "Tiểu não phối hợp các cử động và giúp cơ thể giữ thăng bằng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_stomach_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Dạ dày",
+    "name_en": "Human Stomach",
+    "image": "assets/bits/anatomy/body_parts/ana_body_stomach_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_stomach_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dạ dày nhận thức ăn sau khi chúng ta nuốt."
+      },
+      {
+        "level": 2,
+        "fact": "Các cơ ở thành dạ dày nhào trộn thức ăn với dịch tiêu hóa."
+      },
+      {
+        "level": 3,
+        "fact": "Dạ dày đưa thức ăn đã được nhào trộn từng chút một xuống ruột non."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_tam_cam_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Tấm Cám",
+    "name_en": "Tam and Cam",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_tam_cam_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_tam_cam_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tấm là cô gái hiền lành, chăm chỉ, sống cùng dì ghẻ và em gái Cám độc ác."
+      },
+      {
+        "level": 2,
+        "fact": "Nhờ lòng tốt, Tấm được Bụt giúp đỡ, có quần áo đẹp đi hội và trở thành hoàng hậu."
+      },
+      {
+        "level": 3,
+        "fact": "Dù bị hại nhiều lần, Tấm vẫn sống lại và tìm được hạnh phúc; câu chuyện dạy rằng thiện lành sẽ được đền đáp."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_thach_sanh_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Thạch Sanh",
+    "name_en": "Thach Sanh",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_thach_sanh_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_thach_sanh_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thạch Sanh là chàng trai mồ côi sống hiền lành trong túp lều dưới gốc đa."
+      },
+      {
+        "level": 2,
+        "fact": "Thạch Sanh dùng sức mạnh và lòng dũng cảm để cứu công chúa khỏi quái vật và giúp người bị nạn."
+      },
+      {
+        "level": 3,
+        "fact": "Tiếng đàn của Thạch Sanh hóa giải chiến tranh, mang lại hòa bình; truyện dạy rằng người tốt và dũng cảm sẽ chiến thắng điều ác."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_cay_khe_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Cây khế",
+    "name_en": "The Star Fruit Tree",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_cay_khe_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_cay_khe_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai anh em chia gia tài, người em chỉ nhận được một cây khế."
+      },
+      {
+        "level": 2,
+        "fact": "Chim lạ ăn khế rồi trả ơn bằng vàng, còn người anh tham lam đòi nhiều quá nên bị rơi xuống biển."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện dạy rằng lòng tham sẽ gây họa, còn sự hiền lành và chăm chỉ sẽ được đền đáp."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_ca_chep_hoa_rong_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Cá chép hóa rồng",
+    "name_en": "The Carp Becomes a Dragon",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_ca_chep_hoa_rong_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_ca_chep_hoa_rong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá chép nhỏ bé bơi ngược dòng và vượt qua thác nước cao để hóa thành rồng."
+      },
+      {
+        "level": 2,
+        "fact": "Truyền thuyết kể rằng chỉ cá chép kiên trì vượt Vũ Môn mới hóa rồng, biểu tượng của sự vượt khó."
+      },
+      {
+        "level": 3,
+        "fact": "Câu chuyện dạy trẻ em về ý chí kiên trì và nỗ lực không bỏ cuộc để đạt ước mơ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_nang_tien_ca_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Nàng tiên cá",
+    "name_en": "The Little Mermaid",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_nang_tien_ca_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_nang_tien_ca_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nàng tiên cá là cô gái biển cả xinh đẹp, tốt bụng và yêu thích thế giới con người."
+      },
+      {
+        "level": 2,
+        "fact": "Nàng đã cứu một hoàng tử khỏi sóng biển và dũng cảm đánh đổi để có đôi chân bước lên bờ."
+      },
+      {
+        "level": 3,
+        "fact": "Câu chuyện dạy về lòng nhân ái, sự hy sinh và ước mơ dám theo đuổi điều tốt đẹp."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_so_dua_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sọ Dừa",
+    "name_en": "So Dua (Coconut Skull)",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_so_dua_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_so_dua_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sọ Dừa là nhân vật kỳ lạ trong truyện cổ tích, tuy hình dáng khác thường nhưng rất hiền lành và giỏi giang."
+      },
+      {
+        "level": 2,
+        "fact": "Nhờ chăm chỉ và thật thà, Sọ Dừa cưới được cô út hiền hậu và sau đó hiện nguyên hình là chàng trai tuấn tú, học giỏi."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện dạy rằng không nên đánh giá người khác qua vẻ ngoài mà hãy nhìn vào tấm lòng và tài năng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_cay_tre_tram_dot_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Cây tre trăm đốt",
+    "name_en": "The Hundred-Knot Bamboo",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_cay_tre_tram_dot_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_cay_tre_tram_dot_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chàng trai nghèo tên Khoai bị phú ông lừa hứa gả con gái rồi tìm cách nuốt lời."
+      },
+      {
+        "level": 2,
+        "fact": "Nhờ câu thần chú \"khắc nhập, khắc xuất\", Khoai gọi được cây tre trăm đốt và khiến phú ông phải giữ lời hứa."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện dạy rằng sự thông minh, trung thực và công bằng sẽ giúp người lương thiện vượt qua kẻ gian dối."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_banh_chung_banh_giay_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Bánh chưng bánh giầy",
+    "name_en": "Square and Round Rice Cakes",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_banh_chung_banh_giay_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_banh_chung_banh_giay_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lang Liêu là con vua Hùng thứ Sáu, đã làm ra bánh chưng vuông và bánh giầy tròn để dâng vua cha."
+      },
+      {
+        "level": 2,
+        "fact": "Bánh chưng tượng trưng cho Đất, bánh giầy tượng trưng cho Trời, thể hiện lòng biết ơn trời đất và cha mẹ."
+      },
+      {
+        "level": 3,
+        "fact": "Câu chuyện dạy về lòng hiếu thảo, sự sáng tạo và giá trị của hạt gạo trong văn hóa Việt Nam."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_con_rong_chau_tien_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Con Rồng cháu Tiên",
+    "name_en": "Children of the Dragon and the Fairy",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_con_rong_chau_tien_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_con_rong_chau_tien_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lạc Long Quân thuộc dòng Rồng và Âu Cơ thuộc dòng Tiên kết duyên và sinh ra bọc trăm trứng."
+      },
+      {
+        "level": 2,
+        "fact": "Trăm trứng nở ra trăm người con; năm mươi con theo cha xuống biển, năm mươi con theo mẹ lên núi."
+      },
+      {
+        "level": 3,
+        "fact": "Truyền thuyết giải thích nguồn gốc người Việt và nhắc nhở con cháu đồng bào phải yêu thương, đoàn kết."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_mi_chau_trong_thuy_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Mị Châu - Trọng Thủy",
+    "name_en": "Mi Chau and Trong Thuy",
+    "image": "assets/bits/literature/vietnamese_fairy_tales/lit_tal_mi_chau_trong_thuy_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_mi_chau_trong_thuy_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mị Châu là con gái An Dương Vương, người có nỏ thần bảo vệ thành Cổ Loa."
+      },
+      {
+        "level": 2,
+        "fact": "Mị Châu tin Trọng Thủy nên vô tình để lộ bí mật nỏ thần, khiến quân Triệu Đà đánh bại Âu Lạc."
+      },
+      {
+        "level": 3,
+        "fact": "Câu chuyện dạy bài học về lòng cảnh giác, trách nhiệm bảo vệ đất nước và nỗi đau của sự cả tin."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_a_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ A",
+    "name_en": "Letter A",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_a_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_a_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "A: Áo — chiếc áo xinh chúng ta mặc mỗi ngày bắt đầu bằng chữ A."
+      },
+      {
+        "level": 2,
+        "fact": "Áo có nhiều loại: áo sơ mi, áo thun, áo khoác và áo ấm."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ A trong từ Áo đứng đầu bảng chữ cái tiếng Việt có 29 chữ cái."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_aw_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Ă",
+    "name_en": "Letter Ă",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_aw_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_aw_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ă: Ăn — từ Ăn bắt đầu bằng chữ Ă có một dấu tròn xinh ở trên đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Ăn cơm đủ bữa giúp bé khỏe mạnh và lớn nhanh mỗi ngày."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ Ă trong từ Ăn đứng thứ hai trong bảng chữ cái tiếng Việt, ngay sau chữ A."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_acirc_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Â",
+    "name_en": "Letter Â",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_acirc_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_acirc_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Â: Âm nhạc — tiếng nhạc hay bắt đầu bằng chữ Â đội chiếc mũ nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Âm nhạc là những giai điệu vui tai khiến bé muốn nhún nhảy theo."
+      },
+      {
+        "level": 3,
+        "fact": "Chiếc mũ nhọn trên đầu chữ Â trong từ Âm nhạc được gọi là dấu mũ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_b_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ B",
+    "name_en": "Letter B",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_b_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_b_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "B: Bánh — những chiếc bánh thơm ngon đều bắt đầu bằng chữ B."
+      },
+      {
+        "level": 2,
+        "fact": "Bánh có nhiều loại: bánh mì, bánh ngọt, bánh quy và bánh bao."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ B trong từ Bánh đứng thứ tư trong bảng chữ cái tiếng Việt, sau ba chữ A, Ă, Â."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_c_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ C",
+    "name_en": "Letter C",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_c_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_c_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "C: Cam — quả cam mọng nước bắt đầu bằng chữ C."
+      },
+      {
+        "level": 2,
+        "fact": "Cam có vị chua ngọt và màu cam rực rỡ rất bắt mắt."
+      },
+      {
+        "level": 3,
+        "fact": "Quả Cam chứa nhiều vitamin C giúp cơ thể chúng ta khỏe mạnh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_d_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ D",
+    "name_en": "Letter D",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_d_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_d_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "D: Dâu — quả dâu tây đỏ mọng bắt đầu bằng chữ D."
+      },
+      {
+        "level": 2,
+        "fact": "Dâu tây thơm ngọt, mềm mọng và có màu đỏ xinh xắn."
+      },
+      {
+        "level": 3,
+        "fact": "Trên vỏ quả Dâu tây có nhiều hạt nhỏ li ti xếp đều nhau."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_dd_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Đ",
+    "name_en": "Letter Đ",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_dd_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_dd_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đ: Đào — quả đào thơm mịn bắt đầu bằng chữ Đ có gạch ngang trên đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Quả đào có lớp vỏ mịn màu hồng phơn phớt và một hạt to ở giữa."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa Đào nở rộ vào mỗi dịp Tết đến, báo hiệu mùa xuân về."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_e_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ E",
+    "name_en": "Letter E",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_e_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_e_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "E: Em bé — chữ E có trong từ Em bé đáng yêu."
+      },
+      {
+        "level": 2,
+        "fact": "Em bé được cả nhà ôm ấp, chăm sóc và yêu thương mỗi ngày."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ E trong từ Em bé đứng thứ tám trong bảng chữ cái tiếng Việt, ngay sau chữ Đ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ecirc_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Ê",
+    "name_en": "Letter Ê",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_ecirc_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_ecirc_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ê: Ếch — chú ếch xanh bắt đầu bằng chữ Ê đội chiếc mũ nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Ếch là vận động viên nhảy xa tài ba của vùng đầm lầy."
+      },
+      {
+        "level": 3,
+        "fact": "Chú Ếch là động vật lưỡng cư, có thể sống cả dưới nước lẫn trên cạn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_g_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ G",
+    "name_en": "Letter G",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_g_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_g_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "G: Gà — chú gà con vàng óng bắt đầu bằng chữ G."
+      },
+      {
+        "level": 2,
+        "fact": "Gà có chiếc mào đỏ xinh trên đầu và đôi cánh nhỏ xíu."
+      },
+      {
+        "level": 3,
+        "fact": "Gà trống gáy ò ó o vào mỗi sáng sớm để gọi ngày mới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mat_num_one_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 1",
+    "name_en": "Number One",
+    "image": "assets/bits/mathematics/numbers_shapes/mat_num_one_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_one_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Số 1 là số đếm đầu tiên và được viết là 1."
+      },
+      {
+        "level": 2,
+        "fact": "Khi đếm, số 1 đứng ngay sau số 0 và trước số 2."
+      },
+      {
+        "level": 3,
+        "fact": "Số 1 là đơn vị của phép nhân: mọi số nhân với 1 vẫn giữ nguyên giá trị."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mat_num_two_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 2",
+    "name_en": "Number Two",
+    "image": "assets/bits/mathematics/numbers_shapes/mat_num_two_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_two_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Số 2 được viết là 2 và gồm hai đơn vị."
+      },
+      {
+        "level": 2,
+        "fact": "Số 2 là số chẵn đầu tiên khi ta đếm từ 1."
+      },
+      {
+        "level": 3,
+        "fact": "Số 2 là số nguyên tố nhỏ nhất và là số nguyên tố chẵn duy nhất."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mat_num_three_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 3",
+    "name_en": "Number Three",
+    "image": "assets/bits/mathematics/numbers_shapes/mat_num_three_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_three_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Số 3 được viết là 3 và gồm ba đơn vị."
+      },
+      {
+        "level": 2,
+        "fact": "Khi đếm, số 3 đứng ngay sau số 2 và trước số 4."
+      },
+      {
+        "level": 3,
+        "fact": "Số 3 là số nguyên tố lẻ nhỏ nhất."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mat_num_four_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 4",
+    "name_en": "Number Four",
+    "image": "assets/bits/mathematics/numbers_shapes/mat_num_four_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_four_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Số 4 được viết là 4 và gồm bốn đơn vị."
+      },
+      {
+        "level": 2,
+        "fact": "Hình vuông có bốn cạnh bằng nhau và bốn góc vuông."
+      },
+      {
+        "level": 3,
+        "fact": "Số 4 là bình phương của 2 vì 2 × 2 = 4."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mat_num_five_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 5",
+    "name_en": "Number Five",
+    "image": "assets/bits/mathematics/numbers_shapes/mat_num_five_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_five_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Số 5 được viết là 5 và gồm năm đơn vị."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi bàn tay người thường có năm ngón tay."
+      },
+      {
+        "level": 3,
+        "fact": "Số 5 là tổng của 2 và 3, hai số nguyên tố nhỏ hơn nó."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mat_num_circle_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình tròn",
+    "name_en": "Circle",
+    "image": "assets/bits/mathematics/numbers_shapes/mat_num_circle_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_circle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình tròn là hình phẳng không có góc."
+      },
+      {
+        "level": 2,
+        "fact": "Đường viền của hình tròn cách đều tâm ở mọi điểm."
+      },
+      {
+        "level": 3,
+        "fact": "Đường kính của hình tròn đi qua tâm và dài gấp đôi bán kính."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mat_num_square_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình vuông",
+    "name_en": "Square",
+    "image": "assets/bits/mathematics/numbers_shapes/mat_num_square_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_square_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình vuông có bốn cạnh và bốn góc vuông."
+      },
+      {
+        "level": 2,
+        "fact": "Bốn cạnh của hình vuông dài bằng nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Hình vuông là hình chữ nhật có bốn cạnh bằng nhau."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mat_num_triangle_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình tam giác",
+    "name_en": "Triangle",
+    "image": "assets/bits/mathematics/numbers_shapes/mat_num_triangle_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_triangle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình tam giác có ba cạnh và ba góc."
+      },
+      {
+        "level": 2,
+        "fact": "Tổng ba góc trong một hình tam giác phẳng bằng 180 độ."
+      },
+      {
+        "level": 3,
+        "fact": "Hình tam giác đều có ba cạnh bằng nhau và ba góc cùng bằng 60 độ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mat_num_sphere_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Khối cầu",
+    "name_en": "Sphere",
+    "image": "assets/bits/mathematics/numbers_shapes/mat_num_sphere_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_sphere_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khối cầu có bề mặt cong và không có góc."
+      },
+      {
+        "level": 2,
+        "fact": "Quả bóng tròn là vật có dạng gần giống khối cầu."
+      },
+      {
+        "level": 3,
+        "fact": "Mọi điểm trên mặt cầu cách đều tâm một khoảng bằng bán kính."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mat_num_cube_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Khối lập phương",
+    "name_en": "Cube",
+    "image": "assets/bits/mathematics/numbers_shapes/mat_num_cube_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_cube_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khối lập phương có sáu mặt đều là hình vuông."
+      },
+      {
+        "level": 2,
+        "fact": "Khối lập phương có tám đỉnh và mười hai cạnh."
+      },
+      {
+        "level": 3,
+        "fact": "Viên xúc xắc thường có dạng khối lập phương với sáu mặt."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
   }
 ]
