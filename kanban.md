@@ -30,6 +30,23 @@
 - [x] **P1-8 · Single child profile** *(PRD 10 Phase 1)* — createProfile chỉ 1 hồ sơ (đã có → activate lại, không tạo trùng); UI chỉ cho tạo khi chưa có — PR #20
 - [x] **P1-10 · Error Handling cơ bản** *(PRD 8)* — AC-42 ✅ (có sẵn: placeholder + tên), AC-43 ✅ (audio thiếu → TTS fallback → silent, có sẵn + cancel()), AC-46 ✅ (mới: auto-pause khi app ẩn/cuộc gọi → resume khi quay lại; thoát session → cancel() hủy timer+audio) — PR #20
 
+## 📬 Đợt thư 3 — 14 thư xuất 2026-12-10 (sau release Android v0.1.0) — chờ thợ nhận
+
+- [ ] `BIO-016-SEA20` (THƯ-16) — PACK-16: Động vật biển & đại dương (10 bits TIER 2 — biology/sea_creatures)
+- [ ] `TRA-017-VEHICLES` (THƯ-17) — PACK-17: Xe cộ & giao thông (10 bits TIER 2 — transport/vehicles, realm mới)
+- [ ] `NAT-018-WEATHER` (THƯ-18) — PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới)
+- [ ] `FOOD-019-FRUITSVN` (THƯ-19) — PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới)
+- [ ] `JOB-020-PROFESSIONS` (THƯ-20) — PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới)
+- [ ] `HOM-021-HOUSEHOLD` (THƯ-21) — PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới)
+- [ ] `BIRD-022-BIRDS20` (THƯ-22) — PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds)
+- [ ] `VALID-023-PACKCHECK` (THƯ-23) — PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task)
+- [ ] `PST-024-PROBLEMSOLVING` (THƯ-24) — PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test)
+- [ ] `PREF-025-PREFETCH` (THƯ-25) — PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test)
+- [ ] `WTST-026-WIDGETTESTS` (THƯ-26) — PACK-26: Widget test 3 màn chính (test-only)
+- [ ] `DOC-027-INSTALLGUIDE` (THƯ-27) — PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs)
+- [ ] `QA-028-CHECKLIST` (THƯ-28) — PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs)
+- [ ] `AUDIT-029-DATAQA` (THƯ-29) — PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs)
+
 ## 📥 Backlog — P2 (Phase 2+, làm sau MVP)
 
 - [ ] **Problem Solving Mode** *(PRD 5 — AC-16…20)* — celebration bất kể chọn gì, KHÔNG lưu đúng/sai *(PRD 10 xếp Phase 2)*

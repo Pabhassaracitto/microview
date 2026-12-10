@@ -58,7 +58,7 @@
    điểm). Tranh chấp hi hữu (2 PR cùng mã): cổng giữ PR **tạo SỚM hơn**, đóng
    PR sau kèm lý do — người mất việc nhận thư khác.
 
-## Hòm thư — cập nhật 2026-12-10 (main @ `5940c4a`)
+## Hòm thư — ĐỢT 3 xuất 2026-12-10 (sau release Android v0.1.0, main @ `a4adf18`)
 
 | Thư | Mã việc | Gói việc | Trạng thái |
 |---|---|---|---|
@@ -77,10 +77,28 @@
 | THƯ-13 | `ART-013-PAINT20` | Hội họa 10→20 (PACK-13) | ✅ ĐÃ ĐÓNG (hấp thụ PR #51) |
 | THƯ-14 | `HIS-014-FIGURES20` | Nhân vật lịch sử VN 10→20 (PACK-14) | ✅ ĐÃ ĐÓNG (hấp thụ PR #50) |
 | THƯ-15 | `TIER2-015-ONDEMAND` | Ảnh HD on-demand + cache (PACK-15 — code task) | ✅ ĐÃ ĐÓNG (hấp thụ PR #45) |
+| THƯ-16 | `BIO-016-SEA20` | PACK-16: Động vật biển & đại dương (10 bits TIER 2 — biology/sea_creatures) | 📬 CHỜ NHẬN |
+| THƯ-17 | `TRA-017-VEHICLES` | PACK-17: Xe cộ & giao thông (10 bits TIER 2 — transport/vehicles, realm mới) | 📬 CHỜ NHẬN |
+| THƯ-18 | `NAT-018-WEATHER` | PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) | 📬 CHỜ NHẬN |
+| THƯ-19 | `FOOD-019-FRUITSVN` | PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) | 📬 CHỜ NHẬN |
+| THƯ-20 | `JOB-020-PROFESSIONS` | PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) | 📬 CHỜ NHẬN |
+| THƯ-21 | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 📬 CHỜ NHẬN |
+| THƯ-22 | `BIRD-022-BIRDS20` | PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) | 📬 CHỜ NHẬN |
+| THƯ-23 | `VALID-023-PACKCHECK` | PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) | 📬 CHỜ NHẬN |
+| THƯ-24 | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 📬 CHỜ NHẬN |
+| THƯ-25 | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 📬 CHỜ NHẬN |
+| THƯ-26 | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | 📬 CHỜ NHẬN |
+| THƯ-27 | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | 📬 CHỜ NHẬN |
+| THƯ-28 | `QA-028-CHECKLIST` | PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) | 📬 CHỜ NHẬN |
+| THƯ-29 | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | 📬 CHỜ NHẬN |
 
-> Đề xuất thứ tự khi nhiều agent nhận cùng lúc: **THƯ-15 (infra) nhận trước**
-> để ảnh các pack 9–14 vào theo cơ chế tier2, bundle giữ flat. Các thư 9–14
-> có thể nhận song song (mỗi agent một thư, prompt độc lập).
+> **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
+> 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
+> Pack 16–22 độc lập tuyệt đối (mỗi pack realm/category + prefix id riêng);
+> code 23–26 mỗi task một vùng file riêng (không đụng nhau); docs 27–29
+> không đụng code. Cổng hấp thụ tuần tự từng PR (rebase-merge) — thợ
+> KHÔNG cần chờ nhau. Sau khi thư nhận việc đã merge, chọn tiếp thư 📬
+> kế tiếp theo bước 7.
 
 - ⚠️ Thư ✅ = đừng làm lại; một session đang giữ 1 việc thì không nhận thêm
   việc thứ 2 song song trên cùng nhánh (nhận trước — code sau khi merge).
