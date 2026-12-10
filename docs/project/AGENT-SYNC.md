@@ -68,6 +68,13 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/62992eff-microview`~~ (đã xóa remote — hấp thụ trọn) | `LIT-008-STORIES` | PACK-8: 10 bits Truyện cổ tích VN | ✅ đã nghiệm thu vào cổng | `b3c11eb`→rebase (PR #38) + hợp nhất + synth | 🟢 analyze+test | — |
 | ~~`arena/f95ba7fb-microview`~~ (đã xóa remote — hấp thụ trọn) | `LANG-007-ALPHABET` | PACK-7: 10 bits Chữ cái Việt | ✅ đã nghiệm thu vào cổng | `33fddd9`→rebase (PR #39) + hợp nhất + synth | 🟢 analyze+test (run 48501915459) | — |
 | ~~`arena/39d684aa-microview`~~ (đã xóa remote — hấp thụ trọn) | `MATH-005-NUMBERS` | PACK-5: 10 bits Toán học — số & hình | ✅ đã nghiệm thu vào cổng | `ac4500a`→rebase `82cfad6` (PR #40) + hợp nhất + synth | 🟢 analyze+test (run 48509362681/48511048133) | — |
+| — | `INS-009-INSECTS20` | PACK-9: Côn trùng 10→20 | 🟡 mới phân công — chờ agent nhận | — | — | — |
+| — | `MAM-010-MAMMALS20` | PACK-10: Động vật có vú 10→20 | 🟡 mới phân công — chờ agent nhận | — | — | — |
+| — | `GEO-011-COUNTRIES20` | PACK-11: Quốc gia châu Á 10→20 | 🟡 mới phân công — chờ agent nhận | — | — | — |
+| — | `MUS-012-INSTR20` | PACK-12: Nhạc cụ 10→20 | 🟡 mới phân công — chờ agent nhận | — | — | — |
+| — | `ART-013-PAINT20` | PACK-13: Hội họa 10→20 | 🟡 mới phân công — chờ agent nhận | — | — | — |
+| — | `HIS-014-FIGURES20` | PACK-14: Nhân vật lịch sử VN 10→20 | 🟡 mới phân công — chờ agent nhận | — | — | — |
+| — | `TIER2-015-ONDEMAND` | PACK-15: ảnh HD on-demand + cache (code task — 110 bits đã vượt ngưỡng TIER 2) | 🟡 mới phân công — chờ agent nhận | — | — | — |
 | ~~`arena/5285dd75-microview`~~ (đã xóa remote — hấp thụ trọn) | `SCI-003-SCIENCE-PACK` | PACK-3: 10 bits Khoa học (70 bits tổng, v8) | ✅ đã nghiệm thu vào cổng | `183db4f`→rebase `d213073` + hợp nhất + synth | 🟢 analyze+test (run 48409902730) | — |
 
 ## Mã việc & quyết định nhận việc
