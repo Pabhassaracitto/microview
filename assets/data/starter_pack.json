@@ -3894,5 +3894,245 @@
       }
     ],
     "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_cello_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Cello",
+    "name_en": "Cello",
+    "image": "assets/tier2/bits/music/instruments/mus_instrument_cello_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_cello_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cello là nhạc cụ dây lớn, có âm thanh trầm ấm."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi thường ngồi và kéo vĩ qua dây đàn để tạo tiếng nhạc."
+      },
+      {
+        "level": 3,
+        "fact": "Cello có bốn dây, thường được chỉnh từ thấp đến cao là Đô, Sol, Rê, La."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_harp_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Hạc",
+    "name_en": "Harp",
+    "image": "assets/tier2/bits/music/instruments/mus_instrument_harp_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_harp_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đàn hạc có nhiều dây để người chơi gảy bằng các ngón tay."
+      },
+      {
+        "level": 2,
+        "fact": "Dây dài thường tạo nốt trầm hơn dây ngắn."
+      },
+      {
+        "level": 3,
+        "fact": "Đàn hạc hòa tấu thường có bàn đạp giúp đổi cao độ của các dây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_danbau_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Bầu",
+    "name_en": "Đàn Bầu",
+    "image": "assets/tier2/bits/music/instruments/mus_instrument_danbau_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_danbau_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đàn bầu là nhạc cụ truyền thống Việt Nam có một dây."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi gảy dây và uốn nhẹ cần đàn để tiếng nhạc lên xuống."
+      },
+      {
+        "level": 3,
+        "fact": "Dù chỉ có một dây, đàn bầu có thể ngân lên nhiều nốt nhạc khác nhau."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_danguyet_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Nguyệt",
+    "name_en": "Đàn Nguyệt",
+    "image": "assets/tier2/bits/music/instruments/mus_instrument_danguyet_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_danguyet_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thân đàn nguyệt tròn như mặt trăng nên đàn có tên là đàn nguyệt."
+      },
+      {
+        "level": 2,
+        "fact": "Đàn nguyệt thường có hai dây và được gảy bằng tay hoặc miếng gảy."
+      },
+      {
+        "level": 3,
+        "fact": "Đàn nguyệt thường vang lên trong các buổi diễn nhạc cổ truyền Việt Nam."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_ukulele_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Ukulele",
+    "name_en": "Ukulele",
+    "image": "assets/tier2/bits/music/instruments/mus_instrument_ukulele_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_ukulele_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ukulele là cây đàn dây nhỏ, thường có âm thanh vui tươi."
+      },
+      {
+        "level": 2,
+        "fact": "Ukulele thường có bốn dây và có thể được gảy hoặc quạt bằng tay."
+      },
+      {
+        "level": 3,
+        "fact": "Ukulele trở nên nổi tiếng ở quần đảo Hawaii giữa Thái Bình Dương."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_accordion_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Accordion",
+    "name_en": "Accordion",
+    "image": "assets/tier2/bits/music/instruments/mus_instrument_accordion_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_accordion_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đàn accordion phát ra tiếng nhạc khi người chơi đẩy và kéo phần bầu xếp."
+      },
+      {
+        "level": 2,
+        "fact": "Các phím đàn và nút bấm giúp người chơi tạo ra những nốt khác nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Không khí đi qua những lưỡi gà nhỏ bên trong đàn và làm chúng rung lên."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_clarinet_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Kèn Clarinet",
+    "name_en": "Clarinet",
+    "image": "assets/tier2/bits/music/instruments/mus_instrument_clarinet_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_clarinet_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Clarinet là nhạc cụ hơi mà người chơi thổi vào đầu kèn."
+      },
+      {
+        "level": 2,
+        "fact": "Một miếng dăm mỏng ở đầu kèn rung lên khi có luồng hơi thổi qua."
+      },
+      {
+        "level": 3,
+        "fact": "Các phím mở hoặc đóng lỗ trên thân kèn để tạo ra nốt cao thấp khác nhau."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_xylophone_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Đàn Mộc Cầm",
+    "name_en": "Xylophone",
+    "image": "assets/tier2/bits/music/instruments/mus_instrument_xylophone_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_xylophone_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mộc cầm có nhiều thanh được xếp từ ngắn đến dài."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi dùng dùi gõ vào các thanh để tạo ra những nốt nhạc."
+      },
+      {
+        "level": 3,
+        "fact": "Thanh ngắn thường tạo nốt cao hơn, còn thanh dài thường tạo nốt trầm hơn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_trombone_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Kèn Trombone",
+    "name_en": "Trombone",
+    "image": "assets/tier2/bits/music/instruments/mus_instrument_trombone_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_trombone_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trombone là nhạc cụ bằng đồng có chiếc chuông loe ở đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi thổi qua miệng kèn để làm không khí bên trong rung lên."
+      },
+      {
+        "level": 3,
+        "fact": "Kéo thanh trượt dài ra hoặc ngắn vào sẽ giúp đổi nốt nhạc."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "mus_instrument_maracas_001",
+    "realm": "music",
+    "category": "instruments",
+    "name_vi": "Lục Lạc Maracas",
+    "name_en": "Maracas",
+    "image": "assets/tier2/bits/music/instruments/mus_instrument_maracas_001.webp",
+    "audio_vi": "assets/audio/bits/mus_instrument_maracas_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Maracas là nhạc cụ lắc có những hạt nhỏ bên trong."
+      },
+      {
+        "level": 2,
+        "fact": "Khi lắc maracas, các hạt va vào vỏ và tạo tiếng xào xạc."
+      },
+      {
+        "level": 3,
+        "fact": "Maracas thường được chơi theo cặp để giữ nhịp trong nhiều loại nhạc Latin."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
   }
 ]

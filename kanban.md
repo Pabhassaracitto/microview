@@ -14,7 +14,7 @@
 - [x] `INS-009-INSECTS20` — PACK-9 Côn trùng 10→20 *(✅ nghiệm thu (hấp thụ PR #46))*
 - [x] `MAM-010-MAMMALS20` — PACK-10 Động vật có vú 10→20 *(✅ nghiệm thu (hấp thụ PR #49))*
 - [x] `GEO-011-COUNTRIES20` — PACK-11 Quốc gia châu Á 10→20 *(✅ nghiệm thu (hấp thụ PR #47))*
-- [ ] `MUS-012-INSTR20` — PACK-12 Nhạc cụ 10→20 *(🔨 thợ đang làm (PR #48 khai báo))*
+- [x] `MUS-012-INSTR20` — PACK-12 Nhạc cụ 10→20 *(✅ nghiệm thu — hấp thụ PR #48)*
 - [x] `ART-013-PAINT20` — PACK-13 Hội họa 10→20 *(✅ nghiệm thu (hấp thụ PR #51))*
 - [x] `HIS-014-FIGURES20` — PACK-14 Nhân vật lịch sử VN 10→20 *(✅ nghiệm thu (hấp thụ PR #50))*
 - [x] `TIER2-015-ONDEMAND` — PACK-15 ảnh HD on-demand + cache *(✅ nghiệm thu (hấp thụ PR #45 — wire BitCard + deploy-web))*
