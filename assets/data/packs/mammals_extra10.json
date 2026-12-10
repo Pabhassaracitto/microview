@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_mammal_rabbit_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Thỏ nâu",
+    "name_en": "Brown Rabbit",
+    "image": "assets/bits/biology/mammals/bio_mammal_rabbit_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thỏ có bộ lông dày và hai tai dài luôn vểnh lên nghe tiếng động"
+      },
+      {
+        "level": 2,
+        "fact": "Thỏ dùng hai chân sau mạnh mẽ để bật nhảy đi rất xa"
+      },
+      {
+        "level": 3,
+        "fact": "Răng cửa của thỏ luôn mọc dài nên chúng phải nhai cỏ cả ngày để mài răng"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_squirrel_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Sóc đỏ",
+    "name_en": "Red Squirrel",
+    "image": "assets/bits/biology/mammals/bio_mammal_squirrel_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sóc có chiếc đuôi to và xù dùng để giữ thăng bằng khi nhảy trên cành"
+      },
+      {
+        "level": 2,
+        "fact": "Sóc gom hạt và quả khô giấu vào hốc cây để ăn dần qua mùa đông"
+      },
+      {
+        "level": 3,
+        "fact": "Sóc chôn giấu rất nhiều hạt nhưng nhớ không hết, những hạt quên sẽ nảy thành cây"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_monkey_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Khỉ nâu",
+    "name_en": "Monkey",
+    "image": "assets/bits/biology/mammals/bio_mammal_monkey_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khỉ có hai tay hai chân linh hoạt, bám chắc vào cành cây để leo trèo"
+      },
+      {
+        "level": 2,
+        "fact": "Khỉ thường bắt chấy cho nhau để giữ vệ sinh và gắn bó với bầy"
+      },
+      {
+        "level": 3,
+        "fact": "Một số loài khỉ biết dùng que hoặc hòn đá để lấy thức ăn khó với tới"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_brownbear_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Gấu nâu",
+    "name_en": "Brown Bear",
+    "image": "assets/bits/biology/mammals/bio_mammal_brownbear_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gấu nâu có bộ lông dày và chiếc mũi thính ngửi được thức ăn từ rất xa"
+      },
+      {
+        "level": 2,
+        "fact": "Gấu nâu ăn quả mọng, cá và côn trùng, ăn thật nhiều để tích mỡ dự trữ"
+      },
+      {
+        "level": 3,
+        "fact": "Mùa đông gấu ngủ đông trong hang, nhịn ăn vài tháng nhờ mỡ tích trong người"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_fox_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Cáo đỏ",
+    "name_en": "Red Fox",
+    "image": "assets/bits/biology/mammals/bio_mammal_fox_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cáo đỏ có bộ lông cam rực và chiếc đuôi dài xù rất đẹp"
+      },
+      {
+        "level": 2,
+        "fact": "Cáo nghe thấy con mồi chạy dưới tuyết rồi nhảy vút lên bắt gọn"
+      },
+      {
+        "level": 3,
+        "fact": "Cáo đỏ sống được ở rừng, đồng cỏ và cả gần làng mạc của con người"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_hippo_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Hà mã",
+    "name_en": "Hippopotamus",
+    "image": "assets/bits/biology/mammals/bio_mammal_hippo_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hà mã có thân to, miệng rộng và thích ngâm mình dưới nước cho mát"
+      },
+      {
+        "level": 2,
+        "fact": "Hà mã có thể đứng dưới nước lâu lắm, chỉ nhô mắt và lỗ mũi lên thở"
+      },
+      {
+        "level": 3,
+        "fact": "Da hà mã tiết ra chất nhờn giống kem chống nắng tự nhiên giúp chống nắng"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_rhino_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Tê giác",
+    "name_en": "Rhinoceros",
+    "image": "assets/bits/biology/mammals/bio_mammal_rhino_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tê giác có chiếc sừng cứng trên mũi và thân mình to lớn như chiếc xe nhỏ"
+      },
+      {
+        "level": 2,
+        "fact": "Tê giác tuy nặng nề nhưng chạy nhanh hơn người, có thể lên hơn 40 km mỗi giờ"
+      },
+      {
+        "level": 3,
+        "fact": "Tê giác lăn mình trong bùn để làm mát da và đuổi côn trùng khỏi người"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_deer_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Nai",
+    "name_en": "Deer",
+    "image": "assets/bits/biology/mammals/bio_mammal_deer_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nai có đôi chân dài mảnh giúp chạy nhanh khi thấy kẻ thù"
+      },
+      {
+        "level": 2,
+        "fact": "Sừng của nai đực rụng đi rồi mọc lại to hơn mỗi năm"
+      },
+      {
+        "level": 3,
+        "fact": "Nai nhai lại thức ăn đã nuốt mấy lần để tiêu hóa cỏ và lá tốt hơn"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_horse_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Ngựa",
+    "name_en": "Horse",
+    "image": "assets/bits/biology/mammals/bio_mammal_horse_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngựa có thân khỏe, bờm dài và chạy nhanh trên đồng cỏ"
+      },
+      {
+        "level": 2,
+        "fact": "Ngựa đứng thăng bằng mà ngủ được, không cần nằm xuống"
+      },
+      {
+        "level": 3,
+        "fact": "Ngựa con có thể đứng và đi được ngay sau khi chào đời vài giờ"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_mammal_pig_001",
+    "realm": "biology",
+    "category": "mammals",
+    "name_vi": "Lợn",
+    "name_en": "Pig",
+    "image": "assets/bits/biology/mammals/bio_mammal_pig_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lợn có chiếc mũi tròn dày, dùng mũi đào bới tìm thức ăn"
+      },
+      {
+        "level": 2,
+        "fact": "Lợn là động vật thông minh, có thể học được nhiều trò khi được dạy"
+      },
+      {
+        "level": 3,
+        "fact": "Lợn không có tuyến mồ hôi nên thường lăn trong bùn để mát người"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
