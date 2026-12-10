@@ -171,3 +171,150 @@ widget_test smoke + validation_service_test):
    + version bump; wire main.dart nếu pack cần) → CI đầy đủ → deploy web.
 3. Cổng cập nhật AGENT-SYNC (đổi ✅ + SHA + CI run) + kanban + comment
    nghiệm thu trên PR. Chống nhiễu: quét nhánh stale 48h ⇒ 😴.
+
+## PACK-5 · MÃ VIỆC `MATH-005-NUMBERS` — Nội dung 10 bits Toán học: Số & Hình (pack riêng)
+
+```
+EM NHẬN MATH-005-NUMBERS — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu — không khai
+báo đúng định dạng thì PR bị REJECT bất chấp CI xanh. Câu khai là văn bản
+thuần, không bọc backtick — backtick làm guard [6] đỏ oan.)
+
+TRƯỚC KHI NHẬN: grep 'MATH-005-NUMBERS' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='MATH-005-NUMBERS'. Bảng quyết định:
+không có dòng ⇒ NHẬN; 🟡 chờ agent nhận ⇒ NHẬN được ngay; ⏳/🚫 ⇒ không;
+✅ ⇒ ĐỪNG LÀM LẠI (mã ✅ là mã khác — không làm hộ trên nhánh của mình).
+Rồi đọc docs/project/AGENT-SYNC.md — tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ (P1-7 đợt 7 — pack nội dung mới): 10 Bits realm
+"mathematics" (category "numbers_shapes" — số đếm và hình khối cơ bản, phù hợp
+trẻ 0-6, mỗi bit 3 facts tầng 1-3, dữ kiện chuẩn PRD D8).
+
+1. Ảnh: AI generate NỀN TRẮNG THUẦN, không watermark, webp 1024×1024.
+   CHÚ Ý GATE AC-03: chủ đề chiếm ~60-65% chiều cao khung, chừa viền trắng
+   RỘNG (bài học đợt trước: chủ đề chiếm 78% khung → validator FAIL nền
+   trắng). Lưu assets/bits/mathematics/numbers_shapes/mat_num_<slug>_001.webp.
+2. Pack RIÊNG: assets/data/packs/math_10.json — schema starter_pack.json
+   (id/realm/category/name_vi/name_en/image/audio_vi/intelligence_programs/
+   created_at); id dạng mat_num_<slug>_001; realm "mathematics"; category
+   "numbers_shapes"; audio_vi: null (gateway synth bằng piper khi hợp nhất).
+   KHÔNG sửa starter_pack.json.
+3. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml, seed_data_service.
+   dart, kanban.md, AGENT-SYNC.md, lib/, scripts/, workflows. Kiểm chất lượng
+   bằng script one-off chạy trực tiếp (KHÔNG lưu file vào scripts/).
+4. Ghi log agent-logs/math005.md; subject commit đầu
+   "MATH-005-NUMBERS: ..."; PR vào nhánh cổng arena/f249f525-microview;
+   CI xanh trước khi ghi ✅ trong log. Phần "CẦN GATEWAY" (pubspec dir mới,
+   RealmInfo + label, hợp nhất, synth, version bump) là việc cổng — chỉ ghi
+   chú trong log, KHÔNG làm.
+```
+
+## PACK-6 · MÃ VIỆC `ANAT-006-BODY` — Nội dung 10 bits Cơ thể người (pack riêng)
+
+```
+EM NHẬN ANAT-006-BODY — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu — không khai
+báo đúng định dạng thì PR bị REJECT bất chấp CI xanh. Câu khai là văn bản
+thuần, không bọc backtick.)
+
+TRƯỚC KHI NHẬN: grep 'ANAT-006-BODY' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='ANAT-006-BODY'. Bảng quyết định: không có
+dòng ⇒ NHẬN; 🟡 chờ agent nhận ⇒ NHẬN được ngay; ⏳/🚫 ⇒ không; ✅ ⇒ ĐỪNG LÀM
+LẠI. Rồi đọc docs/project/AGENT-SYNC.md — tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ: 10 Bits realm "anatomy" (category "body_parts"
+— bộ phận cơ thể, phù hợp trẻ 0-6, mỗi bit 3 facts tầng 1-3, dữ kiện chuẩn
+PRD D8, giọng thân thiện trẻ em).
+
+1. Ảnh: AI generate NỀN TRẮNG THUẦN, webp 1024×1024, chủ đề chiếm ~60-65%
+   chiều cao khung, viền trắng RỘNG (gate AC-03 sẽ FAIL nếu chủ đề chiếm
+   khung quá lớn). Lưu assets/bits/anatomy/body_parts/ana_body_<slug>_001.webp.
+2. Pack RIÊNG: assets/data/packs/anatomy_10.json — schema starter_pack.json;
+   id dạng ana_body_<slug>_001; realm "anatomy"; category "body_parts";
+   audio_vi: null (gateway synth khi hợp nhất). KHÔNG sửa starter_pack.json.
+3. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml,
+   seed_data_service.dart, kanban.md, AGENT-SYNC.md, lib/, scripts/,
+   workflows. Kiểm chất lượng bằng script one-off chạy trực tiếp (KHÔNG lưu
+   file vào scripts/).
+4. Ghi log agent-logs/anat006.md; subject commit đầu "ANAT-006-BODY: ...";
+   PR vào nhánh cổng arena/f249f525-microview; CI xanh trước khi ghi ✅.
+   Phần "CẦN GATEWAY" là việc cổng — chỉ ghi chú trong log.
+```
+
+## PACK-7 · MÃ VIỆC `LANG-007-ALPHABET` — Nội dung 10 bits Chữ cái Việt (pack riêng)
+
+```
+EM NHẬN LANG-007-ALPHABET — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu — không khai
+báo đúng định dạng thì PR bị REJECT bất chấp CI xanh. Câu khai là văn bản
+thuần, không bọc backtick.)
+
+TRƯỚC KHI NHẬN: grep 'LANG-007-ALPHABET' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='LANG-007-ALPHABET'. Bảng quyết định: không có
+dòng ⇒ NHẬN; 🟡 chờ agent nhận ⇒ NHẬN được ngay; ⏳/🚫 ⇒ không; ✅ ⇒ ĐỪNG LÀM
+LẠI. Rồi đọc docs/project/AGENT-SYNC.md — tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ: 10 Bits realm "language" (category
+"vietnamese_alphabet" — 10 chữ cái đầu bảng chữ cái tiếng Việt: A, Ă, Â, B,
+C, D, Đ, E, Ê, G — mỗi bit 3 facts tầng 1-3; fact gắn từ ví dụ dễ thương có
+chữ đó, ví dụ "A — con cá trong bức ảnh" không dùng: phải chính xác, ví dụ
+"A: Áo" v.v.).
+
+1. Ảnh: AI generate CHỮ CÁI in hoa nổi bật trên NỀN TRẮNG THUẦN, webp
+   1024×1024, kèm 1 hình minh họa từ ví dụ nhỏ góc dưới (chữ chiếm ~55-60%
+   khung, viền trắng RỘNG — gate AC-03). Lưu
+   assets/bits/language/vietnamese_alphabet/lan_alp_<slug>_001.webp (slug
+   không dấu: a, a-circumflex... dùng tên file ASCII: a, aw, acirc, b, c, d,
+   dd, e, ecirc, g).
+2. Pack RIÊNG: assets/data/packs/language_10.json — schema starter_pack.json;
+   id dạng lan_alp_<slug>_001; realm "language"; category
+   "vietnamese_alphabet"; audio_vi: null (gateway synth khi hợp nhất).
+   KHÔNG sửa starter_pack.json.
+3. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml,
+   seed_data_service.dart, kanban.md, AGENT-SYNC.md, lib/, scripts/,
+   workflows. Kiểm chất lượng bằng script one-off chạy trực tiếp (KHÔNG lưu
+   file vào scripts/).
+4. Ghi log agent-logs/lang007.md; subject commit đầu "LANG-007-ALPHABET: ...";
+   PR vào nhánh cổng arena/f249f525-microview; CI xanh trước khi ghi ✅.
+   Phần "CẦN GATEWAY" là việc cổng — chỉ ghi chú trong log.
+```
+
+## PACK-8 · MÃ VIỆC `LIT-008-STORIES` — Nội dung 10 bits Truyện cổ tích VN (pack riêng)
+
+```
+EM NHẬN LIT-008-STORIES — nhánh <tên-nhánh-arena-của-em>
+(Lý do có Bước 0: cổng đối chiếu nhánh ↔ mã việc khi nghiệm thu — không khai
+báo đúng định dạng thì PR bị REJECT bất chấp CI xanh. Câu khai là văn bản
+thuần, không bọc backtick.)
+
+TRƯỚC KHI NHẬN: grep 'LIT-008-STORIES' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='LIT-008-STORIES'. Bảng quyết định: không có
+dòng ⇒ NHẬN; 🟡 chờ agent nhận ⇒ NHẬN được ngay; ⏳/🚫 ⇒ không; ✅ ⇒ ĐỪNG LÀM
+LẠI. Rồi đọc docs/project/AGENT-SYNC.md — tuân thủ luật liên-agent.
+
+Bạn làm việc trong repo GitHub Pabhassaracitto/microview (Flutter — app Doman
+Intelligence Bits). NHIỆM VỤ: 10 Bits realm "literature" (category
+"vietnamese_fairy_tales" — truyện cổ tích VN quen thuộc: Tấm Cám, Thạch
+Sanh, Cây khế, Cá chép hóa rồng, Nàng tiên cá, Sọ Dừa, Cây tre trăm đốt, Bánh
+chưng bánh giầy, Con Rồng cháu Tiên, Mị Châu — Triệu Đà... PHẢI kiểm tên
+không trùng tên bit đã có trong starter_pack.json — Thánh Gióng đã có rồi,
+KHÔNG chọn lại; mỗi bit 3 facts tầng 1-3: tóm tắt cốt truyện + bài học).
+
+1. Ảnh: AI generate cảnh/nhân vật TRUYỆN NỀN TRẮNG THUẦN, webp 1024×1024,
+   chủ đề chiếm ~60-65% chiều cao khung, viền trắng RỘNG (gate AC-03). Lưu
+   assets/bits/literature/vietnamese_fairy_tales/lit_tal_<slug>_001.webp.
+2. Pack RIÊNG: assets/data/packs/literature_10.json — schema
+   starter_pack.json; id dạng lit_tal_<slug>_001; realm "literature";
+   category "vietnamese_fairy_tales"; audio_vi: null (gateway synth khi hợp
+   nhất). KHÔNG sửa starter_pack.json.
+3. CẤM sửa file nam châm: starter_pack.json, pubspec.yaml,
+   seed_data_service.dart, kanban.md, AGENT-SYNC.md, lib/, scripts/,
+   workflows. Kiểm chất lượng bằng script one-off chạy trực tiếp (KHÔNG lưu
+   file vào scripts/).
+4. Ghi log agent-logs/lit008.md; subject commit đầu "LIT-008-STORIES: ...";
+   PR vào nhánh cổng arena/f249f525-microview; CI xanh trước khi ghi ✅.
+   Phần "CẦN GATEWAY" là việc cổng — chỉ ghi chú trong log.
+```

@@ -7,4 +7,5 @@ const Map<String, String> kCategoryLabels = {
   'instruments': 'Nhạc cụ',
   'paintings': 'Tác phẩm hội họa',
   'figures_vietnam': 'Nhân vật lịch sử Việt Nam',
+  'concepts': 'Khái niệm khoa học',
 };

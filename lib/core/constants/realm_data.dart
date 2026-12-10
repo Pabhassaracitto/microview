@@ -54,5 +54,15 @@ const List<RealmInfo> kAllRealms = [
     availableInMvp: true,
     defaultCategories: ['Tác phẩm hội họa'],
   ),
+  RealmInfo(
+    id: RealmId.science,
+    nameVi: 'Khoa học',
+    emoji: '🔬',
+    availableInMvp: true,
+    defaultCategories: ['Khái niệm khoa học'],
+  ),
+  // mathematics / anatomy / language / literature: thêm RealmInfo khi có
+  // bits thật (gateway wire khi hợp nhất PACK 5–8) — realm trống không được
+  // "available" trên UI.
   // ... Các realm khác có thể thêm sau dựa trên PRD
 ];
