@@ -1,0 +1,152 @@
+[
+  {
+    "id": "bio_sea_shark_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá mập",
+    "name_en": "Shark",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_shark_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Cá mập có thân thon dài, chiếc vây tam giác nhô trên lưng và hàng trăm chiếc răng sắc mọc thành nhiều hàng" },
+      { "level": 2, "fact": "Cá mập có khứu giác cực kỳ tinh, có thể ngửi thấy mùi máu của con mồi ở khoảng cách rất xa trong biển" },
+      { "level": 3, "fact": "Cá mập thay răng liên tục: răng cũ rơi đi và răng mới mọc thay, cả đời cá mập có thể mọc hàng nghìn chiếc răng" }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_octopus_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Bạch tuộc",
+    "name_en": "Octopus",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_octopus_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Bạch tuộc có thân mềm trơn, tám cánh tay dài và mỗi cánh có rất nhiều chiếc hút nhỏ bám chắc" },
+      { "level": 2, "fact": "Bạch tuộc có thể đổi màu da trong chớp mắt để giống đá, cỏ biển hoặc lẫn vào nền san hô" },
+      { "level": 3, "fact": "Khi gặp nguy hiểm, bạch tuộc phun ra một đám mực đen rồi bơi đi mất dạng" }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_starfish_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Sao biển",
+    "name_en": "Starfish",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_starfish_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Sao biển có hình ngôi sao với năm cánh cứng, sống bám trên đá hoặc bò chậm chạp trên cát" },
+      { "level": 2, "fact": "Dưới mỗi cánh của sao biển có hàng trăm chiếc chân nhỏ giúp nó bám chắc và di chuyển" },
+      { "level": 3, "fact": "Nếu một cánh không may bị gãy, sao biển có thể mọc lại cánh đó theo thời gian" }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_jellyfish_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Sứa",
+    "name_en": "Jellyfish",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_jellyfish_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Sứa có thân trong veo như chiếc ô đang bung, bên dưới là những sợi tua dài đu đưa theo dòng nước" },
+      { "level": 2, "fact": "Sứa không có não, không có tim, nhưng vẫn bơi được bằng cách co giãn chiếc ô của mình" },
+      { "level": 3, "fact": "Tua của sứa có những tế bào tí xíu gây ngứa để bắt cá nhỏ, vì vậy người bơi nên tránh chạm vào sứa" }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_clownfish_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá hề",
+    "name_en": "Clownfish",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_clownfish_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Cá hề có thân màu cam rực rỡ với ba sọc trắng viền đen nổi bật trên mình" },
+      { "level": 2, "fact": "Cá hề sống cùng đàn hải quỳ có tua gây ngứa, nhưng cá hề không bị đau vì có lớp chất nhờn đặc biệt" },
+      { "level": 3, "fact": "Cá hề luôn quanh quẩn bên hải quỳ; cá mẹ đẻ trứng ở gốc hải quỳ và cá bố ở lại canh trứng" }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_seaturtle_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Rùa biển",
+    "name_en": "Sea Turtle",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_seaturtle_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Rùa biển có mai dẹt hình bầu dục và bốn chân dài như mái chèo để bơi lội ngoài biển" },
+      { "level": 2, "fact": "Rùa biển lên bãi cát đẻ trứng rồi quay lại biển ngay, cá con tự chui khỏi cát và bơi đi một mình" },
+      { "level": 3, "fact": "Rùa biển có thể bơi hàng nghìn ki-lô-mét qua đại dương rồi vẫn tìm về đúng bãi biển quê hương để đẻ trứng" }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_lobster_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Tôm hùm",
+    "name_en": "Lobster",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_lobster_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Tôm hùm có vỏ cứng, hai càng lớn và nhiều chân, khi nấu chín mới chuyển sang màu đỏ tươi" },
+      { "level": 2, "fact": "Tôm hùm dùng hai càng to để kẹp thức ăn và chống lại kẻ thù" },
+      { "level": 3, "fact": "Tôm hùm có thể mọc lại càng khi bị mất và sống rất nhiều năm dưới đáy biển" }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_seahorse_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá ngựa",
+    "name_en": "Seahorse",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_seahorse_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Cá ngựa có đầu giống ngựa con, thân đứng thẳng và đuôi cuộn tròn như một chiếc lò xo" },
+      { "level": 2, "fact": "Cá ngựa bơi chậm nên thường quấn chặt đuôi vào san hô hoặc rong biển để neo mình" },
+      { "level": 3, "fact": "Cá ngựa là loài cá: cá đực mang trứng trong túi ở bụng cho tới khi cá con sinh ra" }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_stingray_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá đuối",
+    "name_en": "Stingray",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_stingray_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Cá đuối có thân dẹt tròn như chiếc đĩa và một chiếc đuôi dài nhọn phía sau" },
+      { "level": 2, "fact": "Cá đuối hay nằm im vùi mình dưới cát, chỉ để hai mắt nhô lên quan sát xung quanh" },
+      { "level": 3, "fact": "Ở gốc đuôi cá đuối có một gai nhọn dùng để tự vệ khi bị giẫm phải hoặc bị bắt giữ" }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_coral_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "San hô",
+    "name_en": "Coral",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_coral_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "San hô trông như những nhánh cây nhỏ đủ màu hồng, cam, tím mọc dưới biển" },
+      { "level": 2, "fact": "San hô không phải cây: mỗi nhánh là tập thể của hàng nghìn cá thể nhỏ gọi là polyp" },
+      { "level": 3, "fact": "Rạn san hô là nơi ở của hàng nghìn loài cá và tôm, được ví như rừng của đại dương" }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
