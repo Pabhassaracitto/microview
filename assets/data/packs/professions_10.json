@@ -1,0 +1,242 @@
+[
+  {
+    "id": "job_pro_doctor_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Bác sĩ",
+    "name_en": "Doctor",
+    "image": "assets/tier2/bits/people/jobs/job_pro_doctor_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bác sĩ khám bệnh và giúp mọi người chăm sóc sức khỏe."
+      },
+      {
+        "level": 2,
+        "fact": "Ống nghe giúp bác sĩ nghe tiếng tim đập và tiếng thở."
+      },
+      {
+        "level": 3,
+        "fact": "Bác sĩ có thể dựa vào việc khám và kết quả xét nghiệm để tìm nguyên nhân gây bệnh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_teacher_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Giáo viên",
+    "name_en": "Teacher",
+    "image": "assets/tier2/bits/people/jobs/job_pro_teacher_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Giáo viên hướng dẫn học sinh học những điều mới."
+      },
+      {
+        "level": 2,
+        "fact": "Giáo viên có thể dùng tranh ảnh và trò chơi để giúp học sinh hiểu bài."
+      },
+      {
+        "level": 3,
+        "fact": "Giáo viên theo dõi sự tiến bộ của học sinh để điều chỉnh cách dạy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_firefighter_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Lính cứu hỏa",
+    "name_en": "Firefighter",
+    "image": "assets/tier2/bits/people/jobs/job_pro_firefighter_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lính cứu hỏa dập lửa và cứu người gặp nạn."
+      },
+      {
+        "level": 2,
+        "fact": "Lính cứu hỏa mặc quần áo bảo hộ để giảm nguy cơ bị bỏng."
+      },
+      {
+        "level": 3,
+        "fact": "Bình khí thở cung cấp không khí cho lính cứu hỏa khi làm việc ở nơi có nhiều khói."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_farmer_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nông dân",
+    "name_en": "Farmer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_farmer_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nông dân trồng cây hoặc chăn nuôi để làm ra thực phẩm."
+      },
+      {
+        "level": 2,
+        "fact": "Nông dân chăm sóc cây bằng cách tưới nước và theo dõi sâu bệnh."
+      },
+      {
+        "level": 3,
+        "fact": "Luân phiên trồng các loại cây trên cùng một mảnh đất có thể giúp hạn chế một số sâu bệnh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_pilot_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Phi công",
+    "name_en": "Pilot",
+    "image": "assets/tier2/bits/people/jobs/job_pro_pilot_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Phi công điều khiển máy bay."
+      },
+      {
+        "level": 2,
+        "fact": "Trước chuyến bay, phi công kiểm tra thông tin thời tiết và kế hoạch bay."
+      },
+      {
+        "level": 3,
+        "fact": "Phi công dùng bảng kiểm để thực hiện các bước kiểm tra an toàn theo đúng trình tự."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_chef_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Đầu bếp",
+    "name_en": "Chef",
+    "image": "assets/tier2/bits/people/jobs/job_pro_chef_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đầu bếp chế biến món ăn."
+      },
+      {
+        "level": 2,
+        "fact": "Đầu bếp rửa tay và làm sạch dụng cụ để giữ vệ sinh khi nấu ăn."
+      },
+      {
+        "level": 3,
+        "fact": "Đầu bếp để riêng thực phẩm sống và thức ăn chín để tránh lây nhiễm vi khuẩn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_painter_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Họa sĩ",
+    "name_en": "Painter",
+    "image": "assets/tier2/bits/people/jobs/job_pro_painter_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Họa sĩ dùng đường nét và màu sắc để tạo nên bức tranh."
+      },
+      {
+        "level": 2,
+        "fact": "Họa sĩ có thể pha các màu để tạo ra màu mới."
+      },
+      {
+        "level": 3,
+        "fact": "Họa sĩ có thể dùng những vùng sáng và tối để làm vật trong tranh trông có chiều sâu."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_singer_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Ca sĩ",
+    "name_en": "Singer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_singer_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ca sĩ dùng giọng hát để thể hiện bài hát."
+      },
+      {
+        "level": 2,
+        "fact": "Ca sĩ luyện cách lấy hơi để hát những câu dài."
+      },
+      {
+        "level": 3,
+        "fact": "Khi hát, luồng hơi từ phổi làm các nếp thanh âm trong thanh quản rung lên để tạo ra âm thanh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_traffic_officer_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Cảnh sát giao thông",
+    "name_en": "Traffic Police Officer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_traffic_officer_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cảnh sát giao thông hướng dẫn người và xe đi lại an toàn."
+      },
+      {
+        "level": 2,
+        "fact": "Cảnh sát giao thông có thể dùng hiệu lệnh bằng tay để điều khiển xe qua đường."
+      },
+      {
+        "level": 3,
+        "fact": "Khi hiệu lệnh của người điều khiển giao thông khác với đèn tín hiệu, người đi đường phải tuân theo hiệu lệnh của người điều khiển."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "job_pro_engineer_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Kỹ sư",
+    "name_en": "Engineer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_engineer_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kỹ sư dùng kiến thức khoa học để thiết kế và giải quyết vấn đề."
+      },
+      {
+        "level": 2,
+        "fact": "Kỹ sư xây dựng tham gia thiết kế những công trình như nhà và cầu."
+      },
+      {
+        "level": 3,
+        "fact": "Kỹ sư tính toán khả năng chịu lực để giúp công trình đứng vững khi được sử dụng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
