@@ -1,0 +1,242 @@
+[
+  {
+    "id": "art_paint_thekiss_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Nụ hôn",
+    "name_en": "The Kiss",
+    "image": "assets/bits/art/paintings/art_paint_thekiss_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Nụ hôn' là kiệt tác nổi tiếng nhất của họa sĩ người Áo Gustav Klimt."
+      },
+      {
+        "level": 2,
+        "fact": "Klimt vẽ bức tranh sơn dầu này trong hai năm 1907 và 1908 tại thành phố Viên, nước Áo."
+      },
+      {
+        "level": 3,
+        "fact": "Họa sĩ đã dát những lá vàng thật lấp lánh cùng nhiều hình vuông, hình tròn lên áo choàng của hai nhân vật."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_sower_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Người gieo hạt",
+    "name_en": "The Sower",
+    "image": "assets/bits/art/paintings/art_paint_sower_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Người gieo hạt' do họa sĩ người Pháp Jean-François Millet vẽ năm 1850."
+      },
+      {
+        "level": 2,
+        "fact": "Tranh vẽ bác nông dân sải bước mạnh mẽ trên cánh đồng chiều và vung tay gieo hạt giống xuống đất."
+      },
+      {
+        "level": 3,
+        "fact": "Tác phẩm này nổi tiếng đến mức họa sĩ Van Gogh đã vẽ lại nhiều bức tranh lấy cảm hứng từ người gieo hạt của Millet."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_milkmaid_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Cô gái rót sữa",
+    "name_en": "The Milkmaid",
+    "image": "assets/bits/art/paintings/art_paint_milkmaid_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Cô gái rót sữa' là tác phẩm sơn dầu nổi tiếng của họa sĩ Hà Lan Johannes Vermeer."
+      },
+      {
+        "level": 2,
+        "fact": "Tranh được vẽ vào khoảng năm 1658, khắc họa cô hầu bếp đang chăm chú rót dòng sữa trắng bên khung cửa sổ ngập nắng."
+      },
+      {
+        "level": 3,
+        "fact": "Vermeer đã nghiền đá lưu ly quý hiếm để tạo nên màu xanh dương rực rỡ cho chiếc tạp dề trong bức tranh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_threemusicians_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Ba nhạc công",
+    "name_en": "Three Musicians",
+    "image": "assets/bits/art/paintings/art_paint_threemusicians_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Ba nhạc công' do danh họa người Tây Ban Nha Pablo Picasso sáng tác năm 1921."
+      },
+      {
+        "level": 2,
+        "fact": "Picasso vẽ ba nghệ sĩ chơi kèn clarinet, đàn guitar và hát bằng những mảng hình phẳng đầy màu sắc theo trường phái Lập thể."
+      },
+      {
+        "level": 3,
+        "fact": "Nhìn thật kỹ dưới gầm bàn trong tranh, bé còn có thể phát hiện hình bóng một chú chó nâu đang nằm nghe nhạc."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_basketofapples_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Giỏ táo",
+    "name_en": "The Basket of Apples",
+    "image": "assets/bits/art/paintings/art_paint_basketofapples_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh tĩnh vật 'Giỏ táo' là tác phẩm nổi tiếng của họa sĩ người Pháp Paul Cézanne."
+      },
+      {
+        "level": 2,
+        "fact": "Được vẽ vào khoảng năm 1893, bức tranh miêu tả chiếc giỏ nghiêng làm những quả táo đỏ vàng lăn ra trên khăn trải bàn trắng."
+      },
+      {
+        "level": 3,
+        "fact": "Cézanne cố tình vẽ mặt bàn và chiếc chai hơi lệch nhau như nhìn từ nhiều góc độ, mở đường cho hội họa hiện đại."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_sonofman_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Con trai của người đàn ông",
+    "name_en": "The Son of Man",
+    "image": "assets/bits/art/paintings/art_paint_sonofman_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Con trai của người đàn ông' do họa sĩ người Bỉ René Magritte vẽ năm 1964."
+      },
+      {
+        "level": 2,
+        "fact": "Trong tranh, một người đàn ông đội mũ quả dưa đứng trước biển xanh và bầu trời đầy mây."
+      },
+      {
+        "level": 3,
+        "fact": "Điểm thú vị nhất là một quả táo xanh lơ lửng ngay trước khuôn mặt, khiến người xem tò mò về điều ẩn giấu phía sau."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_persistence_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Sự dai dẳng của ký ức",
+    "name_en": "The Persistence of Memory",
+    "image": "assets/bits/art/paintings/art_paint_persistence_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Sự dai dẳng của ký ức' là tác phẩm nổi tiếng nhất của họa sĩ Tây Ban Nha Salvador Dalí, vẽ năm 1931."
+      },
+      {
+        "level": 2,
+        "fact": "Tranh vẽ những chiếc đồng hồ quả quýt mềm oặt như đang tan chảy dưới nắng bên vách đá ven biển."
+      },
+      {
+        "level": 3,
+        "fact": "Dù rất nổi tiếng và được trưng bày tại bảo tàng MoMA ở New York, bức tranh ngoài đời lại nhỏ chỉ bằng một tờ giấy lớn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_mondrian_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Bố cục Đỏ, Xanh và Vàng",
+    "name_en": "Composition with Red, Blue and Yellow",
+    "image": "assets/bits/art/paintings/art_paint_mondrian_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Bố cục Đỏ, Xanh và Vàng' do họa sĩ người Hà Lan Piet Mondrian sáng tác năm 1930."
+      },
+      {
+        "level": 2,
+        "fact": "Mondrian chỉ dùng những đường kẻ đen thẳng tắp chia mặt tranh trắng thành các ô vuông và chữ nhật với ba màu đỏ, xanh dương, vàng."
+      },
+      {
+        "level": 3,
+        "fact": "Dù nhìn rất giản dị, cách sắp xếp hài hòa các mảng màu của ông đã truyền cảm hứng cho kiến trúc, đồ chơi và thời trang hiện đại."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_kandinsky_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Những vòng tròn đồng tâm",
+    "name_en": "Squares with Concentric Circles",
+    "image": "assets/bits/art/paintings/art_paint_kandinsky_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Những vòng tròn đồng tâm' là tác phẩm màu sắc nổi tiếng của họa sĩ người Nga Wassily Kandinsky, vẽ năm 1913."
+      },
+      {
+        "level": 2,
+        "fact": "Tranh gồm 12 ô vuông nhỏ, mỗi ô chứa những vòng tròn nhiều màu lồng vào nhau bằng màu nước, bột màu và sáp màu."
+      },
+      {
+        "level": 3,
+        "fact": "Kandinsky yêu âm nhạc và vẽ bức tranh này để khám phá xem các màu sắc đặt cạnh nhau sẽ ngân vang tươi vui như thế nào."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "art_paint_rousseau_001",
+    "realm": "art",
+    "category": "paintings",
+    "name_vi": "Con hổ trong bão nhiệt đới",
+    "name_en": "Tiger in a Tropical Storm",
+    "image": "assets/bits/art/paintings/art_paint_rousseau_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tranh 'Con hổ trong bão nhiệt đới' do họa sĩ người Pháp Henri Rousseau vẽ năm 1891."
+      },
+      {
+        "level": 2,
+        "fact": "Tranh miêu tả một chú hổ vằn cam rực rỡ đang rình bước giữa khu rừng xanh mướt dưới cơn mưa gió và tia chớp sáng lóa."
+      },
+      {
+        "level": 3,
+        "fact": "Điều thú vị là Rousseau chưa từng đi tới rừng nhiệt đới thật mà vẽ nên khu rừng kỳ diệu nhờ ngắm cây cối ở vườn bách thảo Paris."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
