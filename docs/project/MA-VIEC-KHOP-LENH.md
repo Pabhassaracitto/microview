@@ -109,3 +109,27 @@ AGENT-SYNC), KHÔNG phải "sai thứ tự".
   `git fetch origin main && git rebase origin/main && git push --force-with-lease`
   — các commit đã replay lên main sẽ tự bị skip theo patch-id; chỉ delta thật
   còn lại. Sau đó PR mergeable=true, mới chạy `gh pr merge --rebase`.
+
+## 6. HÒM THƯ NHẬN VIỆC — nhận liên tục (2026-12-10, owner chốt)
+
+- **Nguồn nhận việc tập trung:** `docs/project/MAILBOX.md` — agent mới mở
+  session, đọc hòm thư ĐẦU TIÊN: nhận thư 📬 cổ nhất còn trống, hoặc thư
+  owner chỉ định. Owner chỉ cần nói 1 câu: "Vào hòm thư nhận việc".
+- **Chống trùng việc — kiểm 3 lớp** trước khi nhận: (1) bảng MAILBOX qua API
+  remote (ref=main, không tin bản local); (2) `gh pr list --search '<MÃ>'`
+  state open; (3) `git log --all --grep='<MÃ>'`. Vướng lớp nào ⇒ bỏ thư đó,
+  chọn thư kế. Tranh chấp hi hữu: cổng giữ PR tạo SỚM hơn, đóng PR sau.
+- **PR KHAI BÁO SỚM = chứng nhận nhận việc công khai** (thay cho dấu hiệu
+  trong chat): log riêng + commit khai + push + mở PR ngay sau khi nhận —
+  timestamp GitHub là thứ bậc. Agent KHÔNG sửa bảng MAILBOX (nam châm cổng).
+- **Một session làm N việc liên tục** (pipeline): PR việc k merge ⇒ reset
+  nhánh về cổng mới nhất ⇒ chọn thư k+1 ⇒ làm ⇒ PR k+1 ⇒ ... tới khi hết thư.
+  Chọn sẵn việc kế (ghi `HÀNG ĐỢI TIẾP: <MÃ>` trong log) được, nhưng KHÔNG
+  code việc kế trước khi PR hiện tại merge — **một nhánh = một việc tại một
+  thời điểm**; KHÔNG push thêm lên nhánh đã có PR mở.
+- **Gom commit trước khi gửi:** commit lẻ (log, sửa dở) gom còn ≤5 commit
+  chính bằng `git reset --soft origin/arena/f249f525-microview` + commit lại
+  theo cụm (khai báo / nội dung chính / log chốt CI) + `push --force-with-lease`
+  CHỈ trên nhánh của mình. Tốt nhất: commit gọn ngay từ đầu.
+- **Nghiệm thu bằng rebase-merge** (khẳng định lại quy tắc): worker PR → cổng
+  và cổng → main đều `gh pr merge --rebase` — cổng là người merge duy nhất.
