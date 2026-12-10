@@ -13,10 +13,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # TỰ KIỂM CỔNG TRƯỚC KHI TIN CỔNG (kế thừa MicroGems — 12 ca phá:
-      # bản sạch / thiếu khung / 6 kiểu phá / khai sai nhánh / absorbed miễn /
-      # không tự tạo file). Cổng chỉ xanh trên bản sạch = cổng chưa được kiểm.
-      - name: Tự kiểm cổng (12 ca phá)
+      # TỰ KIỂM CỔNG TRƯỚC KHI TIN CỔNG (kế thừa MicroGems — 14 ca phá:
+      # bản sạch / thiếu khung / 6 kiểu phá / khai sai nhánh / absorbed miễn
+      # cả 2 mode / không tự tạo file). Cổng chỉ xanh trên bản sạch = cổng
+      # chưa được kiểm.
+      - name: Tự kiểm cổng (14 ca phá)
         run: python3 tool/test_ma_viec_guard.py
 
       # CỔNG MÃ VIỆC (kế thừa In4Up) — chạy ĐẦU TIÊN trên mọi push/PR, không

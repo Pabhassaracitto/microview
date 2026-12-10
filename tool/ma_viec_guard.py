@@ -147,12 +147,16 @@ def main():
                          f"'EM NHẬN <MÃ> — nhánh <...>' nào")
                 elif pr_logs is not None:
                     # Danh sách file đổi có mặt ⇒ ngữ cảnh PR thật.
-                    if fname in pr_logs and head_ref not in {
-                        b for _, b in decls
-                    }:
+                    # OK nếu log khai ĐÚNG nhánh PR, HOẶC mọi nhánh khai đều
+                    # đã hấp thụ (log lịch sử của thợ cũ — nhánh cổng tổng
+                    # hợp commit thợ qua rebase nên log thợ nằm trong diff
+                    # PR cổng→main: đó là LỊCH SỬ, không phải lệch nhánh.
+                    # Bằng chứng thật: PR #41 đỏ oan 4 log PACK-5..8).
+                    branches = {b for _, b in decls}
+                    if head_ref not in branches and not branches <= absorbed:
                         fail(f"[6] KHAI BÁO LỆCH NHÁNH: '{fname}' (log PR này "
                              f"đem về) khai báo "
-                             f"{sorted(set(b for _, b in decls))} nhưng PR thật "
+                             f"{sorted(branches)} nhưng PR thật "
                              f"chạy trên '{head_ref}'")
                 else:
                     # Fallback (không có danh sách file đổi): bảo thủ hơn —

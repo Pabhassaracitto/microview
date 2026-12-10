@@ -79,9 +79,9 @@ AGENT-SYNC), KHÔNG phải "sai thứ tự".
    *đã khai nhưng quên push* — xoá nhầm là mất việc thật.
 4. Mọi thay đổi trạng thái bảng AGENT-SYNC **chỉ do cổng ghi** — agent phụ
    chỉ ghi file log của mình.
-5. Tự kiểm cổng: `python3 tool/test_ma_viec_guard.py` — 12 ca phá (kế thừa
+5. Tự kiểm cổng: `python3 tool/test_ma_viec_guard.py` — 14 ca phá (kế thừa
    MicroGems), chạy TRƯỚC guard trong CI. Cổng đổi phép kiểm nào phải chạy
-   12 ca trước khi push. Số hiệu phép kiểm [1]–[6] khóa chặt với MicroGems;
+   bộ ca trước khi push. Số hiệu phép kiểm [1]–[6] khóa chặt với MicroGems;
    thêm phép [7]+ phải báo nhau để dãy số không lệch.
 6. Kênh trao đổi liên dự án (owner chốt 2026-12-03): **Notion** — trang
    "MicroView ⇄ MicroGems — Thư trao đổi đa-agent" (mỗi thư 1 heading + ngày,
