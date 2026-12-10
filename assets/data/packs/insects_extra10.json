@@ -5,8 +5,8 @@
     "category": "insects",
     "name_vi": "Bọ ngựa",
     "name_en": "Praying Mantis",
-    "image": "assets/bits/biology/insects/bio_insect_mantis_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/insects/bio_insect_mantis_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_mantis_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -29,8 +29,8 @@
     "category": "insects",
     "name_vi": "Bọ hung tê giác",
     "name_en": "Rhinoceros Beetle",
-    "image": "assets/bits/biology/insects/bio_insect_rhino_beetle_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/insects/bio_insect_rhino_beetle_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_rhino_beetle_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -53,8 +53,8 @@
     "category": "insects",
     "name_vi": "Bướm đêm Luna",
     "name_en": "Luna Moth",
-    "image": "assets/bits/biology/insects/bio_insect_luna_moth_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/insects/bio_insect_luna_moth_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_luna_moth_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -77,8 +77,8 @@
     "category": "insects",
     "name_vi": "Sâu bướm",
     "name_en": "Caterpillar",
-    "image": "assets/bits/biology/insects/bio_insect_caterpillar_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/insects/bio_insect_caterpillar_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_caterpillar_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -101,8 +101,8 @@
     "category": "insects",
     "name_vi": "Ong bắp cày",
     "name_en": "Paper Wasp",
-    "image": "assets/bits/biology/insects/bio_insect_wasp_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/insects/bio_insect_wasp_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_wasp_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -125,8 +125,8 @@
     "category": "insects",
     "name_vi": "Ong vò vẽ",
     "name_en": "Hornet",
-    "image": "assets/bits/biology/insects/bio_insect_hornet_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/insects/bio_insect_hornet_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_hornet_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -149,8 +149,8 @@
     "category": "insects",
     "name_vi": "Muỗi",
     "name_en": "Mosquito",
-    "image": "assets/bits/biology/insects/bio_insect_mosquito_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/insects/bio_insect_mosquito_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_mosquito_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -173,8 +173,8 @@
     "category": "insects",
     "name_vi": "Bọ xít",
     "name_en": "Stink Bug",
-    "image": "assets/bits/biology/insects/bio_insect_stinkbug_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/insects/bio_insect_stinkbug_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_stinkbug_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -197,8 +197,8 @@
     "category": "insects",
     "name_vi": "Rệp cây",
     "name_en": "Aphid",
-    "image": "assets/bits/biology/insects/bio_insect_aphid_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/insects/bio_insect_aphid_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_aphid_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -221,8 +221,8 @@
     "category": "insects",
     "name_vi": "Ruồi vàng",
     "name_en": "Hoverfly",
-    "image": "assets/bits/biology/insects/bio_insect_hoverfly_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/insects/bio_insect_hoverfly_001.webp",
+    "audio_vi": "assets/audio/bits/bio_insect_hoverfly_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,

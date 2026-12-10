@@ -5,8 +5,8 @@
     "category": "countries_asia",
     "name_vi": "Campuchia",
     "name_en": "Cambodia",
-    "image": "assets/bits/geography/countries_asia/geo_country_cambodia_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_cambodia_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_cambodia_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -29,8 +29,8 @@
     "category": "countries_asia",
     "name_vi": "Myanmar",
     "name_en": "Myanmar",
-    "image": "assets/bits/geography/countries_asia/geo_country_myanmar_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_myanmar_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_myanmar_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -53,8 +53,8 @@
     "category": "countries_asia",
     "name_vi": "Philippines",
     "name_en": "Philippines",
-    "image": "assets/bits/geography/countries_asia/geo_country_philippines_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_philippines_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_philippines_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -77,8 +77,8 @@
     "category": "countries_asia",
     "name_vi": "Malaysia",
     "name_en": "Malaysia",
-    "image": "assets/bits/geography/countries_asia/geo_country_malaysia_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_malaysia_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_malaysia_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -101,8 +101,8 @@
     "category": "countries_asia",
     "name_vi": "Nepal",
     "name_en": "Nepal",
-    "image": "assets/bits/geography/countries_asia/geo_country_nepal_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_nepal_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_nepal_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -125,8 +125,8 @@
     "category": "countries_asia",
     "name_vi": "Sri Lanka",
     "name_en": "Sri Lanka",
-    "image": "assets/bits/geography/countries_asia/geo_country_sri_lanka_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_sri_lanka_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_sri_lanka_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -149,8 +149,8 @@
     "category": "countries_asia",
     "name_vi": "Bangladesh",
     "name_en": "Bangladesh",
-    "image": "assets/bits/geography/countries_asia/geo_country_bangladesh_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_bangladesh_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_bangladesh_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -173,8 +173,8 @@
     "category": "countries_asia",
     "name_vi": "Pakistan",
     "name_en": "Pakistan",
-    "image": "assets/bits/geography/countries_asia/geo_country_pakistan_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_pakistan_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_pakistan_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -197,8 +197,8 @@
     "category": "countries_asia",
     "name_vi": "Kazakhstan",
     "name_en": "Kazakhstan",
-    "image": "assets/bits/geography/countries_asia/geo_country_kazakhstan_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_kazakhstan_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_kazakhstan_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -221,8 +221,8 @@
     "category": "countries_asia",
     "name_vi": "Uzbekistan",
     "name_en": "Uzbekistan",
-    "image": "assets/bits/geography/countries_asia/geo_country_uzbekistan_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/geography/countries_asia/geo_country_uzbekistan_001.webp",
+    "audio_vi": "assets/audio/bits/geo_country_uzbekistan_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
