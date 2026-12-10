@@ -1,10 +1,18 @@
-# TASK-PACKS — Prompt điều phối sẵn cho agent phụ (owner copy-paste)
+# TASK-PACKS — Prompt điều phối sẵn cho agent phụ
 
-> **Cách dùng cho owner:** mở session Arena agent mới (mỗi session tự có nhánh
-> riêng), dán đúng một PACK bên dưới vào tin nhắn đầu tiên. Agent phụ làm việc
-> độc lập, push + PR vào nhánh cổng `arena/f249f525-microview`, ghi log đúng
-> luật AGENT-SYNC. Cổng (session điều phối) sẽ hợp nhất + nghiệm thu + cập nhật
-> bảng tiến độ. Owner chỉ cần dán prompt → theo dõi AGENT-SYNC.md.
+> **Cách dùng cho owner — 2 cách:**
+> (1) Truyền thống: mở session Arena agent mới (mỗi session tự có nhánh
+> riêng), dán đúng một PACK bên dưới vào tin nhắn đầu tiên.
+> (2) **Hòm thư (khuyến nghị):** chỉ cần nói 1 câu **"Vào hòm thư nhận việc"**
+> — agent tự đọc `docs/project/MAILBOX.md`, tự nhận thư 📬 còn trống, làm
+> LIÊN TỤC nhiều thư trong một session (quy trình 7 bước trong MAILBOX +
+> mục 6 MA-VIEC-KHOP-LENH). Cũng chỉ định thẳng được: "Nhận THƯ-09".
+>
+> Agent phụ làm việc độc lập, push + PR vào nhánh cổng
+> `arena/f249f525-microview` (PR khai báo SỚM = chứng nhận nhận việc), gom
+> commit lẻ còn ≤5 commit chính trước khi gửi, ghi log đúng luật AGENT-SYNC.
+> Cổng (session điều phối) hợp nhất + nghiệm thu bằng **rebase-merge** +
+> cập nhật bảng tiến độ + MAILBOX.
 
 ## Quy ước chung đã nhúng trong từng PACK (agent phụ không cần đọc file khác)
 

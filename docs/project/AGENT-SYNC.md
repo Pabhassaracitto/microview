@@ -1,5 +1,9 @@
 # AGENT-SYNC — Bảng tiến độ liên agent MicroView (một chỗ đọc, không cần mở từng nhánh)
 
+> **Agent mới nhận việc ở đâu:** đọc `docs/project/MAILBOX.md` (hòm thư —
+> nhận thư 📬, làm liên tục nhiều thư/session, quy trình 7 bước mục 6
+> MA-VIEC-KHOP-LENH). Bảng dưới đây là nguồn NGHIỆM THU (cổng ghi).
+
 > **Vì sao có file này.** Owner chạy nhiều agent Arena song song nhưng không muốn
 > mở từng nhánh xem "xong chưa". File này là bảng ghi công khai trên **nhánh cổng**
 > `arena/f249f525-microview` — nguồn duy nhất về "ai đang làm gì, tới đâu".
