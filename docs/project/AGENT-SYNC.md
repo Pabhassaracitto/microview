@@ -83,20 +83,20 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/1eff77c9-microview`~~ (hấp thụ PR #50 + v3 #56) | `HIS-014-FIGURES20` | PACK-14: Nhân vật lịch sử VN 10→20 | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + ảnh TIER 2; v3 đạo cụ đặc trưng từng nhân vật | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/33630e4e-microview`~~ (hấp thụ PR #45) | `TIER2-015-ONDEMAND` | PACK-15: ảnh HD on-demand + cache (code task — 110 bits đã vượt ngưỡng TIER 2) | ✅ đã nghiệm thu vào cổng | Tier2Service + Tier2Image + 163-line test + wire BitCard + deploy-web copy tier2 | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/5285dd75-microview`~~ (đã xóa remote — hấp thụ trọn) | `SCI-003-SCIENCE-PACK` | PACK-3: 10 bits Khoa học (70 bits tổng, v8) | ✅ đã nghiệm thu vào cổng | `183db4f`→rebase `d213073` + hợp nhất + synth | 🟢 analyze+test (run 48409902730) | — |
-| — | `BIO-016-SEA20` | PACK-16: Động vật biển & đại dương (10 bits TIER 2 — biology/sea_creatures) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `TRA-017-VEHICLES` | PACK-17: Xe cộ & giao thông (10 bits TIER 2 — transport/vehicles, realm mới) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `NAT-018-WEATHER` | PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `FOOD-019-FRUITSVN` | PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `JOB-020-PROFESSIONS` | PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `BIRD-022-BIRDS20` | PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `VALID-023-PACKCHECK` | PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
+| — | `BIO-016-SEA20` | PACK-16: Động vật biển & đại dương (10 bits TIER 2 — biology/sea_creatures) | 🟡 thợ đang làm (PR #66 khai báo — chờ nội dung pack + ảnh) | — | — | — |
+| ~~`arena/986619da-microview`~~ (hấp thụ PR #69) | `TRA-017-VEHICLES` | PACK-17: Xe cộ & giao thông (10 bits TIER 2 — transport/vehicles, realm mới) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + RealmInfo transport 🚗 — đóng #72/#75 tranh chấp theo luật PR sớm hơn | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/ff32fb2e-microview`~~ (hấp thụ PR #70) | `NAT-018-WEATHER` | PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + RealmInfo nature 🌦️ | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/f603b8f6-microview`~~ (hấp thụ PR #67) | `FOOD-019-FRUITSVN` | PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + RealmInfo food 🍎 | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/01460759-microview`~~ (hấp thụ PR #68) | `JOB-020-PROFESSIONS` | PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + RealmInfo people 🧑‍🍳 | 🟢 analyze+test trên nhánh thợ | — |
+| — | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 🟡 thợ đang làm (PR #74 khai báo — chờ nội dung pack + ảnh) | — | — | — |
+| ~~`arena/80d8fa80-microview`~~ (hấp thụ PR #76) | `BIRD-022-BIRDS20` | PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 (category birds trong realm biology) | 🟢 analyze+test trên nhánh thợ | — |
+| — | `VALID-023-PACKCHECK` | PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) | 🟡 thợ đang làm (PR #71 khai báo — chờ tool/validate_packs.py) | — | — | — |
+| — | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 🟡 thợ đang làm (PR #73 — push mới làm analyze đỏ, chờ fix) | — | — | — |
+| — | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 🟡 thợ đang làm (PR #77 — test đỏ 1/83, chờ fix) | — | — | — |
+| — | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | 🟡 thợ đang làm (PR #80 khai báo — chờ file test) | — | — | — |
+| ~~`arena/c19da3d8-microview`~~ (hấp thụ PR #78) | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | ✅ đã nghiệm thu vào cổng | docs/project/HUONG-DAN-CAI-DAT-APK.md | 🟢 analyze+test trên nhánh thợ | — |
 | — | `QA-028-CHECKLIST` | PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
+| — | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | 🟡 thợ đang làm (PR #79 khai báo — chờ báo cáo audit) | — | — | — |
 
 ## Mã việc & quyết định nhận việc
 

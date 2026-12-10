@@ -77,20 +77,20 @@
 | THƯ-13 | `ART-013-PAINT20` | Hội họa 10→20 (PACK-13) | ✅ ĐÃ ĐÓNG (hấp thụ PR #51) |
 | THƯ-14 | `HIS-014-FIGURES20` | Nhân vật lịch sử VN 10→20 (PACK-14) | ✅ ĐÃ ĐÓNG (hấp thụ PR #50) |
 | THƯ-15 | `TIER2-015-ONDEMAND` | Ảnh HD on-demand + cache (PACK-15 — code task) | ✅ ĐÃ ĐÓNG (hấp thụ PR #45) |
-| THƯ-16 | `BIO-016-SEA20` | PACK-16: Động vật biển & đại dương (10 bits TIER 2 — biology/sea_creatures) | 📬 CHỜ NHẬN |
-| THƯ-17 | `TRA-017-VEHICLES` | PACK-17: Xe cộ & giao thông (10 bits TIER 2 — transport/vehicles, realm mới) | 📬 CHỜ NHẬN |
-| THƯ-18 | `NAT-018-WEATHER` | PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) | 📬 CHỜ NHẬN |
-| THƯ-19 | `FOOD-019-FRUITSVN` | PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) | 📬 CHỜ NHẬN |
-| THƯ-20 | `JOB-020-PROFESSIONS` | PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) | 📬 CHỜ NHẬN |
-| THƯ-21 | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 📬 CHỜ NHẬN |
-| THƯ-22 | `BIRD-022-BIRDS20` | PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) | 📬 CHỜ NHẬN |
-| THƯ-23 | `VALID-023-PACKCHECK` | PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) | 📬 CHỜ NHẬN |
-| THƯ-24 | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 📬 CHỜ NHẬN |
-| THƯ-25 | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 📬 CHỜ NHẬN |
-| THƯ-26 | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | 📬 CHỜ NHẬN |
-| THƯ-27 | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | 📬 CHỜ NHẬN |
+| THƯ-16 | `BIO-016-SEA20` | PACK-16: Động vật biển & đại dương (10 bits TIER 2 — biology/sea_creatures) | 🟡 đang làm (PR #66 khai báo — chờ nội dung pack + ảnh) |
+| THƯ-17 | `TRA-017-VEHICLES` | PACK-17: Xe cộ & giao thông (10 bits TIER 2 — transport/vehicles, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #69 — #72/#75 tranh chấp đóng theo luật PR sớm hơn) |
+| THƯ-18 | `NAT-018-WEATHER` | PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #70) |
+| THƯ-19 | `FOOD-019-FRUITSVN` | PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #67) |
+| THƯ-20 | `JOB-020-PROFESSIONS` | PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #68) |
+| THƯ-21 | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 🟡 đang làm (PR #74 khai báo — chờ nội dung pack + ảnh) |
+| THƯ-22 | `BIRD-022-BIRDS20` | PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) | ✅ ĐÃ ĐÓNG (hấp thụ PR #76) |
+| THƯ-23 | `VALID-023-PACKCHECK` | PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) | 🟡 đang làm (PR #71 khai báo — chờ tool/validate_packs.py) |
+| THƯ-24 | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 🟡 đang làm (PR #73 — push mới làm analyze đỏ, chờ fix) |
+| THƯ-25 | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 🟡 đang làm (PR #77 — test đỏ 1/83, chờ fix) |
+| THƯ-26 | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | 🟡 đang làm (PR #80 khai báo — chờ file test) |
+| THƯ-27 | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #78) |
 | THƯ-28 | `QA-028-CHECKLIST` | PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) | 📬 CHỜ NHẬN |
-| THƯ-29 | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | 📬 CHỜ NHẬN |
+| THƯ-29 | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | 🟡 đang làm (PR #79 khai báo — chờ báo cáo audit) |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).

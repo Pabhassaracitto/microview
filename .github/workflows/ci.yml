@@ -126,5 +126,22 @@ jobs:
       - name: Pub get
         run: flutter pub get
 
-      - name: Test (github reporter → annotations)
-        run: flutter test --reporter github
+      - name: Test (github reporter → annotations + dump tên test đỏ)
+        run: |
+          set +e
+          flutter test --reporter github > /tmp/test_out.txt 2>&1
+          code=$?
+          # Annotations tự nhiên của github reporter (file/line từng test đỏ)
+          grep -E '^::error' /tmp/test_out.txt | head -10 || true
+          if [ "$code" != "0" ]; then
+            # Sandbox không đọc được log Actions ⇒ dump tên + kỳ vọng/thực tế
+            # các test đỏ qua annotations (giới hạn 10 error/step — chọn lọc).
+            echo "flutter test exit=$code — dump chi tiết test đỏ:"
+            grep -E '\[E\]' /tmp/test_out.txt | head -12 \
+              | while IFS= read -r l; do echo "::error::${l:0:190}"; done
+            grep -E -A8 '\[E\]' /tmp/test_out.txt \
+              | grep -E 'Expected:|Actual:|Which:|The following|threw' | head -20 \
+              | while IFS= read -r l; do echo "::error::${l:0:190}"; done
+            exit 1
+          fi
+          exit 0

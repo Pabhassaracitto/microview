@@ -6,7 +6,7 @@
     "name_vi": "Xe đạp",
     "name_en": "Bicycle",
     "image": "assets/tier2/bits/transport/vehicles/tra_veh_bicycle_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/tra_veh_bicycle_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -30,7 +30,7 @@
     "name_vi": "Xe ô tô",
     "name_en": "Car",
     "image": "assets/tier2/bits/transport/vehicles/tra_veh_car_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/tra_veh_car_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -54,7 +54,7 @@
     "name_vi": "Xe buýt",
     "name_en": "City Bus",
     "image": "assets/tier2/bits/transport/vehicles/tra_veh_bus_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/tra_veh_bus_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -78,7 +78,7 @@
     "name_vi": "Máy bay",
     "name_en": "Airplane",
     "image": "assets/tier2/bits/transport/vehicles/tra_veh_airplane_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/tra_veh_airplane_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -102,7 +102,7 @@
     "name_vi": "Trực thăng",
     "name_en": "Helicopter",
     "image": "assets/tier2/bits/transport/vehicles/tra_veh_helicopter_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/tra_veh_helicopter_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -126,7 +126,7 @@
     "name_vi": "Tàu hỏa",
     "name_en": "Steam Train",
     "image": "assets/tier2/bits/transport/vehicles/tra_veh_train_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/tra_veh_train_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -150,7 +150,7 @@
     "name_vi": "Thuyền buồm",
     "name_en": "Sailboat",
     "image": "assets/tier2/bits/transport/vehicles/tra_veh_sailboat_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/tra_veh_sailboat_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -174,7 +174,7 @@
     "name_vi": "Xe cứu hỏa",
     "name_en": "Fire Truck",
     "image": "assets/tier2/bits/transport/vehicles/tra_veh_firetruck_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/tra_veh_firetruck_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -198,7 +198,7 @@
     "name_vi": "Xe cứu thương",
     "name_en": "Ambulance",
     "image": "assets/tier2/bits/transport/vehicles/tra_veh_ambulance_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/tra_veh_ambulance_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -222,7 +222,7 @@
     "name_vi": "Tàu ngầm",
     "name_en": "Submarine",
     "image": "assets/tier2/bits/transport/vehicles/tra_veh_submarine_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/tra_veh_submarine_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
