@@ -1,0 +1,242 @@
+[
+  {
+    "id": "hom_hou_ban_an_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Bàn ăn",
+    "name_en": "Dining Table",
+    "image": "assets/tier2/bits/home/household/hom_hou_ban_an_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn ăn là nơi cả gia đình quây quần ngồi ăn cơm cùng nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt bàn ăn thường làm bằng gỗ hoặc kính nên phẳng và chắc."
+      },
+      {
+        "level": 3,
+        "fact": "Bàn ăn có chân đỡ vững chắc để giữ thăng bằng khi đặt bát đĩa và thức ăn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_ghe_ngoi_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Ghế ngồi",
+    "name_en": "Chair",
+    "image": "assets/tier2/bits/home/household/hom_hou_ghe_ngoi_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ghế là đồ dùng có chỗ ngồi và tựa lưng để bé ngồi nghỉ ngơi."
+      },
+      {
+        "level": 2,
+        "fact": "Ghế thường có bốn chân để đứng vững trên sàn nhà."
+      },
+      {
+        "level": 3,
+        "fact": "Ghế có thể làm bằng gỗ, nhựa hoặc kim loại tùy từng loại."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_giuong_ngu_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Giường ngủ",
+    "name_en": "Bed",
+    "image": "assets/tier2/bits/home/household/hom_hou_giuong_ngu_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Giường là nơi êm ái để bé nằm ngủ và nghỉ ngơi mỗi ngày."
+      },
+      {
+        "level": 2,
+        "fact": "Trên giường thường có nệm mềm, gối và chăn để ngủ ngon hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Ngủ đủ giấc trên giường giúp cơ thể bé khỏe mạnh và lớn nhanh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_tu_lanh_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Tủ lạnh",
+    "name_en": "Refrigerator",
+    "image": "assets/tier2/bits/home/household/hom_hou_tu_lanh_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tủ lạnh là chiếc tủ dùng điện để giữ thức ăn tươi và mát lạnh."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong tủ lạnh có đèn sáng lên khi bé mở cửa tủ ra."
+      },
+      {
+        "level": 3,
+        "fact": "Không khí lạnh trong tủ lạnh giúp thức ăn chậm hỏng hơn nên dùng được lâu."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_may_giat_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Máy giặt",
+    "name_en": "Washing Machine",
+    "image": "assets/tier2/bits/home/household/hom_hou_may_giat_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy giặt là máy dùng điện để giặt quần áo sạch cho cả nhà."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong máy giặt có lồng quay tròn để xoáy nước và xà phòng làm sạch quần áo."
+      },
+      {
+        "level": 3,
+        "fact": "Sau khi giặt, máy giặt vắt nhanh để quần áo bớt ướt và mau khô hơn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_cay_den_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Cây đèn",
+    "name_en": "Floor Lamp",
+    "image": "assets/tier2/bits/home/household/hom_hou_cay_den_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây đèn là chiếc đèn đứng cao có thân dài đặt trên sàn nhà."
+      },
+      {
+        "level": 2,
+        "fact": "Cây đèn có bóng đèn tỏa sáng giúp căn phòng bớt tối."
+      },
+      {
+        "level": 3,
+        "fact": "Bật công tắc là điện chạy vào bóng đèn làm cây đèn sáng lên ngay."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_quat_dien_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Quạt điện",
+    "name_en": "Electric Fan",
+    "image": "assets/tier2/bits/home/household/hom_hou_quat_dien_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quạt điện là máy có cánh quạt quay tròn để làm mát căn phòng."
+      },
+      {
+        "level": 2,
+        "fact": "Khi cánh quạt quay nhanh, gió mát thổi ra giúp bé thấy dễ chịu."
+      },
+      {
+        "level": 3,
+        "fact": "Quạt điện chạy bằng điện và có nút để chỉnh quạt quay nhanh hay chậm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_chiec_guong_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Chiếc gương",
+    "name_en": "Mirror",
+    "image": "assets/tier2/bits/home/household/hom_hou_chiec_guong_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gương là tấm kính sáng bóng soi được hình ảnh của bé."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt gương phẳng và nhẵn nên phản chiếu hình ảnh rõ ràng."
+      },
+      {
+        "level": 3,
+        "fact": "Ánh sáng đập vào gương rồi phản chiếu trở lại nên bé nhìn thấy mình trong gương."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_tu_quan_ao_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Tủ quần áo",
+    "name_en": "Wardrobe",
+    "image": "assets/tier2/bits/home/household/hom_hou_tu_quan_ao_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tủ quần áo là chiếc tủ lớn dùng để cất giữ quần áo gọn gàng."
+      },
+      {
+        "level": 2,
+        "fact": "Trong tủ quần áo có móc treo và ngăn xếp để quần áo không bị nhăn."
+      },
+      {
+        "level": 3,
+        "fact": "Đóng cửa tủ quần áo giúp quần áo sạch sẽ và tránh bụi bám vào."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_ban_chai_danh_rang_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Bàn chải đánh răng",
+    "name_en": "Toothbrush",
+    "image": "assets/tier2/bits/home/household/hom_hou_ban_chai_danh_rang_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn chải đánh răng là dụng cụ nhỏ dùng để chải sạch răng mỗi ngày."
+      },
+      {
+        "level": 2,
+        "fact": "Đầu bàn chải có nhiều sợi lông mềm giúp chà sạch kẽ răng."
+      },
+      {
+        "level": 3,
+        "fact": "Đánh răng bằng bàn chải và kem đánh răng giúp răng chắc khỏe và sạch thơm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
