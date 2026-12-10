@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ana_body_eye_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Mắt người",
+    "name_en": "Human Eye",
+    "image": "assets/bits/anatomy/body_parts/ana_body_eye_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mắt giúp chúng ta nhìn thấy người, đồ vật và những màu sắc quanh mình."
+      },
+      {
+        "level": 2,
+        "fact": "Ánh sáng đi qua đồng tử và thủy tinh thể rồi được võng mạc tiếp nhận."
+      },
+      {
+        "level": 3,
+        "fact": "Võng mạc biến ánh sáng thành tín hiệu để dây thần kinh thị giác đưa đến não."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_ear_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Tai người",
+    "name_en": "Human Ear",
+    "image": "assets/bits/anatomy/body_parts/ana_body_ear_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tai giúp chúng ta nghe tiếng nói, tiếng nhạc và âm thanh quanh mình."
+      },
+      {
+        "level": 2,
+        "fact": "Âm thanh làm màng nhĩ rung lên, rồi những xương nhỏ trong tai giữa truyền rung động đi tiếp."
+      },
+      {
+        "level": 3,
+        "fact": "Ốc tai biến rung động thành tín hiệu thần kinh để não nhận ra âm thanh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_nose_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Mũi người",
+    "name_en": "Human Nose",
+    "image": "assets/bits/anatomy/body_parts/ana_body_nose_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mũi giúp chúng ta ngửi mùi thức ăn, hoa và không khí quanh mình."
+      },
+      {
+        "level": 2,
+        "fact": "Khi hít vào, mùi theo không khí đến những tế bào cảm nhận mùi ở trong mũi."
+      },
+      {
+        "level": 3,
+        "fact": "Lông mũi và lớp nhầy giữ lại một phần bụi trong không khí chúng ta hít vào."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_tooth_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Răng hàm",
+    "name_en": "Molar Tooth",
+    "image": "assets/bits/anatomy/body_parts/ana_body_tooth_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Răng giúp chúng ta cắn và nhai thức ăn thành những miếng nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Lớp men răng cứng ở bên ngoài giúp bảo vệ phần bên trong của răng."
+      },
+      {
+        "level": 3,
+        "fact": "Răng sữa thường rụng để nhường chỗ cho răng vĩnh viễn lớn lên."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_hand_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Bàn tay",
+    "name_en": "Human Hand",
+    "image": "assets/bits/anatomy/body_parts/ana_body_hand_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn tay giúp chúng ta cầm nắm và khám phá đồ vật."
+      },
+      {
+        "level": 2,
+        "fact": "Ngón cái có thể chạm vào các đầu ngón tay khác để cầm đồ vật thật khéo."
+      },
+      {
+        "level": 3,
+        "fact": "Đầu ngón tay có nhiều thụ thể cảm giác giúp ta nhận biết vật mềm, cứng hay sần sùi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_foot_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Bàn chân",
+    "name_en": "Human Foot",
+    "image": "assets/bits/anatomy/body_parts/ana_body_foot_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn chân nâng đỡ cơ thể khi chúng ta đứng và bước đi."
+      },
+      {
+        "level": 2,
+        "fact": "Các ngón chân cùng lòng bàn chân giúp chúng ta giữ thăng bằng khi đi."
+      },
+      {
+        "level": 3,
+        "fact": "Vòm bàn chân giúp phân bố lực và làm cho mỗi bước đi êm hơn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_heart_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Các ngăn tim",
+    "name_en": "Heart Chambers",
+    "image": "assets/bits/anatomy/body_parts/ana_body_heart_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tim có bốn ngăn: hai ngăn nhận máu và hai ngăn đẩy máu đi."
+      },
+      {
+        "level": 2,
+        "fact": "Hai tâm nhĩ ở trên nhận máu, còn hai tâm thất ở dưới đẩy máu ra khỏi tim."
+      },
+      {
+        "level": 3,
+        "fact": "Các van tim đóng mở theo nhịp để máu chảy một chiều qua các ngăn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_lungs_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Hai lá phổi",
+    "name_en": "Human Lungs",
+    "image": "assets/bits/anatomy/body_parts/ana_body_lungs_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai lá phổi giúp chúng ta hít thở."
+      },
+      {
+        "level": 2,
+        "fact": "Khi hít vào, phổi nở ra để đón không khí đi qua khí quản."
+      },
+      {
+        "level": 3,
+        "fact": "Trong các túi khí nhỏ ở phổi, ô-xi đi vào máu và khí các-bô-níc rời khỏi máu."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_brain_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Bộ não",
+    "name_en": "Human Brain",
+    "image": "assets/bits/anatomy/body_parts/ana_body_brain_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bộ não giúp chúng ta suy nghĩ, ghi nhớ, cảm nhận và điều khiển cơ thể."
+      },
+      {
+        "level": 2,
+        "fact": "Não nhận thông tin từ các giác quan và gửi tín hiệu qua dây thần kinh đến cơ thể."
+      },
+      {
+        "level": 3,
+        "fact": "Tiểu não phối hợp các cử động và giúp cơ thể giữ thăng bằng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "ana_body_stomach_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Dạ dày",
+    "name_en": "Human Stomach",
+    "image": "assets/bits/anatomy/body_parts/ana_body_stomach_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dạ dày nhận thức ăn sau khi chúng ta nuốt."
+      },
+      {
+        "level": 2,
+        "fact": "Các cơ ở thành dạ dày nhào trộn thức ăn với dịch tiêu hóa."
+      },
+      {
+        "level": 3,
+        "fact": "Dạ dày đưa thức ăn đã được nhào trộn từng chút một xuống ruột non."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
