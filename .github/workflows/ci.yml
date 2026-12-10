@@ -58,12 +58,15 @@ jobs:
               if av:
                   assert os.path.exists(av), f"Thiếu file audio: {av}"
           # Flutter asset KHÔNG đệ quy: mỗi ảnh/audio phải nằm TRỰC TIẾP trong
-          # một thư mục được khai báo trong pubspec.yaml.
+          # một thư mục được khai báo trong pubspec.yaml. Ảnh TIER 2
+          # (assets/tier2/…) KHÔNG bundle (PACK-15 — tải on-demand từ Pages)
+          # nên được miễn khỏi kiểm pubspec.
           pub = open('pubspec.yaml').read()
           m = re.search(r'^  assets:\n((?:    - .+\n)+)', pub, re.M)
           assert m, 'Không tìm thấy khối assets trong pubspec.yaml'
           entries = [l.strip()[2:].strip() for l in m.group(1).splitlines()]
-          assets_list = [b['image'] for b in bits] + \
+          assets_list = [b['image'] for b in bits
+                         if not b['image'].startswith('assets/tier2/')] + \
                         [b['audio_vi'] for b in bits if b.get('audio_vi')]
           missing = [p for p in assets_list
                      if os.path.dirname(p) + '/' not in entries]
