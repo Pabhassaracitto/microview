@@ -5,8 +5,8 @@
     "category": "mammals",
     "name_vi": "Thỏ nâu",
     "name_en": "Brown Rabbit",
-    "image": "assets/bits/biology/mammals/bio_mammal_rabbit_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_rabbit_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_rabbit_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -29,8 +29,8 @@
     "category": "mammals",
     "name_vi": "Sóc đỏ",
     "name_en": "Red Squirrel",
-    "image": "assets/bits/biology/mammals/bio_mammal_squirrel_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_squirrel_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_squirrel_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -53,8 +53,8 @@
     "category": "mammals",
     "name_vi": "Khỉ nâu",
     "name_en": "Monkey",
-    "image": "assets/bits/biology/mammals/bio_mammal_monkey_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_monkey_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_monkey_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -77,8 +77,8 @@
     "category": "mammals",
     "name_vi": "Gấu nâu",
     "name_en": "Brown Bear",
-    "image": "assets/bits/biology/mammals/bio_mammal_brownbear_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_brownbear_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_brownbear_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -101,8 +101,8 @@
     "category": "mammals",
     "name_vi": "Cáo đỏ",
     "name_en": "Red Fox",
-    "image": "assets/bits/biology/mammals/bio_mammal_fox_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_fox_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_fox_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -125,8 +125,8 @@
     "category": "mammals",
     "name_vi": "Hà mã",
     "name_en": "Hippopotamus",
-    "image": "assets/bits/biology/mammals/bio_mammal_hippo_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_hippo_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_hippo_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -149,8 +149,8 @@
     "category": "mammals",
     "name_vi": "Tê giác",
     "name_en": "Rhinoceros",
-    "image": "assets/bits/biology/mammals/bio_mammal_rhino_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_rhino_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_rhino_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -173,8 +173,8 @@
     "category": "mammals",
     "name_vi": "Nai",
     "name_en": "Deer",
-    "image": "assets/bits/biology/mammals/bio_mammal_deer_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_deer_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_deer_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -197,8 +197,8 @@
     "category": "mammals",
     "name_vi": "Ngựa",
     "name_en": "Horse",
-    "image": "assets/bits/biology/mammals/bio_mammal_horse_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_horse_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_horse_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -221,8 +221,8 @@
     "category": "mammals",
     "name_vi": "Lợn",
     "name_en": "Pig",
-    "image": "assets/bits/biology/mammals/bio_mammal_pig_001.webp",
-    "audio_vi": null,
+    "image": "assets/tier2/bits/biology/mammals/bio_mammal_pig_001.webp",
+    "audio_vi": "assets/audio/bits/bio_mammal_pig_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
