@@ -42,9 +42,13 @@ jobs:
         run: |
           flutter build apk --release 2>&1 | tee /tmp/apk_build.log || true
           if [ ! -f build/app/outputs/flutter-apk/app-release.apk ]; then
-            echo "::error::Build APK thất bại — 45 dòng cuối của log:"
-            tail -45 /tmp/apk_build.log | while IFS= read -r line; do
+            # Gradle in "* What went wrong:" rồi mới "* Try:" — nhắm đúng đoạn đó
+            # (annotations giới hạn 10 error/step nên phải chọn lọc)
+            sed -n '/\* What went wrong:/,/\* Try:/p' /tmp/apk_build.log | head -12 | while IFS= read -r line; do
               echo "::error::${line:0:600}"
+            done
+            grep -m3 -E "Script compilation|Caused by:" /tmp/apk_build.log | while IFS= read -r line; do
+              echo "::error::CAUSED: ${line:0:600}"
             done
             exit 1
           fi
