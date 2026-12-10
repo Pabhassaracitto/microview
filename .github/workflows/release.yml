@@ -36,17 +36,16 @@ jobs:
 
       # --pwa-strategy chỉ cho web; APK bundle gồm toàn bộ assets TIER 1
       # (starter_pack) — ảnh TIER 2 không trong pubspec nên không vào APK.
-      # --stacktrace + tee: khi fail, dump 120 dòng cuối vào GITHUB_STEP_SUMMARY
-      # để đọc lỗi qua API check-runs (log raw của runner không fetch được).
+      # Khi fail: emit 45 dòng cuối log làm annotations ::error:: (API check-runs
+      # đọc được — log raw của runner bị chặn từ sandbox).
       - name: Build APK release
         run: |
-          set -o pipefail
           flutter build apk --release --stacktrace 2>&1 | tee /tmp/apk_build.log || true
           if [ ! -f build/app/outputs/flutter-apk/app-release.apk ]; then
-            echo "### Build APK FAILED — 120 dòng cuối:" >> "${GITHUB_STEP_SUMMARY}"
-            echo '```' >> "${GITHUB_STEP_SUMMARY}"
-            tail -120 /tmp/apk_build.log >> "${GITHUB_STEP_SUMMARY}"
-            echo '```' >> "${GITHUB_STEP_SUMMARY}"
+            echo "::error::Build APK thất bại — 45 dòng cuối của log:"
+            tail -45 /tmp/apk_build.log | while IFS= read -r line; do
+              echo "::error::${line:0:600}"
+            done
             exit 1
           fi
 
