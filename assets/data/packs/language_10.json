@@ -1,0 +1,242 @@
+[
+  {
+    "id": "lan_alp_a_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ A",
+    "name_en": "Letter A",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_a_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "A: Áo — chiếc áo xinh chúng ta mặc mỗi ngày bắt đầu bằng chữ A."
+      },
+      {
+        "level": 2,
+        "fact": "Áo có nhiều loại: áo sơ mi, áo thun, áo khoác và áo ấm."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ A trong từ Áo đứng đầu bảng chữ cái tiếng Việt có 29 chữ cái."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_aw_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Ă",
+    "name_en": "Letter Ă",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_aw_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ă: Ăn — từ Ăn bắt đầu bằng chữ Ă có một dấu tròn xinh ở trên đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Ăn cơm đủ bữa giúp bé khỏe mạnh và lớn nhanh mỗi ngày."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ Ă trong từ Ăn đứng thứ hai trong bảng chữ cái tiếng Việt, ngay sau chữ A."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_acirc_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Â",
+    "name_en": "Letter Â",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_acirc_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Â: Âm nhạc — tiếng nhạc hay bắt đầu bằng chữ Â đội chiếc mũ nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Âm nhạc là những giai điệu vui tai khiến bé muốn nhún nhảy theo."
+      },
+      {
+        "level": 3,
+        "fact": "Chiếc mũ nhọn trên đầu chữ Â trong từ Âm nhạc được gọi là dấu mũ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_b_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ B",
+    "name_en": "Letter B",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_b_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "B: Bánh — những chiếc bánh thơm ngon đều bắt đầu bằng chữ B."
+      },
+      {
+        "level": 2,
+        "fact": "Bánh có nhiều loại: bánh mì, bánh ngọt, bánh quy và bánh bao."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ B trong từ Bánh đứng thứ tư trong bảng chữ cái tiếng Việt, sau ba chữ A, Ă, Â."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_c_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ C",
+    "name_en": "Letter C",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_c_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "C: Cam — quả cam mọng nước bắt đầu bằng chữ C."
+      },
+      {
+        "level": 2,
+        "fact": "Cam có vị chua ngọt và màu cam rực rỡ rất bắt mắt."
+      },
+      {
+        "level": 3,
+        "fact": "Quả Cam chứa nhiều vitamin C giúp cơ thể chúng ta khỏe mạnh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_d_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ D",
+    "name_en": "Letter D",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_d_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "D: Dâu — quả dâu tây đỏ mọng bắt đầu bằng chữ D."
+      },
+      {
+        "level": 2,
+        "fact": "Dâu tây thơm ngọt, mềm mọng và có màu đỏ xinh xắn."
+      },
+      {
+        "level": 3,
+        "fact": "Trên vỏ quả Dâu tây có nhiều hạt nhỏ li ti xếp đều nhau."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_dd_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Đ",
+    "name_en": "Letter Đ",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_dd_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đ: Đào — quả đào thơm mịn bắt đầu bằng chữ Đ có gạch ngang trên đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Quả đào có lớp vỏ mịn màu hồng phơn phớt và một hạt to ở giữa."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa Đào nở rộ vào mỗi dịp Tết đến, báo hiệu mùa xuân về."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_e_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ E",
+    "name_en": "Letter E",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_e_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "E: Em bé — chữ E có trong từ Em bé đáng yêu."
+      },
+      {
+        "level": 2,
+        "fact": "Em bé được cả nhà ôm ấp, chăm sóc và yêu thương mỗi ngày."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ E trong từ Em bé đứng thứ tám trong bảng chữ cái tiếng Việt, ngay sau chữ Đ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ecirc_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Ê",
+    "name_en": "Letter Ê",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_ecirc_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ê: Ếch — chú ếch xanh bắt đầu bằng chữ Ê đội chiếc mũ nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Ếch là vận động viên nhảy xa tài ba của vùng đầm lầy."
+      },
+      {
+        "level": 3,
+        "fact": "Chú Ếch là động vật lưỡng cư, có thể sống cả dưới nước lẫn trên cạn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_g_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ G",
+    "name_en": "Letter G",
+    "image": "assets/bits/language/vietnamese_alphabet/lan_alp_g_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "G: Gà — chú gà con vàng óng bắt đầu bằng chữ G."
+      },
+      {
+        "level": 2,
+        "fact": "Gà có chiếc mào đỏ xinh trên đầu và đôi cánh nhỏ xíu."
+      },
+      {
+        "level": 3,
+        "fact": "Gà trống gáy ò ó o vào mỗi sáng sớm để gọi ngày mới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
