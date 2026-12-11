@@ -1,0 +1,242 @@
+[
+  {
+    "id": "sci_con_gravity_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Lực hấp dẫn của Trái Đất",
+    "name_en": "Earth's Gravity",
+    "image": "assets/tier2/bits/science/concepts/sci_con_gravity_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả táo rơi xuống mặt đất khi được thả ra."
+      },
+      {
+        "level": 2,
+        "fact": "Lực hấp dẫn của Trái Đất kéo các vật về phía mặt đất."
+      },
+      {
+        "level": 3,
+        "fact": "Mọi vật có khối lượng đều hút nhau bằng lực hấp dẫn; Trái Đất rất lớn nên lực hút của nó dễ nhận thấy quanh ta."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_prism_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Ánh sáng trắng qua lăng kính",
+    "name_en": "White Light Through a Prism",
+    "image": "assets/tier2/bits/science/concepts/sci_con_prism_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một lăng kính thủy tinh có thể tách chùm ánh sáng trắng thành nhiều màu."
+      },
+      {
+        "level": 2,
+        "fact": "Ánh sáng đổi hướng khi đi từ không khí vào thủy tinh rồi đi ra khỏi lăng kính."
+      },
+      {
+        "level": 3,
+        "fact": "Các màu bị khúc xạ khác nhau; trong lăng kính thông thường, màu tím lệch nhiều hơn màu đỏ."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_shadow_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Bóng cây dưới ánh nắng",
+    "name_en": "A Tree's Shadow in Sunlight",
+    "image": "assets/tier2/bits/science/concepts/sci_con_shadow_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây được ánh nắng chiếu tạo ra một vùng bóng tối trên mặt đất."
+      },
+      {
+        "level": 2,
+        "fact": "Bóng xuất hiện ở phía khuất khi một vật chắn đường đi của ánh sáng."
+      },
+      {
+        "level": 3,
+        "fact": "Khi vị trí Mặt Trời thay đổi trong ngày, hướng và độ dài bóng của cây cũng thay đổi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_melting_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Băng tan thành giọt nước",
+    "name_en": "Ice Melting into Water",
+    "image": "assets/tier2/bits/science/concepts/sci_con_melting_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Viên đá lạnh trên đĩa tan dần thành nước và để lại những giọt nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiệt truyền vào viên đá làm băng ấm lên rồi chuyển dần thành nước lỏng."
+      },
+      {
+        "level": 3,
+        "fact": "Ở áp suất không khí thông thường, băng nước tinh khiết tan ở khoảng 0°C."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_buoyancy_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Sức nổi của nước",
+    "name_en": "Buoyancy in Water",
+    "image": "assets/tier2/bits/science/concepts/sci_con_buoyancy_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khối gỗ nổi một phần trên mặt nước trong chiếc cốc thủy tinh."
+      },
+      {
+        "level": 2,
+        "fact": "Nước đẩy lên trên những vật đang chìm trong nước."
+      },
+      {
+        "level": 3,
+        "fact": "Vật nổi khi lực đẩy của nước cân bằng trọng lượng của vật; khối lượng riêng trung bình thấp hơn nước thường giúp vật nổi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_condensation_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Giọt nước đọng trên ly lạnh",
+    "name_en": "Condensation on a Cold Glass",
+    "image": "assets/tier2/bits/science/concepts/sci_con_condensation_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những giọt nước li ti bám ở bên ngoài chiếc ly mát lạnh."
+      },
+      {
+        "level": 2,
+        "fact": "Hơi nước trong không khí gặp thành ly lạnh, nguội đi và ngưng tụ thành giọt nước."
+      },
+      {
+        "level": 3,
+        "fact": "Khi bề mặt lạnh hơn điểm sương, hơi nước trong không khí ẩm có thể ngưng tụ thành nước lỏng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_seasons_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Cây thay đổi qua bốn mùa",
+    "name_en": "A Tree Through the Four Seasons",
+    "image": "assets/tier2/bits/science/concepts/sci_con_seasons_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây có thể ra hoa, mang lá xanh, đổi màu lá rồi rụng lá qua các mùa."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiệt độ và thời lượng ánh sáng ban ngày thay đổi theo mùa."
+      },
+      {
+        "level": 3,
+        "fact": "Các mùa chủ yếu do trục Trái Đất nghiêng khi Trái Đất quay quanh Mặt Trời, làm mỗi nơi nhận ánh sáng khác nhau trong năm."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_cloud_shadow_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Bóng mây trên cánh đồng",
+    "name_en": "A Cloud's Shadow over a Field",
+    "image": "assets/tier2/bits/science/concepts/sci_con_cloud_shadow_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đám mây che nắng tạo ra một mảng râm trên cánh đồng."
+      },
+      {
+        "level": 2,
+        "fact": "Mây làm giảm lượng ánh sáng Mặt Trời chiếu xuống mặt đất bên dưới."
+      },
+      {
+        "level": 3,
+        "fact": "Khi gió đẩy đám mây đi, vùng bóng râm của nó cũng trôi qua mặt đất."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_sound_vibration_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Âm thanh làm rung hạt cát",
+    "name_en": "Sound Vibrations Move Sand",
+    "image": "assets/tier2/bits/science/concepts/sci_con_sound_vibration_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những hạt cát trên mặt trống có thể nhảy lên khi mặt trống rung."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt trống rung làm không khí xung quanh dao động và tạo ra âm thanh."
+      },
+      {
+        "level": 3,
+        "fact": "Âm thanh truyền trong không khí dưới dạng sóng áp suất rồi làm màng nhĩ rung."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_static_electricity_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Tĩnh điện từ quả bóng bay",
+    "name_en": "Static Electricity from a Balloon",
+    "image": "assets/tier2/bits/science/concepts/sci_con_static_electricity_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sau khi chà xát với vải len, quả bóng bay có thể hút những mẩu giấy nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Khi chà xát bóng cao su với vải len, electron có thể chuyển từ vải sang bóng."
+      },
+      {
+        "level": 3,
+        "fact": "Điện tích trên bóng làm điện tích trong giấy phân bố lệch, khiến phần giấy gần bóng bị hút mà không cần chạm trực tiếp."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  }
+]
