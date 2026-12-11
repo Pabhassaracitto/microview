@@ -72,7 +72,7 @@
 - [x] `EXPO-040-BACKUP` (THƯ-40) — PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) *(✅ hấp thụ PR #94)*
 - [x] `DOC-041-DATAGUIDE` (THƯ-41) — PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) *(✅ hấp thụ PR #97)*
 - [x] `AUDIT-042-IMGQA` (THƯ-42) — PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) *(✅ nghiệm thu (hấp thụ PR #91) — BAO-CAO-ANH-TIER2.md)*
-- [x] `DOC-043-RUNBOOK` (THƯ-43) — PACK-43: Runbook phát hành phiên bản mới vN (docs) *(✅ hấp thụ PR #98)*
+- [x] `DOC-043-RUNBOOK` (THƯ-43) — PACK-43: Runbook phát hành phiên bản mới vN (docs) *(✅ khôi phục từ refs/pull/98/head qua PR cổng — nội dung thực sự lên main)*
 
 - [x] **Hợp nhất đợt thư 4 phần 1 (2026-12-11): 290 bits / v17** — 7 pack TIER 2 hấp thụ (BIO-016 sea + GEO-030 châu Âu + HIS-032 thế giới + SCI-033 vũ trụ + BIO-034 bò sát + GEO-035 công trình + LAN-036 chữ cái 10→20) + synth 70 MP3 + 6 category labels + công cụ VALID-023 PASS + cổng fix 5 lỗi (tên Ý + 4 ảnh vũ trụ)
 
