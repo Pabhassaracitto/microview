@@ -1,0 +1,242 @@
+[
+  {
+    "id": "lan_alp_h_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ H",
+    "name_en": "Letter H",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_h_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "H: Hoa — bông hoa cúc hồng xinh xắn bắt đầu bằng chữ H."
+      },
+      {
+        "level": 2,
+        "fact": "Bông hoa cúc có nhiều cánh mảnh xếp quanh nhụy vàng ở giữa."
+      },
+      {
+        "level": 3,
+        "fact": "Bông hoa cúc bắt đầu từ một nụ nhỏ rồi xòe dần từng vòng cánh khi nắng lên."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_i_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ I",
+    "name_en": "Letter I",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_i_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "I: Im — chú thỏ con ngủ im bắt đầu bằng chữ I."
+      },
+      {
+        "level": 2,
+        "fact": "Thỏ con cuộn tròn, khép mắt và cặp tai dài nằm yên khi ngủ."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ I trong từ Im là nguyên âm đứng thẳng, ngay sau chữ H trong bảng chữ cái tiếng Việt."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_k_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ K",
+    "name_en": "Letter K",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_k_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "K: Kem — cây kem mát lịm bắt đầu bằng chữ K."
+      },
+      {
+        "level": 2,
+        "fact": "Kem ốc quế có lớp kem mềm xoắn ốc nằm trên chiếc bánh quế giòn."
+      },
+      {
+        "level": 3,
+        "fact": "Kem làm từ sữa và đường rồi được khuấy lạnh, nên có bọt khí nhỏ li ti và mềm mịn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_l_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ L",
+    "name_en": "Letter L",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_l_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "L: Lá — chiếc lá xanh non bắt đầu bằng chữ L."
+      },
+      {
+        "level": 2,
+        "fact": "Trên lá có gân nhỏ li ti, những giọt sương trong veo và chú bọ rùa đỏ xíu."
+      },
+      {
+        "level": 3,
+        "fact": "Lá đón nắng và dùng ánh sáng để làm thức ăn nuôi cây lớn lên."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_m_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ M",
+    "name_en": "Letter M",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_m_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "M: Mèo — chú mèo con lông mượt bắt đầu bằng chữ M."
+      },
+      {
+        "level": 2,
+        "fact": "Mèo có râu dài, tai nhọn và đệm thịt mềm dưới chân nên đi rất nhẹ."
+      },
+      {
+        "level": 3,
+        "fact": "Râu mèo cảm nhận được khe hở, giúp chú biết mình có chui lọt được không."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_n_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ N",
+    "name_en": "Letter N",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_n_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "N: Nấm — cây nấm mũ tròn bắt đầu bằng chữ N."
+      },
+      {
+        "level": 2,
+        "fact": "Nấm có chiếc mũ nâu điểm chấm trắng và cuống ngắn mọc trên nền rêu xanh."
+      },
+      {
+        "level": 3,
+        "fact": "Nấm mọc từ sợi nấm trong đất ẩm và có loại không ăn được, nên bé chỉ ngắm thôi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_o_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ O",
+    "name_en": "Letter O",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_o_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "O: Ong — chú ong vàng có sọc bắt đầu bằng chữ O tròn trịa."
+      },
+      {
+        "level": 2,
+        "fact": "Ong có đôi cánh mỏng, râu nhỏ và bay từ hoa này sang hoa khác."
+      },
+      {
+        "level": 3,
+        "fact": "Khi hút mật, ong mang phấn hoa đi giúp cây kết quả và tạo hạt."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ocirc_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Ô",
+    "name_en": "Letter O with Circumflex",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ocirc_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ô: Ô tô — chiếc ô tô đỏ xinh bắt đầu bằng chữ Ô đội mũ nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Ô tô có bốn bánh tròn, cửa kính và đèn pha sáng ở đầu xe."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ Ô trong Ô tô có dấu mũ nhọn trên đầu, khác với chữ O tròn không có mũ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ohorn_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Ơ",
+    "name_en": "Letter O with Horn",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ohorn_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ơ: Ớt — quả ớt đỏ bóng bắt đầu bằng chữ Ơ."
+      },
+      {
+        "level": 2,
+        "fact": "Quả ớt có cuống xanh, vỏ láng và vị cay nồng ở phần thịt quả."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ Ơ trong Ớt có dấu móc nhỏ bên phải và thêm dấu sắc, khác với chữ Ô đội mũ nhọn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_p_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ P",
+    "name_en": "Letter P",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_p_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "P: Phao — chiếc phao bơi tròn xinh bắt đầu bằng chữ P."
+      },
+      {
+        "level": 2,
+        "fact": "Phao bơi có sọc vàng hồng tươi, phồng hơi và gắn đầu vịt con ngộ nghĩnh."
+      },
+      {
+        "level": 3,
+        "fact": "Trong từ Phao, chữ P đi cùng chữ H tạo thành ph, đọc nhẹ như tiếng gió thổi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
