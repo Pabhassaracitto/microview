@@ -143,7 +143,7 @@ jobs:
               | sed -e 's/\x1b\[[0-9;]*m//g' -e 's/\r//' \
               | while IFS= read -r l; do echo "::error::${l:0:190}"; done
             grep -E -A8 '\[E\]' /tmp/test_out.txt \
-              | grep -E 'Expected:|Actual:|Which:|The following|threw' | head -20 \
+              | grep -E 'Expected:|Actual:|Which:|The following|threw|Error:' | head -20 \
               | sed -e 's/\x1b\[[0-9;]*m//g' -e 's/\r//' \
               | while IFS= read -r l; do echo "::error::${l:0:190}"; done
             exit 1
