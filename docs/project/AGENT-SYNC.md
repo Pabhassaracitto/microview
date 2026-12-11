@@ -111,6 +111,11 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/gate-demo-microview`~~ (hấp thụ PR #91) | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | ✅ đã nghiệm thu vào cổng | docs/project/audit/BAO-CAO-ANH-TIER2.md — 110 ảnh: 0 lỗi kỹ thuật, 3 ảnh CAO + cụm cờ cần re-render (đề nghị cho owner) | 🟢 analyze+test trên nhánh thợ | — |
 | — | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
 | ~~`arena/9e448bd1-microview`~~ (hấp thụ PR #79) | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | ✅ đã nghiệm thu vào cổng | docs/project/audit/BAO-CAO-KIEM-DUYET-170-BITS.md | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/277e2b6f-microview`~~ (hấp thụ PR #86) | `LIT-031-WORLDTALES` | PACK-31: Truyện cổ tích thế giới (10 bits TIER 2 — literature/world_fairy_tales) | ✅ đã nghiệm thu vào cổng | 10/10 ảnh đủ (aladdin + three_little_pigs đã bổ sung); cổng synth 10 MP3 — 300 bits / v18 trọn mục tiêu Doman | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/1c70ea89-microview`~~ (hấp thụ PR #94) | `EXPO-040-BACKUP` | PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) | ✅ đã nghiệm thu vào cổng | backup_service.dart 413 dòng + 3 platform adapter + test 608 dòng; không thêm dep | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/30fbf746-microview`~~ (hấp thụ PR #96) | `APPI-039-APPICON` | PACK-39: Icon app MicroView (code task — asset icon + wire gateway) | ✅ đã nghiệm thu vào cổng | app_icon + foreground 1024×1024; foreground chiếm 66% canvas đúng vùng an toàn | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/ee3b8176-microview`~~ (hấp thụ PR #97) | `DOC-041-DATAGUIDE` | PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) | ✅ đã nghiệm thu vào cổng | docs/project/HUONG-DAN-SOAN-PACK.md 326 dòng (head 2bb0255) | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/2e9bad60-microview`~~ (hấp thụ PR #98) | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | ✅ đã nghiệm thu vào cổng | docs/project/RELEASE-RUNBOOK.md 134 dòng | 🟢 analyze+test trên nhánh thợ | — |
 
 ## Mã việc & quyết định nhận việc
 

@@ -82,29 +82,29 @@
 | THƯ-18 | `NAT-018-WEATHER` | PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #70) |
 | THƯ-19 | `FOOD-019-FRUITSVN` | PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #67) |
 | THƯ-20 | `JOB-020-PROFESSIONS` | PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #68) |
-| THƯ-21 | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 🟡 đang làm (PR #74 khai báo — chờ nội dung pack + ảnh) |
+| THƯ-21 | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 🟡 đang làm (PR #74) — CI đỏ guard [6] KHAI BÁO LỆCH NHÁNH: nhánh còn mang log điều phối cũ trước-rebase (nat018/tra017/foo019/doc027/bird022/job020 khai nhánh lineage cũ) → fix: `git fetch origin && git rebase origin/main` rồi push lại |
 | THƯ-22 | `BIRD-022-BIRDS20` | PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) | ✅ ĐÃ ĐÓNG (hấp thụ PR #76) |
 | THƯ-23 | `VALID-023-PACKCHECK` | PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) | ✅ ĐÃ ĐÓNG (hấp thụ PR #71) |
-| THƯ-24 | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 🟡 đang làm (PR #73 — push mới làm analyze đỏ, chờ fix) |
-| THƯ-25 | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 🟡 đang làm (PR #77 — test đỏ 1/83, chờ fix) |
+| THƯ-24 | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 🟡 đang làm (PR #73) — CI đỏ guard [6] KHAI BÁO LỆCH NHÁNH (log cũ lineage trước-rebase) → fix: `git fetch origin && git rebase origin/main` rồi push lại |
+| THƯ-25 | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 🟡 đang làm (PR #77) — CI đỏ guard [6] KHAI BÁO LỆCH NHÁNH (log cũ lineage trước-rebase) → fix: `git fetch origin && git rebase origin/main` rồi push lại |
 | THƯ-26 | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | ✅ ĐÃ ĐÓNG (hấp thụ PR #80) |
 | THƯ-27 | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #78) |
 | THƯ-28 | `QA-028-CHECKLIST` | PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #83) |
 | THƯ-29 | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #79) |
 | THƯ-30 | `GEO-030-EUROPE20` | PACK-30: Quốc gia châu Âu (10 bits TIER 2 — geography/europe_countries) | ✅ ĐÃ ĐÓNG (hấp thụ PR #87) |
-| THƯ-31 | `LIT-031-WORLDTALES` | PACK-31: Truyện cổ tích thế giới (10 bits TIER 2 — literature/world_fairy_tales) | ⏳ PR #86 thiếu 2 ảnh (aladdin, three_little_pigs) — cổng yêu cầu bổ sung rồi gửi lại |
+| THƯ-31 | `LIT-031-WORLDTALES` | PACK-31: Truyện cổ tích thế giới (10 bits TIER 2 — literature/world_fairy_tales) | ✅ ĐÃ ĐÓNG (hấp thụ PR #86 — 10/10 ảnh đủ; cổng synth 10 MP3 → 300 bits / v18) |
 | THƯ-32 | `HIS-032-WORLDFIG` | PACK-32: Nhân vật nổi tiếng thế giới (10 bits TIER 2 — history/world_figures) | ✅ ĐÃ ĐÓNG (hấp thụ PR #84) |
 | THƯ-33 | `SCI-033-SPACE` | PACK-33: Vũ trụ & không gian (10 bits TIER 2 — science/space) | ✅ ĐÃ ĐÓNG (hấp thụ PR #85) |
 | THƯ-34 | `BIO-034-REPTILES` | PACK-34: Bò sát (10 bits TIER 2 — biology/reptiles) | ✅ ĐÃ ĐÓNG (hấp thụ PR #88) |
 | THƯ-35 | `GEO-035-LANDMARKS` | PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) | ✅ ĐÃ ĐÓNG (hấp thụ PR #89) |
 | THƯ-36 | `LAN-036-ALPHABET2` | PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | ✅ ĐÃ ĐÓNG (hấp thụ PR #90) |
 | THƯ-37 | `SETT-037-SETTINGS` | PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) | 📬 CHỜ NHẬN |
-| THƯ-38 | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | 📬 CHỜ NHẬN |
-| THƯ-39 | `APPI-039-APPICON` | PACK-39: Icon app MicroView (code task — asset icon + wire gateway) | 📬 CHỜ NHẬN |
-| THƯ-40 | `EXPO-040-BACKUP` | PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) | 📬 CHỜ NHẬN |
-| THƯ-41 | `DOC-041-DATAGUIDE` | PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) | 📬 CHỜ NHẬN |
+| THƯ-38 | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | 🟡 thợ giữ chỗ (PR #95) — CI test pending, chờ xanh rồi hấp thụ |
+| THƯ-39 | `APPI-039-APPICON` | PACK-39: Icon app MicroView (code task — asset icon + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #96 — icon 1024², foreground 66%) |
+| THƯ-40 | `EXPO-040-BACKUP` | PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #94) |
+| THƯ-41 | `DOC-041-DATAGUIDE` | PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #97) |
 | THƯ-42 | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #91 — báo cáo audit 110 ảnh) |
-| THƯ-43 | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | 📬 CHỜ NHẬN |
+| THƯ-43 | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #98) |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
