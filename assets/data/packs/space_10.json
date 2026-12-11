@@ -1,0 +1,242 @@
+[
+  {
+    "id": "sci_spa_he_mat_trau_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Hệ Mặt Trời",
+    "name_en": "Solar System",
+    "image": "assets/tier2/bits/science/space/sci_spa_he_mat_trau_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hệ Mặt Trời là gia đình gồm Mặt Trời và các hành tinh quay quanh Mặt Trời."
+      },
+      {
+        "level": 2,
+        "fact": "Hệ Mặt Trời có 8 hành tinh: Sao Thủy, Sao Kim, Trái Đất, Sao Hỏa, Sao Mộc, Sao Thổ, Sao Thiên Vương và Sao Hải Vương."
+      },
+      {
+        "level": 3,
+        "fact": "Mặt Trời ở giữa Hệ Mặt Trời là một ngôi sao khổng lồ, chiếm hơn 99% khối lượng của cả hệ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_hoa_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Hỏa",
+    "name_en": "Mars",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_hoa_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Hỏa là hành tinh có màu đỏ cam, nên người ta thường gọi nó là Hành tinh Đỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Bề mặt Sao Hỏa phủ đầy bụi mịn màu gỉ sắt, với những hố va chạm và ngọn núi lửa Olympus Mons — ngọn núi cao nhất Hệ Mặt Trời."
+      },
+      {
+        "level": 3,
+        "fact": "Một ngày trên Sao Hỏa, tức một vòng tự quay quanh trục, dài khoảng 24 giờ 37 phút."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_thu_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Thổ",
+    "name_en": "Saturn",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_thu_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Thổ là hành tinh có hệ thống vành đai sáng và rộng nhất trong Hệ Mặt Trời."
+      },
+      {
+        "level": 2,
+        "fact": "Vành đai quanh Sao Thổ chủ yếu được làm từ những mảnh băng nước và đá nhỏ li ti."
+      },
+      {
+        "level": 3,
+        "fact": "Sao Thổ rất nhẹ: mật độ của nó thấp hơn mật độ của nước, nên nếu có một bể nước đủ lớn, Sao Thổ sẽ nổi lên."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_chom_hayley_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao chổi Halley",
+    "name_en": "Halley's Comet",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_chom_hayley_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao chổi Halley là một vị khách băng giá quay trở lại gần Trái Đất khoảng 76 năm một lần."
+      },
+      {
+        "level": 2,
+        "fact": "Khi tiến gần Mặt Trời, băng ở đầu sao chổi tan thành hơi nước và bụi, tạo thành một đuôi sáng dài phía sau."
+      },
+      {
+        "level": 3,
+        "fact": "Người ta đã ghi nhận Sao chổi Halley từ khoảng năm 240 TCN; lần quay gần Trái Đất gần nhất là năm 1986, và lần kế tiếp dự kiến vào khoảng năm 2061."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_thien_ga_andromeda_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Thiên hà Andromeda",
+    "name_en": "Andromeda Galaxy",
+    "image": "assets/tier2/bits/science/space/sci_spa_thien_ga_andromeda_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thiên hà Andromeda là một thiên hà xoắn ốc nằm rất xa Trái Đất."
+      },
+      {
+        "level": 2,
+        "fact": "Vì nằm trong chòm Tinh Vân trên bầu trời, người ta cũng gọi Andromeda là Thiên hà Tinh Vân."
+      },
+      {
+        "level": 3,
+        "fact": "Trong khoảng 4 đến 5 tỉ năm nữa, Andromeda sẽ tiến gần Ngân Hà và hai thiên hà có thể hợp nhất thành một thiên hà mới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_ve_sat_nhan_tao_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Vệ tinh nhân tạo",
+    "name_en": "Artificial Satellite",
+    "image": "assets/tier2/bits/science/space/sci_spa_ve_sat_nhan_tao_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vệ tinh nhân tạo là vật thể do con người chế tạo và phóng lên không gian."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiều vệ tinh quay quanh Trái Đất để chụp ảnh mặt đất, dự báo thời tiết hoặc truyền tín hiệu điện thoại, internet."
+      },
+      {
+        "level": 3,
+        "fact": "Vệ tinh phải bay đủ nhanh để không rơi xuống Trái Đất: ở độ cao khoảng 400 km, chúng quay quanh Trái Đất với tốc độ khoảng 28.000 km/giờ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_tau_khong_gian_apollo11_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Tàu vũ trụ Apollo 11",
+    "name_en": "Apollo 11 Spacecraft",
+    "image": "assets/tier2/bits/science/space/sci_spa_tau_khong_gian_apollo11_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Apollo 11 là chuyến bay vũ trụ đưa con người đầu tiên đặt chân lên Mặt Trăng."
+      },
+      {
+        "level": 2,
+        "fact": "Vào tháng 7 năm 1969, Neil Armstrong và Buzz Aldrin hạ cánh xuống Mặt Trăng trong tàu Apollo 11."
+      },
+      {
+        "level": 3,
+        "fact": "Khi bước xuống bề mặt Mặt Trăng, Neil Armstrong đã nói câu nổi tiếng: “Một bước nhỏ cho một người, một bước nhảy vĩ đại cho nhân loại.”"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_trai_khong_gian_iss_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Trạm không gian ISS",
+    "name_en": "International Space Station",
+    "image": "assets/tier2/bits/science/space/sci_spa_trai_khong_gian_iss_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trạm Không gian Quốc tế (ISS) là một trạm không gian lớn bay quanh Trái Đất."
+      },
+      {
+        "level": 2,
+        "fact": "ISS được lắp ráp từ nhiều mô-đun do các quốc gia trên thế giới cùng góp công, và luôn có phi hành gia sinh sống, làm việc trên đó."
+      },
+      {
+        "level": 3,
+        "fact": "ISS bay ở độ cao khoảng 400 km và quay một vòng quanh Trái Đất trong khoảng 90 phút."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_vang_dai_tieng_hanh_tinh_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Vành đai tiểu hành tinh",
+    "name_en": "Asteroid Belt",
+    "image": "assets/tier2/bits/science/space/sci_spa_vang_dai_tieng_hanh_tinh_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vành đai tiểu hành tinh là một vùng rộng lớn nằm giữa quỹ đạo Sao Hỏa và Sao Mộc, nơi có hàng triệu tảng đá nhỏ bay quanh Mặt Trời."
+      },
+      {
+        "level": 2,
+        "fact": "Các thiên thạch trong vành đai có kích thước rất khác nhau, từ vài mét đến hàng trăm mét."
+      },
+      {
+        "level": 3,
+        "fact": "Tổng khối lượng của cả vành đai tiểu hành tinh chỉ bằng khoảng 4% khối lượng của Mặt Trăng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_phi_hien_gia_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Phi hành gia",
+    "name_en": "Astronaut",
+    "image": "assets/tier2/bits/science/space/sci_spa_phi_hien_gia_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Phi hành gia là người được huấn luyện để thực hiện những chuyến bay vào không gian."
+      },
+      {
+        "level": 2,
+        "fact": "Trong không gian, phi hành gia sống trong môi trường không trọng lực, nên mọi thứ — kể cả họ — đều lơ lửng quanh trạm."
+      },
+      {
+        "level": 3,
+        "fact": "Ngoài không gian, phi hành gia còn tập luyện dưới nước để mô phỏng cảm giác không trọng lực và học cách sửa chữa thiết bị."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
