@@ -1,0 +1,242 @@
+[
+  {
+    "id": "nat_wea_hail_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Mưa đá lộp bộp",
+    "name_en": "Hail",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_hail_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_hail_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mưa đá gồm những viên băng tròn rơi từ mây dông xuống đất."
+      },
+      {
+        "level": 2,
+        "fact": "Trong mây dông, luồng khí nâng những giọt nước lên vùng lạnh, nơi chúng đóng băng thành các lớp."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi lần hạt băng bị luồng khí đưa lên cao, thêm nước có thể đóng băng quanh nó cho đến khi hạt rơi xuống."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_drizzle_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Mưa phùn li ti",
+    "name_en": "Drizzle",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_drizzle_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_drizzle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mưa phùn là những giọt mưa rất nhỏ rơi nhẹ từ các đám mây thấp."
+      },
+      {
+        "level": 2,
+        "fact": "Vì giọt mưa phùn nhỏ và nhẹ, mưa thường làm không khí ẩm mà ít tạo tiếng lộp bộp."
+      },
+      {
+        "level": 3,
+        "fact": "Trong lớp mây thấp, nhiều giọt nước li ti kết hợp thành giọt lớn hơn rồi rơi thành mưa phùn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_heatwave_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Đợt nắng nóng",
+    "name_en": "Heatwave",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_heatwave_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_heatwave_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đợt nắng nóng là nhiều ngày liên tiếp nóng hơn mức thường thấy ở một nơi."
+      },
+      {
+        "level": 2,
+        "fact": "Khi trời ít mây, mặt đất nhận nhiều ánh nắng vào ban ngày và nóng lên."
+      },
+      {
+        "level": 3,
+        "fact": "Đất và nhà cửa giữ nhiệt rồi tỏa dần vào buổi tối, nên đêm trong đợt nóng vẫn có thể oi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_dew_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Giọt sương buổi sớm",
+    "name_en": "Morning Dew",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_dew_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_dew_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Giọt sương buổi sớm là những hạt nước trong veo đọng trên lá và cỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Ban đêm, lá nguội đi; hơi nước trong không khí gặp lá mát và ngưng tụ thành giọt."
+      },
+      {
+        "level": 3,
+        "fact": "Khi không khí sát lá nguội đến mức không giữ được nhiều hơi nước, hơi nước biến thành giọt lỏng trên lá."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_hoarfrost_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Sương muối phủ cành",
+    "name_en": "Hoarfrost",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_hoarfrost_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_hoarfrost_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sương muối phủ cành là lớp tinh thể băng trắng li ti bám trên lá và cành cây."
+      },
+      {
+        "level": 2,
+        "fact": "Tên gọi nghe như có muối, nhưng lớp trắng ấy là băng chứ không phải muối ăn."
+      },
+      {
+        "level": 3,
+        "fact": "Nhiều tinh thể sương giá có nhánh nhỏ vì các phân tử nước xếp thành mạng băng sáu cạnh."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_aurora_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Cực quang phương Bắc",
+    "name_en": "Aurora Borealis",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_aurora_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_aurora_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cực quang phương Bắc là những dải sáng xanh và tím uốn lượn trên bầu trời đêm gần vùng cực."
+      },
+      {
+        "level": 2,
+        "fact": "Ánh sáng xuất hiện khi các hạt từ Mặt Trời chạm vào khí ở tầng cao của bầu khí quyển."
+      },
+      {
+        "level": 3,
+        "fact": "Từ trường Trái Đất dẫn nhiều hạt ấy về gần hai cực, còn oxy và nitơ tạo nên các màu khác nhau."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_solar_halo_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Quầng sáng Mặt Trời",
+    "name_en": "Solar Halo",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_solar_halo_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_solar_halo_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quầng sáng Mặt Trời là một vòng nhạt xuất hiện quanh Mặt Trời trên nền mây cao."
+      },
+      {
+        "level": 2,
+        "fact": "Tinh thể băng nhỏ trong mây cao bẻ cong ánh sáng và tạo thành quầng sáng."
+      },
+      {
+        "level": 3,
+        "fact": "Quầng sáng thường tạo thành vòng cách Mặt Trời khoảng hai mươi hai độ; không nhìn thẳng vào Mặt Trời để ngắm."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_tornado_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Lốc xoáy hình phễu",
+    "name_en": "Tornado",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_tornado_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_tornado_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lốc xoáy hình phễu là một cột không khí đang xoay, có thể nối đám mây dông với mặt đất."
+      },
+      {
+        "level": 2,
+        "fact": "Trong một số cơn dông, gió đổi hướng và tốc độ theo độ cao có thể làm không khí xoay tròn."
+      },
+      {
+        "level": 3,
+        "fact": "Phễu mây chỉ được gọi là lốc xoáy khi vùng không khí đang xoay chạm mặt đất."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_monsoon_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Gió mùa mùa hè",
+    "name_en": "Summer Monsoon",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_monsoon_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_monsoon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ở nhiều nơi, gió mùa mùa hè thổi từ biển vào đất liền và mang theo nhiều hơi ẩm."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt đất nóng lên nhanh hơn mặt biển, tạo chênh lệch áp suất khiến gió ẩm từ biển thổi vào."
+      },
+      {
+        "level": 3,
+        "fact": "Gió mùa đổi hướng theo mùa vì đất liền và đại dương nóng lên, nguội đi với tốc độ khác nhau."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_sunset_glow_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Ráng chiều đỏ rực",
+    "name_en": "Sunset Glow",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_sunset_glow_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_sunset_glow_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ráng chiều đỏ rực là những đám mây gần chân trời sáng lên màu cam và hồng lúc hoàng hôn."
+      },
+      {
+        "level": 2,
+        "fact": "Khi Mặt Trời thấp, ánh sáng đi qua quãng không khí dài hơn trước khi đến mắt ta."
+      },
+      {
+        "level": 3,
+        "fact": "Không khí tán xạ ánh sáng xanh nhiều hơn, nên sắc đỏ và cam thường nổi bật gần chân trời."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  }
+]

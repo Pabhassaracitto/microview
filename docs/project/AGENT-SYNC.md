@@ -119,13 +119,13 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/gate-demo-microview`~~ (hấp thụ PR #91) | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | ✅ đã nghiệm thu vào cổng | docs/project/audit/BAO-CAO-ANH-TIER2.md — 110 ảnh: 0 lỗi kỹ thuật, 3 ảnh CAO + cụm cờ cần re-render (đề nghị cho owner) | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/2e9bad60-microview`~~ (hấp thụ PR #98) | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | ✅ đã lên main — khôi phục từ refs/pull/98/head qua PR cổng (lần trước bị lỡ absorb) | docs/project/RELEASE-RUNBOOK.md 134 dòng + agent-logs/doc043.md | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/9e448bd1-microview`~~ (hấp thụ PR #79) | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | ✅ đã nghiệm thu vào cổng | docs/project/audit/BAO-CAO-KIEM-DUYET-170-BITS.md | 🟢 analyze+test trên nhánh thợ | — |
-| — | `BIO-052-PLANTS10` | PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) | 📬 trống — chưa ai nhận | — | — | — |
+| ~~`arena/968ef321-microview`~~ (hấp thụ PR #118) | `BIO-052-PLANTS10` | PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) | ✅ đã lên main qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + label + starter v21/380 bits | — | — | — |
 | — | `DINO-053-DINOS10` | PACK-53: Khủng long (10 bits TIER 2 — biology/dinosaurs, realm mới) | 📬 trống — chưa ai nhận | — | — | — |
 | — | `CUL-054-FOLKGAMES` | PACK-54: Trò chơi dân gian VN (10 bits TIER 2 — culture/folk_games, realm mới) | 📬 trống — chưa ai nhận | — | — | — |
-| — | `BIRD-055-BIRDS20` | PACK-55: Chim quanh ta 10→20 (10 bits TIER 2 — biology/birds) | 📬 trống — chưa ai nhận | — | — | — |
+| ~~`arena/0e189ffc-microview`~~ (hấp thụ PR #120) | `BIRD-055-BIRDS20` | PACK-55: Chim quanh ta 10→20 (10 bits TIER 2 — biology/birds) | ✅ đã lên main qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v21/380 bits | — | — | — |
 | — | `GEO-056-VNPLACES` | PACK-56: Địa danh Việt Nam (10 bits TIER 2 — geography/vietnam_places, realm mới) | 📬 trống — chưa ai nhận | — | — | — |
 | — | `TRA-057-VEHICLES20` | PACK-57: Xe cộ & giao thông 10→20 (10 bits TIER 2 — transport/vehicles) | 📬 trống — chưa ai nhận | — | — | — |
-| — | `NAT-058-WEATHER20` | PACK-58: Thời tiết & bầu trời 10→20 (10 bits TIER 2 — nature/weather) | 📬 trống — chưa ai nhận | — | — | — |
+| ~~`arena/fff8dea7-microview`~~ (hấp thụ PR #119) | `NAT-058-WEATHER20` | PACK-58: Thời tiết & bầu trời 10→20 (10 bits TIER 2 — nature/weather) | ✅ đã lên main qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v21/380 bits | — | — | — |
 | — | `CUSB-059-CUSTOMBIT` | PACK-59: Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task file mới + wire gateway) | 📬 trống — chưa ai nhận | — | — | — |
 
 ## Mã việc & quyết định nhận việc
