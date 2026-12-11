@@ -7974,5 +7974,245 @@
       }
     ],
     "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_son_tinh_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sơn Tinh – Thủy Tinh",
+    "name_en": "The Mountain Spirit and the Water Spirit",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_son_tinh_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_son_tinh_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai vị thần đứng cạnh núi xanh và làn nước xanh."
+      },
+      {
+        "level": 2,
+        "fact": "Trong truyền thuyết, Sơn Tinh và Thủy Tinh cùng đến cầu hôn công chúa Mị Nương."
+      },
+      {
+        "level": 3,
+        "fact": "Sơn Tinh đem lễ vật đến trước; hằng năm Thủy Tinh dâng nước đánh Sơn Tinh, gợi cách người xưa lý giải lũ lụt."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_mai_an_tiem_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích quả dưa hấu",
+    "name_en": "The Legend of the Watermelon",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_mai_an_tiem_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_mai_an_tiem_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mai An Tiêm ngồi cạnh quả dưa hấu xanh và miếng dưa ruột đỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Bị đưa ra đảo, Mai An Tiêm cùng gia đình trồng hạt giống và thu hoạch những quả dưa hấu."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện đề cao sự chăm chỉ và khả năng vượt khó của con người khi bắt đầu cuộc sống ở nơi xa."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_betel_areca_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích trầu cau",
+    "name_en": "The Legend of Betel and Areca",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_betel_areca_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_betel_areca_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dây trầu lá hình tim quấn quanh cây cau, bên cạnh có một tảng đá."
+      },
+      {
+        "level": 2,
+        "fact": "Truyện kể về tình nghĩa của hai anh em và người vợ, gắn với cây cau, dây trầu và tảng đá vôi."
+      },
+      {
+        "level": 3,
+        "fact": "Trầu cau trở thành hình ảnh quen thuộc trong phong tục Việt Nam, thường xuất hiện trong các dịp cưới hỏi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_thanh_giong_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Thánh Gióng đánh giặc",
+    "name_en": "Saint Giong",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_thanh_giong_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_thanh_giong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thánh Gióng cưỡi ngựa sắt, tay cầm một cây tre."
+      },
+      {
+        "level": 2,
+        "fact": "Theo truyền thuyết, cậu bé làng Gióng lớn nhanh kỳ lạ rồi cưỡi ngựa sắt đi đánh giặc."
+      },
+      {
+        "level": 3,
+        "fact": "Khi roi sắt gãy, Gióng nhổ tre tiếp tục chiến đấu; sau đó người anh hùng cưỡi ngựa bay về trời."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_star_apple_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích cây vú sữa",
+    "name_en": "The Legend of the Star Apple Tree",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_star_apple_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_star_apple_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một bạn nhỏ ôm cây có lá xanh và những quả vú sữa màu tím."
+      },
+      {
+        "level": 2,
+        "fact": "Truyện kể về cậu bé bỏ nhà đi rồi trở về tìm mẹ, gặp cây lạ có trái ngọt như dòng sữa."
+      },
+      {
+        "level": 3,
+        "fact": "Câu chuyện gợi nhớ tình yêu thương của mẹ và nhắc người con biết trân trọng gia đình."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_da_trang_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Dã Tràng xe cát biển Đông",
+    "name_en": "The Sand Crab and the Sea",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_da_trang_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_da_trang_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một chú dã tràng nhỏ bên viên cát tròn và con sóng xanh."
+      },
+      {
+        "level": 2,
+        "fact": "Trong truyện dân gian, dã tràng miệt mài xe cát bên bờ biển nhưng sóng lại cuốn cát đi."
+      },
+      {
+        "level": 3,
+        "fact": "Hình ảnh ấy đi vào câu nói “Dã Tràng xe cát biển Đông”, gợi một công việc nhọc nhằn khó thành."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_toad_heaven_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Cóc kiện Trời",
+    "name_en": "The Toad Petitions Heaven",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_toad_heaven_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_toad_heaven_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một chú cóc cầm dùi đứng cạnh chiếc trống gỗ."
+      },
+      {
+        "level": 2,
+        "fact": "Khi hạn hán kéo dài, Cóc cùng các bạn lên thiên đình xin Trời làm mưa."
+      },
+      {
+        "level": 3,
+        "fact": "Nhờ sự khôn ngoan và đồng lòng của các con vật, Trời đồng ý cho mưa xuống; truyện giải thích tiếng cóc gọi mưa theo dân gian."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_chu_dong_tu_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Chử Đồng Tử và Tiên Dung",
+    "name_en": "Chu Dong Tu and Princess Tien Dung",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_chu_dong_tu_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_chu_dong_tu_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chử Đồng Tử và công chúa Tiên Dung đứng cạnh nhau trong trang phục truyền thống."
+      },
+      {
+        "level": 2,
+        "fact": "Truyền thuyết kể về cuộc gặp gỡ bên sông và tình duyên của Chử Đồng Tử với công chúa Tiên Dung."
+      },
+      {
+        "level": 3,
+        "fact": "Hai người gắn với vùng đầm Dạ Trạch; lễ hội Chử Đồng Tử – Tiên Dung tưởng nhớ câu chuyện này."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_mosquito_tale_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con muỗi",
+    "name_en": "The Legend of the Mosquito",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_mosquito_tale_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_mosquito_tale_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một con muỗi có đôi cánh mỏng và những chiếc chân dài đậu trên lá."
+      },
+      {
+        "level": 2,
+        "fact": "Truyện dân gian kể về một người vợ được cứu sống nhờ ba giọt máu của chồng rồi sau đó hóa thành muỗi."
+      },
+      {
+        "level": 3,
+        "fact": "Người xưa dùng câu chuyện tưởng tượng này để giải thích vì sao muỗi tìm hút máu; thực tế chỉ muỗi cái của nhiều loài hút máu."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_hoan_kiem_001",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích Hồ Gươm",
+    "name_en": "The Legend of the Returned Sword",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_hoan_kiem_001.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_hoan_kiem_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một chú rùa vàng nổi lên giữa làn nước, bên cạnh là thanh gươm."
+      },
+      {
+        "level": 2,
+        "fact": "Theo truyền thuyết, Lê Lợi nhận được gươm thần để cùng nghĩa quân chống giặc."
+      },
+      {
+        "level": 3,
+        "fact": "Sau chiến thắng, nhà vua trả gươm cho Rùa Vàng trên hồ; từ đó hồ còn được gọi là Hoàn Kiếm, nghĩa là trả gươm."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
   }
 ]

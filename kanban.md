@@ -59,13 +59,13 @@
 - [x] `GEO-035-LANDMARKS` (THƯ-35) — PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) *(✅ nghiệm thu (hấp thụ PR #89) — v17)*
 - [x] `LAN-036-ALPHABET2` (THƯ-36) — PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) *(✅ nghiệm thu (hấp thụ PR #90) — chữ cái 10→20 trọn bộ, v17)*
 - [x] `SETT-037-SETTINGS` (THƯ-37) — PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) *(✅ hấp thụ PR #100 qua cổng)*
-- [ ] `SLOT-044-PERCAT` (THƯ-44) — PACK-44: Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway) *(⏳ PR #106 giữ chỗ — chờ push nội dung)*
+- [x] `SLOT-044-PERCAT` (THƯ-44) — PACK-44: Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway) *(⏳ PR #106 giữ chỗ — chờ push nội dung)* *(✅ hấp thụ PR #106 qua cổng — cổng wire rotation)*
 - [x] `VIMG-045-IMGVALID` (THƯ-45) — PACK-45: tool/validate_images.py — kiểm ảnh TIER 2 tồn tại + nền trắng ≥75% (code task — lấp điểm mù CI) *(✅ hấp thụ PR #107 qua cổng)*
-- [ ] `AUDIT-046-SUBJRATIO` (THƯ-46) — PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs)
+- [ ] `AUDIT-046-SUBJRATIO` (THƯ-46) — PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) *(⏳ thợ khai báo chat 2026-12-11 — nhánh chưa push, chờ PR 2 phiên)*
 - [x] `SCI-047-CONCEPTS20` (THƯ-47) — PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts) *(✅ hấp thụ PR #108 qua cổng)*
 - [x] `MATH-048-NUMBERS20` (THƯ-48) — PACK-48: Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) *(✅ hấp thụ PR #111 qua cổng)*
 - [x] `ANAT-049-BODYPARTS20` (THƯ-49) — PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) *(✅ hấp thụ PR #112 qua cổng)*
-- [ ] `LIT-050-VNFAIRY20` (THƯ-50) — PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales)
+- [x] `LIT-050-VNFAIRY20` (THƯ-50) — PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(✅ hấp thụ PR #115 qua cổng — synth 10 MP3 + starter v20)*
 - [x] `INTE-051-EDITLEVELS` (THƯ-51) — PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway) *(✅ hấp thụ PR #109 qua cổng)*
 - [x] `STAT-038-STATS` (THƯ-38) — PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) *(✅ hấp thụ PR #95 — wire StatsPanel vào Home)*
 - [x] `APPI-039-APPICON` (THƯ-39) — PACK-39: Icon app MicroView (code task — asset icon + wire gateway) *(✅ hấp thụ PR #96)*

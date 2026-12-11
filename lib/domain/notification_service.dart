@@ -1,6 +1,8 @@
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
+import 'package:microview/domain/reminder_per_category_service.dart'
+    show CategoryReminderSlot;
 import 'package:microview/domain/reminder_slot_helper.dart';
 import 'package:timezone/data/latest.dart' as tz;
 import 'package:timezone/timezone.dart' as tz;
@@ -18,6 +20,10 @@ class NotificationService {
       FlutterLocalNotificationsPlugin();
   static bool _ready = false;
 
+  /// PACK-44 — CẦN GATEWAY: hook xác nhận hiển thị (b) — main glue gán hàm
+  /// này; plugin gọi khi user BẤM thông báo có payload `cat:<categoryId>`.
+  static void Function(String categoryId)? onReminderConfirmed;
+
   static Future<void> initialize() async {
     tz.initializeTimeZones();
 
@@ -26,8 +32,17 @@ class NotificationService {
     try {
       const androidInit = AndroidInitializationSettings('@mipmap/ic_launcher');
       const iosInit = DarwinInitializationSettings();
-      await _plugin
-          .initialize(const InitializationSettings(android: androidInit, iOS: iosInit));
+      await _plugin.initialize(
+        const InitializationSettings(android: androidInit, iOS: iosInit),
+        // PACK-44: payload `cat:<categoryId>` — xác nhận hiển thị khi user bấm.
+        onDidReceiveNotificationResponse: (response) {
+          final payload = response.payload;
+          if (payload != null && payload.startsWith('cat:')) {
+            final categoryId = payload.substring(4);
+            if (categoryId.isNotEmpty) onReminderConfirmed?.call(categoryId);
+          }
+        },
+      );
 
       // Android 13+ cần xin quyền hiển thị thông báo.
       await _plugin
@@ -103,6 +118,74 @@ class NotificationService {
       }
     } catch (e) {
       debugPrint('scheduleRemindersPerCategory lỗi (không chặn): $e');
+    }
+  }
+
+  /// PACK-44 — CẦN GATEWAY: đặt lịch LUÂN CHUYỂN per-category cho các ngày
+  /// cụ thể (one-shot, KHÔNG lặp hằng ngày — mỗi ngày một vòng quay mới).
+  /// Caller ([ReminderRotationCoordinator]) đặt lại HÔM NAY + NGÀY MAI mỗi
+  /// lần mở app / đổi cấu hình. Slot đã qua trong cùng ngày bị bỏ.
+  static Future<void> schedulePerCategoryDay(
+    List<CategoryReminderSlot> plan, {
+    Map<String, String> categoryLabels = const {},
+    DateTime? now,
+  }) async {
+    if (kIsWeb || !_ready) return;
+    final base = now ?? DateTime.now();
+    final today = DateTime(base.year, base.month, base.day);
+    try {
+      await _plugin.cancelAll();
+      // Nhóm theo ngày để ID ổn định theo (categoryId, dayOffset, vị trí).
+      final byDay = <int, List<CategoryReminderSlot>>{};
+      for (final slot in plan) {
+        final offset = slot.at.difference(today).inDays;
+        if (offset < 0 || offset > 3) continue;
+        byDay.putIfAbsent(offset, () => []).add(slot);
+      }
+      for (final entry in byDay.entries) {
+        final slots = entry.value
+          ..sort((a, b) => a.at.compareTo(b.at));
+        for (var i = 0; i < slots.length; i++) {
+          final slot = slots[i];
+          final at = tz.TZDateTime(
+            tz.local,
+            slot.at.year,
+            slot.at.month,
+            slot.at.day,
+            slot.at.hour,
+          );
+          if (!at.isAfter(tz.TZDateTime.now(tz.local))) continue;
+          final label = categoryLabels[slot.categoryId] ?? slot.categoryId;
+          await _plugin.zonedSchedule(
+            reminderNotificationId(
+                slot.categoryId, entry.key * kReminderSlotsPerDay + i),
+            reminderTitle(label),
+            reminderBody(
+              categoryLabel: label,
+              slotIndex: i,
+              totalSlots: slots.length,
+            ),
+            at,
+            const NotificationDetails(
+              android: AndroidNotificationDetails(
+                'session_reminders',
+                'Nhắc buổi học',
+                channelDescription:
+                    'Nhắc buổi học/ngày theo phương pháp Doman',
+                importance: Importance.high,
+                priority: Priority.high,
+              ),
+              iOS: DarwinNotificationDetails(),
+            ),
+            payload: 'cat:${slot.categoryId}',
+            uiLocalNotificationDateInterpretation:
+                UILocalNotificationDateInterpretation.absoluteTime,
+            androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+          );
+        }
+      }
+    } catch (e) {
+      debugPrint('schedulePerCategoryDay lỗi (không chặn): $e');
     }
   }
 

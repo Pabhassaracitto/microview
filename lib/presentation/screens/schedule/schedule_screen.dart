@@ -1,8 +1,11 @@
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hive/hive.dart';
+import 'package:microview/core/database/hive_setup.dart';
 import 'package:microview/core/providers/repository_providers.dart';
 import 'package:microview/domain/notification_service.dart';
+import 'package:microview/domain/reminder_rotation_coordinator.dart';
 import 'package:microview/domain/reminder_slot_helper.dart';
 import 'package:microview/domain/tts_service.dart';
 import 'package:microview/presentation/screens/home/category_labels.dart';
@@ -42,10 +45,13 @@ class _ScheduleScreenState extends ConsumerState<ScheduleScreen> {
     await profileRepo.setRemindersEnabled(_enabled);
     await profileRepo.setReminderSlotsByCategory(_slotsByCategory);
     if (_enabled) {
-      await NotificationService.scheduleRemindersPerCategory(
-        _slotsByCategory,
-        categoryLabels: _labels,
-      );
+      // PACK-44 (gateway wire): giờ đổi → đặt lại nhắc LUÂN CHUYỂN
+      // per-category (one-shot hôm nay + ngày mai), không dùng lặp cũ.
+      await ReminderRotationCoordinator(
+        profileRepo,
+        ref.read(bitRepositoryProvider),
+        Hive.box<dynamic>(HiveSetup.settingsBox),
+      ).reschedule();
     } else {
       await NotificationService.cancelAllReminders();
     }
@@ -53,10 +59,6 @@ class _ScheduleScreenState extends ConsumerState<ScheduleScreen> {
     if (mounted) setState(() {});
   }
 
-  Map<String, String> get _labels => {
-        for (final id in _slotsByCategory.keys)
-          id: kCategoryLabels[id] ?? id,
-      };
 
   Future<void> _pickSlot(String categoryId, int index) async {
     final slots = _slotsByCategory[categoryId];
