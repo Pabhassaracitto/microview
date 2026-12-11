@@ -130,10 +130,10 @@ void main() {
       expect(find.text('Chưa có hồ sơ nào cho bé'), findsNothing);
       expect(find.text('Minh Anh'), findsOneWidget);
       expect(find.textContaining('0 Bits đã học'), findsOneWidget);
-      expect(find.text('🌱 0'), findsOneWidget);
-      expect(find.text('📖 0'), findsOneWidget);
-      expect(find.text('🎓 0'), findsOneWidget);
-      expect(find.text('✅ 0'), findsOneWidget);
+      expect(find.text('🌱 0'), findsWidgets); // StatsPanel (PACK-38) cũng hiện chip phase
+      expect(find.text('📖 0'), findsWidgets); // StatsPanel (PACK-38) cũng hiện chip phase
+      expect(find.text('🎓 0'), findsWidgets); // StatsPanel (PACK-38) cũng hiện chip phase
+      expect(find.text('✅ 0'), findsWidgets); // StatsPanel (PACK-38) cũng hiện chip phase
       expect(find.text('✅ Đã học: 0/3 buổi'), findsOneWidget);
     });
 
