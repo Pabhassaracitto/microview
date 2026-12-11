@@ -1,7 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:microview/data/models/bit.dart';
 import 'package:microview/domain/session_engine.dart';
+import 'package:microview/domain/tier2_prefetch_service.dart';
 import 'widgets/bit_card_widget.dart';
 import 'widgets/celebration_overlay.dart';
 
@@ -94,6 +97,20 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
   @override
   Widget build(BuildContext context) {
     final session = ref.watch(sessionEngineProvider);
+
+    // PACK-25 — CẦN GATEWAY: prefetch TIER 2 ngầm sau session (nuốt lỗi im
+    // lặng, không đụng UI — service tự lọc path TIER 2 + cache hit bỏ qua).
+    ref.listen<SessionProgress>(sessionEngineProvider, (prev, next) {
+      if (next.state == SessionState.completed) {
+        unawaited(Tier2PrefetchService().prefetch(
+          ref
+              .read(sessionEngineProvider.notifier)
+              .sessionBits
+              .map((b) => b.image)
+              .toList(),
+        ));
+      }
+    });
 
     return Scaffold(
       backgroundColor: Colors.white,

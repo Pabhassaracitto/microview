@@ -32,6 +32,10 @@ class HomeScreen extends ConsumerWidget {
           IconButton(
               onPressed: () => Navigator.pushNamed(context, '/intelligence'),
               icon: const Icon(Icons.school, color: Color(0xFF4CAF50))),
+          // PACK-24 — CẦN GATEWAY: nút vào Problem Solving Mode.
+          IconButton(
+              onPressed: () => Navigator.pushNamed(context, '/problem-solving'),
+              icon: const Icon(Icons.extension, color: Color(0xFF4CAF50))),
           IconButton(
               onPressed: () {
                 ref.read(homeProvider.notifier).refresh();
