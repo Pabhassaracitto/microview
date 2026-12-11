@@ -2,7 +2,7 @@ EM NHẬN NAT-058-WEATHER20 — nhánh arena/fff8dea7-microview
 
 # NAT-058-WEATHER20 — PACK-58: Thời tiết & bầu trời 10→20
 
-- Trạng thái: ⏳ nội dung hoàn tất, chờ CI cho head cuối của PR [#119](https://github.com/Pabhassaracitto/microview/pull/119).
+- Trạng thái: ✅ nội dung pack + ảnh hoàn tất; CI `analyze` và `test` xanh trên commit `83954b5` (run [48849080457](https://github.com/Pabhassaracitto/microview/actions/runs/48849080457)); PR [#119](https://github.com/Pabhassaracitto/microview/pull/119) chờ cổng nghiệm thu.
 - Kiểm nhận THƯ-58: MAILBOX từ `main` còn 📬; `gh pr list --state open --search 'NAT-058-WEATHER20'` rỗng và `git log --all --grep='NAT-058-WEATHER20'` rỗng trước khai báo. PR khai báo sớm #119 đã được mở vào `arena/f249f525-microview`.
 - 10 bit weather cũ được giữ nguyên: Mưa rào, Tuyết trắng, Sấm và chớp, Đám mây, Gió, Sương mù, Cơn bão, Nhật thực, Sao băng, Dải Ngân Hà.
 
@@ -18,7 +18,7 @@ EM NHẬN NAT-058-WEATHER20 — nhánh arena/fff8dea7-microview
 | `nat_wea_dew_001` | Giọt sương buổi sớm | 79.4% |
 | `nat_wea_hoarfrost_001` | Sương muối phủ cành | 85.8% |
 | `nat_wea_aurora_001` | Cực quang phương Bắc | 90.3% |
-| `nat_wea_solar_halo_001` | Quầng sáng Mặt Trời | 90.0% |
+| `nat_wea_solar_halo_001` | Quầng sáng Mặt Trời | 89.99% |
 | `nat_wea_tornado_001` | Lốc xoáy hình phễu | 88.5% |
 | `nat_wea_monsoon_001` | Gió mùa mùa hè | 86.2% |
 | `nat_wea_sunset_glow_001` | Ráng chiều đỏ rực | 89.1% |
