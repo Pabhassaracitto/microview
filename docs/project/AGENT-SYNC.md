@@ -108,7 +108,7 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | — | `VIMG-045-IMGVALID` | PACK-45: tool/validate_images.py — kiểm ảnh TIER 2 tồn tại + nền trắng ≥75% (code task — lấp điểm mù CI) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
 | — | `AUDIT-046-SUBJRATIO` | PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
 | — | `SCI-047-CONCEPTS20` | PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
-| — | `MATH-048-NUMBERS20` | PACK-48: Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
+| — | `MATH-048-NUMBERS20` | PACK-48: Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | 🔨 giữ chỗ — arena/f54edaf0-microview (MV-NHẬN 2026-12-11) | — | — | — |
 | — | `ANAT-049-BODYPARTS20` | PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
 | — | `LIT-050-VNFAIRY20` | PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
 | — | `INTE-051-EDITLEVELS` | PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
