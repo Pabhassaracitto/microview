@@ -127,7 +127,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-35 | `GEO-035-LANDMARKS` | PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) | ✅ ĐÃ ĐÓNG (hấp thụ PR #89) |
 | THƯ-36 | `LAN-036-ALPHABET2` | PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | ✅ ĐÃ ĐÓNG (hấp thụ PR #90) |
 | THƯ-37 | `SETT-037-SETTINGS` | PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) | 📬 CHỜ NHẬN |
-| THƯ-38 | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | ⏳ CHỜ CỔNG (PR #95) — CI test pending; cổng hấp thụ khi xanh |
+| THƯ-38 | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | 🔴 CẦN FIX (PR #95) — CI test đỏ 3/13 test mới (run 48736552808: 91 pass/3 fail/2 skip); cổng đã rerun xác minh + nhắn PR kèm nghi vấn root cause; wire Home do cổng làm khi xanh |
 | THƯ-39 | `APPI-039-APPICON` | PACK-39: Icon app MicroView (code task — asset icon + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #96 — icon 1024², foreground 66%) |
 | THƯ-40 | `EXPO-040-BACKUP` | PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #94) |
 | THƯ-41 | `DOC-041-DATAGUIDE` | PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #97) |

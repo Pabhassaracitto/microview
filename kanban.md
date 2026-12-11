@@ -59,7 +59,7 @@
 - [x] `GEO-035-LANDMARKS` (THƯ-35) — PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) *(✅ nghiệm thu (hấp thụ PR #89) — v17)*
 - [x] `LAN-036-ALPHABET2` (THƯ-36) — PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) *(✅ nghiệm thu (hấp thụ PR #90) — chữ cái 10→20 trọn bộ, v17)*
 - [ ] `SETT-037-SETTINGS` (THƯ-37) — PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway)
-- [ ] `STAT-038-STATS` (THƯ-38) — PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) *(⏳ CHỜ CỔNG — PR #95 CI test pending)*
+- [ ] `STAT-038-STATS` (THƯ-38) — PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) *(🔴 CẦN FIX — PR #95 CI test đỏ 3/13 test mới, chờ thợ fix)*
 - [x] `APPI-039-APPICON` (THƯ-39) — PACK-39: Icon app MicroView (code task — asset icon + wire gateway) *(✅ hấp thụ PR #96)*
 - [x] `EXPO-040-BACKUP` (THƯ-40) — PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) *(✅ hấp thụ PR #94)*
 - [x] `DOC-041-DATAGUIDE` (THƯ-41) — PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) *(✅ hấp thụ PR #97)*
