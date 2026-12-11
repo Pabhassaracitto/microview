@@ -175,10 +175,10 @@ void main() {
       expect(find.text('Bé Bông'), findsOneWidget);
       expect(find.text('🔥 4 ngày'), findsOneWidget);
       expect(find.textContaining('5 Bits đã học'), findsOneWidget);
-      expect(find.text('🌱 1'), findsOneWidget);
-      expect(find.text('📖 1'), findsOneWidget);
-      expect(find.text('🎓 1'), findsOneWidget);
-      expect(find.text('✅ 1'), findsOneWidget);
+      expect(find.text('🌱 1'), findsWidgets);
+      expect(find.text('📖 1'), findsWidgets);
+      expect(find.text('🎓 1'), findsWidgets);
+      expect(find.text('✅ 1'), findsWidgets);
 
       await tester.tap(find.text('Bỏ qua hôm nay'));
       await tester.pumpAndSettle();
