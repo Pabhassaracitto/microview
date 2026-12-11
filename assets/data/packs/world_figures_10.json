@@ -1,0 +1,242 @@
+[
+  {
+    "id": "his_wfig_einstein_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Albert Einstein",
+    "name_en": "Albert Einstein",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_einstein_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Albert Einstein là nhà vật lý nổi tiếng với những nghiên cứu về ánh sáng, không gian và thời gian."
+      },
+      {
+        "level": 2,
+        "fact": "Thuyết tương đối của ông giúp các nhà khoa học hiểu mối liên hệ giữa không gian, thời gian và chuyển động."
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1921, ông nhận Giải Nobel Vật lý nhờ công trình giải thích hiệu ứng quang điện."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_mariecurie_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Marie Curie",
+    "name_en": "Marie Curie",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_mariecurie_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Marie Curie là nhà khoa học người Ba Lan–Pháp, nổi tiếng với nghiên cứu về phóng xạ."
+      },
+      {
+        "level": 2,
+        "fact": "Bà cùng Pierre Curie phát hiện hai nguyên tố hóa học là poloni và radi."
+      },
+      {
+        "level": 3,
+        "fact": "Bà nhận Giải Nobel Vật lý năm 1903 và Giải Nobel Hóa học năm 1911."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_isaacnewton_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Isaac Newton",
+    "name_en": "Isaac Newton",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_isaacnewton_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Isaac Newton là nhà toán học và vật lý học người Anh."
+      },
+      {
+        "level": 2,
+        "fact": "Ba định luật chuyển động của ông giúp giải thích cách lực làm thay đổi chuyển động của vật."
+      },
+      {
+        "level": 3,
+        "fact": "Trong cuốn Principia xuất bản năm 1687, ông mô tả định luật vạn vật hấp dẫn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_thomasedison_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Thomas Edison",
+    "name_en": "Thomas Edison",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_thomasedison_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thomas Edison là nhà phát minh người Mỹ, làm việc với nhiều thiết bị điện và âm thanh."
+      },
+      {
+        "level": 2,
+        "fact": "Ông cải tiến đèn sợi đốt để bóng đèn có thể thắp sáng lâu và được dùng rộng rãi hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1877, ông chế tạo máy hát, thiết bị có thể ghi lại rồi phát lại âm thanh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_leonardodavinci_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Leonardo da Vinci",
+    "name_en": "Leonardo da Vinci",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_leonardodavinci_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Leonardo da Vinci là họa sĩ và nhà sáng tạo người Ý sống vào thời Phục Hưng."
+      },
+      {
+        "level": 2,
+        "fact": "Ông vẽ bức Mona Lisa, nổi tiếng với nụ cười bí ẩn."
+      },
+      {
+        "level": 3,
+        "fact": "Trong sổ tay, ông ghi lại các bản vẽ về cơ thể người, máy móc và những ý tưởng bay."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_mozart_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Wolfgang Amadeus Mozart",
+    "name_en": "Wolfgang Amadeus Mozart",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_mozart_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Wolfgang Amadeus Mozart là nhà soạn nhạc người Áo, sáng tác nhạc từ khi còn nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Ông viết nhiều bản nhạc cho đàn piano, dàn nhạc và sân khấu opera."
+      },
+      {
+        "level": 3,
+        "fact": "Mozart để lại hơn 600 tác phẩm âm nhạc, trong đó có vở opera Cây sáo thần."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_beethoven_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Ludwig van Beethoven",
+    "name_en": "Ludwig van Beethoven",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_beethoven_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ludwig van Beethoven là nhà soạn nhạc người Đức, sáng tác nhiều bản giao hưởng."
+      },
+      {
+        "level": 2,
+        "fact": "Dù thính lực yếu dần, ông vẫn tiếp tục viết nên nhiều tác phẩm âm nhạc."
+      },
+      {
+        "level": 3,
+        "fact": "Bản Giao hưởng số 9 của ông kết thúc bằng phần hợp xướng nổi tiếng Ode to Joy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_pasteur_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Louis Pasteur",
+    "name_en": "Louis Pasteur",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_pasteur_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Louis Pasteur là nhà khoa học người Pháp, nghiên cứu các vi sinh vật rất nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Ông chỉ ra vai trò của vi sinh vật trong quá trình lên men và sự lây lan của một số bệnh."
+      },
+      {
+        "level": 3,
+        "fact": "Ông góp phần phát triển vắc-xin phòng bệnh than và bệnh dại."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_janegoodall_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Jane Goodall",
+    "name_en": "Jane Goodall",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_janegoodall_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Jane Goodall là nhà khoa học người Anh, dành nhiều năm tìm hiểu tinh tinh."
+      },
+      {
+        "level": 2,
+        "fact": "Tại Tanzania, bà quan sát tinh tinh dùng cành cây để lấy mối khỏi tổ."
+      },
+      {
+        "level": 3,
+        "fact": "Bà thành lập Viện Jane Goodall để bảo vệ tinh tinh và môi trường sống của chúng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_florencenightingale_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Florence Nightingale",
+    "name_en": "Florence Nightingale",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_florencenightingale_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Florence Nightingale là y tá người Anh, chăm sóc thương binh trong Chiến tranh Krym."
+      },
+      {
+        "level": 2,
+        "fact": "Bà cải thiện vệ sinh và cách chăm sóc trong bệnh viện quân đội để người bệnh được an toàn hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1860, bà mở trường đào tạo y tá tại Bệnh viện St Thomas ở London."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
