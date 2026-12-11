@@ -126,7 +126,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-34 | `BIO-034-REPTILES` | PACK-34: Bò sát (10 bits TIER 2 — biology/reptiles) | ✅ ĐÃ ĐÓNG (hấp thụ PR #88) |
 | THƯ-35 | `GEO-035-LANDMARKS` | PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) | ✅ ĐÃ ĐÓNG (hấp thụ PR #89) |
 | THƯ-36 | `LAN-036-ALPHABET2` | PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | ✅ ĐÃ ĐÓNG (hấp thụ PR #90) |
-| THƯ-37 | `SETT-037-SETTINGS` | PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) | 🔴 CẦN FIX (PR #100) — CI test đỏ 1 test (88 pass/1 fail/2 skip, run 48741219005); cổng đã nhắn PR kèm hòm thư |
+| THƯ-37 | `SETT-037-SETTINGS` | PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #100 qua cổng — thợ fix 1 test đỏ, CI xanh; cổng wire route /settings + nút home) |
 | THƯ-38 | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #95 head 81c530c1 — thợ fix race Hive, CI xanh; cổng wire StatsPanel vào HomeScreen) |
 | THƯ-39 | `APPI-039-APPICON` | PACK-39: Icon app MicroView (code task — asset icon + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #96 — icon 1024², foreground 66%) |
 | THƯ-40 | `EXPO-040-BACKUP` | PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #94) |
@@ -134,13 +134,13 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-42 | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #91 — báo cáo audit 110 ảnh) |
 | THƯ-43 | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | ✅ ĐÃ ĐÓNG (khôi phục từ refs/pull/98/head qua PR cổng — PR #98 đóng trước đó, nội dung giờ mới lên main) |
 | THƯ-44 | `SLOT-044-PERCAT` | PACK-44: Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway) | ⏳ ĐANG LÀM — arena/bd984c67-microview giữ chỗ qua PR #106 (khai báo 2026-12-11, phải push nội dung trong 2 phiên) |
-| THƯ-45 | `VIMG-045-IMGVALID` | PACK-45: tool/validate_images.py — kiểm ảnh TIER 2 tồn tại + nền trắng ≥75% (code task — lấp điểm mù CI) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
+| THƯ-45 | `VIMG-045-IMGVALID` | PACK-45: tool/validate_images.py — kiểm ảnh TIER 2 tồn tại + nền trắng ≥75% (code task — lấp điểm mù CI) | ✅ ĐÃ ĐÓNG (hấp thụ PR #107 qua cổng — tool + self-test 9 ca; cổng thêm bước CI validate_images) |
 | THƯ-46 | `AUDIT-046-SUBJRATIO` | PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
-| THƯ-47 | `SCI-047-CONCEPTS20` | PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
-| THƯ-48 | `MATH-048-NUMBERS20` | PACK-48: Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
-| THƯ-49 | `ANAT-049-BODYPARTS20` | PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
+| THƯ-47 | `SCI-047-CONCEPTS20` | PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #108 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + hợp nhất starter v19) |
+| THƯ-48 | `MATH-048-NUMBERS20` | PACK-48: Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | ✅ ĐÃ ĐÓNG (hấp thụ PR #111 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + hợp nhất starter v19) |
+| THƯ-49 | `ANAT-049-BODYPARTS20` | PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #112 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + hợp nhất starter v19) |
 | THƯ-50 | `LIT-050-VNFAIRY20` | PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
-| THƯ-51 | `INTE-051-EDITLEVELS` | PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
+| THƯ-51 | `INTE-051-EDITLEVELS` | PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #109 qua cổng — service + sheet + test; cổng chèn nút ✏️ vào IntelligenceScreen) |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).

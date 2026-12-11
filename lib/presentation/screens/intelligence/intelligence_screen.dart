@@ -6,6 +6,7 @@ import 'package:microview/data/repositories/bit_repository.dart';
 import 'package:microview/data/repositories/progress_repository.dart';
 import 'package:microview/presentation/screens/home/category_labels.dart';
 import 'package:microview/presentation/screens/home/home_provider.dart';
+import 'package:microview/presentation/screens/intelligence/intelligence_edit_sheet.dart';
 
 /// Intelligence Program View (AC-24, PRD 6.2): parent xem tiến độ Level
 /// Intelligence từng Bit — Level hiện tại (unlock) / 10 + số facts.
@@ -129,6 +130,21 @@ class IntelligenceScreen extends ConsumerWidget {
                                 color: level > 1
                                     ? const Color(0xFF4CAF50)
                                     : Colors.grey)),
+                        // PACK-51 — CẦN GATEWAY: sửa nội dung Intelligence
+                        // levels (AC-25) — mở IntelligenceEditSheet của bit.
+                        IconButton(
+                          visualDensity: VisualDensity.compact,
+                          constraints:
+                              const BoxConstraints(minWidth: 32, minHeight: 32),
+                          padding: EdgeInsets.zero,
+                          icon: const Icon(Icons.edit,
+                              size: 16, color: Color(0xFF4CAF50)),
+                          onPressed: () => showModalBottomSheet(
+                            context: context,
+                            isScrollControlled: true,
+                            builder: (_) => IntelligenceEditSheet(bit: bit),
+                          ),
+                        ),
                       ],
                     ),
                     const SizedBox(height: 4),

@@ -36,6 +36,10 @@ class HomeScreen extends ConsumerWidget {
           IconButton(
               onPressed: () => Navigator.pushNamed(context, '/problem-solving'),
               icon: const Icon(Icons.extension, color: Color(0xFF4CAF50))),
+          // PACK-37 — CẦN GATEWAY: nút Cài đặt phụ huynh.
+          IconButton(
+              onPressed: () => Navigator.pushNamed(context, '/settings'),
+              icon: const Icon(Icons.settings, color: Color(0xFF4CAF50))),
           IconButton(
               onPressed: () {
                 ref.read(homeProvider.notifier).refresh();
