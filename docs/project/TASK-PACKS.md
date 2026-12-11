@@ -1,5 +1,9 @@
 # TASK-PACKS — Prompt điều phối sẵn cho agent phụ
 
+> Địa chỉ gọn: **MV<NN>** = THƯ-<NN> (MV = Micro View).
+> Xem/nhận thư: `python3 tool/mv_thu.py MV37` · `python3 tool/mv_thu.py MV-NHẬN --nhanh arena/<id>-microview`.
+> PR đã mở (⏳/🔴) = tự do nhận thư kế trên NHÁNH MỚI — chi tiết ở `docs/project/MAILBOX.md`.
+
 > **Cách dùng cho owner — 2 cách:**
 > (1) Truyền thống: mở session Arena agent mới (mỗi session tự có nhánh
 > riêng), dán đúng một PACK bên dưới vào tin nhắn đầu tiên.

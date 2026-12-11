@@ -37,11 +37,11 @@
 - [x] `NAT-018-WEATHER` (THƯ-18) — PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) *(✅ nghiệm thu (hấp thụ PR #70) — realm 🌦️ mới, v16)*
 - [x] `FOOD-019-FRUITSVN` (THƯ-19) — PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) *(✅ nghiệm thu (hấp thụ PR #67) — realm 🍎 mới, v16)*
 - [x] `JOB-020-PROFESSIONS` (THƯ-20) — PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) *(✅ nghiệm thu (hấp thụ PR #68) — realm 🧑‍🍳 mới, v16)*
-- [ ] `HOM-021-HOUSEHOLD` (THƯ-21) — PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) *(🟡 thợ giữ chỗ — PR #74 đỏ guard [6] khai báo lệch nhánh, chờ rebase lên main)*
+- [ ] `HOM-021-HOUSEHOLD` (THƯ-21) — PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) *(🔴 CẦN FIX — PR #74 guard [6] lệch nhánh, chờ rebase lên main)*
 - [x] `BIRD-022-BIRDS20` (THƯ-22) — PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) *(✅ nghiệm thu (hấp thụ PR #76) — category birds, v16)*
 - [x] `VALID-023-PACKCHECK` (THƯ-23) — PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) *(🟡 thợ giữ chỗ — PR #71)* *(✅ nghiệm thu (hấp thụ PR #71) — tool PASS 290 bits)*
-- [ ] `PST-024-PROBLEMSOLVING` (THƯ-24) — PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) *(🟡 thợ giữ chỗ — PR #73 đỏ guard [6] khai báo lệch nhánh, chờ rebase lên main)*
-- [ ] `PREF-025-PREFETCH` (THƯ-25) — PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) *(🟡 thợ giữ chỗ — PR #77 đỏ guard [6] khai báo lệch nhánh, chờ rebase lên main)*
+- [ ] `PST-024-PROBLEMSOLVING` (THƯ-24) — PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) *(🔴 CẦN FIX — PR #73 guard [6] lệch nhánh, chờ rebase lên main)*
+- [ ] `PREF-025-PREFETCH` (THƯ-25) — PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) *(🔴 CẦN FIX — PR #77 guard [6] lệch nhánh, chờ rebase lên main)*
 - [x] `WTST-026-WIDGETTESTS` (THƯ-26) — PACK-26: Widget test 3 màn chính (test-only) *(🟡 thợ giữ chỗ — PR #80)* *(✅ nghiệm thu (hấp thụ PR #80))*
 - [x] `DOC-027-INSTALLGUIDE` (THƯ-27) — PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) *(✅ nghiệm thu (hấp thụ PR #78) — HUONG-DAN-CAI-DAT-APK.md)*
 - [x] `QA-028-CHECKLIST` (THƯ-28) — PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) *(✅ nghiệm thu (hấp thụ PR #83))*
@@ -59,7 +59,7 @@
 - [x] `GEO-035-LANDMARKS` (THƯ-35) — PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) *(✅ nghiệm thu (hấp thụ PR #89) — v17)*
 - [x] `LAN-036-ALPHABET2` (THƯ-36) — PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) *(✅ nghiệm thu (hấp thụ PR #90) — chữ cái 10→20 trọn bộ, v17)*
 - [ ] `SETT-037-SETTINGS` (THƯ-37) — PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway)
-- [ ] `STAT-038-STATS` (THƯ-38) — PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) *(🟡 thợ giữ chỗ — PR #95 CI test pending)*
+- [ ] `STAT-038-STATS` (THƯ-38) — PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) *(⏳ CHỜ CỔNG — PR #95 CI test pending)*
 - [x] `APPI-039-APPICON` (THƯ-39) — PACK-39: Icon app MicroView (code task — asset icon + wire gateway) *(✅ hấp thụ PR #96)*
 - [x] `EXPO-040-BACKUP` (THƯ-40) — PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) *(✅ hấp thụ PR #94)*
 - [x] `DOC-041-DATAGUIDE` (THƯ-41) — PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) *(✅ hấp thụ PR #97)*
