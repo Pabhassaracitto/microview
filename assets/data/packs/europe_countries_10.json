@@ -1,0 +1,242 @@
+[
+  {
+    "id": "geo_eur_france_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Pháp",
+    "name_en": "France",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_france_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Pháp nằm ở Tây Âu và thủ đô của nước này là Paris."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Pháp có ba dải màu xanh lam, trắng và đỏ đặt dọc."
+      },
+      {
+        "level": 3,
+        "fact": "Tháp Eiffel ở Paris được xây cho Hội chợ Thế giới năm 1889 và từng là công trình cao nhất thế giới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_germany_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Đức",
+    "name_en": "Germany",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_germany_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đức nằm ở Trung Âu và thủ đô là Berlin."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Đức có ba dải màu đen, đỏ và vàng đặt ngang."
+      },
+      {
+        "level": 3,
+        "fact": "Nước Đức có 16 bang liên bang, mỗi bang có chính quyền và thủ phủ riêng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_italy_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Ý",
+    "name_en": "Italy",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_italy_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ý nằm ở Nam Âu, trên một bán đảo có hình dáng giống chiếc ủng."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Ý có ba dải màu xanh lá, trắng và đỏ đặt dọc."
+      },
+      {
+        "level": 3,
+        "fact": "Thành phố Rome của Ý có một quốc gia nhỏ nằm trọn bên trong: Thành Vatican."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_spain_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Tây Ban Nha",
+    "name_en": "Spain",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_spain_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tây Ban Nha nằm ở Tây Nam châu Âu và thủ đô là Madrid."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Tây Ban Nha có hai dải đỏ bao quanh một dải vàng rộng hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Tây Ban Nha có quần đảo Canary ở Đại Tây Dương, ngoài khơi tây bắc châu Phi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_netherlands_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Hà Lan",
+    "name_en": "Netherlands",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_netherlands_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hà Lan nằm ở Tây Âu và thủ đô là Amsterdam."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Hà Lan có ba dải ngang màu đỏ, trắng và xanh lam."
+      },
+      {
+        "level": 3,
+        "fact": "Một phần lớn đất liền Hà Lan nằm thấp, và nhiều vùng được bảo vệ khỏi nước bằng đê cùng công trình kiểm soát nước."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_united_kingdom_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Vương quốc Anh",
+    "name_en": "United Kingdom",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_united_kingdom_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vương quốc Anh nằm ở phía tây bắc châu Âu, gồm đảo Great Britain, phần đông bắc đảo Ireland và nhiều đảo nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Union Jack kết hợp các hình chữ thập của thánh George, thánh Andrew và thánh Patrick."
+      },
+      {
+        "level": 3,
+        "fact": "Vương quốc Anh gồm bốn xứ: England, Scotland, Wales và Northern Ireland."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_switzerland_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Thụy Sĩ",
+    "name_en": "Switzerland",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_switzerland_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thụy Sĩ là quốc gia không giáp biển ở Trung Âu và thủ đô liên bang là Bern."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Thụy Sĩ có hình chữ thập trắng trên nền đỏ và thường có dạng hình vuông."
+      },
+      {
+        "level": 3,
+        "fact": "Thụy Sĩ có bốn ngôn ngữ quốc gia: tiếng Đức, tiếng Pháp, tiếng Ý và tiếng Romansh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_greece_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Hy Lạp",
+    "name_en": "Greece",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_greece_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hy Lạp nằm ở đông nam châu Âu và thủ đô là Athens."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Hy Lạp có các sọc xanh lam và trắng cùng một chữ thập trắng ở góc trên bên trái."
+      },
+      {
+        "level": 3,
+        "fact": "Hy Lạp có hàng nghìn hòn đảo, nhưng chỉ một phần trong số đó có người sinh sống."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_portugal_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Bồ Đào Nha",
+    "name_en": "Portugal",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_portugal_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bồ Đào Nha nằm ở phía tây bán đảo Iberia và thủ đô là Lisbon."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Bồ Đào Nha có hai mảng xanh lá và đỏ, với quốc huy ở gần đường phân chia."
+      },
+      {
+        "level": 3,
+        "fact": "Quần đảo Azores và Madeira ở Đại Tây Dương cũng thuộc Bồ Đào Nha."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_sweden_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Thụy Điển",
+    "name_en": "Sweden",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_sweden_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thụy Điển nằm ở Bắc Âu trên bán đảo Scandinavia và thủ đô là Stockholm."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Thụy Điển có hình chữ thập vàng trên nền xanh lam."
+      },
+      {
+        "level": 3,
+        "fact": "Thụy Điển có hàng nghìn hòn đảo và hồ; hồ Vänern là hồ lớn nhất của nước này."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
