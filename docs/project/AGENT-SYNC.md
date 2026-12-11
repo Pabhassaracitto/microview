@@ -83,26 +83,26 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/1eff77c9-microview`~~ (hấp thụ PR #50 + v3 #56) | `HIS-014-FIGURES20` | PACK-14: Nhân vật lịch sử VN 10→20 | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + ảnh TIER 2; v3 đạo cụ đặc trưng từng nhân vật | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/33630e4e-microview`~~ (hấp thụ PR #45) | `TIER2-015-ONDEMAND` | PACK-15: ảnh HD on-demand + cache (code task — 110 bits đã vượt ngưỡng TIER 2) | ✅ đã nghiệm thu vào cổng | Tier2Service + Tier2Image + 163-line test + wire BitCard + deploy-web copy tier2 | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/5285dd75-microview`~~ (đã xóa remote — hấp thụ trọn) | `SCI-003-SCIENCE-PACK` | PACK-3: 10 bits Khoa học (70 bits tổng, v8) | ✅ đã nghiệm thu vào cổng | `183db4f`→rebase `d213073` + hợp nhất + synth | 🟢 analyze+test (run 48409902730) | — |
-| — | `BIO-016-SEA20` | PACK-16: Động vật biển & đại dương (10 bits TIER 2 — biology/sea_creatures) | 🟡 thợ đang làm (PR #66 khai báo — chờ nội dung pack + ảnh) | — | — | — |
+| ~~`arena/e9cfb4bb-microview`~~ (hấp thụ PR #66) | `BIO-016-SEA20` | PACK-16: Động vật biển & đại dương (10 bits TIER 2 — biology/sea_creatures) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 (category sea_creatures) | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/986619da-microview`~~ (hấp thụ PR #69) | `TRA-017-VEHICLES` | PACK-17: Xe cộ & giao thông (10 bits TIER 2 — transport/vehicles, realm mới) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + RealmInfo transport 🚗 — đóng #72/#75 tranh chấp theo luật PR sớm hơn | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/ff32fb2e-microview`~~ (hấp thụ PR #70) | `NAT-018-WEATHER` | PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + RealmInfo nature 🌦️ | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/f603b8f6-microview`~~ (hấp thụ PR #67) | `FOOD-019-FRUITSVN` | PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + RealmInfo food 🍎 | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/01460759-microview`~~ (hấp thụ PR #68) | `JOB-020-PROFESSIONS` | PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 + RealmInfo people 🧑‍🍳 | 🟢 analyze+test trên nhánh thợ | — |
 | — | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 🟡 thợ đang làm (PR #74 khai báo — chờ nội dung pack + ảnh) | — | — | — |
 | ~~`arena/80d8fa80-microview`~~ (hấp thụ PR #76) | `BIRD-022-BIRDS20` | PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 (category birds trong realm biology) | 🟢 analyze+test trên nhánh thợ | — |
-| — | `VALID-023-PACKCHECK` | PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) | 🟡 thợ đang làm (PR #71 khai báo — chờ tool/validate_packs.py) | — | — | — |
+| ~~`arena/8684af9b-microview`~~ (hấp thụ PR #71) | `VALID-023-PACKCHECK` | PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) | ✅ đã nghiệm thu vào cổng | tool/validate_packs.py — đã chạy PASS trên 290 bits (0 FAIL) | 🟢 analyze+test trên nhánh thợ | — |
 | — | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 🟡 thợ đang làm (PR #73 — push mới làm analyze đỏ, chờ fix) | — | — | — |
 | — | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 🟡 thợ đang làm (PR #77 — test đỏ 1/83, chờ fix) | — | — | — |
-| — | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | 🟡 thợ đang làm (PR #80 khai báo — chờ file test) | — | — | — |
+| ~~`arena/4ea82479-microview`~~ (hấp thụ PR #80) | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | ✅ đã nghiệm thu vào cổng | 3 file test: home/intelligence/session screens | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/c19da3d8-microview`~~ (hấp thụ PR #78) | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | ✅ đã nghiệm thu vào cổng | docs/project/HUONG-DAN-CAI-DAT-APK.md | 🟢 analyze+test trên nhánh thợ | — |
-| — | `QA-028-CHECKLIST` | PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) | 📬 đợt thư 3 — chờ thợ nhận | — | — | — |
-| — | `GEO-030-EUROPE20` | PACK-30: Quốc gia châu Âu (10 bits TIER 2 — geography/europe_countries) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
-| — | `LIT-031-WORLDTALES` | PACK-31: Truyện cổ tích thế giới (10 bits TIER 2 — literature/world_fairy_tales) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
-| — | `HIS-032-WORLDFIG` | PACK-32: Nhân vật nổi tiếng thế giới (10 bits TIER 2 — history/world_figures) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
-| — | `SCI-033-SPACE` | PACK-33: Vũ trụ & không gian (10 bits TIER 2 — science/space) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
-| — | `BIO-034-REPTILES` | PACK-34: Bò sát (10 bits TIER 2 — biology/reptiles) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
-| — | `GEO-035-LANDMARKS` | PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
-| — | `LAN-036-ALPHABET2` | PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| ~~`arena/214f4c6e-microview`~~ (hấp thụ PR #83) | `QA-028-CHECKLIST` | PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) | ✅ đã nghiệm thu vào cổng | docs/project/RELEASE-QA-CHECKLIST.md | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/2a9dfdfa-microview`~~ (hấp thụ PR #87) | `GEO-030-EUROPE20` | PACK-30: Quốc gia châu Âu (10 bits TIER 2 — geography/europe_countries) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3; đổi 'Ý'→'Nước Ý' (gate [3]) | 🟢 analyze+test trên nhánh thợ | — |
+| — | `LIT-031-WORLDTALES` | PACK-31: Truyện cổ tích thế giới (10 bits TIER 2 — literature/world_fairy_tales) | ⏳ PR #86 thiếu 2 ảnh (aladdin, three_little_pigs) — cổng đã yêu cầu bổ sung, giữ PR mở | — | — | — |
+| ~~`arena/1ebdfa3e-microview`~~ (hấp thụ PR #84) | `HIS-032-WORLDFIG` | PACK-32: Nhân vật nổi tiếng thế giới (10 bits TIER 2 — history/world_figures) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 (category world_figures) | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/08830a09-microview`~~ (hấp thụ PR #85) | `SCI-033-SPACE` | PACK-33: Vũ trụ & không gian (10 bits TIER 2 — science/space) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3; cổng fix 4 ảnh (đệm trắng sao_hoa + tối chủ đề 3 ảnh contrast) | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/7db57f63-microview`~~ (hấp thụ PR #88) | `BIO-034-REPTILES` | PACK-34: Bò sát (10 bits TIER 2 — biology/reptiles) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 (category reptiles) | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/986100d9-microview`~~ (hấp thụ PR #89) | `GEO-035-LANDMARKS` | PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 (category landmarks) | 🟢 analyze+test trên nhánh thợ | — |
+| ~~`arena/9826fd9e-microview`~~ (hấp thụ PR #90) | `LAN-036-ALPHABET2` | PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 — chữ cái Việt 10→20 trọn bộ Doman | 🟢 analyze+test trên nhánh thợ | — |
 | — | `SETT-037-SETTINGS` | PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
 | — | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
 | — | `APPI-039-APPICON` | PACK-39: Icon app MicroView (code task — asset icon + wire gateway) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
@@ -110,7 +110,7 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | — | `DOC-041-DATAGUIDE` | PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
 | ~~`arena/gate-demo-microview`~~ (hấp thụ PR #91) | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | ✅ đã nghiệm thu vào cổng | docs/project/audit/BAO-CAO-ANH-TIER2.md — 110 ảnh: 0 lỗi kỹ thuật, 3 ảnh CAO + cụm cờ cần re-render (đề nghị cho owner) | 🟢 analyze+test trên nhánh thợ | — |
 | — | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
-| — | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | 🟡 thợ đang làm (PR #79 khai báo — chờ báo cáo audit) | — | — | — |
+| ~~`arena/9e448bd1-microview`~~ (hấp thụ PR #79) | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | ✅ đã nghiệm thu vào cổng | docs/project/audit/BAO-CAO-KIEM-DUYET-170-BITS.md | 🟢 analyze+test trên nhánh thợ | — |
 
 ## Mã việc & quyết định nhận việc
 

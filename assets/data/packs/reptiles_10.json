@@ -6,7 +6,7 @@
     "name_vi": "Cá sấu nước ngọt",
     "name_en": "Freshwater Crocodile",
     "image": "assets/tier2/bits/biology/reptiles/bio_rep_freshwater_crocodile_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_rep_freshwater_crocodile_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -30,7 +30,7 @@
     "name_vi": "Thằn lằn bóng",
     "name_en": "Leopard Gecko",
     "image": "assets/tier2/bits/biology/reptiles/bio_rep_leopard_gecko_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_rep_leopard_gecko_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -54,7 +54,7 @@
     "name_vi": "Rùa đất châu Phi",
     "name_en": "African Spurred Tortoise",
     "image": "assets/tier2/bits/biology/reptiles/bio_rep_african_tortoise_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_rep_african_tortoise_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -78,7 +78,7 @@
     "name_vi": "Tắc kè hoa",
     "name_en": "Panther Chameleon",
     "image": "assets/tier2/bits/biology/reptiles/bio_rep_panther_chameleon_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_rep_panther_chameleon_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -102,7 +102,7 @@
     "name_vi": "Kỳ đà",
     "name_en": "Blue-tongued Skink",
     "image": "assets/tier2/bits/biology/reptiles/bio_rep_blue_tongued_skink_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_rep_blue_tongued_skink_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -126,7 +126,7 @@
     "name_vi": "Rùa hộp",
     "name_en": "Eastern Box Turtle",
     "image": "assets/tier2/bits/biology/reptiles/bio_rep_box_turtle_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_rep_box_turtle_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -150,7 +150,7 @@
     "name_vi": "Thằn lằn gáy quạt",
     "name_en": "Frilled-neck Lizard",
     "image": "assets/tier2/bits/biology/reptiles/bio_rep_frilled_lizard_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_rep_frilled_lizard_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -174,7 +174,7 @@
     "name_vi": "Rắn ngô",
     "name_en": "Corn Snake",
     "image": "assets/tier2/bits/biology/reptiles/bio_rep_corn_snake_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_rep_corn_snake_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -198,7 +198,7 @@
     "name_vi": "Thằn lằn vằn",
     "name_en": "Five-lined Skink",
     "image": "assets/tier2/bits/biology/reptiles/bio_rep_five_lined_skink_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_rep_five_lined_skink_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -222,7 +222,7 @@
     "name_vi": "Thằn lằn hoa",
     "name_en": "Ornate Spiny-tailed Lizard",
     "image": "assets/tier2/bits/biology/reptiles/bio_rep_spiny_tailed_lizard_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/bio_rep_spiny_tailed_lizard_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,

@@ -5334,5 +5334,1685 @@
       }
     ],
     "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_shark_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá mập",
+    "name_en": "Shark",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_shark_001.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_shark_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá mập có thân thon dài, chiếc vây tam giác nhô trên lưng và hàng trăm chiếc răng sắc mọc thành nhiều hàng"
+      },
+      {
+        "level": 2,
+        "fact": "Cá mập có khứu giác cực kỳ tinh, có thể ngửi thấy mùi máu của con mồi ở khoảng cách rất xa trong biển"
+      },
+      {
+        "level": 3,
+        "fact": "Cá mập thay răng liên tục: răng cũ rơi đi và răng mới mọc thay, cả đời cá mập có thể mọc hàng nghìn chiếc răng"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_octopus_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Bạch tuộc",
+    "name_en": "Octopus",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_octopus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_octopus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bạch tuộc có thân mềm trơn, tám cánh tay dài và mỗi cánh có rất nhiều chiếc hút nhỏ bám chắc"
+      },
+      {
+        "level": 2,
+        "fact": "Bạch tuộc có thể đổi màu da trong chớp mắt để giống đá, cỏ biển hoặc lẫn vào nền san hô"
+      },
+      {
+        "level": 3,
+        "fact": "Khi gặp nguy hiểm, bạch tuộc phun ra một đám mực đen rồi bơi đi mất dạng"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_starfish_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Sao biển",
+    "name_en": "Starfish",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_starfish_001.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_starfish_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao biển có hình ngôi sao với năm cánh cứng, sống bám trên đá hoặc bò chậm chạp trên cát"
+      },
+      {
+        "level": 2,
+        "fact": "Dưới mỗi cánh của sao biển có hàng trăm chiếc chân nhỏ giúp nó bám chắc và di chuyển"
+      },
+      {
+        "level": 3,
+        "fact": "Nếu một cánh không may bị gãy, sao biển có thể mọc lại cánh đó theo thời gian"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_jellyfish_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Sứa",
+    "name_en": "Jellyfish",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_jellyfish_001.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_jellyfish_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sứa có thân trong veo như chiếc ô đang bung, bên dưới là những sợi tua dài đu đưa theo dòng nước"
+      },
+      {
+        "level": 2,
+        "fact": "Sứa không có não, không có tim, nhưng vẫn bơi được bằng cách co giãn chiếc ô của mình"
+      },
+      {
+        "level": 3,
+        "fact": "Tua của sứa có những tế bào tí xíu gây ngứa để bắt cá nhỏ, vì vậy người bơi nên tránh chạm vào sứa"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_clownfish_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá hề",
+    "name_en": "Clownfish",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_clownfish_001.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_clownfish_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá hề có thân màu cam rực rỡ với ba sọc trắng viền đen nổi bật trên mình"
+      },
+      {
+        "level": 2,
+        "fact": "Cá hề sống cùng đàn hải quỳ có tua gây ngứa, nhưng cá hề không bị đau vì có lớp chất nhờn đặc biệt"
+      },
+      {
+        "level": 3,
+        "fact": "Cá hề luôn quanh quẩn bên hải quỳ; cá mẹ đẻ trứng ở gốc hải quỳ và cá bố ở lại canh trứng"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_seaturtle_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Rùa biển",
+    "name_en": "Sea Turtle",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_seaturtle_001.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_seaturtle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rùa biển có mai dẹt hình bầu dục và bốn chân dài như mái chèo để bơi lội ngoài biển"
+      },
+      {
+        "level": 2,
+        "fact": "Rùa biển lên bãi cát đẻ trứng rồi quay lại biển ngay, cá con tự chui khỏi cát và bơi đi một mình"
+      },
+      {
+        "level": 3,
+        "fact": "Rùa biển có thể bơi hàng nghìn ki-lô-mét qua đại dương rồi vẫn tìm về đúng bãi biển quê hương để đẻ trứng"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_lobster_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Tôm hùm",
+    "name_en": "Lobster",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_lobster_001.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_lobster_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tôm hùm có vỏ cứng, hai càng lớn và nhiều chân, khi nấu chín mới chuyển sang màu đỏ tươi"
+      },
+      {
+        "level": 2,
+        "fact": "Tôm hùm dùng hai càng to để kẹp thức ăn và chống lại kẻ thù"
+      },
+      {
+        "level": 3,
+        "fact": "Tôm hùm có thể mọc lại càng khi bị mất và sống rất nhiều năm dưới đáy biển"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_seahorse_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá ngựa",
+    "name_en": "Seahorse",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_seahorse_001.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_seahorse_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá ngựa có đầu giống ngựa con, thân đứng thẳng và đuôi cuộn tròn như một chiếc lò xo"
+      },
+      {
+        "level": 2,
+        "fact": "Cá ngựa bơi chậm nên thường quấn chặt đuôi vào san hô hoặc rong biển để neo mình"
+      },
+      {
+        "level": 3,
+        "fact": "Cá ngựa là loài cá: cá đực mang trứng trong túi ở bụng cho tới khi cá con sinh ra"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_stingray_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá đuối",
+    "name_en": "Stingray",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_stingray_001.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_stingray_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá đuối có thân dẹt tròn như chiếc đĩa và một chiếc đuôi dài nhọn phía sau"
+      },
+      {
+        "level": 2,
+        "fact": "Cá đuối hay nằm im vùi mình dưới cát, chỉ để hai mắt nhô lên quan sát xung quanh"
+      },
+      {
+        "level": 3,
+        "fact": "Ở gốc đuôi cá đuối có một gai nhọn dùng để tự vệ khi bị giẫm phải hoặc bị bắt giữ"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_coral_001",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "San hô",
+    "name_en": "Coral",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_coral_001.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_coral_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "San hô trông như những nhánh cây nhỏ đủ màu hồng, cam, tím mọc dưới biển"
+      },
+      {
+        "level": 2,
+        "fact": "San hô không phải cây: mỗi nhánh là tập thể của hàng nghìn cá thể nhỏ gọi là polyp"
+      },
+      {
+        "level": 3,
+        "fact": "Rạn san hô là nơi ở của hàng nghìn loài cá và tôm, được ví như rừng của đại dương"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_france_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Pháp",
+    "name_en": "France",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_france_001.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_france_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Pháp nằm ở Tây Âu và thủ đô của nước này là Paris."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Pháp có ba dải màu xanh lam, trắng và đỏ đặt dọc."
+      },
+      {
+        "level": 3,
+        "fact": "Tháp Eiffel ở Paris được xây cho Hội chợ Thế giới năm 1889 và từng là công trình cao nhất thế giới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_germany_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Đức",
+    "name_en": "Germany",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_germany_001.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_germany_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đức nằm ở Trung Âu và thủ đô là Berlin."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Đức có ba dải màu đen, đỏ và vàng đặt ngang."
+      },
+      {
+        "level": 3,
+        "fact": "Nước Đức có 16 bang liên bang, mỗi bang có chính quyền và thủ phủ riêng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_italy_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Nước Ý",
+    "name_en": "Italy",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_italy_001.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_italy_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ý nằm ở Nam Âu, trên một bán đảo có hình dáng giống chiếc ủng."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Ý có ba dải màu xanh lá, trắng và đỏ đặt dọc."
+      },
+      {
+        "level": 3,
+        "fact": "Thành phố Rome của Ý có một quốc gia nhỏ nằm trọn bên trong: Thành Vatican."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_spain_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Tây Ban Nha",
+    "name_en": "Spain",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_spain_001.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_spain_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tây Ban Nha nằm ở Tây Nam châu Âu và thủ đô là Madrid."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Tây Ban Nha có hai dải đỏ bao quanh một dải vàng rộng hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Tây Ban Nha có quần đảo Canary ở Đại Tây Dương, ngoài khơi tây bắc châu Phi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_netherlands_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Hà Lan",
+    "name_en": "Netherlands",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_netherlands_001.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_netherlands_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hà Lan nằm ở Tây Âu và thủ đô là Amsterdam."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Hà Lan có ba dải ngang màu đỏ, trắng và xanh lam."
+      },
+      {
+        "level": 3,
+        "fact": "Một phần lớn đất liền Hà Lan nằm thấp, và nhiều vùng được bảo vệ khỏi nước bằng đê cùng công trình kiểm soát nước."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_united_kingdom_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Vương quốc Anh",
+    "name_en": "United Kingdom",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_united_kingdom_001.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_united_kingdom_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vương quốc Anh nằm ở phía tây bắc châu Âu, gồm đảo Great Britain, phần đông bắc đảo Ireland và nhiều đảo nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Union Jack kết hợp các hình chữ thập của thánh George, thánh Andrew và thánh Patrick."
+      },
+      {
+        "level": 3,
+        "fact": "Vương quốc Anh gồm bốn xứ: England, Scotland, Wales và Northern Ireland."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_switzerland_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Thụy Sĩ",
+    "name_en": "Switzerland",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_switzerland_001.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_switzerland_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thụy Sĩ là quốc gia không giáp biển ở Trung Âu và thủ đô liên bang là Bern."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Thụy Sĩ có hình chữ thập trắng trên nền đỏ và thường có dạng hình vuông."
+      },
+      {
+        "level": 3,
+        "fact": "Thụy Sĩ có bốn ngôn ngữ quốc gia: tiếng Đức, tiếng Pháp, tiếng Ý và tiếng Romansh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_greece_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Hy Lạp",
+    "name_en": "Greece",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_greece_001.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_greece_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hy Lạp nằm ở đông nam châu Âu và thủ đô là Athens."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Hy Lạp có các sọc xanh lam và trắng cùng một chữ thập trắng ở góc trên bên trái."
+      },
+      {
+        "level": 3,
+        "fact": "Hy Lạp có hàng nghìn hòn đảo, nhưng chỉ một phần trong số đó có người sinh sống."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_portugal_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Bồ Đào Nha",
+    "name_en": "Portugal",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_portugal_001.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_portugal_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bồ Đào Nha nằm ở phía tây bán đảo Iberia và thủ đô là Lisbon."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Bồ Đào Nha có hai mảng xanh lá và đỏ, với quốc huy ở gần đường phân chia."
+      },
+      {
+        "level": 3,
+        "fact": "Quần đảo Azores và Madeira ở Đại Tây Dương cũng thuộc Bồ Đào Nha."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_sweden_001",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Thụy Điển",
+    "name_en": "Sweden",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_sweden_001.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_sweden_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thụy Điển nằm ở Bắc Âu trên bán đảo Scandinavia và thủ đô là Stockholm."
+      },
+      {
+        "level": 2,
+        "fact": "Quốc kỳ Thụy Điển có hình chữ thập vàng trên nền xanh lam."
+      },
+      {
+        "level": 3,
+        "fact": "Thụy Điển có hàng nghìn hòn đảo và hồ; hồ Vänern là hồ lớn nhất của nước này."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_einstein_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Albert Einstein",
+    "name_en": "Albert Einstein",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_einstein_001.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_einstein_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Albert Einstein là nhà vật lý nổi tiếng với những nghiên cứu về ánh sáng, không gian và thời gian."
+      },
+      {
+        "level": 2,
+        "fact": "Thuyết tương đối của ông giúp các nhà khoa học hiểu mối liên hệ giữa không gian, thời gian và chuyển động."
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1921, ông nhận Giải Nobel Vật lý nhờ công trình giải thích hiệu ứng quang điện."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_mariecurie_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Marie Curie",
+    "name_en": "Marie Curie",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_mariecurie_001.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_mariecurie_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Marie Curie là nhà khoa học người Ba Lan–Pháp, nổi tiếng với nghiên cứu về phóng xạ."
+      },
+      {
+        "level": 2,
+        "fact": "Bà cùng Pierre Curie phát hiện hai nguyên tố hóa học là poloni và radi."
+      },
+      {
+        "level": 3,
+        "fact": "Bà nhận Giải Nobel Vật lý năm 1903 và Giải Nobel Hóa học năm 1911."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_isaacnewton_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Isaac Newton",
+    "name_en": "Isaac Newton",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_isaacnewton_001.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_isaacnewton_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Isaac Newton là nhà toán học và vật lý học người Anh."
+      },
+      {
+        "level": 2,
+        "fact": "Ba định luật chuyển động của ông giúp giải thích cách lực làm thay đổi chuyển động của vật."
+      },
+      {
+        "level": 3,
+        "fact": "Trong cuốn Principia xuất bản năm 1687, ông mô tả định luật vạn vật hấp dẫn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_thomasedison_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Thomas Edison",
+    "name_en": "Thomas Edison",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_thomasedison_001.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_thomasedison_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thomas Edison là nhà phát minh người Mỹ, làm việc với nhiều thiết bị điện và âm thanh."
+      },
+      {
+        "level": 2,
+        "fact": "Ông cải tiến đèn sợi đốt để bóng đèn có thể thắp sáng lâu và được dùng rộng rãi hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1877, ông chế tạo máy hát, thiết bị có thể ghi lại rồi phát lại âm thanh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_leonardodavinci_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Leonardo da Vinci",
+    "name_en": "Leonardo da Vinci",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_leonardodavinci_001.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_leonardodavinci_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Leonardo da Vinci là họa sĩ và nhà sáng tạo người Ý sống vào thời Phục Hưng."
+      },
+      {
+        "level": 2,
+        "fact": "Ông vẽ bức Mona Lisa, nổi tiếng với nụ cười bí ẩn."
+      },
+      {
+        "level": 3,
+        "fact": "Trong sổ tay, ông ghi lại các bản vẽ về cơ thể người, máy móc và những ý tưởng bay."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_mozart_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Wolfgang Amadeus Mozart",
+    "name_en": "Wolfgang Amadeus Mozart",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_mozart_001.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_mozart_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Wolfgang Amadeus Mozart là nhà soạn nhạc người Áo, sáng tác nhạc từ khi còn nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Ông viết nhiều bản nhạc cho đàn piano, dàn nhạc và sân khấu opera."
+      },
+      {
+        "level": 3,
+        "fact": "Mozart để lại hơn 600 tác phẩm âm nhạc, trong đó có vở opera Cây sáo thần."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_beethoven_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Ludwig van Beethoven",
+    "name_en": "Ludwig van Beethoven",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_beethoven_001.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_beethoven_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ludwig van Beethoven là nhà soạn nhạc người Đức, sáng tác nhiều bản giao hưởng."
+      },
+      {
+        "level": 2,
+        "fact": "Dù thính lực yếu dần, ông vẫn tiếp tục viết nên nhiều tác phẩm âm nhạc."
+      },
+      {
+        "level": 3,
+        "fact": "Bản Giao hưởng số 9 của ông kết thúc bằng phần hợp xướng nổi tiếng Ode to Joy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_pasteur_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Louis Pasteur",
+    "name_en": "Louis Pasteur",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_pasteur_001.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_pasteur_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Louis Pasteur là nhà khoa học người Pháp, nghiên cứu các vi sinh vật rất nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Ông chỉ ra vai trò của vi sinh vật trong quá trình lên men và sự lây lan của một số bệnh."
+      },
+      {
+        "level": 3,
+        "fact": "Ông góp phần phát triển vắc-xin phòng bệnh than và bệnh dại."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_janegoodall_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Jane Goodall",
+    "name_en": "Jane Goodall",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_janegoodall_001.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_janegoodall_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Jane Goodall là nhà khoa học người Anh, dành nhiều năm tìm hiểu tinh tinh."
+      },
+      {
+        "level": 2,
+        "fact": "Tại Tanzania, bà quan sát tinh tinh dùng cành cây để lấy mối khỏi tổ."
+      },
+      {
+        "level": 3,
+        "fact": "Bà thành lập Viện Jane Goodall để bảo vệ tinh tinh và môi trường sống của chúng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_florencenightingale_001",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Florence Nightingale",
+    "name_en": "Florence Nightingale",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_florencenightingale_001.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_florencenightingale_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Florence Nightingale là y tá người Anh, chăm sóc thương binh trong Chiến tranh Krym."
+      },
+      {
+        "level": 2,
+        "fact": "Bà cải thiện vệ sinh và cách chăm sóc trong bệnh viện quân đội để người bệnh được an toàn hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1860, bà mở trường đào tạo y tá tại Bệnh viện St Thomas ở London."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_he_mat_trau_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Hệ Mặt Trời",
+    "name_en": "Solar System",
+    "image": "assets/tier2/bits/science/space/sci_spa_he_mat_trau_001.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_he_mat_trau_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hệ Mặt Trời là gia đình gồm Mặt Trời và các hành tinh quay quanh Mặt Trời."
+      },
+      {
+        "level": 2,
+        "fact": "Hệ Mặt Trời có 8 hành tinh: Sao Thủy, Sao Kim, Trái Đất, Sao Hỏa, Sao Mộc, Sao Thổ, Sao Thiên Vương và Sao Hải Vương."
+      },
+      {
+        "level": 3,
+        "fact": "Mặt Trời ở giữa Hệ Mặt Trời là một ngôi sao khổng lồ, chiếm hơn 99% khối lượng của cả hệ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_hoa_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Hỏa",
+    "name_en": "Mars",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_hoa_001.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_sao_hoa_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Hỏa là hành tinh có màu đỏ cam, nên người ta thường gọi nó là Hành tinh Đỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Bề mặt Sao Hỏa phủ đầy bụi mịn màu gỉ sắt, với những hố va chạm và ngọn núi lửa Olympus Mons — ngọn núi cao nhất Hệ Mặt Trời."
+      },
+      {
+        "level": 3,
+        "fact": "Một ngày trên Sao Hỏa, tức một vòng tự quay quanh trục, dài khoảng 24 giờ 37 phút."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_thu_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Thổ",
+    "name_en": "Saturn",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_thu_001.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_sao_thu_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Thổ là hành tinh có hệ thống vành đai sáng và rộng nhất trong Hệ Mặt Trời."
+      },
+      {
+        "level": 2,
+        "fact": "Vành đai quanh Sao Thổ chủ yếu được làm từ những mảnh băng nước và đá nhỏ li ti."
+      },
+      {
+        "level": 3,
+        "fact": "Sao Thổ rất nhẹ: mật độ của nó thấp hơn mật độ của nước, nên nếu có một bể nước đủ lớn, Sao Thổ sẽ nổi lên."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_chom_hayley_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao chổi Halley",
+    "name_en": "Halley's Comet",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_chom_hayley_001.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_sao_chom_hayley_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao chổi Halley là một vị khách băng giá quay trở lại gần Trái Đất khoảng 76 năm một lần."
+      },
+      {
+        "level": 2,
+        "fact": "Khi tiến gần Mặt Trời, băng ở đầu sao chổi tan thành hơi nước và bụi, tạo thành một đuôi sáng dài phía sau."
+      },
+      {
+        "level": 3,
+        "fact": "Người ta đã ghi nhận Sao chổi Halley từ khoảng năm 240 TCN; lần quay gần Trái Đất gần nhất là năm 1986, và lần kế tiếp dự kiến vào khoảng năm 2061."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_thien_ga_andromeda_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Thiên hà Andromeda",
+    "name_en": "Andromeda Galaxy",
+    "image": "assets/tier2/bits/science/space/sci_spa_thien_ga_andromeda_001.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_thien_ga_andromeda_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thiên hà Andromeda là một thiên hà xoắn ốc nằm rất xa Trái Đất."
+      },
+      {
+        "level": 2,
+        "fact": "Vì nằm trong chòm Tinh Vân trên bầu trời, người ta cũng gọi Andromeda là Thiên hà Tinh Vân."
+      },
+      {
+        "level": 3,
+        "fact": "Trong khoảng 4 đến 5 tỉ năm nữa, Andromeda sẽ tiến gần Ngân Hà và hai thiên hà có thể hợp nhất thành một thiên hà mới."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_ve_sat_nhan_tao_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Vệ tinh nhân tạo",
+    "name_en": "Artificial Satellite",
+    "image": "assets/tier2/bits/science/space/sci_spa_ve_sat_nhan_tao_001.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_ve_sat_nhan_tao_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vệ tinh nhân tạo là vật thể do con người chế tạo và phóng lên không gian."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiều vệ tinh quay quanh Trái Đất để chụp ảnh mặt đất, dự báo thời tiết hoặc truyền tín hiệu điện thoại, internet."
+      },
+      {
+        "level": 3,
+        "fact": "Vệ tinh phải bay đủ nhanh để không rơi xuống Trái Đất: ở độ cao khoảng 400 km, chúng quay quanh Trái Đất với tốc độ khoảng 28.000 km/giờ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_tau_khong_gian_apollo11_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Tàu vũ trụ Apollo 11",
+    "name_en": "Apollo 11 Spacecraft",
+    "image": "assets/tier2/bits/science/space/sci_spa_tau_khong_gian_apollo11_001.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_tau_khong_gian_apollo11_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Apollo 11 là chuyến bay vũ trụ đưa con người đầu tiên đặt chân lên Mặt Trăng."
+      },
+      {
+        "level": 2,
+        "fact": "Vào tháng 7 năm 1969, Neil Armstrong và Buzz Aldrin hạ cánh xuống Mặt Trăng trong tàu Apollo 11."
+      },
+      {
+        "level": 3,
+        "fact": "Khi bước xuống bề mặt Mặt Trăng, Neil Armstrong đã nói câu nổi tiếng: “Một bước nhỏ cho một người, một bước nhảy vĩ đại cho nhân loại.”"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_trai_khong_gian_iss_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Trạm không gian ISS",
+    "name_en": "International Space Station",
+    "image": "assets/tier2/bits/science/space/sci_spa_trai_khong_gian_iss_001.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_trai_khong_gian_iss_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trạm Không gian Quốc tế (ISS) là một trạm không gian lớn bay quanh Trái Đất."
+      },
+      {
+        "level": 2,
+        "fact": "ISS được lắp ráp từ nhiều mô-đun do các quốc gia trên thế giới cùng góp công, và luôn có phi hành gia sinh sống, làm việc trên đó."
+      },
+      {
+        "level": 3,
+        "fact": "ISS bay ở độ cao khoảng 400 km và quay một vòng quanh Trái Đất trong khoảng 90 phút."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_vang_dai_tieng_hanh_tinh_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Vành đai tiểu hành tinh",
+    "name_en": "Asteroid Belt",
+    "image": "assets/tier2/bits/science/space/sci_spa_vang_dai_tieng_hanh_tinh_001.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_vang_dai_tieng_hanh_tinh_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vành đai tiểu hành tinh là một vùng rộng lớn nằm giữa quỹ đạo Sao Hỏa và Sao Mộc, nơi có hàng triệu tảng đá nhỏ bay quanh Mặt Trời."
+      },
+      {
+        "level": 2,
+        "fact": "Các thiên thạch trong vành đai có kích thước rất khác nhau, từ vài mét đến hàng trăm mét."
+      },
+      {
+        "level": 3,
+        "fact": "Tổng khối lượng của cả vành đai tiểu hành tinh chỉ bằng khoảng 4% khối lượng của Mặt Trăng."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_phi_hien_gia_001",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Phi hành gia",
+    "name_en": "Astronaut",
+    "image": "assets/tier2/bits/science/space/sci_spa_phi_hien_gia_001.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_phi_hien_gia_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Phi hành gia là người được huấn luyện để thực hiện những chuyến bay vào không gian."
+      },
+      {
+        "level": 2,
+        "fact": "Trong không gian, phi hành gia sống trong môi trường không trọng lực, nên mọi thứ — kể cả họ — đều lơ lửng quanh trạm."
+      },
+      {
+        "level": 3,
+        "fact": "Ngoài không gian, phi hành gia còn tập luyện dưới nước để mô phỏng cảm giác không trọng lực và học cách sửa chữa thiết bị."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_freshwater_crocodile_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Cá sấu nước ngọt",
+    "name_en": "Freshwater Crocodile",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_freshwater_crocodile_001.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_freshwater_crocodile_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá sấu nước ngọt có chiếc mõm dài và hẹp, hai bên mõm có những gờ nhỏ nổi lên."
+      },
+      {
+        "level": 2,
+        "fact": "Loài cá sấu này sống chủ yếu ở sông, suối và vùng nước ngọt ở miền bắc Australia."
+      },
+      {
+        "level": 3,
+        "fact": "Khi nằm chờ mồi, cá sấu nước ngọt thường chỉ để mắt và mũi lộ trên mặt nước."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_leopard_gecko_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Thằn lằn bóng",
+    "name_en": "Leopard Gecko",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_leopard_gecko_001.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_leopard_gecko_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thằn lằn bóng có thân mập mạp, da vàng óng và những đốm nâu tròn như chấm bi."
+      },
+      {
+        "level": 2,
+        "fact": "Thằn lằn bóng hoạt động về đêm và thường trú trong hang hoặc dưới tảng đá vào ban ngày."
+      },
+      {
+        "level": 3,
+        "fact": "Đuôi của thằn lằn bóng dự trữ mỡ, nhưng khi bị đe dọa, nó có thể tự buông đuôi để thoát thân."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_african_tortoise_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rùa đất châu Phi",
+    "name_en": "African Spurred Tortoise",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_african_tortoise_001.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_african_tortoise_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rùa đất châu Phi có chiếc mai cứng, vút cao và những vòng vảy lớn xếp chồng lên nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Loài rùa này sống ở vùng đất khô hạn, nơi nó đào hang để tránh nắng nóng."
+      },
+      {
+        "level": 3,
+        "fact": "Rùa đất châu Phi ăn cỏ, lá và hoa; cơ thể nó lớn dần cùng chiếc mai theo thời gian."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_panther_chameleon_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Tắc kè hoa",
+    "name_en": "Panther Chameleon",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_panther_chameleon_001.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_panther_chameleon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tắc kè hoa có đôi mắt to tròn có thể xoay riêng ra hai bên và chiếc mỏ dài hơi cong."
+      },
+      {
+        "level": 2,
+        "fact": "Da của tắc kè hoa có thể đổi màu theo tâm trạng, nhiệt độ và ánh sáng xung quanh."
+      },
+      {
+        "level": 3,
+        "fact": "Tắc kè hoa dùng chiếc lưỡi dài, dính như băng keo để bắt côn trùng từ xa."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_blue_tongued_skink_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Kỳ đà",
+    "name_en": "Blue-tongued Skink",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_blue_tongued_skink_001.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_blue_tongued_skink_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kỳ đà có thân dài, bốn chân ngắn và chiếc lưỡi xanh rêu rất dễ nhận ra."
+      },
+      {
+        "level": 2,
+        "fact": "Khi gặp nguy hiểm, kỳ đà thường há miệng ra để khoe lưỡi xanh như một màn gây chú ý."
+      },
+      {
+        "level": 3,
+        "fact": "Kỳ đà ăn cả rau củ, trái cây và côn trùng nhỏ; chúng thích sống ở nơi có nhiều bụi rậm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_box_turtle_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rùa hộp",
+    "name_en": "Eastern Box Turtle",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_box_turtle_001.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_box_turtle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rùa hộp có chiếc mai hình vòm với hàng võng trên đỉnh, thường mang màu nâu vàng như đất khô."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bị nguy hiểm, rùa hộp có thể gập hai tấm vỏ bên lại để khép chặt mai thành một 'hộp' nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Rùa hộp là loài ăn tạp, ăn nấm, giun đất, trái cây và côn trùng nhỏ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_frilled_lizard_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Thằn lằn gáy quạt",
+    "name_en": "Frilled-neck Lizard",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_frilled_lizard_001.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_frilled_lizard_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thằn lằn gáy quạt có một chiếc quạt lớn màu vàng-cam ở cổ, thường gấp lại khi bình tĩnh."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bị đe dọa, nó mở rộng chiếc quạt này và há miệng thật to để trông có vẻ đáng sợ hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Thằn lằn gáy quạt thường leo lên cây để ngủ và có thể chạy bằng hai chân sau khi cần bỏ chạy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_corn_snake_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rắn ngô",
+    "name_en": "Corn Snake",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_corn_snake_001.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_corn_snake_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rắn ngô có thân mảnh, da màu cam vàng với những đốm nâu hình đai khoác trên lưng."
+      },
+      {
+        "level": 2,
+        "fact": "Rắn ngô là loài rắn không độc; khi không bị dồn vào đường cùng, nó thường chọn bỏ chạy."
+      },
+      {
+        "level": 3,
+        "fact": "Rắn ngô chủ yếu ăn chuột nhỏ, chim non và trứng, và được nhiều người nuôi làm thú cưng vì tính cách hiền."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_five_lined_skink_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Thằn lằn vằn",
+    "name_en": "Five-lined Skink",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_five_lined_skink_001.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_five_lined_skink_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thằn lằn vằn có năm vằn tối chạy dọc thân và chiếc đuôi hơi dài."
+      },
+      {
+        "level": 2,
+        "fact": "Ở con non, phần đuôi thường có màu xanh đẹp mắt; màu này sẽ nhạt dần khi thằn lằn lớn lên."
+      },
+      {
+        "level": 3,
+        "fact": "Thằn lằn vằn kiếm ăn côn trùng nhỏ và thường phơi nắng trên đá hoặc thân cây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_spiny_tailed_lizard_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Thằn lằn hoa",
+    "name_en": "Ornate Spiny-tailed Lizard",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_spiny_tailed_lizard_001.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_spiny_tailed_lizard_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thằn lằn hoa có thân dẹt, đầu rộng và chiếc đuôi dài với các gai nhỏ ở rìa."
+      },
+      {
+        "level": 2,
+        "fact": "Loài này sống ở vùng sa mạc và thường đào hang trong cát hoặc đất mềm để tránh nắng."
+      },
+      {
+        "level": 3,
+        "fact": "Thằn lằn hoa ăn chủ yếu là lá, hoa và quả; buổi sáng chúng thường tắm nắng để giữ ấm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_eiffel_tower_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Tháp Eiffel",
+    "name_en": "Eiffel Tower",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_eiffel_tower_001.webp",
+    "audio_vi": "assets/audio/bits/geo_land_eiffel_tower_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tháp Eiffel là ngọn tháp sắt cao lớn và nổi tiếng nhất ở thủ đô Paris của nước Pháp"
+      },
+      {
+        "level": 2,
+        "fact": "Tháp Eiffel được xây dựng để mừng lễ kỷ niệm 100 năm Cách mạng Pháp và cao hơn 300 mét"
+      },
+      {
+        "level": 3,
+        "fact": "Ngày mới xây xong, nhiều người chê tháp Eiffel xấu nhưng dần dần nó trở thành biểu tượng được yêu quý của Paris"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_pisa_tower_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Tháp nghiêng Pisa",
+    "name_en": "Leaning Tower of Pisa",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_pisa_tower_001.webp",
+    "audio_vi": "assets/audio/bits/geo_land_pisa_tower_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tháp nghiêng Pisa là tòa tháp chuông bằng đá cẩm thạch trắng ở thành phố Pisa của nước Ý, bị nghiêng hẳn sang một bên"
+      },
+      {
+        "level": 2,
+        "fact": "Tháp bị nghiêng vì phần móng được xây trên nền đất mềm và bị lún dần trong lúc xây dựng"
+      },
+      {
+        "level": 3,
+        "fact": "Nhờ công nghệ hiện đại, người ta đã giữ cho tháp nghiêng Pisa không bị nghiêng thêm nữa và du khách vẫn có thể leo lên đỉnh tháp"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_great_wall_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Vạn Lý Trường Thành",
+    "name_en": "Great Wall of China",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_great_wall_001.webp",
+    "audio_vi": "assets/audio/bits/geo_land_great_wall_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vạn Lý Trường Thành là bức tường đá và gạch rất dài, uốn lượn qua những ngọn núi ở miền bắc nước Trung Quốc"
+      },
+      {
+        "level": 2,
+        "fact": "Trên tường có những tháp canh để lính gác nhìn thật xa và phát hiện kẻ địch từ sớm"
+      },
+      {
+        "level": 3,
+        "fact": "Vạn Lý Trường Thành được xây qua nhiều triều đại suốt hàng trăm năm và dài hàng nghìn kilomet"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_sphinx_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Tượng Nhân Sư",
+    "name_en": "Great Sphinx of Giza",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_sphinx_001.webp",
+    "audio_vi": "assets/audio/bits/geo_land_sphinx_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tượng Nhân Sư là bức tượng đá khổng lồ có đầu người và mình sư tử, nằm ở Ai Cập gần các kim tự tháp Giza"
+      },
+      {
+        "level": 2,
+        "fact": "Tượng Nhân Sư được khắc nguyên từ một khối đá vôi lớn và đã nằm yên ở đó hàng nghìn năm"
+      },
+      {
+        "level": 3,
+        "fact": "Nhiều nhà nghiên cứu cho rằng khuôn mặt tượng Nhân Sư là hình của pharaoh Khafre, người trị vì Ai Cập cổ đại"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_giza_pyramid_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Kim tự tháp Giza",
+    "name_en": "Great Pyramid of Giza",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_giza_pyramid_001.webp",
+    "audio_vi": "assets/audio/bits/geo_land_giza_pyramid_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kim tự tháp Giza là công trình khổng lồ hình kim tự tháp bằng đá, nằm gần thành phố Cairo của Ai Cập"
+      },
+      {
+        "level": 2,
+        "fact": "Kim tự tháp lớn nhất được xây làm lăng mộ cho pharaoh Khufu và cần hàng chục năm với rất nhiều người mới hoàn thành"
+      },
+      {
+        "level": 3,
+        "fact": "Suốt gần 4.000 năm, Kim tự tháp Giza từng là công trình cao nhất thế giới"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_taj_mahal_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Taj Mahal",
+    "name_en": "Taj Mahal",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_taj_mahal_001.webp",
+    "audio_vi": "assets/audio/bits/geo_land_taj_mahal_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Taj Mahal là lăng mộ bằng đá cẩm thạch trắng tuyệt đẹp ở thành phố Agra của nước Ấn Độ"
+      },
+      {
+        "level": 2,
+        "fact": "Hoàng đế Shah Jahan cho xây Taj Mahal để tưởng nhớ người vợ yêu quý của ông là Mumtaz Mahal"
+      },
+      {
+        "level": 3,
+        "fact": "Đá cẩm thạch của Taj Mahal đổi sắc màu dịu dàng theo ánh nắng trong ngày, từ hồng nhạt đến trắng muốt"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_golden_gate_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Cầu Golden Gate",
+    "name_en": "Golden Gate Bridge",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_golden_gate_001.webp",
+    "audio_vi": "assets/audio/bits/geo_land_golden_gate_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cầu Golden Gate là cây cầu treo màu đỏ cam rất nổi tiếng bắc qua cửa vịnh San Francisco ở nước Mỹ"
+      },
+      {
+        "level": 2,
+        "fact": "Cây cầu được sơn màu đỏ cam đặc biệt để tàu thuyền và ô tô dễ nhìn thấy trong sương mù"
+      },
+      {
+        "level": 3,
+        "fact": "Cầu Golden Gate dài gần 3 kilomet và từng giữ kỷ lục cây cầu treo dài nhất thế giới khi khánh thành năm 1937"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_big_ben_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Big Ben",
+    "name_en": "Big Ben",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_big_ben_001.webp",
+    "audio_vi": "assets/audio/bits/geo_land_big_ben_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Big Ben là chiếc chuông đồng khổng lồ trong tòa tháp đồng hồ nổi tiếng ở thủ đô London của nước Anh"
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc chuông Big Ben nặng hơn 13 tấn và tiếng chuông của nó vang lên khắp thành phố mỗi giờ"
+      },
+      {
+        "level": 3,
+        "fact": "Tòa tháp mang tên Elizabeth Tower từ năm 2012 để kỷ niệm 60 năm trị vì của Nữ hoàng Elizabeth II"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_colosseum_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Đấu trường Colosseum",
+    "name_en": "Colosseum",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_colosseum_001.webp",
+    "audio_vi": "assets/audio/bits/geo_land_colosseum_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đấu trường Colosseum là tòa nhà đá khổng lồ hình bầu dục nằm ở thành Rome của nước Ý"
+      },
+      {
+        "level": 2,
+        "fact": "Xưa kia, đấu trường có thể chứa hơn năm vạn khán giả đến xem các cuộc thi đấu và màn trình diễn"
+      },
+      {
+        "level": 3,
+        "fact": "Colosseum có hệ thống mái che khổng lồ được kéo bằng dây thừng để che nắng cho khán giả"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_statue_of_liberty_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Nữ thần Tự do",
+    "name_en": "Statue of Liberty",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_statue_of_liberty_001.webp",
+    "audio_vi": "assets/audio/bits/geo_land_statue_of_liberty_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tượng Nữ thần Tự do là bức tượng khổng lồ màu xanh cầm ngọn đuốc giơ cao ở cửa vịnh New York của nước Mỹ"
+      },
+      {
+        "level": 2,
+        "fact": "Tượng Nữ thần Tự do là món quà tặng của nước Pháp dành cho nước Mỹ để kỷ niệm tình hữu nghị lâu dài"
+      },
+      {
+        "level": 3,
+        "fact": "Bên trong bức tượng có cầu thang xoắn hơn ba trăm bậc để du khách leo lên vương miện nhìn ra vịnh xinh đẹp"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_h_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ H",
+    "name_en": "Letter H",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_h_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_h_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "H: Hoa — bông hoa cúc hồng xinh xắn bắt đầu bằng chữ H."
+      },
+      {
+        "level": 2,
+        "fact": "Bông hoa cúc có nhiều cánh mảnh xếp quanh nhụy vàng ở giữa."
+      },
+      {
+        "level": 3,
+        "fact": "Bông hoa cúc bắt đầu từ một nụ nhỏ rồi xòe dần từng vòng cánh khi nắng lên."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_i_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ I",
+    "name_en": "Letter I",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_i_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_i_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "I: Im — chú thỏ con ngủ im bắt đầu bằng chữ I."
+      },
+      {
+        "level": 2,
+        "fact": "Thỏ con cuộn tròn, khép mắt và cặp tai dài nằm yên khi ngủ."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ I trong từ Im là nguyên âm đứng thẳng, ngay sau chữ H trong bảng chữ cái tiếng Việt."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_k_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ K",
+    "name_en": "Letter K",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_k_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_k_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "K: Kem — cây kem mát lịm bắt đầu bằng chữ K."
+      },
+      {
+        "level": 2,
+        "fact": "Kem ốc quế có lớp kem mềm xoắn ốc nằm trên chiếc bánh quế giòn."
+      },
+      {
+        "level": 3,
+        "fact": "Kem làm từ sữa và đường rồi được khuấy lạnh, nên có bọt khí nhỏ li ti và mềm mịn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_l_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ L",
+    "name_en": "Letter L",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_l_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_l_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "L: Lá — chiếc lá xanh non bắt đầu bằng chữ L."
+      },
+      {
+        "level": 2,
+        "fact": "Trên lá có gân nhỏ li ti, những giọt sương trong veo và chú bọ rùa đỏ xíu."
+      },
+      {
+        "level": 3,
+        "fact": "Lá đón nắng và dùng ánh sáng để làm thức ăn nuôi cây lớn lên."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_m_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ M",
+    "name_en": "Letter M",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_m_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_m_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "M: Mèo — chú mèo con lông mượt bắt đầu bằng chữ M."
+      },
+      {
+        "level": 2,
+        "fact": "Mèo có râu dài, tai nhọn và đệm thịt mềm dưới chân nên đi rất nhẹ."
+      },
+      {
+        "level": 3,
+        "fact": "Râu mèo cảm nhận được khe hở, giúp chú biết mình có chui lọt được không."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_n_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ N",
+    "name_en": "Letter N",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_n_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_n_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "N: Nấm — cây nấm mũ tròn bắt đầu bằng chữ N."
+      },
+      {
+        "level": 2,
+        "fact": "Nấm có chiếc mũ nâu điểm chấm trắng và cuống ngắn mọc trên nền rêu xanh."
+      },
+      {
+        "level": 3,
+        "fact": "Nấm mọc từ sợi nấm trong đất ẩm và có loại không ăn được, nên bé chỉ ngắm thôi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_o_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ O",
+    "name_en": "Letter O",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_o_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_o_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "O: Ong — chú ong vàng có sọc bắt đầu bằng chữ O tròn trịa."
+      },
+      {
+        "level": 2,
+        "fact": "Ong có đôi cánh mỏng, râu nhỏ và bay từ hoa này sang hoa khác."
+      },
+      {
+        "level": 3,
+        "fact": "Khi hút mật, ong mang phấn hoa đi giúp cây kết quả và tạo hạt."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ocirc_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Ô",
+    "name_en": "Letter O with Circumflex",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ocirc_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_ocirc_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ô: Ô tô — chiếc ô tô đỏ xinh bắt đầu bằng chữ Ô đội mũ nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Ô tô có bốn bánh tròn, cửa kính và đèn pha sáng ở đầu xe."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ Ô trong Ô tô có dấu mũ nhọn trên đầu, khác với chữ O tròn không có mũ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ohorn_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Ơ",
+    "name_en": "Letter O with Horn",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ohorn_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_ohorn_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ơ: Ớt — quả ớt đỏ bóng bắt đầu bằng chữ Ơ."
+      },
+      {
+        "level": 2,
+        "fact": "Quả ớt có cuống xanh, vỏ láng và vị cay nồng ở phần thịt quả."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ Ơ trong Ớt có dấu móc nhỏ bên phải và thêm dấu sắc, khác với chữ Ô đội mũ nhọn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_p_001",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ P",
+    "name_en": "Letter P",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_p_001.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_p_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "P: Phao — chiếc phao bơi tròn xinh bắt đầu bằng chữ P."
+      },
+      {
+        "level": 2,
+        "fact": "Phao bơi có sọc vàng hồng tươi, phồng hơi và gắn đầu vịt con ngộ nghĩnh."
+      },
+      {
+        "level": 3,
+        "fact": "Trong từ Phao, chữ P đi cùng chữ H tạo thành ph, đọc nhẹ như tiếng gió thổi."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
   }
 ]

@@ -17,4 +17,10 @@ const Map<String, String> kCategoryLabels = {
   'weather': 'Thời tiết & bầu trời',
   'fruits_vietnam': 'Trái cây Việt Nam',
   'jobs': 'Nghề nghiệp',
+  'sea_creatures': 'Động vật biển',
+  'europe_countries': 'Quốc gia châu Âu',
+  'world_figures': 'Nhân vật nổi tiếng thế giới',
+  'space': 'Vũ trụ & không gian',
+  'reptiles': 'Bò sát',
+  'landmarks': 'Công trình nổi tiếng',
 };

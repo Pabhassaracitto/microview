@@ -6,7 +6,7 @@
     "name_vi": "Tháp Eiffel",
     "name_en": "Eiffel Tower",
     "image": "assets/tier2/bits/geography/landmarks/geo_land_eiffel_tower_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_land_eiffel_tower_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -30,7 +30,7 @@
     "name_vi": "Tháp nghiêng Pisa",
     "name_en": "Leaning Tower of Pisa",
     "image": "assets/tier2/bits/geography/landmarks/geo_land_pisa_tower_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_land_pisa_tower_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -54,7 +54,7 @@
     "name_vi": "Vạn Lý Trường Thành",
     "name_en": "Great Wall of China",
     "image": "assets/tier2/bits/geography/landmarks/geo_land_great_wall_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_land_great_wall_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -78,7 +78,7 @@
     "name_vi": "Tượng Nhân Sư",
     "name_en": "Great Sphinx of Giza",
     "image": "assets/tier2/bits/geography/landmarks/geo_land_sphinx_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_land_sphinx_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -102,7 +102,7 @@
     "name_vi": "Kim tự tháp Giza",
     "name_en": "Great Pyramid of Giza",
     "image": "assets/tier2/bits/geography/landmarks/geo_land_giza_pyramid_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_land_giza_pyramid_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -126,7 +126,7 @@
     "name_vi": "Taj Mahal",
     "name_en": "Taj Mahal",
     "image": "assets/tier2/bits/geography/landmarks/geo_land_taj_mahal_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_land_taj_mahal_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -150,7 +150,7 @@
     "name_vi": "Cầu Golden Gate",
     "name_en": "Golden Gate Bridge",
     "image": "assets/tier2/bits/geography/landmarks/geo_land_golden_gate_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_land_golden_gate_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -174,7 +174,7 @@
     "name_vi": "Big Ben",
     "name_en": "Big Ben",
     "image": "assets/tier2/bits/geography/landmarks/geo_land_big_ben_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_land_big_ben_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -198,7 +198,7 @@
     "name_vi": "Đấu trường Colosseum",
     "name_en": "Colosseum",
     "image": "assets/tier2/bits/geography/landmarks/geo_land_colosseum_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_land_colosseum_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -222,7 +222,7 @@
     "name_vi": "Nữ thần Tự do",
     "name_en": "Statue of Liberty",
     "image": "assets/tier2/bits/geography/landmarks/geo_land_statue_of_liberty_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_land_statue_of_liberty_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
