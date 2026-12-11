@@ -1764,3 +1764,356 @@ sổ tay phát hành phiên bản mới, dựa trên trải nghiệm thật củ
 5. Ghi log agent-logs/doc043.md (dòng đầu = Bước 0). Subject commit đầu
    "DOC-043-RUNBOOK: ..."; PR vào arena/f249f525-microview; CI xanh.
 ```
+
+## PACK-44 · MÃ VIỆC `SLOT-044-PERCAT` — Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway)
+
+**Thư: THƯ-44** (đợt thư 5 — xuất 2026-12-11, main @ `aaa78ff` = 300 bits / v18).
+
+```
+Bước 0 — khai báo: EM NHẬN SLOT-044-PERCAT — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'SLOT-044-PERCAT' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='SLOT-044-PERCAT'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+P1-9 phần 2: nhắc lịch học theo **từng category** thay vì slot giờ toàn cục
+hiện tại. Tạo file mới:
+- `lib/domain/reminder_per_category_service.dart`: với mỗi categoryId đang có
+  bits, sinh nhắc trong 3 buổi 8/14/19h (config hiện có), vòng luân chuyển
+  category — mỗi buổi chọn nhóm category kế tiếp (dựa `lastRemindedAt` lưu
+  settings box, KHÔNG thêm dep mới), lọc category theo `cardDisplay` config.
+- `test/reminder_per_category_service_test.dart`: unit test sinh slot per
+  category, biên 3 buổi, case không có category, case theo vòng luân chuyển.
+- Tham khảo (chỉ ĐỌC, KHÔNG sửa): `lib/domain/reminder_slot_helper.dart`,
+  `lib/domain/notification_service.dart`, `lib/data/models/session_config.dart`.
+
+## Ràng buộc
+- Chỉ 2 file mới + log `docs/project/agent-logs/slot044.md`. Không đụng file
+  nam châm (main.dart, app.dart, home_screen.dart, pubspec, workflows…).
+- KHÔNG thêm dependency mới (pubspec là file nam châm).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Đấu service vào `notification_service.dart` / `reminder_slot_helper.dart`
+  theo thiết kế cổng chốt sau khi review.
+
+## Nghiệm thu
+- Test mới pass, CI xanh; thiết kế ghi rõ trong log (bảng category → slot).
+```
+
+---
+
+## PACK-45 · MÃ VIỆC `VIMG-045-IMGVALID` — tool/validate_images.py — kiểm ảnh TIER 2 tồn tại + nền trắng ≥75% (code task — lấp điểm mù CI)
+
+**Thư: THƯ-45** (đợt thư 5 — xuất 2026-12-11, main @ `aaa78ff` = 300 bits / v18).
+
+```
+Bước 0 — khai báo: EM NHẬN VIMG-045-IMGVALID — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'VIMG-045-IMGVALID' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='VIMG-045-IMGVALID'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Điểm mù CI đã gây 2 sự cố (#86 thiếu 2 ảnh vẫn xanh; 'Ba chú heo con' 74.5%
+chỉ bị bắt ở CI cổng). Tạo công cụ kiểm riêng:
+- `tool/validate_images.py`: quét mọi `image` trong `assets/data/starter_pack.json`
+  + `assets/data/packs/*.json`: (1) file TỒN TẠI; (2) ảnh TIER 2 đo % pixel
+  nền trắng (min(r,g,b) ≥ 235) — <75% ⇒ REJECT exit 1; (3) in bảng tổng kết
+  theo category. Dùng Pillow — KHÔNG thêm dep Python khác.
+- `tool/test_validate_images.py`: self-test với fixture tmp (ảnh trắng/pad
+  thiếu/thiếu file) — phải hết lỗi ĐỎ.
+
+## Ràng buộc
+- Chỉ 2 file mới + log `docs/project/agent-logs/vimg045.md`. KHÔNG sửa
+  ci.yml, validate_packs.py, validate_flashcards.py (nam châm/đã có thợ).
+- Chạy được bằng `python3 tool/validate_images.py` trên repo hiện tại.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Thêm bước chạy vào CI (ci.yml — file cổng).
+
+## Nghiệm thu
+- `python3 tool/validate_images.py` PASS trên main (300 bits — các ảnh 'nguy
+  cơ' như three_little_pigs đã được pad 77.9%); self-test hết ĐỎ.
+```
+
+---
+
+## PACK-46 · MÃ VIỆC `AUDIT-046-SUBJRATIO` — Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs)
+
+**Thư: THƯ-46** (đợt thư 5 — xuất 2026-12-11, main @ `aaa78ff` = 300 bits / v18).
+
+```
+Bước 0 — khai báo: EM NHẬN AUDIT-046-SUBJRATIO — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'AUDIT-046-SUBJRATIO' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='AUDIT-046-SUBJRATIO'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Audit THƯ-42 (BAO-CAO-ANH-TIER2.md) khuyến nghị: thân 60–65% / phẳng 55–60%
+canvas, nhưng 80 ảnh mới của đợt thư 4 CHƯA đo. Tạo báo cáo
+`docs/project/audit/BAO-CAO-ANH-SUBJECT-RATIO-DOT4.md` đo % chủ thể (canvas
+không-trống sau khi trừ nền trắng/màu nền) cho 80 ảnh mới: sea_creatures,
+europe_countries, world_figures, space, reptiles, landmarks,
+vietnamese_alphabet phần 2, world_fairy_tales (mỗi mục 10 ảnh, đo bằng
+Pillow — bbox vùng khác nền).
+
+- Bảng từng ảnh: % chủ thể, loại (thân/phẳng), ĐẠT / CAO (cần pad) / THẤP
+  (cần crop-zoom chủ đề).
+- Chốt danh sách đề nghị re-render + công thức scale cụ thể từng ảnh.
+- Đếm % đạt theo nhóm 55–60% (phẳng) và 60–65% (thân) — báo cáo cho owner
+  quyết phong cách ảnh (dual-variant `image_real` CHƯA chốt — không sửa ảnh).
+
+## Ràng buộc
+- CHỈ tạo đúng 1 file báo cáo + log `docs/project/agent-logs/aud046.md`.
+- KHÔNG sửa bất kỳ ảnh nào — chỉ đo và báo cáo.
+
+## Nghiệm thu
+- 80/80 ảnh có số đo, bảng đầy đủ, đề nghị hành động cụ thể từng ảnh.
+```
+
+---
+
+## PACK-47 · MÃ VIỆC `SCI-047-CONCEPTS20` — Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts)
+
+**Thư: THƯ-47** (đợt thư 5 — xuất 2026-12-11, main @ `aaa78ff` = 300 bits / v18).
+
+```
+Bước 0 — khai báo: EM NHẬN SCI-047-CONCEPTS20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'SCI-047-CONCEPTS20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='SCI-047-CONCEPTS20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục **Khái niệm khoa học** từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/concepts_10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem 10 id `sci_con_*_001…010` trong starter_pack (category `concepts`)).
+
+- Đặt id: `sci_con_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `realm: "science"`, `category: "concepts"`, `name_vi` ĐỦ dài đặc trưng
+  (bài học 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật chung chung bị cổng chối),
+  `name_en`, `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được —
+  bé đọc hình; 2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/science/concepts/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (Nam châm, trọng lực, ánh sáng, bóng tối, hơi nước, băng tan, sức nổi, độ ẩm, thời tiết 4 mùa, bóng mây) — có thể đổi nếu tìm được chủ thể đẹp hơn, miễn
+  không trùng 10 bits cũ.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/sci047.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, pubspec, workflows, MAILBOX,
+  AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-48 · MÃ VIỆC `MATH-048-NUMBERS20` — Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes)
+
+**Thư: THƯ-48** (đợt thư 5 — xuất 2026-12-11, main @ `aaa78ff` = 300 bits / v18).
+
+```
+Bước 0 — khai báo: EM NHẬN MATH-048-NUMBERS20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'MATH-048-NUMBERS20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='MATH-048-NUMBERS20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục **Số & hình học** từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/numbers_shapes_10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem 10 id `mat_num_*_001…010` trong starter_pack (category `numbers_shapes`)).
+
+- Đặt id: `mat_num_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `realm: "mathematics"`, `category: "numbers_shapes"`, `name_vi` ĐỦ dài đặc trưng
+  (bài học 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật chung chung bị cổng chối),
+  `name_en`, `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được —
+  bé đọc hình; 2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/mathematics/numbers_shapes/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (Số 6, 7, 8, 9, 10, 0, hình trụ, hình nón, hình cầu, hình kim cương/rhombus) — có thể đổi nếu tìm được chủ thể đẹp hơn, miễn
+  không trùng 10 bits cũ.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/mat048.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, pubspec, workflows, MAILBOX,
+  AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-49 · MÃ VIỆC `ANAT-049-BODYPARTS20` — Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts)
+
+**Thư: THƯ-49** (đợt thư 5 — xuất 2026-12-11, main @ `aaa78ff` = 300 bits / v18).
+
+```
+Bước 0 — khai báo: EM NHẬN ANAT-049-BODYPARTS20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'ANAT-049-BODYPARTS20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='ANAT-049-BODYPARTS20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục **Bộ phận cơ thể** từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/body_parts_10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem 10 id `ana_body_*_001…010` trong starter_pack (category `body_parts`)).
+
+- Đặt id: `ana_body_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `realm: "anatomy"`, `category: "body_parts"`, `name_vi` ĐỦ dài đặc trưng
+  (bài học 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật chung chung bị cổng chối),
+  `name_en`, `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được —
+  bé đọc hình; 2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/anatomy/body_parts/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (Răng, lưỡi, tóc, móng tay, khớp gối, cổ tay, gân, da, cột sống, lồng ngực) — có thể đổi nếu tìm được chủ thể đẹp hơn, miễn
+  không trùng 10 bits cũ.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/ana049.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, pubspec, workflows, MAILBOX,
+  AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-50 · MÃ VIỆC `LIT-050-VNFAIRY20` — Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales)
+
+**Thư: THƯ-50** (đợt thư 5 — xuất 2026-12-11, main @ `aaa78ff` = 300 bits / v18).
+
+```
+Bước 0 — khai báo: EM NHẬN LIT-050-VNFAIRY20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'LIT-050-VNFAIRY20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='LIT-050-VNFAIRY20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục **Truyện cổ tích Việt Nam** từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/vietnamese_fairy_tales_10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem 10 id `lit_tal_*_001…010` trong starter_pack (category `vietnamese_fairy_tales`)).
+
+- Đặt id: `lit_tal_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `realm: "literature"`, `category: "vietnamese_fairy_tales"`, `name_vi` ĐỦ dài đặc trưng
+  (bài học 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật chung chung bị cổng chối),
+  `name_en`, `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được —
+  bé đọc hình; 2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/literature/vietnamese_fairy_tales/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (Sơn Tinh – Thủy Tinh, Sọ Dừa, Cây tre trăm đốt, Dã Tràng xe cát biển Đông, Sự tích dưa hấu, Cây vú sữa, Sự tích trầu cau, Thánh Gióng, Ông lão đánh cá và con cá vàng, Hòn đá thần (đổi được nếu chủ thể đẹp hơn)) — có thể đổi nếu tìm được chủ thể đẹp hơn, miễn
+  không trùng 10 bits cũ.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/lit050.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, pubspec, workflows, MAILBOX,
+  AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-51 · MÃ VIỆC `INTE-051-EDITLEVELS` — AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway)
+
+**Thư: THƯ-51** (đợt thư 5 — xuất 2026-12-11, main @ `aaa78ff` = 300 bits / v18).
+
+```
+Bước 0 — khai báo: EM NHẬN INTE-051-EDITLEVELS — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'INTE-051-EDITLEVELS' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='INTE-051-EDITLEVELS'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+AC-25: IntelligenceScreen hiện CHỈ XEM — phụ huynh cần sửa được fact từng
+level (1–10) của một Bit. Tạo file mới:
+- `lib/presentation/screens/intelligence/intelligence_edit_sheet.dart`:
+  bottom sheet liệt kê các level của Bit, TextField cho từng fact, nút Lưu —
+  ghi qua service trong chính file mới (`IntelligenceEditService` cùng file
+  hoặc tách `lib/domain/intelligence_edit_service.dart`) cập nhật Hive bitsBox
+  an toàn (không ghi đè field khác của Bit).
+- `test/intelligence_edit_sheet_test.dart` + `test/intelligence_edit_service_test.dart`:
+  test mở sheet, sửa fact, lưu, đọc lại đúng; biên fact rỗng (không cho lưu).
+- Tham khảo (chỉ ĐỌC): `lib/presentation/screens/intelligence/…`,
+  `lib/data/repositories/progress_repository.dart`, model Bit.
+
+## Ràng buộc
+- Chỉ tạo file mới + log `docs/project/agent-logs/intel051.md`. Không đụng
+  IntelligenceScreen hiện có, pubspec, workflows.
+- Ghi Hive giữ nguyên typeId/adapters — không migration.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Chèn nút ✏️ vào IntelligenceScreen mở sheet (file nam châm).
+
+## Nghiệm thu
+- Test mới pass; lưu fact không làm mất fact các level khác; CI xanh.
+```
+
+---
+
