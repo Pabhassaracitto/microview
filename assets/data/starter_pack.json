@@ -8214,5 +8214,965 @@
       }
     ],
     "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_tre_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây tre",
+    "name_en": "Bamboo",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_tre_001.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_cay_tre_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây tre có thân tròn nhẵn chia thành từng đốt đều nhau và những chiếc lá nhỏ dài như lưỡi kiếm."
+      },
+      {
+        "level": 2,
+        "fact": "Tre mọc thành bụi dày, nương tựa vào nhau nên rất khó bị gió lớn quật đổ."
+      },
+      {
+        "level": 3,
+        "fact": "Ở Việt Nam, tre được dùng làm nhà, làm cầu, đan rổ rá và làm ống để nấu cơm lam."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_sen_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa sen",
+    "name_en": "Lotus",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_sen_001.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_hoa_sen_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hoa sen có nhiều cánh hồng mềm mại xếp quanh một đài sen tròn đầy hạt ở chính giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Lá sen to tròn, có gân nổi rõ và đọng được những giọt nước long lanh như hạt ngọc."
+      },
+      {
+        "level": 3,
+        "fact": "Sen mọc từ bùn lầy nhưng vươn lên khỏi mặt nước và nở hoa thơm, nên người Việt xem sen là biểu tượng của sự trong sạch."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_dua_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây dừa",
+    "name_en": "Coconut Palm",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_dua_001.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_cay_dua_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây dừa có thân cao nghiêng nghiêng, tán lá dài xanh mướt và buồng quả tròn treo lủng lẳng dưới tàu lá."
+      },
+      {
+        "level": 2,
+        "fact": "Quả dừa chứa đầy nước ngọt mát bên trong lớp cùi trắng, là thứ nước giải khát quen thuộc của làng quê."
+      },
+      {
+        "level": 3,
+        "fact": "Dừa rụng xuống nước vẫn phao nổi theo sóng biển tới bờ mới nảy mầm thành cây dừa con."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_lua_chin_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Lúa chín",
+    "name_en": "Ripe Rice",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_lua_chin_001.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_lua_chin_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lúa chín có những bông vàng óng, hạt mẩy căng, nặng trĩu nên cả bông cong xuống như chiếc lưỡi liềm."
+      },
+      {
+        "level": 2,
+        "fact": "Lúa chín ngoài đồng ruộng cả một vùng vàng rực, báo hiệu cho nông dân biết mùa gặt đã đến."
+      },
+      {
+        "level": 3,
+        "fact": "Hạt lúa sau khi gặt, phơi và xay ra thì trở thành hạt gạo, nấu thành cơm cho mỗi bữa ăn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_chuoi_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây chuối",
+    "name_en": "Banana Plant",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_chuoi_001.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_cay_chuoi_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây chuối có những tàu lá to bản như chiếc quạt khổng lồ, xanh mướt và hơi rách mép."
+      },
+      {
+        "level": 2,
+        "fact": "Buồng chuối treo ngược dưới ngọn, mỗi quả chín đổi màu vàng và thơm ngọt."
+      },
+      {
+        "level": 3,
+        "fact": "Nhiều lá mũi giáo non xoắn tròn mọc dần cuộn lên từ ngọn, rồi mới xòe thành tàu lá lớn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_hong_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa hồng",
+    "name_en": "Rose",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_hong_001.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_hoa_hong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hoa hồng có những lớp cánh đỏ mịn như nhung xếp xoắn tròn quanh nhụy vàng ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Hoa hồng thường có gai nhọn trên thân cây để tự bảo vệ mình khỏi vật lạ."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi năm hoa hồng nở nhiều lần, tỏa mùi thơm dịu và được người ta tặng nhau như một lời yêu thương."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_mai_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa mai",
+    "name_en": "Yellow Apricot Blossom",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_mai_001.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_hoa_mai_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hoa mai có năm cánh vàng rực, mềm như giấy lụa, nở thành từng chùm trên cành khẳng khiu."
+      },
+      {
+        "level": 2,
+        "fact": "Vào dịp Tết Nguyên Đán ở miền Nam, nhà nào cũng cắm một cành mai vàng cho đẹp và ấm cúng."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa mai vàng tượng trưng cho sự sung túc, may mắn; khi hoa nở càng nhiều cánh thì càng được xem là điềm lành."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_dao_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa đào",
+    "name_en": "Peach Blossom",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_dao_001.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_hoa_dao_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hoa đào có năm cánh hồng mềm mại, thường nở thành chùm rực rỡ trên cành vào mùa xuân."
+      },
+      {
+        "level": 2,
+        "fact": "Cây đào thích khí hậu lạnh, nên ở miền Bắc Việt Nam hoa đào nở đẹp đúng dịp Tết."
+      },
+      {
+        "level": 3,
+        "fact": "Ngày Tết, người miền Bắc chọn cành đào hồng thắm để cắm trong nhà, tin rằng sắc hồng xua tan điều rủi ro."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_phuong_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây phượng",
+    "name_en": "Flamboyant Tree",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_phuong_001.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_cay_phuong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hoa phượng có năm cánh đỏ rực như ngọn lửa, mọc thành chùm lớn trên cây xanh mát."
+      },
+      {
+        "level": 2,
+        "fact": "Cây phượng thường được trồng ở sân trường, mùa hè hoa nở đỏ nổi bật giữa tán lá xanh."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa phượng nở báo hiệu mùa hè và mùa thi đã tới, nên tuổi học trò Việt Nam xem phượng là loài hoa của tuổi học trò."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_cau_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây cau",
+    "name_en": "Areca Palm",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_cau_001.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_cay_cau_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây cau có thân cao thẳng đứng với những vòng sẹo đều nhau và chùm quả tròn vàng nâu trên ngọn."
+      },
+      {
+        "level": 2,
+        "fact": "Quả cau già phơi khô cùng lá trầu được người lớn tuổi nhai trầu, một phong tục lâu đời của người Việt."
+      },
+      {
+        "level": 3,
+        "fact": "Thân cau khô và thẳng, chắc, được dùng làm cột nhà, làm cầu và đòn gánh ở nông thôn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_hail_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Mưa đá lộp bộp",
+    "name_en": "Hail",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_hail_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_hail_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mưa đá gồm những viên băng tròn rơi từ mây dông xuống đất."
+      },
+      {
+        "level": 2,
+        "fact": "Trong mây dông, luồng khí nâng những giọt nước lên vùng lạnh, nơi chúng đóng băng thành các lớp."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi lần hạt băng bị luồng khí đưa lên cao, thêm nước có thể đóng băng quanh nó cho đến khi hạt rơi xuống."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_drizzle_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Mưa phùn li ti",
+    "name_en": "Drizzle",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_drizzle_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_drizzle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mưa phùn là những giọt mưa rất nhỏ rơi nhẹ từ các đám mây thấp."
+      },
+      {
+        "level": 2,
+        "fact": "Vì giọt mưa phùn nhỏ và nhẹ, mưa thường làm không khí ẩm mà ít tạo tiếng lộp bộp."
+      },
+      {
+        "level": 3,
+        "fact": "Trong lớp mây thấp, nhiều giọt nước li ti kết hợp thành giọt lớn hơn rồi rơi thành mưa phùn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_heatwave_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Đợt nắng nóng",
+    "name_en": "Heatwave",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_heatwave_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_heatwave_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đợt nắng nóng là nhiều ngày liên tiếp nóng hơn mức thường thấy ở một nơi."
+      },
+      {
+        "level": 2,
+        "fact": "Khi trời ít mây, mặt đất nhận nhiều ánh nắng vào ban ngày và nóng lên."
+      },
+      {
+        "level": 3,
+        "fact": "Đất và nhà cửa giữ nhiệt rồi tỏa dần vào buổi tối, nên đêm trong đợt nóng vẫn có thể oi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_dew_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Giọt sương buổi sớm",
+    "name_en": "Morning Dew",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_dew_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_dew_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Giọt sương buổi sớm là những hạt nước trong veo đọng trên lá và cỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Ban đêm, lá nguội đi; hơi nước trong không khí gặp lá mát và ngưng tụ thành giọt."
+      },
+      {
+        "level": 3,
+        "fact": "Khi không khí sát lá nguội đến mức không giữ được nhiều hơi nước, hơi nước biến thành giọt lỏng trên lá."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_hoarfrost_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Sương muối phủ cành",
+    "name_en": "Hoarfrost",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_hoarfrost_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_hoarfrost_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sương muối phủ cành là lớp tinh thể băng trắng li ti bám trên lá và cành cây."
+      },
+      {
+        "level": 2,
+        "fact": "Tên gọi nghe như có muối, nhưng lớp trắng ấy là băng chứ không phải muối ăn."
+      },
+      {
+        "level": 3,
+        "fact": "Nhiều tinh thể sương giá có nhánh nhỏ vì các phân tử nước xếp thành mạng băng sáu cạnh."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_aurora_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Cực quang phương Bắc",
+    "name_en": "Aurora Borealis",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_aurora_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_aurora_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cực quang phương Bắc là những dải sáng xanh và tím uốn lượn trên bầu trời đêm gần vùng cực."
+      },
+      {
+        "level": 2,
+        "fact": "Ánh sáng xuất hiện khi các hạt từ Mặt Trời chạm vào khí ở tầng cao của bầu khí quyển."
+      },
+      {
+        "level": 3,
+        "fact": "Từ trường Trái Đất dẫn nhiều hạt ấy về gần hai cực, còn oxy và nitơ tạo nên các màu khác nhau."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_solar_halo_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Quầng sáng Mặt Trời",
+    "name_en": "Solar Halo",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_solar_halo_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_solar_halo_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quầng sáng Mặt Trời là một vòng nhạt xuất hiện quanh Mặt Trời trên nền mây cao."
+      },
+      {
+        "level": 2,
+        "fact": "Tinh thể băng nhỏ trong mây cao bẻ cong ánh sáng và tạo thành quầng sáng."
+      },
+      {
+        "level": 3,
+        "fact": "Quầng sáng thường tạo thành vòng cách Mặt Trời khoảng hai mươi hai độ; không nhìn thẳng vào Mặt Trời để ngắm."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_tornado_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Lốc xoáy hình phễu",
+    "name_en": "Tornado",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_tornado_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_tornado_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lốc xoáy hình phễu là một cột không khí đang xoay, có thể nối đám mây dông với mặt đất."
+      },
+      {
+        "level": 2,
+        "fact": "Trong một số cơn dông, gió đổi hướng và tốc độ theo độ cao có thể làm không khí xoay tròn."
+      },
+      {
+        "level": 3,
+        "fact": "Phễu mây chỉ được gọi là lốc xoáy khi vùng không khí đang xoay chạm mặt đất."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_monsoon_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Gió mùa mùa hè",
+    "name_en": "Summer Monsoon",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_monsoon_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_monsoon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ở nhiều nơi, gió mùa mùa hè thổi từ biển vào đất liền và mang theo nhiều hơi ẩm."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt đất nóng lên nhanh hơn mặt biển, tạo chênh lệch áp suất khiến gió ẩm từ biển thổi vào."
+      },
+      {
+        "level": 3,
+        "fact": "Gió mùa đổi hướng theo mùa vì đất liền và đại dương nóng lên, nguội đi với tốc độ khác nhau."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "nat_wea_sunset_glow_001",
+    "realm": "nature",
+    "category": "weather",
+    "name_vi": "Ráng chiều đỏ rực",
+    "name_en": "Sunset Glow",
+    "image": "assets/tier2/bits/nature/weather/nat_wea_sunset_glow_001.webp",
+    "audio_vi": "assets/audio/bits/nat_wea_sunset_glow_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ráng chiều đỏ rực là những đám mây gần chân trời sáng lên màu cam và hồng lúc hoàng hôn."
+      },
+      {
+        "level": 2,
+        "fact": "Khi Mặt Trời thấp, ánh sáng đi qua quãng không khí dài hơn trước khi đến mắt ta."
+      },
+      {
+        "level": 3,
+        "fact": "Không khí tán xạ ánh sáng xanh nhiều hơn, nên sắc đỏ và cam thường nổi bật gần chân trời."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_chao_mao_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chào mào",
+    "name_en": "Red-whiskered Bulbul",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_chao_mao_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_chao_mao_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chào mào có chiếc mào lông đen dựng cao trên đầu và một đốm đỏ tươi như quả ớt nhỏ ở hai bên má"
+      },
+      {
+        "level": 2,
+        "fact": "Chào mào hót rất hay và thường đứng trên ngọn cây cao để hót chào buổi sáng"
+      },
+      {
+        "level": 3,
+        "fact": "Chiếc mào đen của chào mào dựng lên khi chim phấn khích hoặc gặp bạn cùng đàn"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_yen_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim yến",
+    "name_en": "Edible-nest Swiftlet",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_yen_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_yen_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim yến có thân hình nhỏ, bộ lông nâu sẫm và đôi cánh dài nhọn cong như lưỡi liềm"
+      },
+      {
+        "level": 2,
+        "fact": "Chim yến làm tổ bằng nước bọt dính của mình, gắn chặt vào vách đá trong hang tối"
+      },
+      {
+        "level": 3,
+        "fact": "Chim yến bay suốt ngày trên trời để bắt muỗi và côn trùng nhỏ, đêm mới về tổ nghỉ"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_hoa_mi_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim họa mi",
+    "name_en": "Chinese Hwamei",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_hoa_mi_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_hoa_mi_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim họa mi có bộ lông nâu vàng, vòng trắng quanh mắt như đeo kính và chiếc đuôi dài"
+      },
+      {
+        "level": 2,
+        "fact": "Chim họa mi nổi tiếng vì giọng hót líu lo, lúc lên lúc xuống như một bản nhạc"
+      },
+      {
+        "level": 3,
+        "fact": "Chim họa mi trống hót hay hơn và siêng hót hơn chim mái để gọi bạn giữa rừng"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_chich_cho_e_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chích chòe",
+    "name_en": "Oriental Magpie-Robin",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_chich_cho_e_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_chich_cho_e_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chích chòe có đầu, lưng và ngực màu đen bóng, bụng trắng và chiếc đuôi dài hay vểnh lên"
+      },
+      {
+        "level": 2,
+        "fact": "Chích chòe thường nhảy trên sân cỏ, vừa nhảy vừa vểnh đuôi như đang chào người đi đường"
+      },
+      {
+        "level": 3,
+        "fact": "Chích chòe trống hót rất hay vào sáng sớm, còn chim mái thì chỉ kêu chuyền chuyền nhỏ"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_sao_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim sáo",
+    "name_en": "Common Myna",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_sao_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_sao_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim sáo có bộ lông nâu sẫm, chiếc mỏ vàng tươi và mảng da vàng quanh mắt"
+      },
+      {
+        "level": 2,
+        "fact": "Chim sáo rất thông minh, có thể học bắt chước tiếng người và tiếng các con vật khác"
+      },
+      {
+        "level": 3,
+        "fact": "Chim sáo thường đậu trên lưng trâu để bắt ve và côn trùng, đôi bên cùng có lợi"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_vanh_khuyen_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Vành khuyên",
+    "name_en": "Japanese White-eye",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_vanh_khuyen_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_vanh_khuyen_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vành khuyên là chú chim nhỏ xíu, lưng xanh ô liu và có vòng lông trắng viền quanh mắt"
+      },
+      {
+        "level": 2,
+        "fact": "Vành khuyên thích hút mật hoa và ăn quả mọng nên hay bay theo từng đàn nhỏ"
+      },
+      {
+        "level": 3,
+        "fact": "Chiếc vòng trắng quanh mắt giúp vành khuyên nhận ra bạn cùng loài giữa đám lá xanh"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_hai_au_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim hải âu",
+    "name_en": "Seagull",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_hai_au_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_hai_au_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim hải âu có thân trắng muốt, đôi cánh xám dài với đầu cánh đen và chiếc mỏ vàng"
+      },
+      {
+        "level": 2,
+        "fact": "Chim hải âu sống gần biển, bay lượn trên sóng để tìm cá và thường kêu to theo đàn"
+      },
+      {
+        "level": 3,
+        "fact": "Chim hải âu có thể uống nước biển mặn nhờ một tuyến đặc biệt lọc muối ra khỏi cơ thể"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_boi_ca_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim bói cá",
+    "name_en": "Common Kingfisher",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_boi_ca_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_boi_ca_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim bói cá nhỏ nhắn với bộ lông xanh ngọc lấp lánh và chiếc ngực màu cam ấm"
+      },
+      {
+        "level": 2,
+        "fact": "Chim bói cá có chiếc mỏ dài nhọn, lao thẳng xuống nước như mũi tên để bắt cá"
+      },
+      {
+        "level": 3,
+        "fact": "Mắt chim bói cá có lớp màng trong suốt che lại như kính lặn, giúp nhìn rõ cá dưới nước"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_go_kien_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim gõ kiến",
+    "name_en": "Great Spotted Woodpecker",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_go_kien_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_go_kien_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim gõ kiến có bộ lông đen trắng, đốm đỏ trên đầu và bám thẳng đứng vào thân cây"
+      },
+      {
+        "level": 2,
+        "fact": "Chim gõ kiến dùng chiếc mỏ cứng gõ liên tục vào vỏ cây để tìm sâu và mở tổ"
+      },
+      {
+        "level": 3,
+        "fact": "Đầu chim gõ kiến có lớp xương đặc biệt giúp nó gõ cây hàng nghìn lần mỗi ngày mà không đau"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_bo_nong_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim bồ nông",
+    "name_en": "Pelican",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_bo_nong_001.webp",
+    "audio_vi": "assets/audio/bits/bio_bird_chim_bo_nong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim bồ nông to lớn với chiếc mỏ dài và cái túi da khổng lồ dưới mỏ"
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc túi dưới mỏ chim bồ nông co giãn được để hứng cá cùng cả nước hồ"
+      },
+      {
+        "level": 3,
+        "fact": "Chim bồ nông ép nước ra khỏi túi rồi nuốt cá, một lần có thể chứa tới vài lít nước"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_ban_an_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Bàn ăn",
+    "name_en": "Dining Table",
+    "image": "assets/tier2/bits/home/household/hom_hou_ban_an_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_ban_an_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn ăn là nơi cả gia đình quây quần ngồi ăn cơm cùng nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt bàn ăn thường làm bằng gỗ hoặc kính nên phẳng và chắc."
+      },
+      {
+        "level": 3,
+        "fact": "Bàn ăn có chân đỡ vững chắc để giữ thăng bằng khi đặt bát đĩa và thức ăn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_ghe_ngoi_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Ghế ngồi",
+    "name_en": "Chair",
+    "image": "assets/tier2/bits/home/household/hom_hou_ghe_ngoi_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_ghe_ngoi_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ghế là đồ dùng có chỗ ngồi và tựa lưng để bé ngồi nghỉ ngơi."
+      },
+      {
+        "level": 2,
+        "fact": "Ghế thường có bốn chân để đứng vững trên sàn nhà."
+      },
+      {
+        "level": 3,
+        "fact": "Ghế có thể làm bằng gỗ, nhựa hoặc kim loại tùy từng loại."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_giuong_ngu_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Giường ngủ",
+    "name_en": "Bed",
+    "image": "assets/tier2/bits/home/household/hom_hou_giuong_ngu_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_giuong_ngu_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Giường là nơi êm ái để bé nằm ngủ và nghỉ ngơi mỗi ngày."
+      },
+      {
+        "level": 2,
+        "fact": "Trên giường thường có nệm mềm, gối và chăn để ngủ ngon hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Ngủ đủ giấc trên giường giúp cơ thể bé khỏe mạnh và lớn nhanh."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_tu_lanh_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Tủ lạnh",
+    "name_en": "Refrigerator",
+    "image": "assets/tier2/bits/home/household/hom_hou_tu_lanh_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_tu_lanh_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tủ lạnh là chiếc tủ dùng điện để giữ thức ăn tươi và mát lạnh."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong tủ lạnh có đèn sáng lên khi bé mở cửa tủ ra."
+      },
+      {
+        "level": 3,
+        "fact": "Không khí lạnh trong tủ lạnh giúp thức ăn chậm hỏng hơn nên dùng được lâu."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_may_giat_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Máy giặt",
+    "name_en": "Washing Machine",
+    "image": "assets/tier2/bits/home/household/hom_hou_may_giat_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_may_giat_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy giặt là máy dùng điện để giặt quần áo sạch cho cả nhà."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong máy giặt có lồng quay tròn để xoáy nước và xà phòng làm sạch quần áo."
+      },
+      {
+        "level": 3,
+        "fact": "Sau khi giặt, máy giặt vắt nhanh để quần áo bớt ướt và mau khô hơn."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_cay_den_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Cây đèn",
+    "name_en": "Floor Lamp",
+    "image": "assets/tier2/bits/home/household/hom_hou_cay_den_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_cay_den_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây đèn là chiếc đèn đứng cao có thân dài đặt trên sàn nhà."
+      },
+      {
+        "level": 2,
+        "fact": "Cây đèn có bóng đèn tỏa sáng giúp căn phòng bớt tối."
+      },
+      {
+        "level": 3,
+        "fact": "Bật công tắc là điện chạy vào bóng đèn làm cây đèn sáng lên ngay."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_quat_dien_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Quạt điện",
+    "name_en": "Electric Fan",
+    "image": "assets/tier2/bits/home/household/hom_hou_quat_dien_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_quat_dien_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quạt điện là máy có cánh quạt quay tròn để làm mát căn phòng."
+      },
+      {
+        "level": 2,
+        "fact": "Khi cánh quạt quay nhanh, gió mát thổi ra giúp bé thấy dễ chịu."
+      },
+      {
+        "level": 3,
+        "fact": "Quạt điện chạy bằng điện và có nút để chỉnh quạt quay nhanh hay chậm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_chiec_guong_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Chiếc gương",
+    "name_en": "Mirror",
+    "image": "assets/tier2/bits/home/household/hom_hou_chiec_guong_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_chiec_guong_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gương là tấm kính sáng bóng soi được hình ảnh của bé."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt gương phẳng và nhẵn nên phản chiếu hình ảnh rõ ràng."
+      },
+      {
+        "level": 3,
+        "fact": "Ánh sáng đập vào gương rồi phản chiếu trở lại nên bé nhìn thấy mình trong gương."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_tu_quan_ao_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Tủ quần áo",
+    "name_en": "Wardrobe",
+    "image": "assets/tier2/bits/home/household/hom_hou_tu_quan_ao_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_tu_quan_ao_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tủ quần áo là chiếc tủ lớn dùng để cất giữ quần áo gọn gàng."
+      },
+      {
+        "level": 2,
+        "fact": "Trong tủ quần áo có móc treo và ngăn xếp để quần áo không bị nhăn."
+      },
+      {
+        "level": 3,
+        "fact": "Đóng cửa tủ quần áo giúp quần áo sạch sẽ và tránh bụi bám vào."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_ban_chai_danh_rang_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Bàn chải đánh răng",
+    "name_en": "Toothbrush",
+    "image": "assets/tier2/bits/home/household/hom_hou_ban_chai_danh_rang_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_ban_chai_danh_rang_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn chải đánh răng là dụng cụ nhỏ dùng để chải sạch răng mỗi ngày."
+      },
+      {
+        "level": 2,
+        "fact": "Đầu bàn chải có nhiều sợi lông mềm giúp chà sạch kẽ răng."
+      },
+      {
+        "level": 3,
+        "fact": "Đánh răng bằng bàn chải và kem đánh răng giúp răng chắc khỏe và sạch thơm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
   }
 ]
