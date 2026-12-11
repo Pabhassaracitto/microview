@@ -61,20 +61,23 @@ def main():
     r = subprocess.run([sys.executable, os.path.join(ROOT, "tool", "mv_thu.py"), "MV-NHẬN"],
                        cwd=ROOT, capture_output=True, text=True)
     smallest_open = min((x for x in mv_thu.read_letters(ROOT) if x.st == mv_thu.OPEN), key=lambda x: x.nn)
+    CLAIM_MA = smallest_open.ma  # needle động — thư OPEN nhỏ nhất hiện tại
+    _open_sorted = sorted((x for x in mv_thu.read_letters(ROOT) if x.st == mv_thu.OPEN), key=lambda x: x.nn)
+    SECOND_MA = _open_sorted[1].ma if len(_open_sorted) > 1 else None  # thư OPEN nhỏ nhì
     ok("MV-NHẬN (không --nhanh) chỉ xem thư trống nhỏ nhất " + smallest_open.thu,
        r.returncode == 0 and smallest_open.ma in r.stdout)
 
     # 4) claim tự động trên bản copy
     d = fresh_root()
-    l37 = mv_thu.by_ma(mv_thu.read_letters(d))["SLOT-044-PERCAT"]
+    l37 = mv_thu.by_ma(mv_thu.read_letters(d))[CLAIM_MA]
     mv_thu.claim(d, l37, "arena/test000-microview", today="2026-12-11")
-    mb = rows_of(d, mv_thu.MAILBOX, "SLOT-044-PERCAT")
+    mb = rows_of(d, mv_thu.MAILBOX, CLAIM_MA)
     ok("MAILBOX: đúng 1 hàng, chuyển 🔨",
        len(mb) == 1 and "🔨 đang làm (arena/test000-microview — MV-NHẬN 2026-12-11)" in mb[0])
-    sy = rows_of(d, mv_thu.SYNC, "SLOT-044-PERCAT")
+    sy = rows_of(d, mv_thu.SYNC, CLAIM_MA)
     ok("AGENT-SYNC: nâng cấp đúng 1 hàng (không nhân bản)",
        len(sy) == 1 and "🔨 giữ chỗ — arena/test000-microview" in sy[0])
-    kb = rows_of(d, mv_thu.KANBAN, "`SLOT-044-PERCAT`")
+    kb = rows_of(d, mv_thu.KANBAN, "`%s`" % CLAIM_MA)
     ok("kanban: đúng 1 thẻ + ghi chú 🔨",
        len(kb) == 1 and "*(🔨 arena/test000-microview — MV-NHẬN 2026-12-11)*" in kb[0])
     ok("kanban: thẻ vẫn - [ ] (chưa hấp thụ)", kb[0].lstrip().startswith("- [ ]"))
@@ -84,10 +87,10 @@ def main():
     p_sync = os.path.join(d2, mv_thu.SYNC)
     src = open(p_sync, encoding="utf-8").read()
     import re as _re
-    src = _re.sub(r"\| — \| `SLOT-044-PERCAT` \| [^\n]*\n", "", src)
+    src = _re.sub(r"\| — \| `%s` \| [^\n]*\n" % CLAIM_MA, "", src)
     open(p_sync, "w", encoding="utf-8").write(src)
     mv_thu.claim(d2, l37, "arena/test001-microview", today="2026-12-11")
-    sy2 = rows_of(d2, mv_thu.SYNC, "SLOT-044-PERCAT")
+    sy2 = rows_of(d2, mv_thu.SYNC, CLAIM_MA)
     ok("AGENT-SYNC: thiếu hàng → thêm đúng 1", len(sy2) == 1 and "test001" in sy2[0])
 
     # 6) nhận thư không OPEN → từ chối
@@ -101,7 +104,7 @@ def main():
 
     # 7) nhánh sai định dạng → từ chối
     d4 = fresh_root()
-    l37b = mv_thu.by_ma(mv_thu.read_letters(d4))["SLOT-044-PERCAT"]
+    l37b = mv_thu.by_ma(mv_thu.read_letters(d4))[CLAIM_MA]
     try:
         mv_thu.claim(d4, l37b, "arena/test003-in4up")
         ok("từ chối nhánh sai dự án", False)
@@ -111,10 +114,10 @@ def main():
     # 8) nhánh còn giữ thư 🔨 → cấm nhận thêm bằng CÙNG nhánh
     d5 = fresh_root()
     lm = mv_thu.read_letters(d5)
-    l37c = mv_thu.by_ma(lm)["SLOT-044-PERCAT"]
+    l37c = mv_thu.by_ma(lm)[CLAIM_MA]
     mv_thu.claim(d5, l37c, "arena/test004-microview", today="2026-12-11")
-    # thư trống thứ hai: THƯ-45 (VIMG-045) đang 📬
-    l38b = mv_thu.by_ma(mv_thu.read_letters(d5))["VIMG-045-IMGVALID"]
+    # thư trống thứ hai: OPEN nhỏ nhì đang 📬
+    l38b = mv_thu.by_ma(mv_thu.read_letters(d5))[SECOND_MA]
     assert l38b.st == mv_thu.OPEN
     try:
         mv_thu.claim(d5, l38b, "arena/test004-microview")
@@ -124,7 +127,7 @@ def main():
     # nhánh KHÁC nhận được bình thường
     mv_thu.claim(d5, l38b, "arena/test005-microview", today="2026-12-11")
     ok("nhánh khác nhận thư thứ hai OK",
-       len(rows_of(d5, mv_thu.MAILBOX, "VIMG-045-IMGVALID")) == 1)
+       len(rows_of(d5, mv_thu.MAILBOX, SECOND_MA)) == 1)
 
     # 9) MV-NHẬN tự động trên repo thật: CHỈ dry-run (không ghi)
     letters = mv_thu.read_letters(ROOT)

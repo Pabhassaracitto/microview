@@ -104,7 +104,7 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/986100d9-microview`~~ (hấp thụ PR #89) | `GEO-035-LANDMARKS` | PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 (category landmarks) | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/9826fd9e-microview`~~ (hấp thụ PR #90) | `LAN-036-ALPHABET2` | PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | ✅ đã nghiệm thu vào cổng | hợp nhất + synth 10 MP3 — chữ cái Việt 10→20 trọn bộ Doman | 🟢 analyze+test trên nhánh thợ | — |
 | — | `SETT-037-SETTINGS` | PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) | 🔴 CẦN FIX (PR #100 — CI test đỏ 1 test, chờ thợ fix) | — | — | — |
-| — | `SLOT-044-PERCAT` | PACK-44: Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
+| `arena/bd984c67-microview` | `SLOT-044-PERCAT` | PACK-44: Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway) | ⏳ giữ chỗ qua PR #106 (khai báo 2026-12-11 — phải push nội dung trong 2 phiên) | — | — | — |
 | — | `VIMG-045-IMGVALID` | PACK-45: tool/validate_images.py — kiểm ảnh TIER 2 tồn tại + nền trắng ≥75% (code task — lấp điểm mù CI) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
 | — | `AUDIT-046-SUBJRATIO` | PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
 | — | `SCI-047-CONCEPTS20` | PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
