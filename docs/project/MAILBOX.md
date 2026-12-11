@@ -133,7 +133,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-41 | `DOC-041-DATAGUIDE` | PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #97) |
 | THƯ-42 | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #91 — báo cáo audit 110 ảnh) |
 | THƯ-43 | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | ✅ ĐÃ ĐÓNG (khôi phục từ refs/pull/98/head qua PR cổng — PR #98 đóng trước đó, nội dung giờ mới lên main) |
-| THƯ-44 | `SLOT-044-PERCAT` | PACK-44: Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
+| THƯ-44 | `SLOT-044-PERCAT` | PACK-44: Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway) | ⏳ ĐANG LÀM — arena/bd984c67-microview giữ chỗ qua PR #106 (khai báo 2026-12-11, phải push nội dung trong 2 phiên) |
 | THƯ-45 | `VIMG-045-IMGVALID` | PACK-45: tool/validate_images.py — kiểm ảnh TIER 2 tồn tại + nền trắng ≥75% (code task — lấp điểm mù CI) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
 | THƯ-46 | `AUDIT-046-SUBJRATIO` | PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
 | THƯ-47 | `SCI-047-CONCEPTS20` | PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts) | 📬 CHỜ NHẬN (đợt thư 5 — xuất 2026-12-11) |
