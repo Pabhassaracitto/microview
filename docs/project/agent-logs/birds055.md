@@ -74,5 +74,10 @@ EM NHẬN BIRD-055-BIRDS20 — nhánh arena/0e189ffc-microview
 
 ## Trạng thái
 
-- Đã push nhánh `arena/0e189ffc-microview` + mở PR vào nhánh cổng
-  `arena/f249f525-microview`; chờ CI xanh để ghi trạng thái nghiệm thu.
+- Đã push nhánh `arena/0e189ffc-microview` + PR
+  [#120](https://github.com/Pabhassaracitto/microview/pull/120) vào nhánh cổng
+  `arena/f249f525-microview`.
+- **CI xanh** — analyze pass (56s) + test pass (1m2s), run
+  [48848629580](https://github.com/Pabhassaracitto/microview/actions/runs/48848629580).
+- Commit: `f5c603e` (log khai báo + pack + 10 ảnh) — tổng ≤5 commit.
+- Chờ cổng nghiệm thu bằng rebase-merge (CẦN GATEWAY ở trên).
