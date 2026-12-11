@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_rep_freshwater_crocodile_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Cá sấu nước ngọt",
+    "name_en": "Freshwater Crocodile",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_freshwater_crocodile_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá sấu nước ngọt có chiếc mõm dài và hẹp, hai bên mõm có những gờ nhỏ nổi lên."
+      },
+      {
+        "level": 2,
+        "fact": "Loài cá sấu này sống chủ yếu ở sông, suối và vùng nước ngọt ở miền bắc Australia."
+      },
+      {
+        "level": 3,
+        "fact": "Khi nằm chờ mồi, cá sấu nước ngọt thường chỉ để mắt và mũi lộ trên mặt nước."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_leopard_gecko_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Thằn lằn bóng",
+    "name_en": "Leopard Gecko",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_leopard_gecko_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thằn lằn bóng có thân mập mạp, da vàng óng và những đốm nâu tròn như chấm bi."
+      },
+      {
+        "level": 2,
+        "fact": "Thằn lằn bóng hoạt động về đêm và thường trú trong hang hoặc dưới tảng đá vào ban ngày."
+      },
+      {
+        "level": 3,
+        "fact": "Đuôi của thằn lằn bóng dự trữ mỡ, nhưng khi bị đe dọa, nó có thể tự buông đuôi để thoát thân."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_african_tortoise_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rùa đất châu Phi",
+    "name_en": "African Spurred Tortoise",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_african_tortoise_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rùa đất châu Phi có chiếc mai cứng, vút cao và những vòng vảy lớn xếp chồng lên nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Loài rùa này sống ở vùng đất khô hạn, nơi nó đào hang để tránh nắng nóng."
+      },
+      {
+        "level": 3,
+        "fact": "Rùa đất châu Phi ăn cỏ, lá và hoa; cơ thể nó lớn dần cùng chiếc mai theo thời gian."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_panther_chameleon_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Tắc kè hoa",
+    "name_en": "Panther Chameleon",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_panther_chameleon_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tắc kè hoa có đôi mắt to tròn có thể xoay riêng ra hai bên và chiếc mỏ dài hơi cong."
+      },
+      {
+        "level": 2,
+        "fact": "Da của tắc kè hoa có thể đổi màu theo tâm trạng, nhiệt độ và ánh sáng xung quanh."
+      },
+      {
+        "level": 3,
+        "fact": "Tắc kè hoa dùng chiếc lưỡi dài, dính như băng keo để bắt côn trùng từ xa."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_blue_tongued_skink_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Kỳ đà",
+    "name_en": "Blue-tongued Skink",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_blue_tongued_skink_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kỳ đà có thân dài, bốn chân ngắn và chiếc lưỡi xanh rêu rất dễ nhận ra."
+      },
+      {
+        "level": 2,
+        "fact": "Khi gặp nguy hiểm, kỳ đà thường há miệng ra để khoe lưỡi xanh như một màn gây chú ý."
+      },
+      {
+        "level": 3,
+        "fact": "Kỳ đà ăn cả rau củ, trái cây và côn trùng nhỏ; chúng thích sống ở nơi có nhiều bụi rậm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_box_turtle_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rùa hộp",
+    "name_en": "Eastern Box Turtle",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_box_turtle_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rùa hộp có chiếc mai hình vòm với hàng võng trên đỉnh, thường mang màu nâu vàng như đất khô."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bị nguy hiểm, rùa hộp có thể gập hai tấm vỏ bên lại để khép chặt mai thành một 'hộp' nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Rùa hộp là loài ăn tạp, ăn nấm, giun đất, trái cây và côn trùng nhỏ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_frilled_lizard_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Thằn lằn gáy quạt",
+    "name_en": "Frilled-neck Lizard",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_frilled_lizard_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thằn lằn gáy quạt có một chiếc quạt lớn màu vàng-cam ở cổ, thường gấp lại khi bình tĩnh."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bị đe dọa, nó mở rộng chiếc quạt này và há miệng thật to để trông có vẻ đáng sợ hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Thằn lằn gáy quạt thường leo lên cây để ngủ và có thể chạy bằng hai chân sau khi cần bỏ chạy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_corn_snake_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rắn ngô",
+    "name_en": "Corn Snake",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_corn_snake_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rắn ngô có thân mảnh, da màu cam vàng với những đốm nâu hình đai khoác trên lưng."
+      },
+      {
+        "level": 2,
+        "fact": "Rắn ngô là loài rắn không độc; khi không bị dồn vào đường cùng, nó thường chọn bỏ chạy."
+      },
+      {
+        "level": 3,
+        "fact": "Rắn ngô chủ yếu ăn chuột nhỏ, chim non và trứng, và được nhiều người nuôi làm thú cưng vì tính cách hiền."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_five_lined_skink_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Thằn lằn vằn",
+    "name_en": "Five-lined Skink",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_five_lined_skink_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thằn lằn vằn có năm vằn tối chạy dọc thân và chiếc đuôi hơi dài."
+      },
+      {
+        "level": 2,
+        "fact": "Ở con non, phần đuôi thường có màu xanh đẹp mắt; màu này sẽ nhạt dần khi thằn lằn lớn lên."
+      },
+      {
+        "level": 3,
+        "fact": "Thằn lằn vằn kiếm ăn côn trùng nhỏ và thường phơi nắng trên đá hoặc thân cây."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_spiny_tailed_lizard_001",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Thằn lằn hoa",
+    "name_en": "Ornate Spiny-tailed Lizard",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_spiny_tailed_lizard_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thằn lằn hoa có thân dẹt, đầu rộng và chiếc đuôi dài với các gai nhỏ ở rìa."
+      },
+      {
+        "level": 2,
+        "fact": "Loài này sống ở vùng sa mạc và thường đào hang trong cát hoặc đất mềm để tránh nắng."
+      },
+      {
+        "level": 3,
+        "fact": "Thằn lằn hoa ăn chủ yếu là lá, hoa và quả; buổi sáng chúng thường tắm nắng để giữ ấm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
