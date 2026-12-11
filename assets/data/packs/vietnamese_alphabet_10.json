@@ -6,7 +6,7 @@
     "name_vi": "Chữ H",
     "name_en": "Letter H",
     "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_h_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lan_alp_h_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -30,7 +30,7 @@
     "name_vi": "Chữ I",
     "name_en": "Letter I",
     "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_i_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lan_alp_i_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -54,7 +54,7 @@
     "name_vi": "Chữ K",
     "name_en": "Letter K",
     "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_k_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lan_alp_k_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -78,7 +78,7 @@
     "name_vi": "Chữ L",
     "name_en": "Letter L",
     "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_l_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lan_alp_l_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -102,7 +102,7 @@
     "name_vi": "Chữ M",
     "name_en": "Letter M",
     "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_m_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lan_alp_m_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -126,7 +126,7 @@
     "name_vi": "Chữ N",
     "name_en": "Letter N",
     "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_n_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lan_alp_n_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -150,7 +150,7 @@
     "name_vi": "Chữ O",
     "name_en": "Letter O",
     "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_o_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lan_alp_o_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -174,7 +174,7 @@
     "name_vi": "Chữ Ô",
     "name_en": "Letter O with Circumflex",
     "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ocirc_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lan_alp_ocirc_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -198,7 +198,7 @@
     "name_vi": "Chữ Ơ",
     "name_en": "Letter O with Horn",
     "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ohorn_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lan_alp_ohorn_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -222,7 +222,7 @@
     "name_vi": "Chữ P",
     "name_en": "Letter P",
     "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_p_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lan_alp_p_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,

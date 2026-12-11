@@ -6,7 +6,7 @@
     "name_vi": "Pháp",
     "name_en": "France",
     "image": "assets/tier2/bits/geography/europe_countries/geo_eur_france_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_eur_france_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -30,7 +30,7 @@
     "name_vi": "Đức",
     "name_en": "Germany",
     "image": "assets/tier2/bits/geography/europe_countries/geo_eur_germany_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_eur_germany_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -51,10 +51,10 @@
     "id": "geo_eur_italy_001",
     "realm": "geography",
     "category": "europe_countries",
-    "name_vi": "Ý",
+    "name_vi": "Nước Ý",
     "name_en": "Italy",
     "image": "assets/tier2/bits/geography/europe_countries/geo_eur_italy_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_eur_italy_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -78,7 +78,7 @@
     "name_vi": "Tây Ban Nha",
     "name_en": "Spain",
     "image": "assets/tier2/bits/geography/europe_countries/geo_eur_spain_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_eur_spain_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -102,7 +102,7 @@
     "name_vi": "Hà Lan",
     "name_en": "Netherlands",
     "image": "assets/tier2/bits/geography/europe_countries/geo_eur_netherlands_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_eur_netherlands_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -126,7 +126,7 @@
     "name_vi": "Vương quốc Anh",
     "name_en": "United Kingdom",
     "image": "assets/tier2/bits/geography/europe_countries/geo_eur_united_kingdom_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_eur_united_kingdom_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -150,7 +150,7 @@
     "name_vi": "Thụy Sĩ",
     "name_en": "Switzerland",
     "image": "assets/tier2/bits/geography/europe_countries/geo_eur_switzerland_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_eur_switzerland_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -174,7 +174,7 @@
     "name_vi": "Hy Lạp",
     "name_en": "Greece",
     "image": "assets/tier2/bits/geography/europe_countries/geo_eur_greece_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_eur_greece_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -198,7 +198,7 @@
     "name_vi": "Bồ Đào Nha",
     "name_en": "Portugal",
     "image": "assets/tier2/bits/geography/europe_countries/geo_eur_portugal_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_eur_portugal_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -222,7 +222,7 @@
     "name_vi": "Thụy Điển",
     "name_en": "Sweden",
     "image": "assets/tier2/bits/geography/europe_countries/geo_eur_sweden_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/geo_eur_sweden_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,

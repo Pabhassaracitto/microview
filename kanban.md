@@ -32,32 +32,32 @@
 
 ## 📬 Đợt thư 3 — 14 thư xuất 2026-12-10 (sau release Android v0.1.0) — chờ thợ nhận
 
-- [ ] `BIO-016-SEA20` (THƯ-16) — PACK-16: Động vật biển & đại dương (10 bits TIER 2 — biology/sea_creatures) *(🟡 thợ giữ chỗ — PR #66)*
+- [x] `BIO-016-SEA20` (THƯ-16) — PACK-16: Động vật biển & đại dương (10 bits TIER 2 — biology/sea_creatures) *(🟡 thợ giữ chỗ — PR #66)* *(✅ nghiệm thu (hấp thụ PR #66) — v17)*
 - [x] `TRA-017-VEHICLES` (THƯ-17) — PACK-17: Xe cộ & giao thông (10 bits TIER 2 — transport/vehicles, realm mới) *(✅ nghiệm thu (hấp thụ PR #69) — realm 🚗 mới, v16)*
 - [x] `NAT-018-WEATHER` (THƯ-18) — PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) *(✅ nghiệm thu (hấp thụ PR #70) — realm 🌦️ mới, v16)*
 - [x] `FOOD-019-FRUITSVN` (THƯ-19) — PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) *(✅ nghiệm thu (hấp thụ PR #67) — realm 🍎 mới, v16)*
 - [x] `JOB-020-PROFESSIONS` (THƯ-20) — PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) *(✅ nghiệm thu (hấp thụ PR #68) — realm 🧑‍🍳 mới, v16)*
 - [ ] `HOM-021-HOUSEHOLD` (THƯ-21) — PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) *(🟡 thợ giữ chỗ — PR #74)*
 - [x] `BIRD-022-BIRDS20` (THƯ-22) — PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) *(✅ nghiệm thu (hấp thụ PR #76) — category birds, v16)*
-- [ ] `VALID-023-PACKCHECK` (THƯ-23) — PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) *(🟡 thợ giữ chỗ — PR #71)*
+- [x] `VALID-023-PACKCHECK` (THƯ-23) — PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) *(🟡 thợ giữ chỗ — PR #71)* *(✅ nghiệm thu (hấp thụ PR #71) — tool PASS 290 bits)*
 - [ ] `PST-024-PROBLEMSOLVING` (THƯ-24) — PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) *(🟡 thợ giữ chỗ — PR #73)*
 - [ ] `PREF-025-PREFETCH` (THƯ-25) — PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) *(🟡 thợ giữ chỗ — PR #77)*
-- [ ] `WTST-026-WIDGETTESTS` (THƯ-26) — PACK-26: Widget test 3 màn chính (test-only) *(🟡 thợ giữ chỗ — PR #80)*
+- [x] `WTST-026-WIDGETTESTS` (THƯ-26) — PACK-26: Widget test 3 màn chính (test-only) *(🟡 thợ giữ chỗ — PR #80)* *(✅ nghiệm thu (hấp thụ PR #80))*
 - [x] `DOC-027-INSTALLGUIDE` (THƯ-27) — PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) *(✅ nghiệm thu (hấp thụ PR #78) — HUONG-DAN-CAI-DAT-APK.md)*
-- [ ] `QA-028-CHECKLIST` (THƯ-28) — PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs)
-- [ ] `AUDIT-029-DATAQA` (THƯ-29) — PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) *(🟡 thợ giữ chỗ — PR #79)*
+- [x] `QA-028-CHECKLIST` (THƯ-28) — PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) *(✅ nghiệm thu (hấp thụ PR #83))*
+- [x] `AUDIT-029-DATAQA` (THƯ-29) — PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) *(🟡 thợ giữ chỗ — PR #79)* *(✅ nghiệm thu (hấp thụ PR #79))*
 
 - [x] **Hợp nhất đợt thư 3 phần 1 (2026-12-10): 220 bits / v16** — 5 pack TIER 2 hấp thụ (+50 bits mới) + synth 50 MP3 + 4 realm mới (transport/nature/food/people) + 5 category label + ci.yml dump tên test đỏ qua annotations
 
 ## 📬 Đợt thư 4 — 14 thư xuất 2026-12-10 — chờ thợ nhận
 
-- [ ] `GEO-030-EUROPE20` (THƯ-30) — PACK-30: Quốc gia châu Âu (10 bits TIER 2 — geography/europe_countries)
-- [ ] `LIT-031-WORLDTALES` (THƯ-31) — PACK-31: Truyện cổ tích thế giới (10 bits TIER 2 — literature/world_fairy_tales)
-- [ ] `HIS-032-WORLDFIG` (THƯ-32) — PACK-32: Nhân vật nổi tiếng thế giới (10 bits TIER 2 — history/world_figures)
-- [ ] `SCI-033-SPACE` (THƯ-33) — PACK-33: Vũ trụ & không gian (10 bits TIER 2 — science/space)
-- [ ] `BIO-034-REPTILES` (THƯ-34) — PACK-34: Bò sát (10 bits TIER 2 — biology/reptiles)
-- [ ] `GEO-035-LANDMARKS` (THƯ-35) — PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks)
-- [ ] `LAN-036-ALPHABET2` (THƯ-36) — PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet)
+- [x] `GEO-030-EUROPE20` (THƯ-30) — PACK-30: Quốc gia châu Âu (10 bits TIER 2 — geography/europe_countries) *(✅ nghiệm thu (hấp thụ PR #87) — v17)*
+- [ ] `LIT-031-WORLDTALES` (THƯ-31) — PACK-31: Truyện cổ tích thế giới (10 bits TIER 2 — literature/world_fairy_tales) *(⏳ PR #86 thiếu 2 ảnh — đã yêu cầu bổ sung)*
+- [x] `HIS-032-WORLDFIG` (THƯ-32) — PACK-32: Nhân vật nổi tiếng thế giới (10 bits TIER 2 — history/world_figures) *(✅ nghiệm thu (hấp thụ PR #84) — v17)*
+- [x] `SCI-033-SPACE` (THƯ-33) — PACK-33: Vũ trụ & không gian (10 bits TIER 2 — science/space) *(✅ nghiệm thu (hấp thụ PR #85) — cổng fix 4 ảnh, v17)*
+- [x] `BIO-034-REPTILES` (THƯ-34) — PACK-34: Bò sát (10 bits TIER 2 — biology/reptiles) *(✅ nghiệm thu (hấp thụ PR #88) — v17)*
+- [x] `GEO-035-LANDMARKS` (THƯ-35) — PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) *(✅ nghiệm thu (hấp thụ PR #89) — v17)*
+- [x] `LAN-036-ALPHABET2` (THƯ-36) — PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) *(✅ nghiệm thu (hấp thụ PR #90) — chữ cái 10→20 trọn bộ, v17)*
 - [ ] `SETT-037-SETTINGS` (THƯ-37) — PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway)
 - [ ] `STAT-038-STATS` (THƯ-38) — PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway)
 - [ ] `APPI-039-APPICON` (THƯ-39) — PACK-39: Icon app MicroView (code task — asset icon + wire gateway)
@@ -65,6 +65,8 @@
 - [ ] `DOC-041-DATAGUIDE` (THƯ-41) — PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs)
 - [x] `AUDIT-042-IMGQA` (THƯ-42) — PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) *(✅ nghiệm thu (hấp thụ PR #91) — BAO-CAO-ANH-TIER2.md)*
 - [ ] `DOC-043-RUNBOOK` (THƯ-43) — PACK-43: Runbook phát hành phiên bản mới vN (docs)
+
+- [x] **Hợp nhất đợt thư 4 phần 1 (2026-12-11): 290 bits / v17** — 7 pack TIER 2 hấp thụ (BIO-016 sea + GEO-030 châu Âu + HIS-032 thế giới + SCI-033 vũ trụ + BIO-034 bò sát + GEO-035 công trình + LAN-036 chữ cái 10→20) + synth 70 MP3 + 6 category labels + công cụ VALID-023 PASS + cổng fix 5 lỗi (tên Ý + 4 ảnh vũ trụ)
 
 ## 📥 Backlog — P2 (Phase 2+, làm sau MVP)
 
