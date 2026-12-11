@@ -23,4 +23,5 @@ const Map<String, String> kCategoryLabels = {
   'space': 'Vũ trụ & không gian',
   'reptiles': 'Bò sát',
   'landmarks': 'Công trình nổi tiếng',
+  'world_fairy_tales': 'Truyện cổ tích thế giới',
 };
