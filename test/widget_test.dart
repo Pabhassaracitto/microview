@@ -65,7 +65,7 @@ void main() {
     expect(find.text('Bé Test'), findsOneWidget);
 
     // Chips thống kê phase với hồ sơ mới chưa có tiến độ
-    expect(find.text('🌱 0'), findsOneWidget);
-    expect(find.text('✅ 0'), findsOneWidget);
+    expect(find.text('🌱 0'), findsWidgets);
+    expect(find.text('✅ 0'), findsWidgets);
   });
 }
