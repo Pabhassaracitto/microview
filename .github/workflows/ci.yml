@@ -131,7 +131,7 @@ jobs:
       - name: Test (github reporter → annotations + dump tên test đỏ)
         run: |
           set +e
-          flutter test --reporter github > /tmp/test_out.txt 2>&1
+          flutter test --reporter compact > /tmp/test_out.txt 2>&1
           code=$?
           # Annotations tự nhiên của github reporter (file/line từng test đỏ)
           grep -E '^::error' /tmp/test_out.txt | head -10 || true
