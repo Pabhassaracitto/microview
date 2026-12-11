@@ -110,11 +110,11 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-18 | `NAT-018-WEATHER` | PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #70) |
 | THƯ-19 | `FOOD-019-FRUITSVN` | PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #67) |
 | THƯ-20 | `JOB-020-PROFESSIONS` | PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #68) |
-| THƯ-21 | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 🔴 CẦN FIX (PR #74) — guard [6] khai báo lệch nhánh (log cũ trước-rebase): `git fetch origin && git rebase origin/main` rồi push lại; thợ được nhận thư khác bằng NHÁNH MỚI trong lúc chờ |
+| THƯ-21 | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #74 qua cổng — thợ đã rebase, CI xanh; cổng điền audio_vi + synth 10 MP3) |
 | THƯ-22 | `BIRD-022-BIRDS20` | PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) | ✅ ĐÃ ĐÓNG (hấp thụ PR #76) |
 | THƯ-23 | `VALID-023-PACKCHECK` | PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) | ✅ ĐÃ ĐÓNG (hấp thụ PR #71) |
-| THƯ-24 | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 🔴 CẦN FIX (PR #73) — guard [6] khai báo lệch nhánh (log cũ lineage trước-rebase): `git fetch origin && git rebase origin/main` rồi push lại; thợ được nhận thư khác bằng NHÁNH MỚI trong lúc chờ |
-| THƯ-25 | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 🔴 CẦN FIX (PR #77) — guard [6] khai báo lệch nhánh (log cũ lineage trước-rebase): `git fetch origin && git rebase origin/main` rồi push lại; thợ được nhận thư khác bằng NHÁNH MỚI trong lúc chờ |
+| THƯ-24 | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | ✅ ĐÃ ĐÓNG (hấp thụ PR #73 qua cổng — CI xanh; cổng wire route + nút home theo CẦN GATEWAY) |
+| THƯ-25 | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | ✅ ĐÃ ĐÓNG (hấp thụ PR #77 qua cổng — CI xanh; cổng wire prefetch sau session theo CẦN GATEWAY) |
 | THƯ-26 | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | ✅ ĐÃ ĐÓNG (hấp thụ PR #80) |
 | THƯ-27 | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #78) |
 | THƯ-28 | `QA-028-CHECKLIST` | PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #83) |
