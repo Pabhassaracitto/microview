@@ -140,9 +140,11 @@ jobs:
             # các test đỏ qua annotations (giới hạn 10 error/step — chọn lọc).
             echo "flutter test exit=$code — dump chi tiết test đỏ:"
             grep -E '\[E\]' /tmp/test_out.txt | head -12 \
+              | sed -e 's/\x1b\[[0-9;]*m//g' -e 's/\r//' \
               | while IFS= read -r l; do echo "::error::${l:0:190}"; done
             grep -E -A8 '\[E\]' /tmp/test_out.txt \
               | grep -E 'Expected:|Actual:|Which:|The following|threw' | head -20 \
+              | sed -e 's/\x1b\[[0-9;]*m//g' -e 's/\r//' \
               | while IFS= read -r l; do echo "::error::${l:0:190}"; done
             exit 1
           fi
