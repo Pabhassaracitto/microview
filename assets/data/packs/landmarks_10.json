@@ -1,0 +1,242 @@
+[
+  {
+    "id": "geo_land_eiffel_tower_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Tháp Eiffel",
+    "name_en": "Eiffel Tower",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_eiffel_tower_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tháp Eiffel là ngọn tháp sắt cao lớn và nổi tiếng nhất ở thủ đô Paris của nước Pháp"
+      },
+      {
+        "level": 2,
+        "fact": "Tháp Eiffel được xây dựng để mừng lễ kỷ niệm 100 năm Cách mạng Pháp và cao hơn 300 mét"
+      },
+      {
+        "level": 3,
+        "fact": "Ngày mới xây xong, nhiều người chê tháp Eiffel xấu nhưng dần dần nó trở thành biểu tượng được yêu quý của Paris"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_pisa_tower_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Tháp nghiêng Pisa",
+    "name_en": "Leaning Tower of Pisa",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_pisa_tower_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tháp nghiêng Pisa là tòa tháp chuông bằng đá cẩm thạch trắng ở thành phố Pisa của nước Ý, bị nghiêng hẳn sang một bên"
+      },
+      {
+        "level": 2,
+        "fact": "Tháp bị nghiêng vì phần móng được xây trên nền đất mềm và bị lún dần trong lúc xây dựng"
+      },
+      {
+        "level": 3,
+        "fact": "Nhờ công nghệ hiện đại, người ta đã giữ cho tháp nghiêng Pisa không bị nghiêng thêm nữa và du khách vẫn có thể leo lên đỉnh tháp"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_great_wall_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Vạn Lý Trường Thành",
+    "name_en": "Great Wall of China",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_great_wall_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vạn Lý Trường Thành là bức tường đá và gạch rất dài, uốn lượn qua những ngọn núi ở miền bắc nước Trung Quốc"
+      },
+      {
+        "level": 2,
+        "fact": "Trên tường có những tháp canh để lính gác nhìn thật xa và phát hiện kẻ địch từ sớm"
+      },
+      {
+        "level": 3,
+        "fact": "Vạn Lý Trường Thành được xây qua nhiều triều đại suốt hàng trăm năm và dài hàng nghìn kilomet"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_sphinx_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Tượng Nhân Sư",
+    "name_en": "Great Sphinx of Giza",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_sphinx_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tượng Nhân Sư là bức tượng đá khổng lồ có đầu người và mình sư tử, nằm ở Ai Cập gần các kim tự tháp Giza"
+      },
+      {
+        "level": 2,
+        "fact": "Tượng Nhân Sư được khắc nguyên từ một khối đá vôi lớn và đã nằm yên ở đó hàng nghìn năm"
+      },
+      {
+        "level": 3,
+        "fact": "Nhiều nhà nghiên cứu cho rằng khuôn mặt tượng Nhân Sư là hình của pharaoh Khafre, người trị vì Ai Cập cổ đại"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_giza_pyramid_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Kim tự tháp Giza",
+    "name_en": "Great Pyramid of Giza",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_giza_pyramid_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kim tự tháp Giza là công trình khổng lồ hình kim tự tháp bằng đá, nằm gần thành phố Cairo của Ai Cập"
+      },
+      {
+        "level": 2,
+        "fact": "Kim tự tháp lớn nhất được xây làm lăng mộ cho pharaoh Khufu và cần hàng chục năm với rất nhiều người mới hoàn thành"
+      },
+      {
+        "level": 3,
+        "fact": "Suốt gần 4.000 năm, Kim tự tháp Giza từng là công trình cao nhất thế giới"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_taj_mahal_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Taj Mahal",
+    "name_en": "Taj Mahal",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_taj_mahal_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Taj Mahal là lăng mộ bằng đá cẩm thạch trắng tuyệt đẹp ở thành phố Agra của nước Ấn Độ"
+      },
+      {
+        "level": 2,
+        "fact": "Hoàng đế Shah Jahan cho xây Taj Mahal để tưởng nhớ người vợ yêu quý của ông là Mumtaz Mahal"
+      },
+      {
+        "level": 3,
+        "fact": "Đá cẩm thạch của Taj Mahal đổi sắc màu dịu dàng theo ánh nắng trong ngày, từ hồng nhạt đến trắng muốt"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_golden_gate_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Cầu Golden Gate",
+    "name_en": "Golden Gate Bridge",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_golden_gate_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cầu Golden Gate là cây cầu treo màu đỏ cam rất nổi tiếng bắc qua cửa vịnh San Francisco ở nước Mỹ"
+      },
+      {
+        "level": 2,
+        "fact": "Cây cầu được sơn màu đỏ cam đặc biệt để tàu thuyền và ô tô dễ nhìn thấy trong sương mù"
+      },
+      {
+        "level": 3,
+        "fact": "Cầu Golden Gate dài gần 3 kilomet và từng giữ kỷ lục cây cầu treo dài nhất thế giới khi khánh thành năm 1937"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_big_ben_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Big Ben",
+    "name_en": "Big Ben",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_big_ben_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Big Ben là chiếc chuông đồng khổng lồ trong tòa tháp đồng hồ nổi tiếng ở thủ đô London của nước Anh"
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc chuông Big Ben nặng hơn 13 tấn và tiếng chuông của nó vang lên khắp thành phố mỗi giờ"
+      },
+      {
+        "level": 3,
+        "fact": "Tòa tháp mang tên Elizabeth Tower từ năm 2012 để kỷ niệm 60 năm trị vì của Nữ hoàng Elizabeth II"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_colosseum_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Đấu trường Colosseum",
+    "name_en": "Colosseum",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_colosseum_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đấu trường Colosseum là tòa nhà đá khổng lồ hình bầu dục nằm ở thành Rome của nước Ý"
+      },
+      {
+        "level": 2,
+        "fact": "Xưa kia, đấu trường có thể chứa hơn năm vạn khán giả đến xem các cuộc thi đấu và màn trình diễn"
+      },
+      {
+        "level": 3,
+        "fact": "Colosseum có hệ thống mái che khổng lồ được kéo bằng dây thừng để che nắng cho khán giả"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "geo_land_statue_of_liberty_001",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Nữ thần Tự do",
+    "name_en": "Statue of Liberty",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_statue_of_liberty_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tượng Nữ thần Tự do là bức tượng khổng lồ màu xanh cầm ngọn đuốc giơ cao ở cửa vịnh New York của nước Mỹ"
+      },
+      {
+        "level": 2,
+        "fact": "Tượng Nữ thần Tự do là món quà tặng của nước Pháp dành cho nước Mỹ để kỷ niệm tình hữu nghị lâu dài"
+      },
+      {
+        "level": 3,
+        "fact": "Bên trong bức tượng có cầu thang xoắn hơn ba trăm bậc để du khách leo lên vương miện nhìn ra vịnh xinh đẹp"
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  }
+]
