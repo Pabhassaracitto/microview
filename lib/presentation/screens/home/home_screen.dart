@@ -7,6 +7,7 @@ import 'package:microview/domain/tts_service.dart';
 import 'package:microview/presentation/screens/home/category_labels.dart';
 import 'package:microview/domain/session_engine.dart';
 import 'package:microview/presentation/screens/home/home_provider.dart';
+import 'package:microview/presentation/screens/dashboard/stats_panel.dart';
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
@@ -52,6 +53,8 @@ class HomeScreen extends ConsumerWidget {
                     _buildPhaseStats(home.phaseStats),
                     const SizedBox(height: 20),
                     _buildSessionProgress(context, ref, home),
+                    const SizedBox(height: 20),
+                    const StatsPanel(), // PACK-38 — thống kê thật từ Hive
                     const SizedBox(height: 20),
                   ],
                   _buildQuickStartButton(context, ref, home),
