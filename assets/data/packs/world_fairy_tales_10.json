@@ -6,7 +6,7 @@
     "name_vi": "Bạch Tuyết và bảy chú lùn",
     "name_en": "Snow White and the Seven Dwarfs",
     "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_snow_white_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lit_wta_snow_white_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -30,7 +30,7 @@
     "name_vi": "Cô bé quàng khăn đỏ",
     "name_en": "Little Red Riding Hood",
     "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_red_riding_hood_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lit_wta_red_riding_hood_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -54,7 +54,7 @@
     "name_vi": "Hansel và Gretel",
     "name_en": "Hansel and Gretel",
     "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_hansel_gretel_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lit_wta_hansel_gretel_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -78,7 +78,7 @@
     "name_vi": "Jack và cây đậu thần",
     "name_en": "Jack and the Beanstalk",
     "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_jack_beanstalk_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lit_wta_jack_beanstalk_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -102,7 +102,7 @@
     "name_vi": "Công chúa ngủ trong rừng",
     "name_en": "Sleeping Beauty",
     "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_sleeping_beauty_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lit_wta_sleeping_beauty_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -126,7 +126,7 @@
     "name_vi": "Chú lính chì kiên cường",
     "name_en": "The Steadfast Tin Soldier",
     "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_tin_soldier_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lit_wta_tin_soldier_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -150,7 +150,7 @@
     "name_vi": "Pinocchio",
     "name_en": "Pinocchio",
     "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_pinocchio_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lit_wta_pinocchio_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -174,7 +174,7 @@
     "name_vi": "Aladdin và cây đèn thần",
     "name_en": "Aladdin and the Magic Lamp",
     "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_aladdin_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lit_wta_aladdin_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -198,7 +198,7 @@
     "name_vi": "Ali Baba và bốn mươi tên cướp",
     "name_en": "Ali Baba and the Forty Thieves",
     "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_ali_baba_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lit_wta_ali_baba_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,
@@ -222,7 +222,7 @@
     "name_vi": "Ba chú heo con",
     "name_en": "The Three Little Pigs",
     "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_three_little_pigs_001.webp",
-    "audio_vi": null,
+    "audio_vi": "assets/audio/bits/lit_wta_three_little_pigs_001.mp3",
     "intelligence_programs": [
       {
         "level": 1,

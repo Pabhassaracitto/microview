@@ -7014,5 +7014,245 @@
       }
     ],
     "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_snow_white_001",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Bạch Tuyết và bảy chú lùn",
+    "name_en": "Snow White and the Seven Dwarfs",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_snow_white_001.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_snow_white_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Truyện cổ tích của anh em nhà Grimm kể về cô công chúa Bạch Tuyết hiền lành trốn vào rừng sâu và sống cùng bảy chú lùn chăm chỉ."
+      },
+      {
+        "level": 2,
+        "fact": "Bảy chú lùn đào vàng và đá quý trong núi; họ dặn Bạch Tuyết đừng mở cửa cho người lạ, nhưng cô vẫn bị mụ hoàng hậu cải trang lừa ăn phải quả táo tẩm độc."
+      },
+      {
+        "level": 3,
+        "fact": "Nhờ nụ hôn của chàng hoàng tử mà Bạch Tuyết tỉnh dậy khỏi giấc ngủ dài, truyện dạy bé rằng lòng tốt bao giờ cũng chiến thắng sự đố kỵ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_red_riding_hood_001",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Cô bé quàng khăn đỏ",
+    "name_en": "Little Red Riding Hood",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_red_riding_hood_001.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_red_riding_hood_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Truyện cổ tích Grimm kể về cô bé quàng chiếc khăn đỏ xinh xắn đi qua khu rừng để thăm bà ngoại bị ốm."
+      },
+      {
+        "level": 2,
+        "fact": "Con sói gian xảo đã lừa cô bé đi hái hoa rồi chạy thẳng đến nhà bà ngoại trước, giả giọng bà để nuốt chửng cả hai bà cháu."
+      },
+      {
+        "level": 3,
+        "fact": "May mắn có bác thợ săn dũng cảm cứu giúp, truyện dặn bé không nên đi lạc đường và không tin lời người lạ."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_hansel_gretel_001",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Hansel và Gretel",
+    "name_en": "Hansel and Gretel",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_hansel_gretel_001.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_hansel_gretel_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Truyện cổ tích của anh em nhà Grimm kể về hai anh em Hansel và Gretel bị lạc vào rừng sâu và tìm thấy một ngôi nhà làm toàn bằng bánh kẹo ngọt."
+      },
+      {
+        "level": 2,
+        "fact": "Ngôi nhà bánh kẹo là chiếc bẫy của mụ phù thủy độc ác, nhưng cô bé Gretel đã khôn ngoan đẩy mụ vào lò lửa và cứu anh trai mình."
+      },
+      {
+        "level": 3,
+        "fact": "Hansel từng rải những hòn sỏi trắng để tìm đường về nhà, truyện dạy bé rằng sự thông minh và lòng dũng cảm sẽ giúp ta vượt qua hiểm nguy."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_jack_beanstalk_001",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Jack và cây đậu thần",
+    "name_en": "Jack and the Beanstalk",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_jack_beanstalk_001.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_jack_beanstalk_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Truyện cổ tích nước Anh kể về cậu bé Jack đổi con bò sữa lấy một hạt đậu thần, hạt đậu nảy mầm thành cây khổng lồ vươn lên tận những tầng mây."
+      },
+      {
+        "level": 2,
+        "fact": "Jack trèo lên cây đậu và khám phá lâu đài trên mây của người khổng lồ, lén mang về nhà những báu vật kỳ diệu như con gà đẻ trứng vàng và cây đàn biết hát."
+      },
+      {
+        "level": 3,
+        "fact": "Khi người khổng lồ đuổi theo, Jack đã chặt ngã cây đậu để bảo vệ mọi người, truyện dạy bé phải dũng cảm và không nên tham lam."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_sleeping_beauty_001",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Công chúa ngủ trong rừng",
+    "name_en": "Sleeping Beauty",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_sleeping_beauty_001.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_sleeping_beauty_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Truyện cổ tích của nhà văn Charles Perrault kể về nàng công chúa xinh đẹp bị lời nguyền buộc phải ngủ một giấc thật dài trong khu rừng."
+      },
+      {
+        "level": 2,
+        "fact": "Vì bị mũi xa quay đâm phải tay mà công chúa và cả tòa lâu đài chìm vào giấc ngủ trăm năm cho đến khi một chàng hoàng tử dũng cảm đến cứu."
+      },
+      {
+        "level": 3,
+        "fact": "Nụ hôn của hoàng tử đã đánh thức công chúa cùng cả lâu đài, truyện dạy bé rằng lòng dũng cảm và tình yêu thương có thể phá giải mọi lời nguyền."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_tin_soldier_001",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Chú lính chì kiên cường",
+    "name_en": "The Steadfast Tin Soldier",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_tin_soldier_001.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_tin_soldier_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà văn Hans Christian Andersen kể về chú lính chì nhỏ bé chỉ có một chân nhưng luôn đứng hiên ngang và dũng cảm đối mặt với mọi thử thách."
+      },
+      {
+        "level": 2,
+        "fact": "Chú lính chì phải lòng cô vũ công giấy xinh xắn và đã trải qua nhiều chuyến phiêu lưu kỳ lạ, từ cống nước mưa đến bụng một con cá lớn."
+      },
+      {
+        "level": 3,
+        "fact": "Dù bị nung trong ngọn lửa ở phút cuối, chú lính chì vẫn đứng thẳng và chỉ để lại trái tim thiếc nhỏ, truyện ca ngợi sự kiên định và lòng trung thành."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_pinocchio_001",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Pinocchio",
+    "name_en": "Pinocchio",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_pinocchio_001.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_pinocchio_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Truyện kể về chú bé người gỗ Pinocchio do bác thợ mộc Geppetto khắc nên, luôn ao ước trở thành cậu bé thật sự bằng xương bằng thịt."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi khi nói dối thì chiếc mũi của Pinocchio lại dài ra, và chú gặp không ít rắc rối vì tính hay tinh nghịch, ham chơi của mình."
+      },
+      {
+        "level": 3,
+        "fact": "Nhờ trở nên dũng cảm và tốt bụng mà Pinocchio cuối cùng được biến thành cậu bé thật, nhà văn Carlo Collodi viết truyện này để dạy bé không nên nói dối."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_aladdin_001",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Aladdin và cây đèn thần",
+    "name_en": "Aladdin and the Magic Lamp",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_aladdin_001.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_aladdin_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nằm trong tập truyện Nghìn lẻ một đêm, truyện kể về chàng trai nghèo Aladdin tìm được một cây đèn thần có thể biến mọi điều ước thành sự thật."
+      },
+      {
+        "level": 2,
+        "fact": "Nhờ vị thần đèn xanh to lớn nhưng tốt bụng giúp đỡ, Aladdin đã chiến thắng tên phù thủy độc ác và cưới được nàng công chúa xinh đẹp."
+      },
+      {
+        "level": 3,
+        "fact": "Câu chuyện dạy bé rằng lòng dũng cảm và trái tim chân thành quý giá hơn mọi kho báu trên đời."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_ali_baba_001",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Ali Baba và bốn mươi tên cướp",
+    "name_en": "Ali Baba and the Forty Thieves",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_ali_baba_001.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_ali_baba_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Truyện trong tập Nghìn lẻ một đêm kể về chàng tiều phu Ali Baba vô tình phát hiện hang động bí mật của bọn cướp, nơi chỉ cần nói Vừng ơi mở ra thì cửa đá sẽ tự mở."
+      },
+      {
+        "level": 2,
+        "fact": "Ali Baba mang một ít vàng về nhà, và nhờ cô giúp việc Morgiana thông minh, dũng cảm mà cả nhà đã đánh lừa được bọn cướp hung ác."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện dạy bé rằng lòng tham sẽ mang lại rắc rối, còn sự thông minh và bình tĩnh sẽ giúp ta vượt qua nguy hiểm."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_three_little_pigs_001",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Ba chú heo con",
+    "name_en": "The Three Little Pigs",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_three_little_pigs_001.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_three_little_pigs_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Truyện cổ tích nước Anh kể về ba chú heo con rời nhà đi xây ba căn nhà, một nhà bằng rơm, một nhà bằng gỗ và một nhà bằng gạch."
+      },
+      {
+        "level": 2,
+        "fact": "Con sói đã thổi bay nhà rơm và nhà gỗ, nhưng không thể thổi đổ căn nhà gạch vững chãi mà chú heo út chăm chỉ đã kiên nhẫn xây nên."
+      },
+      {
+        "level": 3,
+        "fact": "Nhờ căn nhà gạch chắc chắn mà ba chú heo được an toàn, truyện dạy bé rằng chăm chỉ và cẩn thận bao giờ cũng mang lại kết quả tốt đẹp."
+      }
+    ],
+    "created_at": "2026-12-10T00:00:00Z"
   }
 ]
