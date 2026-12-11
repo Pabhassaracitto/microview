@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_pla_cay_tre_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây tre",
+    "name_en": "Bamboo",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_tre_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây tre có thân tròn nhẵn chia thành từng đốt đều nhau và những chiếc lá nhỏ dài như lưỡi kiếm."
+      },
+      {
+        "level": 2,
+        "fact": "Tre mọc thành bụi dày, nương tựa vào nhau nên rất khó bị gió lớn quật đổ."
+      },
+      {
+        "level": 3,
+        "fact": "Ở Việt Nam, tre được dùng làm nhà, làm cầu, đan rổ rá và làm ống để nấu cơm lam."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_sen_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa sen",
+    "name_en": "Lotus",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_sen_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hoa sen có nhiều cánh hồng mềm mại xếp quanh một đài sen tròn đầy hạt ở chính giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Lá sen to tròn, có gân nổi rõ và đọng được những giọt nước long lanh như hạt ngọc."
+      },
+      {
+        "level": 3,
+        "fact": "Sen mọc từ bùn lầy nhưng vươn lên khỏi mặt nước và nở hoa thơm, nên người Việt xem sen là biểu tượng của sự trong sạch."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_dua_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây dừa",
+    "name_en": "Coconut Palm",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_dua_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây dừa có thân cao nghiêng nghiêng, tán lá dài xanh mướt và buồng quả tròn treo lủng lẳng dưới tàu lá."
+      },
+      {
+        "level": 2,
+        "fact": "Quả dừa chứa đầy nước ngọt mát bên trong lớp cùi trắng, là thứ nước giải khát quen thuộc của làng quê."
+      },
+      {
+        "level": 3,
+        "fact": "Dừa rụng xuống nước vẫn phao nổi theo sóng biển tới bờ mới nảy mầm thành cây dừa con."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_lua_chin_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Lúa chín",
+    "name_en": "Ripe Rice",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_lua_chin_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lúa chín có những bông vàng óng, hạt mẩy căng, nặng trĩu nên cả bông cong xuống như chiếc lưỡi liềm."
+      },
+      {
+        "level": 2,
+        "fact": "Lúa chín ngoài đồng ruộng cả một vùng vàng rực, báo hiệu cho nông dân biết mùa gặt đã đến."
+      },
+      {
+        "level": 3,
+        "fact": "Hạt lúa sau khi gặt, phơi và xay ra thì trở thành hạt gạo, nấu thành cơm cho mỗi bữa ăn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_chuoi_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây chuối",
+    "name_en": "Banana Plant",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_chuoi_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây chuối có những tàu lá to bản như chiếc quạt khổng lồ, xanh mướt và hơi rách mép."
+      },
+      {
+        "level": 2,
+        "fact": "Buồng chuối treo ngược dưới ngọn, mỗi quả chín đổi màu vàng và thơm ngọt."
+      },
+      {
+        "level": 3,
+        "fact": "Nhiều lá mũi giáo non xoắn tròn mọc dần cuộn lên từ ngọn, rồi mới xòe thành tàu lá lớn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_hong_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa hồng",
+    "name_en": "Rose",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_hong_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hoa hồng có những lớp cánh đỏ mịn như nhung xếp xoắn tròn quanh nhụy vàng ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Hoa hồng thường có gai nhọn trên thân cây để tự bảo vệ mình khỏi vật lạ."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi năm hoa hồng nở nhiều lần, tỏa mùi thơm dịu và được người ta tặng nhau như một lời yêu thương."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_mai_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa mai",
+    "name_en": "Yellow Apricot Blossom",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_mai_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hoa mai có năm cánh vàng rực, mềm như giấy lụa, nở thành từng chùm trên cành khẳng khiu."
+      },
+      {
+        "level": 2,
+        "fact": "Vào dịp Tết Nguyên Đán ở miền Nam, nhà nào cũng cắm một cành mai vàng cho đẹp và ấm cúng."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa mai vàng tượng trưng cho sự sung túc, may mắn; khi hoa nở càng nhiều cánh thì càng được xem là điềm lành."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_dao_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa đào",
+    "name_en": "Peach Blossom",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_dao_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hoa đào có năm cánh hồng mềm mại, thường nở thành chùm rực rỡ trên cành vào mùa xuân."
+      },
+      {
+        "level": 2,
+        "fact": "Cây đào thích khí hậu lạnh, nên ở miền Bắc Việt Nam hoa đào nở đẹp đúng dịp Tết."
+      },
+      {
+        "level": 3,
+        "fact": "Ngày Tết, người miền Bắc chọn cành đào hồng thắm để cắm trong nhà, tin rằng sắc hồng xua tan điều rủi ro."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_phuong_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây phượng",
+    "name_en": "Flamboyant Tree",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_phuong_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hoa phượng có năm cánh đỏ rực như ngọn lửa, mọc thành chùm lớn trên cây xanh mát."
+      },
+      {
+        "level": 2,
+        "fact": "Cây phượng thường được trồng ở sân trường, mùa hè hoa nở đỏ nổi bật giữa tán lá xanh."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa phượng nở báo hiệu mùa hè và mùa thi đã tới, nên tuổi học trò Việt Nam xem phượng là loài hoa của tuổi học trò."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_cau_001",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây cau",
+    "name_en": "Areca Palm",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_cau_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây cau có thân cao thẳng đứng với những vòng sẹo đều nhau và chùm quả tròn vàng nâu trên ngọn."
+      },
+      {
+        "level": 2,
+        "fact": "Quả cau già phơi khô cùng lá trầu được người lớn tuổi nhai trầu, một phong tục lâu đời của người Việt."
+      },
+      {
+        "level": 3,
+        "fact": "Thân cau khô và thẳng, chắc, được dùng làm cột nhà, làm cầu và đòn gánh ở nông thôn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  }
+]
