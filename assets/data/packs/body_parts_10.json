@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ana_body_tongue_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Lưỡi người",
+    "name_en": "Human Tongue",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_tongue_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_tongue_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là lưỡi người màu hồng, mặt trên có nhiều hạt lấm tấm nhỏ gọi là gai lưỡi."
+      },
+      {
+        "level": 2,
+        "fact": "Lưỡi có khoảng 8.000 nụ vị giác nên bé nếm được vị ngọt, mặn, chua và cay."
+      },
+      {
+        "level": 3,
+        "fact": "Lưỡi là một cơ bắp duy nhất không có xương, giúp nuốt thức ăn và phát âm rõ hơn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_hair_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Tóc trên đầu",
+    "name_en": "Human Hair",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_hair_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_hair_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là một lọn tóc nâu mượt, mỗi sợi tóc mọc ra từ chân tóc trên da đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Trung bình mỗi người có khoảng 100.000 sợi tóc và tóc mọc thêm khoảng 1 cm mỗi tháng."
+      },
+      {
+        "level": 3,
+        "fact": "Tóc làm bằng keratin — cùng loại protein tạo nên móng tay — giúp giữ ấm và bảo vệ da đầu."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_nail_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Móng tay",
+    "name_en": "Fingernail",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_nail_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_nail_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là móng tay hồng bóng, mọc ở đầu các ngón tay."
+      },
+      {
+        "level": 2,
+        "fact": "Móng tay mọc khoảng 3 mm mỗi tháng và thường mọc nhanh hơn móng chân."
+      },
+      {
+        "level": 3,
+        "fact": "Móng tay bảo vệ đầu ngón tay và giúp bé gắp, cào những vật nhỏ dễ dàng hơn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_knee_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Khớp gối",
+    "name_en": "Knee Joint",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_knee_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_knee_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là khớp gối, nơi xương đùi nối với xương cẳng chân qua đầu gối tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Khớp gối là khớp lớn nhất trong cơ thể và cong duỗi được như bản lề."
+      },
+      {
+        "level": 3,
+        "fact": "Sụn và dây chằng trong khớp gối giúp đầu xương không ma sát vào nhau và giữ đầu gối vững khi nhảy."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_wrist_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Cổ tay",
+    "name_en": "Wrist",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_wrist_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_wrist_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là cổ tay — hàng xương nhỏ nối bàn tay với cẳng tay."
+      },
+      {
+        "level": 2,
+        "fact": "Cổ tay gồm 8 xương nhỏ xíu xếp thành hai hàng nên cổ tay xoay được nhiều hướng."
+      },
+      {
+        "level": 3,
+        "fact": "Dây chằng và gân ở cổ tay giúp bàn tay gấp, duỗi và nắm đồ vật chắc chắn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_tendon_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Gân cơ",
+    "name_en": "Tendon",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_tendon_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_tendon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là sợi gân trắng dai nối cơ đỏ với xương."
+      },
+      {
+        "level": 2,
+        "fact": "Gân làm từ collagen rất chắc — mạnh hơn cả thép cùng trọng lượng."
+      },
+      {
+        "level": 3,
+        "fact": "Khi cơ co lại, gân kéo xương chuyển động — đó là cách bé uốn cong khuỷu tay."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_skin_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Lớp da người",
+    "name_en": "Human Skin",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_skin_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_skin_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là một mảng da người hồng hào, nhìn kỹ thấy lỗ nhỏ li ti và vân da."
+      },
+      {
+        "level": 2,
+        "fact": "Da là cơ quan lớn nhất của cơ thể — một người lớn có khoảng 2 m² da."
+      },
+      {
+        "level": 3,
+        "fact": "Da gồm 3 lớp — biểu bì, hạ bì và lớp mỡ — giúp giữ nước, cảm nhận và điều hòa thân nhiệt."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_spine_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Cột sống",
+    "name_en": "Spine",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_spine_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_spine_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là cột sống nhìn nghiêng, xếp thành nhiều đốt xương nối nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Cột sống người trưởng thành có 33 đốt xương, xếp thành hình chữ S giúp giữ thăng bằng."
+      },
+      {
+        "level": 3,
+        "fact": "Cột sống bảo vệ tủy sống — sợi dây thần kinh mang tín hiệu từ não đến toàn thân."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_ribs_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Lồng ngực",
+    "name_en": "Rib Cage",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_ribs_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_ribs_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là lồng ngực — những chiếc xương sườn cong ôm quanh ngực."
+      },
+      {
+        "level": 2,
+        "fact": "Người trưởng thành có 12 cặp xương sườn, khi thở vào thì lồng ngực nở ra."
+      },
+      {
+        "level": 3,
+        "fact": "Lồng ngực như một cái lồng xương bảo vệ tim và phổi khỏi va chạm."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_intestine_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Ruột nhỏ",
+    "name_en": "Small Intestine",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_intestine_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_intestine_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là ruột nhỏ, một ống dài mềm cuộn tròn trong bụng."
+      },
+      {
+        "level": 2,
+        "fact": "Ruột nhỏ dài khoảng 6–7 mét — dài hơn cả chiều cao của bé."
+      },
+      {
+        "level": 3,
+        "fact": "Ruột nhỏ hấp thụ chất dinh dưỡng từ thức ăn vào máu để cơ thể lớn lên."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  }
+]

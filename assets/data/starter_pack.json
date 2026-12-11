@@ -7254,5 +7254,725 @@
       }
     ],
     "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "sci_con_gravity_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Lực hấp dẫn của Trái Đất",
+    "name_en": "Earth's Gravity",
+    "image": "assets/tier2/bits/science/concepts/sci_con_gravity_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_gravity_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả táo rơi xuống mặt đất khi được thả ra."
+      },
+      {
+        "level": 2,
+        "fact": "Lực hấp dẫn của Trái Đất kéo các vật về phía mặt đất."
+      },
+      {
+        "level": 3,
+        "fact": "Mọi vật có khối lượng đều hút nhau bằng lực hấp dẫn; Trái Đất rất lớn nên lực hút của nó dễ nhận thấy quanh ta."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_prism_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Ánh sáng trắng qua lăng kính",
+    "name_en": "White Light Through a Prism",
+    "image": "assets/tier2/bits/science/concepts/sci_con_prism_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_prism_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một lăng kính thủy tinh có thể tách chùm ánh sáng trắng thành nhiều màu."
+      },
+      {
+        "level": 2,
+        "fact": "Ánh sáng đổi hướng khi đi từ không khí vào thủy tinh rồi đi ra khỏi lăng kính."
+      },
+      {
+        "level": 3,
+        "fact": "Các màu bị khúc xạ khác nhau; trong lăng kính thông thường, màu tím lệch nhiều hơn màu đỏ."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_shadow_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Bóng cây dưới ánh nắng",
+    "name_en": "A Tree's Shadow in Sunlight",
+    "image": "assets/tier2/bits/science/concepts/sci_con_shadow_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_shadow_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây được ánh nắng chiếu tạo ra một vùng bóng tối trên mặt đất."
+      },
+      {
+        "level": 2,
+        "fact": "Bóng xuất hiện ở phía khuất khi một vật chắn đường đi của ánh sáng."
+      },
+      {
+        "level": 3,
+        "fact": "Khi vị trí Mặt Trời thay đổi trong ngày, hướng và độ dài bóng của cây cũng thay đổi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_melting_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Băng tan thành giọt nước",
+    "name_en": "Ice Melting into Water",
+    "image": "assets/tier2/bits/science/concepts/sci_con_melting_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_melting_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Viên đá lạnh trên đĩa tan dần thành nước và để lại những giọt nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiệt truyền vào viên đá làm băng ấm lên rồi chuyển dần thành nước lỏng."
+      },
+      {
+        "level": 3,
+        "fact": "Ở áp suất không khí thông thường, băng nước tinh khiết tan ở khoảng 0°C."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_buoyancy_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Sức nổi của nước",
+    "name_en": "Buoyancy in Water",
+    "image": "assets/tier2/bits/science/concepts/sci_con_buoyancy_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_buoyancy_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khối gỗ nổi một phần trên mặt nước trong chiếc cốc thủy tinh."
+      },
+      {
+        "level": 2,
+        "fact": "Nước đẩy lên trên những vật đang chìm trong nước."
+      },
+      {
+        "level": 3,
+        "fact": "Vật nổi khi lực đẩy của nước cân bằng trọng lượng của vật; khối lượng riêng trung bình thấp hơn nước thường giúp vật nổi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_condensation_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Giọt nước đọng trên ly lạnh",
+    "name_en": "Condensation on a Cold Glass",
+    "image": "assets/tier2/bits/science/concepts/sci_con_condensation_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_condensation_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những giọt nước li ti bám ở bên ngoài chiếc ly mát lạnh."
+      },
+      {
+        "level": 2,
+        "fact": "Hơi nước trong không khí gặp thành ly lạnh, nguội đi và ngưng tụ thành giọt nước."
+      },
+      {
+        "level": 3,
+        "fact": "Khi bề mặt lạnh hơn điểm sương, hơi nước trong không khí ẩm có thể ngưng tụ thành nước lỏng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_seasons_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Cây thay đổi qua bốn mùa",
+    "name_en": "A Tree Through the Four Seasons",
+    "image": "assets/tier2/bits/science/concepts/sci_con_seasons_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_seasons_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây có thể ra hoa, mang lá xanh, đổi màu lá rồi rụng lá qua các mùa."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiệt độ và thời lượng ánh sáng ban ngày thay đổi theo mùa."
+      },
+      {
+        "level": 3,
+        "fact": "Các mùa chủ yếu do trục Trái Đất nghiêng khi Trái Đất quay quanh Mặt Trời, làm mỗi nơi nhận ánh sáng khác nhau trong năm."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_cloud_shadow_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Bóng mây trên cánh đồng",
+    "name_en": "A Cloud's Shadow over a Field",
+    "image": "assets/tier2/bits/science/concepts/sci_con_cloud_shadow_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_cloud_shadow_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đám mây che nắng tạo ra một mảng râm trên cánh đồng."
+      },
+      {
+        "level": 2,
+        "fact": "Mây làm giảm lượng ánh sáng Mặt Trời chiếu xuống mặt đất bên dưới."
+      },
+      {
+        "level": 3,
+        "fact": "Khi gió đẩy đám mây đi, vùng bóng râm của nó cũng trôi qua mặt đất."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_sound_vibration_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Âm thanh làm rung hạt cát",
+    "name_en": "Sound Vibrations Move Sand",
+    "image": "assets/tier2/bits/science/concepts/sci_con_sound_vibration_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_sound_vibration_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những hạt cát trên mặt trống có thể nhảy lên khi mặt trống rung."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt trống rung làm không khí xung quanh dao động và tạo ra âm thanh."
+      },
+      {
+        "level": 3,
+        "fact": "Âm thanh truyền trong không khí dưới dạng sóng áp suất rồi làm màng nhĩ rung."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "sci_con_static_electricity_001",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Tĩnh điện từ quả bóng bay",
+    "name_en": "Static Electricity from a Balloon",
+    "image": "assets/tier2/bits/science/concepts/sci_con_static_electricity_001.webp",
+    "audio_vi": "assets/audio/bits/sci_con_static_electricity_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sau khi chà xát với vải len, quả bóng bay có thể hút những mẩu giấy nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Khi chà xát bóng cao su với vải len, electron có thể chuyển từ vải sang bóng."
+      },
+      {
+        "level": 3,
+        "fact": "Điện tích trên bóng làm điện tích trong giấy phân bố lệch, khiến phần giấy gần bóng bị hút mà không cần chạm trực tiếp."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "mat_num_zero_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 0",
+    "name_en": "Number Zero",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_zero_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_zero_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chữ số 0 tròn trịa như một chiếc vòng rỗng — trong hình không có gì để đếm, nghĩa là bằng không."
+      },
+      {
+        "level": 2,
+        "fact": "Số 0 được thêm vào bảng chữ số muộn nhất: người Ấn Độ nghĩ ra cách viết nó khoảng 1.500 năm trước để đánh dấu chỗ trống."
+      },
+      {
+        "level": 3,
+        "fact": "Số 0 vừa là số nhỏ nhất, vừa có sức mạnh lớn nhất: viết thêm một chữ số 0 đằng sau một số là nhân số đó với 10."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "mat_num_six_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 6",
+    "name_en": "Number Six",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_six_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_six_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chữ số 6 ở giữa, bên dưới là sáu cành anh đào — mỗi cành có hai quả. Bé đếm: 1, 2, 3, 4, 5, 6 cành."
+      },
+      {
+        "level": 2,
+        "fact": "Số 6 được cho là con số may mắn ở nhiều nước Á Đông vì đọc lên nghe gần giống chữ “lộc” — tượng trưng cho của cải."
+      },
+      {
+        "level": 3,
+        "fact": "Số 6 bằng 3 cộng 3, và là số chia hết cho cả 2 lẫn 3: mọi số chia hết cho 6 đều chia hết cho 2 và cho 3."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "mat_num_seven_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 7",
+    "name_en": "Number Seven",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_seven_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_seven_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chữ số 7 ở giữa, bên dưới là bảy ngôi sao. Bé đếm: 1, 2, 3, 4, 5, 6, 7 ngôi sao."
+      },
+      {
+        "level": 2,
+        "fact": "Cầu vồng có bảy sắc — đỏ, cam, vàng, lục, lam, chàm, tím — và thang âm nhạc phương Tây cũng có 7 nốt."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi tuần có 7 ngày; người xưa chia tuần theo 7 ngày vì có 7 thiên thể sáng nhất nhìn thấy được bằng mắt thường trên bầu trời."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "mat_num_eight_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 8",
+    "name_en": "Number Eight",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_eight_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_eight_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chữ số 8 ở giữa, bên dưới là tám quả bóng tròn. Bé đếm: 1, 2, 3, 4, 5, 6, 7, 8 quả bóng."
+      },
+      {
+        "level": 2,
+        "fact": "Viết số 8 nằm nghiêng, nó giống dấu hiệu vô cực ∞ — biểu tượng của sự bất tận."
+      },
+      {
+        "level": 3,
+        "fact": "Hệ Mặt Trời có đúng 8 hành tinh quay quanh Mặt Trời; số 8 cũng là số chia hết cho 2 và cho 4."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "mat_num_nine_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 9",
+    "name_en": "Number Nine",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_nine_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_nine_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chữ số 9 ở giữa, bên dưới là chín chiếc lá. Bé đếm: 1, 2, 3, 4, 5, 6, 7, 8, 9 chiếc lá."
+      },
+      {
+        "level": 2,
+        "fact": "Số 9 là số lẻ lớn nhất trong dãy số 0 đến 9 — ngay sau nó, việc đếm chuyển sang hàng chục với số 10."
+      },
+      {
+        "level": 3,
+        "fact": "Nhân số 9 với bất kỳ số nào rồi cộng các chữ số của kết quả, tổng luôn bằng 9: 9 × 7 = 63 mà 6 + 3 = 9."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "mat_num_ten_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 10",
+    "name_en": "Number Ten",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_ten_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_ten_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chữ số 10 ở giữa, bên dưới là mười quả bóng bay. Bé đếm: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 quả bóng."
+      },
+      {
+        "level": 2,
+        "fact": "Số 10 là nền tảng của hệ số mà ta dùng mỗi ngày, bắt nguồn từ mười ngón tay trên hai bàn tay."
+      },
+      {
+        "level": 3,
+        "fact": "Viết số 10 gồm chữ số 1 và chữ số 0 — mỗi chữ số 0 thêm vào phía bên phải là nhân số đó với 10."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "mat_num_cylinder_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình trụ",
+    "name_en": "Cylinder",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_cylinder_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_cylinder_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình trụ có hai mặt tròn phẳng ở hai đầu, giống một lon nước hay một cây cột đứng."
+      },
+      {
+        "level": 2,
+        "fact": "Lon nước ngọt, lõi pin và cuộn băng đều là hình trụ — hình dáng này giúp xếp gọn và đựng được nhiều."
+      },
+      {
+        "level": 3,
+        "fact": "Thể tích hình trụ bằng diện tích mặt đáy nhân chiều cao; ruột bút chì cũng là một ống hình trụ rất nhỏ."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "mat_num_cone_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình nón",
+    "name_en": "Cone",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_cone_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_cone_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình nón có một mặt tròn ở đáy và nhọn dần lên một đỉnh, giống cái mũ sinh nhật hay cái kem ốc quế."
+      },
+      {
+        "level": 2,
+        "fact": "Kem ốc quế là ví dụ quen thuộc nhất của hình nón: đáy tròn, đỉnh nhọn, cầm vừa tay bé."
+      },
+      {
+        "level": 3,
+        "fact": "Thể tích hình nón bằng đúng một phần ba hình trụ cùng đáy cùng chiều cao — tỷ lệ 1 : 3 này luôn đúng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "mat_num_rhombus_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình thoi",
+    "name_en": "Rhombus",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_rhombus_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_rhombus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình thoi có bốn cạnh bằng nhau, nhìn như hình vuông bị nghiêng — giống nước bài hình thoi trên bộ bài."
+      },
+      {
+        "level": 2,
+        "fact": "Quân bài rô ♦ mang hình thoi; hai đường chéo của hình thoi vuông góc với nhau và cắt nhau tại trung điểm."
+      },
+      {
+        "level": 3,
+        "fact": "Hình thoi là hình bình hành có bốn cạnh bằng nhau; hình vuông cũng là một hình thoi đặc biệt khi bốn góc đều vuông."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "mat_num_rectangle_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình chữ nhật",
+    "name_en": "Rectangle",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_rectangle_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_rectangle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình chữ nhật có bốn góc vuông, chiều ngang dài hơn chiều cao — như cánh cửa ra vào hay quyển sách."
+      },
+      {
+        "level": 2,
+        "fact": "Thẻ ngân hàng, thẻ căn cước và quyển hộ chiếu đều cắt theo hình chữ nhật để vừa ví tiền."
+      },
+      {
+        "level": 3,
+        "fact": "Hình vuông cũng là một hình chữ nhật đặc biệt khi cả bốn cạnh bằng nhau; chu vi hình chữ nhật bằng (dài + rộng) × 2."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_tongue_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Lưỡi người",
+    "name_en": "Human Tongue",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_tongue_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_tongue_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là lưỡi người màu hồng, mặt trên có nhiều hạt lấm tấm nhỏ gọi là gai lưỡi."
+      },
+      {
+        "level": 2,
+        "fact": "Lưỡi có khoảng 8.000 nụ vị giác nên bé nếm được vị ngọt, mặn, chua và cay."
+      },
+      {
+        "level": 3,
+        "fact": "Lưỡi là một cơ bắp duy nhất không có xương, giúp nuốt thức ăn và phát âm rõ hơn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_hair_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Tóc trên đầu",
+    "name_en": "Human Hair",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_hair_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_hair_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là một lọn tóc nâu mượt, mỗi sợi tóc mọc ra từ chân tóc trên da đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Trung bình mỗi người có khoảng 100.000 sợi tóc và tóc mọc thêm khoảng 1 cm mỗi tháng."
+      },
+      {
+        "level": 3,
+        "fact": "Tóc làm bằng keratin — cùng loại protein tạo nên móng tay — giúp giữ ấm và bảo vệ da đầu."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_nail_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Móng tay",
+    "name_en": "Fingernail",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_nail_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_nail_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là móng tay hồng bóng, mọc ở đầu các ngón tay."
+      },
+      {
+        "level": 2,
+        "fact": "Móng tay mọc khoảng 3 mm mỗi tháng và thường mọc nhanh hơn móng chân."
+      },
+      {
+        "level": 3,
+        "fact": "Móng tay bảo vệ đầu ngón tay và giúp bé gắp, cào những vật nhỏ dễ dàng hơn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_knee_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Khớp gối",
+    "name_en": "Knee Joint",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_knee_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_knee_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là khớp gối, nơi xương đùi nối với xương cẳng chân qua đầu gối tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Khớp gối là khớp lớn nhất trong cơ thể và cong duỗi được như bản lề."
+      },
+      {
+        "level": 3,
+        "fact": "Sụn và dây chằng trong khớp gối giúp đầu xương không ma sát vào nhau và giữ đầu gối vững khi nhảy."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_wrist_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Cổ tay",
+    "name_en": "Wrist",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_wrist_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_wrist_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là cổ tay — hàng xương nhỏ nối bàn tay với cẳng tay."
+      },
+      {
+        "level": 2,
+        "fact": "Cổ tay gồm 8 xương nhỏ xíu xếp thành hai hàng nên cổ tay xoay được nhiều hướng."
+      },
+      {
+        "level": 3,
+        "fact": "Dây chằng và gân ở cổ tay giúp bàn tay gấp, duỗi và nắm đồ vật chắc chắn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_tendon_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Gân cơ",
+    "name_en": "Tendon",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_tendon_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_tendon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là sợi gân trắng dai nối cơ đỏ với xương."
+      },
+      {
+        "level": 2,
+        "fact": "Gân làm từ collagen rất chắc — mạnh hơn cả thép cùng trọng lượng."
+      },
+      {
+        "level": 3,
+        "fact": "Khi cơ co lại, gân kéo xương chuyển động — đó là cách bé uốn cong khuỷu tay."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_skin_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Lớp da người",
+    "name_en": "Human Skin",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_skin_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_skin_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là một mảng da người hồng hào, nhìn kỹ thấy lỗ nhỏ li ti và vân da."
+      },
+      {
+        "level": 2,
+        "fact": "Da là cơ quan lớn nhất của cơ thể — một người lớn có khoảng 2 m² da."
+      },
+      {
+        "level": 3,
+        "fact": "Da gồm 3 lớp — biểu bì, hạ bì và lớp mỡ — giúp giữ nước, cảm nhận và điều hòa thân nhiệt."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_spine_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Cột sống",
+    "name_en": "Spine",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_spine_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_spine_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là cột sống nhìn nghiêng, xếp thành nhiều đốt xương nối nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Cột sống người trưởng thành có 33 đốt xương, xếp thành hình chữ S giúp giữ thăng bằng."
+      },
+      {
+        "level": 3,
+        "fact": "Cột sống bảo vệ tủy sống — sợi dây thần kinh mang tín hiệu từ não đến toàn thân."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_ribs_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Lồng ngực",
+    "name_en": "Rib Cage",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_ribs_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_ribs_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là lồng ngực — những chiếc xương sườn cong ôm quanh ngực."
+      },
+      {
+        "level": 2,
+        "fact": "Người trưởng thành có 12 cặp xương sườn, khi thở vào thì lồng ngực nở ra."
+      },
+      {
+        "level": 3,
+        "fact": "Lồng ngực như một cái lồng xương bảo vệ tim và phổi khỏi va chạm."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "ana_body_intestine_001",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Ruột nhỏ",
+    "name_en": "Small Intestine",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_intestine_001.webp",
+    "audio_vi": "assets/audio/bits/ana_body_intestine_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đây là ruột nhỏ, một ống dài mềm cuộn tròn trong bụng."
+      },
+      {
+        "level": 2,
+        "fact": "Ruột nhỏ dài khoảng 6–7 mét — dài hơn cả chiều cao của bé."
+      },
+      {
+        "level": 3,
+        "fact": "Ruột nhỏ hấp thụ chất dinh dưỡng từ thức ăn vào máu để cơ thể lớn lên."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
   }
 ]
