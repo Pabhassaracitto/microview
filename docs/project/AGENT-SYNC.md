@@ -108,7 +108,7 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | — | `APPI-039-APPICON` | PACK-39: Icon app MicroView (code task — asset icon + wire gateway) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
 | — | `EXPO-040-BACKUP` | PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
 | — | `DOC-041-DATAGUIDE` | PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
-| — | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
+| ~~`arena/gate-demo-microview`~~ (hấp thụ PR #91) | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | ✅ đã nghiệm thu vào cổng | docs/project/audit/BAO-CAO-ANH-TIER2.md — 110 ảnh: 0 lỗi kỹ thuật, 3 ảnh CAO + cụm cờ cần re-render (đề nghị cho owner) | 🟢 analyze+test trên nhánh thợ | — |
 | — | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | 📬 đợt thư 4 — chờ thợ nhận | — | — | — |
 | — | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | 🟡 thợ đang làm (PR #79 khai báo — chờ báo cáo audit) | — | — | — |
 
