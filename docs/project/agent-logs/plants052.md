@@ -66,4 +66,10 @@ EM NHẬN BIO-052-PLANTS10 — nhánh arena/968ef321-microview
 
 ## Trạng thái
 
-- ✅ Đã push đủ pack + 10 ảnh TIER 2 + log; chờ CI PR #118 (analyze + test) xanh trước khi chốt ⏳.
+- ✅ Đã push đủ pack + 10 ảnh TIER 2 + log. **CI xanh** trên PR #118
+  (run [48849109836](https://github.com/Pabhassaracitto/microview/actions/runs/48849109836)):
+  `analyze` **pass** 1m14s · `test` **pass** 1m3s.
+- Commit đã push: `ec9032a` (khai báo + khung log), `994ece0` (pack 10 bits + 10 ảnh WebP TIER 2).
+- ⏳ Chờ CỔNG nghiệm thu (rebase-merge) — KHÔNG push thêm nội dung.
+
+**HÀNG ĐỢI TIẾP:** (không — PR đang ⏳; thư kế nếu nhận sẽ dùng nhánh MỚI cắt từ cổng mới nhất).
