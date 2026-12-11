@@ -67,7 +67,7 @@
 - [x] `ANAT-049-BODYPARTS20` (THƯ-49) — PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) *(✅ hấp thụ PR #112 qua cổng)*
 - [x] `LIT-050-VNFAIRY20` (THƯ-50) — PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(✅ hấp thụ PR #115 qua cổng — synth 10 MP3 + starter v20)*
 - [x] `INTE-051-EDITLEVELS` (THƯ-51) — PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway) *(✅ hấp thụ PR #109 qua cổng)*
-- [ ] `BIO-052-PLANTS10` (THƯ-52) — PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) *(📬 trống)*
+- [ ] `BIO-052-PLANTS10` (THƯ-52) — PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) *(🔨 arena/968ef321-microview — MV-NHẬN 2026-12-11)*
 - [ ] `DINO-053-DINOS10` (THƯ-53) — PACK-53: Khủng long (10 bits TIER 2 — biology/dinosaurs, realm mới) *(📬 trống)*
 - [ ] `CUL-054-FOLKGAMES` (THƯ-54) — PACK-54: Trò chơi dân gian VN (10 bits TIER 2 — culture/folk_games, realm mới) *(📬 trống)*
 - [ ] `BIRD-055-BIRDS20` (THƯ-55) — PACK-55: Chim quanh ta 10→20 (10 bits TIER 2 — biology/birds) *(📬 trống)*

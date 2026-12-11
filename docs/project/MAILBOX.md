@@ -141,7 +141,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-49 | `ANAT-049-BODYPARTS20` | PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #112 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + hợp nhất starter v19) |
 | THƯ-50 | `LIT-050-VNFAIRY20` | PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | ✅ ĐÃ ĐÓNG (hấp thụ PR #115 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v20) |
 | THƯ-51 | `INTE-051-EDITLEVELS` | PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #109 qua cổng — service + sheet + test; cổng chèn nút ✏️ vào IntelligenceScreen) |
-| THƯ-52 | `BIO-052-PLANTS10` | PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-52 | `BIO-052-PLANTS10` | PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) | 🔨 đang làm (arena/968ef321-microview — MV-NHẬN 2026-12-11) |
 | THƯ-53 | `DINO-053-DINOS10` | PACK-53: Khủng long (10 bits TIER 2 — biology/dinosaurs, realm mới) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
 | THƯ-54 | `CUL-054-FOLKGAMES` | PACK-54: Trò chơi dân gian VN (10 bits TIER 2 — culture/folk_games, realm mới) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
 | THƯ-55 | `BIRD-055-BIRDS20` | PACK-55: Chim quanh ta 10→20 (10 bits TIER 2 — biology/birds) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |

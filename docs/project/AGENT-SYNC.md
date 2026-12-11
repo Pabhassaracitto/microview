@@ -119,7 +119,7 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/gate-demo-microview`~~ (hấp thụ PR #91) | `AUDIT-042-IMGQA` | PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) | ✅ đã nghiệm thu vào cổng | docs/project/audit/BAO-CAO-ANH-TIER2.md — 110 ảnh: 0 lỗi kỹ thuật, 3 ảnh CAO + cụm cờ cần re-render (đề nghị cho owner) | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/2e9bad60-microview`~~ (hấp thụ PR #98) | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | ✅ đã lên main — khôi phục từ refs/pull/98/head qua PR cổng (lần trước bị lỡ absorb) | docs/project/RELEASE-RUNBOOK.md 134 dòng + agent-logs/doc043.md | 🟢 analyze+test trên nhánh thợ | — |
 | ~~`arena/9e448bd1-microview`~~ (hấp thụ PR #79) | `AUDIT-029-DATAQA` | PACK-29: Kiểm duyệt 170 bits — báo cáo audit, không sửa dữ liệu (docs) | ✅ đã nghiệm thu vào cổng | docs/project/audit/BAO-CAO-KIEM-DUYET-170-BITS.md | 🟢 analyze+test trên nhánh thợ | — |
-| — | `BIO-052-PLANTS10` | PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) | 📬 trống — chưa ai nhận | — | — | — |
+| — | `BIO-052-PLANTS10` | PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) | 🔨 giữ chỗ — arena/968ef321-microview (MV-NHẬN 2026-12-11) | — | — | — |
 | — | `DINO-053-DINOS10` | PACK-53: Khủng long (10 bits TIER 2 — biology/dinosaurs, realm mới) | 📬 trống — chưa ai nhận | — | — | — |
 | — | `CUL-054-FOLKGAMES` | PACK-54: Trò chơi dân gian VN (10 bits TIER 2 — culture/folk_games, realm mới) | 📬 trống — chưa ai nhận | — | — | — |
 | — | `BIRD-055-BIRDS20` | PACK-55: Chim quanh ta 10→20 (10 bits TIER 2 — biology/birds) | 📬 trống — chưa ai nhận | — | — | — |
