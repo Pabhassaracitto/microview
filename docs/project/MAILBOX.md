@@ -141,6 +141,14 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-49 | `ANAT-049-BODYPARTS20` | PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #112 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + hợp nhất starter v19) |
 | THƯ-50 | `LIT-050-VNFAIRY20` | PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | ✅ ĐÃ ĐÓNG (hấp thụ PR #115 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v20) |
 | THƯ-51 | `INTE-051-EDITLEVELS` | PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #109 qua cổng — service + sheet + test; cổng chèn nút ✏️ vào IntelligenceScreen) |
+| THƯ-52 | `BIO-052-PLANTS10` | PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-53 | `DINO-053-DINOS10` | PACK-53: Khủng long (10 bits TIER 2 — biology/dinosaurs, realm mới) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-54 | `CUL-054-FOLKGAMES` | PACK-54: Trò chơi dân gian VN (10 bits TIER 2 — culture/folk_games, realm mới) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-55 | `BIRD-055-BIRDS20` | PACK-55: Chim quanh ta 10→20 (10 bits TIER 2 — biology/birds) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-56 | `GEO-056-VNPLACES` | PACK-56: Địa danh Việt Nam (10 bits TIER 2 — geography/vietnam_places, realm mới) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-57 | `TRA-057-VEHICLES20` | PACK-57: Xe cộ & giao thông 10→20 (10 bits TIER 2 — transport/vehicles) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-58 | `NAT-058-WEATHER20` | PACK-58: Thời tiết & bầu trời 10→20 (10 bits TIER 2 — nature/weather) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-59 | `CUSB-059-CUSTOMBIT` | PACK-59: Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task file mới + wire gateway) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
@@ -156,6 +164,13 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > bảng (bỏ qua 🟡 đã có người giữ, ✅ đã đóng). Đợt 3 còn trống: THƯ-28.
 > Với thư pack: kiểm trùng tên one-off trong prompt; với thư code: chỉ tạo
 > file mới đúng vùng được giao — không đụng nhau.
+
+> **ĐỢT 6 (THƯ-52..59): 8 thư MỚI xuất 2026-12-11 (main @ `6693376` = 340 bits / v20)** — nhận SONG SONG
+> như các đợt trước: 7 pack nội dung TIER 2 (52–58: 4 mục mới plants / dinosaurs / folk_games /
+> vietnam_places + 3 mở rộng 10→20 birds / vehicles / weather) + 1 code task file-mới (59 — Custom
+> Bit Creator MVP, PRD 6.3). Nhận thư 📬 CỔ NHẤT CÒN TRỐNG THẬT trên bảng (bỏ qua 🟡 đã có người
+> giữ, ✅ đã đóng). THƯ-46 vẫn ⏳ chờ thợ fcf9bec8 push (hạn 2 phiên) — KHÔNG nằm trong đợt này.
+
 
 - ⚠️ Thư ✅ = đừng làm lại; một session đang giữ 1 việc thì không nhận thêm
   việc thứ 2 song song trên cùng nhánh (nhận trước — code sau khi merge).

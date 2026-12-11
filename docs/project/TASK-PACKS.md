@@ -2117,3 +2117,394 @@ level (1–10) của một Bit. Tạo file mới:
 
 ---
 
+
+---
+
+## PACK-52 · MÃ VIỆC `BIO-052-PLANTS10` — Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới)
+
+**Thư: THƯ-52** (đợt thư 6 — xuất 2026-12-11, main @ `6693376` = 340 bits / v20).
+
+```
+Bước 0 — khai báo: EM NHẬN BIO-052-PLANTS10 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'BIO-052-PLANTS10' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='BIO-052-PLANTS10'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Tạo mục mới **Thực vật quanh ta** (realm `biology`, category `plants` — mục mới hoàn toàn): pack
+`assets/data/packs/plants_10.json` gồm ĐÚNG 10 bits (mốc Doman 10/10 cho bộ mới).
+
+- Đặt id: `bio_pla_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `realm: "biology"`, `category: "plants"`, `name_vi` ĐỦ dài đặc trưng
+  (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật chung chung bị cổng chối),
+  `name_en`, `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được —
+  bé đọc hình; 2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/biology/plants/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Hoa sen, Cây tre, Cây dừa, Lúa chín, Cây chuối, Hoa hồng, Hoa mai, Hoa đào, Cây phượng, Cây cau.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/plants052.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+- Thêm category label 'Thực vật quanh ta' (biology/plants).
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-53 · MÃ VIỆC `DINO-053-DINOS10` — Khủng long (10 bits TIER 2 — biology/dinosaurs, realm mới)
+
+**Thư: THƯ-53** (đợt thư 6 — xuất 2026-12-11, main @ `6693376` = 340 bits / v20).
+
+```
+Bước 0 — khai báo: EM NHẬN DINO-053-DINOS10 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'DINO-053-DINOS10' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='DINO-053-DINOS10'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Tạo mục mới **Khủng long** (realm `biology`, category `dinosaurs` — mục mới hoàn toàn): pack
+`assets/data/packs/dinosaurs_10.json` gồm ĐÚNG 10 bits (mốc Doman 10/10 cho bộ mới).
+
+- Đặt id: `bio_din_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `realm: "biology"`, `category: "dinosaurs"`, `name_vi` ĐỦ dài đặc trưng
+  (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật chung chung bị cổng chối),
+  `name_en`, `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được —
+  bé đọc hình; 2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/biology/dinosaurs/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Tyrannosaurus, Triceratops, Stegosaurus, Brachiosaurus, Velociraptor, Spinosaurus, Ankylosaurus, Pteranodon, Parasaurolophus, Diplodocus.
+- Tên khủng long khó đọc với trẻ: `name_en` dùng tên chuẩn khoa học, `name_vi` là tên Việt hóa đủ dài (VD 'Khủng long đầu bò' thay vì 'Chú T-rex').
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/dinos053.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+- Thêm category label 'Khủng long' (biology/dinosaurs).
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-54 · MÃ VIỆC `CUL-054-FOLKGAMES` — Trò chơi dân gian Việt Nam (10 bits TIER 2 — culture/folk_games, realm mới)
+
+**Thư: THƯ-54** (đợt thư 6 — xuất 2026-12-11, main @ `6693376` = 340 bits / v20).
+
+```
+Bước 0 — khai báo: EM NHẬN CUL-054-FOLKGAMES — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'CUL-054-FOLKGAMES' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='CUL-054-FOLKGAMES'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Tạo mục mới **Trò chơi dân gian Việt Nam** (realm `culture`, category `folk_games` — mục mới hoàn toàn): pack
+`assets/data/packs/folk_games_10.json` gồm ĐÚNG 10 bits (mốc Doman 10/10 cho bộ mới).
+
+- Đặt id: `cul_fol_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `realm: "culture"`, `category: "folk_games"`, `name_vi` ĐỦ dài đặc trưng
+  (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật chung chung bị cổng chối),
+  `name_en`, `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được —
+  bé đọc hình; 2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/culture/folk_games/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Rồng rắn lên mây, Kéo co, Nhảy dây, Ô ăn quan, Bịt mắt bắt dê, Đánh chuyền, Thả diều, Đá cầu, Trốn tìm, Đi cà kheo.
+- Ảnh nên có bé đang chơi (đúng luật trò chơi) — dễ phân biệt các trò với nhau.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/folk054.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+- Thêm realm mới `culture` (RealmId.culture + RealmInfo 'Văn hóa' 🎭) + category label 'Trò chơi dân gian' (culture/folk_games).
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-55 · MÃ VIỆC `BIRD-055-BIRDS20` — Chim quanh ta 10→20 (10 bits TIER 2 — biology/birds)
+
+**Thư: THƯ-55** (đợt thư 6 — xuất 2026-12-11, main @ `6693376` = 340 bits / v20).
+
+```
+Bước 0 — khai báo: EM NHẬN BIRD-055-BIRDS20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'BIRD-055-BIRDS20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='BIRD-055-BIRDS20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục **Chim quanh ta** từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/birds_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem 10 id `bio_bird_*` trong starter_pack (category `birds`)).
+
+- Đặt id: `bio_bird_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên
+  1 âm tiết/vật chung chung bị cổng chối), `name_en`,
+  `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được — bé đọc hình;
+  2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/biology/birds/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Chim chào mào, Chim yến, Chim họa mi, Chim chích chòe, Chim sáo, Chim bồ câu, Chim vành khuyên, Chim đại bàng, Chim hải âu, Chim bề bề (bói cá).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/birds055.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-56 · MÃ VIỆC `GEO-056-VNPLACES` — Địa danh Việt Nam (10 bits TIER 2 — geography/vietnam_places, realm mới)
+
+**Thư: THƯ-56** (đợt thư 6 — xuất 2026-12-11, main @ `6693376` = 340 bits / v20).
+
+```
+Bước 0 — khai báo: EM NHẬN GEO-056-VNPLACES — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'GEO-056-VNPLACES' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='GEO-056-VNPLACES'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Tạo mục mới **Địa danh Việt Nam** (realm `geography`, category `vietnam_places` — mục mới hoàn toàn): pack
+`assets/data/packs/vietnam_places_10.json` gồm ĐÚNG 10 bits (mốc Doman 10/10 cho bộ mới).
+
+- Đặt id: `geo_vnp_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `realm: "geography"`, `category: "vietnam_places"`, `name_vi` ĐỦ dài đặc trưng
+  (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật chung chung bị cổng chối),
+  `name_en`, `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được —
+  bé đọc hình; 2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/geography/vietnam_places/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Hồ Gươm, Chùa Một Cột, Vịnh Hạ Long, Phố cổ Hội An, Tháp Chăm Ponagar, Đền Hùng, Cầu Rồng Đà Nẵng, Chợ Bến Thành, Đảo Phú Quốc, Cầu Vàng Bà Nà.
+- Ảnh công trình/địa danh phải nhận ra được (đúng kiến trúc thật) — không vẽ generic.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/vnplaces056.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+- Thêm category label 'Địa danh Việt Nam' (geography/vietnam_places).
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-57 · MÃ VIỆC `TRA-057-VEHICLES20` — Xe cộ & giao thông 10→20 (10 bits TIER 2 — transport/vehicles)
+
+**Thư: THƯ-57** (đợt thư 6 — xuất 2026-12-11, main @ `6693376` = 340 bits / v20).
+
+```
+Bước 0 — khai báo: EM NHẬN TRA-057-VEHICLES20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'TRA-057-VEHICLES20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='TRA-057-VEHICLES20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục **Xe cộ & giao thông** từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/vehicles_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem 10 id `tra_veh_*` trong starter_pack (category `vehicles`)).
+
+- Đặt id: `tra_veh_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên
+  1 âm tiết/vật chung chung bị cổng chối), `name_en`,
+  `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được — bé đọc hình;
+  2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/transport/vehicles/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Tàu hỏa, Tàu thủy, Trực thăng, Xe buýt, Xe cứu thương, Xe cứu hỏa, Xe đua, Xe container, Ca nô, Khí cầu.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/veh057.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-58 · MÃ VIỆC `NAT-058-WEATHER20` — Thời tiết & bầu trời 10→20 (10 bits TIER 2 — nature/weather)
+
+**Thư: THƯ-58** (đợt thư 6 — xuất 2026-12-11, main @ `6693376` = 340 bits / v20).
+
+```
+Bước 0 — khai báo: EM NHẬN NAT-058-WEATHER20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'NAT-058-WEATHER20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='NAT-058-WEATHER20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục **Thời tiết & bầu trời** từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/weather_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem 10 id `nat_wea_*` trong starter_pack (category `weather`)).
+
+- Đặt id: `nat_wea_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên
+  1 âm tiết/vật chung chung bị cổng chối), `name_en`,
+  `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được — bé đọc hình;
+  2: sự thật thú vị; 3: đào sâu), `image: "assets/tier2/bits/nature/weather/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Cầu vồng, Dông sét, Cơn bão, Sương mù, Mưa đá, Mưa phùn, Nắng nóng, Gió mạnh, Sương sớm, Sương muối.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/weather058.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-59 · MÃ VIỆC `CUSB-059-CUSTOMBIT` — Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task — file mới + wire gateway)
+
+**Thư: THƯ-59** (đợt thư 6 — xuất 2026-12-11, main @ `6693376` = 340 bits / v20).
+
+```
+Bước 0 — khai báo: EM NHẬN CUSB-059-CUSTOMBIT — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'CUSB-059-CUSTOMBIT' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='CUSB-059-CUSTOMBIT'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Custom Bit Creator MVP *(PRD 6.3 — AC-26…30, D9; backlog kanban: "manual crop
+fallback — không cần ML Kit cho MVP")*: phụ huynh tự tạo thẻ riêng cho bé.
+
+- `lib/domain/custom_bit_service.dart` (file mới): tạo Bit custom — `name_vi` +
+  `name_en`, **3 tầng facts bắt buộc đủ** (thiếu tầng nào ⇒ không cho lưu), ảnh
+  chọn từ thư viện máy (image_picker do CỔNG thêm — trong test MOCK picker),
+  crop vuông MANUAL (kéo khung trong screen; bỏ qua crop = fit center), id
+  `cus_<slug>_<yyyyMMddHHmmss>` unique, categoryId `custom` realm `custom`.
+  Lưu vào Hive cùng store Bit hiện có — KHÔNG đụng starter_pack/seed (bit
+  custom chỉ tồn tại runtime, không lẫn vào nội dung nền).
+- Screen tạo thẻ (file mới `lib/presentation/screens/custom/…`): form tên +
+  3 tầng facts + nút chọn ảnh + khung crop vuông đơn giản (không ML Kit).
+- `test/custom_bit_service_test.dart` + `test/custom_bit_screen_test.dart`:
+  tạo/lưu/đọc lại đúng; biên thiếu fact ⇒ không cho lưu; id unique.
+
+## Ràng buộc
+- Chỉ tạo file mới + log `docs/project/agent-logs/custom059.md` (dòng đầu =
+  Bước 0). Không đụng IntelligenceScreen, home_provider, main.dart, pubspec,
+  workflows, MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, log thợ khác.
+- Ghi Hive giữ nguyên typeId/adapters — không migration.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Thêm dep `image_picker`; wire route `/custom-bit` + nút ➕ trên HomeScreen;
+  thêm realm `custom` (RealmId.custom + RealmInfo) + category label 'Riêng của bé'.
+
+## Nghiệm thu
+- Test mới pass; bit custom tạo xong hiện trong IntelligenceScreen (danh mục
+  'Riêng của bé') và dùng được trong session; CI xanh.
+```
