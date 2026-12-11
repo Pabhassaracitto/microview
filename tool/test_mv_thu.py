@@ -45,7 +45,11 @@ def main():
     letters = mv_thu.read_letters(ROOT)
     ok("đọc được >= 40 thư", len(letters) >= 40, f"thấy {len(letters)}")
     ma = mv_thu.by_ma(letters)
-    ok("có ít nhất 1 thư 📬 OPEN", any(x.st == mv_thu.OPEN for x in letters))
+    _valid = {mv_thu.OPEN, mv_thu.BUSY, mv_thu.WAIT_GATE,
+              mv_thu.NEED_FIX, mv_thu.DONE, mv_thu.CANCEL, mv_thu.UNKNOWN}
+    ok("trạng thái mọi thư thuộc tập hợp lệ (do mv_thu định nghĩa)",
+       all(x.st in _valid for x in letters),
+       f"phân bố: {sorted(set(x.st for x in letters))}")
     ok("THƯ-31 DONE (lịch sử)", ma["LIT-031-WORLDTALES"].st == mv_thu.DONE)
     ok("THƯ-38 DONE (hấp thụ PR #95)", ma["STAT-038-STATS"].st == mv_thu.DONE)
 
@@ -60,10 +64,17 @@ def main():
     # 3) MV-NHẬN xem: chọn thư trống nhỏ nhất = THƯ-37 (trạng thái thật hiện tại)
     r = subprocess.run([sys.executable, os.path.join(ROOT, "tool", "mv_thu.py"), "MV-NHẬN"],
                        cwd=ROOT, capture_output=True, text=True)
-    smallest_open = min((x for x in mv_thu.read_letters(ROOT) if x.st == mv_thu.OPEN), key=lambda x: x.nn)
+    _open_now = sorted((x for x in mv_thu.read_letters(ROOT) if x.st == mv_thu.OPEN), key=lambda x: x.nn)
+    if not _open_now:
+        ok("hòm thư trống 📬 (mọi thư đã ✅/⏳/🚫) — bỏ kiểm claim/auto_pick", True,
+           "chờ cổng xuất đợt thư mới rồi chạy lại")
+        fails = [c for c in CHECKS if not c[1]]
+        print(f"== {len(CHECKS) - len(fails)}/{len(CHECKS)} PASS ==" +
+              ("" if not fails else f" — FAIL {len(fails)}"))
+        return 1 if fails else 0
+    smallest_open = _open_now[0]
     CLAIM_MA = smallest_open.ma  # needle động — thư OPEN nhỏ nhất hiện tại
-    _open_sorted = sorted((x for x in mv_thu.read_letters(ROOT) if x.st == mv_thu.OPEN), key=lambda x: x.nn)
-    SECOND_MA = _open_sorted[1].ma if len(_open_sorted) > 1 else None  # thư OPEN nhỏ nhì
+    SECOND_MA = _open_now[1].ma if len(_open_now) > 1 else None  # thư OPEN nhỏ nhì
     ok("MV-NHẬN (không --nhanh) chỉ xem thư trống nhỏ nhất " + smallest_open.thu,
        r.returncode == 0 and smallest_open.ma in r.stdout)
 

@@ -1,5 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hive/hive.dart';
 import 'package:microview/core/constants/doman_constants.dart';
+import 'package:microview/core/database/hive_setup.dart';
 import 'package:microview/data/models/child_profile.dart';
 import 'package:microview/data/models/bit.dart';
 import 'package:microview/data/repositories/profile_repository.dart';
@@ -7,7 +9,7 @@ import 'package:microview/data/repositories/progress_repository.dart';
 import 'package:microview/data/repositories/bit_repository.dart';
 import 'package:microview/core/providers/repository_providers.dart';
 import 'package:microview/domain/notification_service.dart';
-import 'package:microview/presentation/screens/home/category_labels.dart';
+import 'package:microview/domain/reminder_rotation_coordinator.dart';
 
 /// Dữ liệu hiển thị của một hồ sơ trên Dashboard (PRD 6.1).
 class ChildProfileView {
@@ -341,15 +343,16 @@ class HomeNotifier extends StateNotifier<HomeViewState> {
       activeCategoryIds: [...profile.activeCategoryIds, categoryId],
     ));
     await _loadData(profile);
-    // P1-9 phần 2: danh mục active đổi → đặt lại nhắc nhở PER-CATEGORY
-    // (KHÔNG dùng scheduleReminders toàn cục — nó cancelAll rồi đặt lại 3 giờ
-    // dùng chung, sẽ xoá mất giờ riêng từng danh mục).
+    // P1-9 phần 2 (PACK-44 — gateway wire): danh mục active đổi → đặt lại
+    // nhắc LUÂN CHUYỂN per-category (coordinator cancelAll + lập hôm nay/
+    // ngày mai — không dùng scheduleRemindersPerCategory lặp cũ nữa).
     final updated = _profileRepo.getActive();
     if (updated != null && _profileRepo.getRemindersEnabled()) {
-      await NotificationService.scheduleRemindersPerCategory(
-        _profileRepo.getReminderSlotsByCategory(),
-        categoryLabels: kCategoryLabels,
-      );
+      await ReminderRotationCoordinator(
+        _profileRepo,
+        _bitRepo,
+        Hive.box<dynamic>(HiveSetup.settingsBox),
+      ).reschedule();
     }
   }
 

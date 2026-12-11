@@ -3,12 +3,13 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hive/hive.dart';
 import 'package:microview/app.dart';
 import 'package:microview/core/database/hive_setup.dart';
 import 'package:microview/core/data/seed_data_service.dart';
 import 'package:microview/core/providers/repository_providers.dart';
 import 'package:microview/domain/notification_service.dart';
-import 'package:microview/presentation/screens/home/category_labels.dart';
+import 'package:microview/domain/reminder_rotation_coordinator.dart';
 
 void main() {
   // Bản release web không hiển thị lỗi runtime (chỉ màn hình trắng/xám).
@@ -75,19 +76,18 @@ class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
       SeedDataService.lastError ??= '$e';
     }
 
-    // 4. Nhắc lịch 3 buổi/ngày (P1-9, PRD 6.5) — đặt lại mỗi lần mở app
-    //    (kể cả sau khi "Bỏ qua hôm nay" đã cancelAll ở phiên trước).
+    // 4. Nhắc lịch 3 buổi/ngày (P1-9 phần 2 — PACK-44, PRD 6.5) — LUÂN CHUYỂN
+    //    per-category: mỗi buổi chọn category ít được nhắc nhất (gateway wire).
+    //    Đặt lại mỗi lần mở app (hôm nay + ngày mai, one-shot).
     try {
       final profileRepo = ref.read(profileRepositoryProvider);
-      final profile = profileRepo.getActive();
-      if (profile != null && profileRepo.getRemindersEnabled()) {
-        // RMND-001 hợp nhất (gateway wire): nhắc PER-CATEGORY — mỗi danh mục
-        // active có 3 slot giờ riêng ( ScheduleScreen chỉnh từng mục).
-        await NotificationService.scheduleRemindersPerCategory(
-          profileRepo.getReminderSlotsByCategory(),
-          categoryLabels: kCategoryLabels,
-        );
-      }
+      final bitRepo = ref.read(bitRepositoryProvider);
+      final settingsBox = Hive.box<dynamic>(HiveSetup.settingsBox);
+      await ReminderRotationCoordinator(
+        profileRepo,
+        bitRepo,
+        settingsBox,
+      ).reschedule();
     } catch (e) {
       debugPrint('Nhắc lịch lỗi (không chặn): $e');
     }
