@@ -64,7 +64,7 @@
 - [ ] `AUDIT-046-SUBJRATIO` (THƯ-46) — PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs)
 - [ ] `SCI-047-CONCEPTS20` (THƯ-47) — PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts)
 - [ ] `MATH-048-NUMBERS20` (THƯ-48) — PACK-48: Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes)
-- [ ] `ANAT-049-BODYPARTS20` (THƯ-49) — PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts)
+- [ ] `ANAT-049-BODYPARTS20` (THƯ-49) — PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) *(🔨 arena/9355e162-microview — MV-NHẬN 2026-12-11)*
 - [ ] `LIT-050-VNFAIRY20` (THƯ-50) — PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales)
 - [ ] `INTE-051-EDITLEVELS` (THƯ-51) — PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway)
 - [x] `STAT-038-STATS` (THƯ-38) — PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) *(✅ hấp thụ PR #95 — wire StatsPanel vào Home)*

@@ -109,7 +109,7 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | — | `AUDIT-046-SUBJRATIO` | PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
 | — | `SCI-047-CONCEPTS20` | PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
 | — | `MATH-048-NUMBERS20` | PACK-48: Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
-| — | `ANAT-049-BODYPARTS20` | PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
+| — | `ANAT-049-BODYPARTS20` | PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | 🔨 giữ chỗ — arena/9355e162-microview (MV-NHẬN 2026-12-11) | — | — | — |
 | — | `LIT-050-VNFAIRY20` | PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
 | — | `INTE-051-EDITLEVELS` | PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway) | 📬 đợt thư 5 — chờ thợ nhận | — | — | — |
 | ~~`arena/3072d8f0-microview`~~ (hấp thụ PR #95) | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | ✅ đã nghiệm thu vào cổng | thợ fix race Hive (listener trước snapshot đầu); cổng wire StatsPanel vào HomeScreen + nới home_screen_test | 🟢 analyze+test trên nhánh thợ (run 48772183883) | — |
