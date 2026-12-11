@@ -191,31 +191,26 @@ class StatsStore {
     );
   }
 
-  Stream<StatsSnapshot> watch() async* {
-    yield snapshot();
-    // Gộp 3 nguồn sự kiện Hive bằng Stream.multi (không cần package:async,
-    // không thêm dependency vào pubspec — pubspec là file nam châm cổng).
-    await for (final _ in _boxChanges()) {
-      yield snapshot();
-    }
+  Stream<StatsSnapshot> watch() {
+    return Stream<StatsSnapshot>.multi((controller) {
+      final subscriptions = <StreamSubscription<BoxEvent>>[];
+      for (final box in <Box<dynamic>?>[_progressBox, _bitsBox, _settingsBox]) {
+        if (box != null) {
+          subscriptions.add(box.watch().listen(
+            (_) => controller.add(snapshot()),
+            onError: controller.addError,
+          ));
+        }
+      }
+      // Đăng ký các listener trước snapshot đầu để không bỏ sót thay đổi.
+      controller.add(snapshot());
+      controller.onCancel = () async {
+        for (final subscription in subscriptions) {
+          await subscription.cancel();
+        }
+      };
+    });
   }
-}
-
-Stream<BoxEvent> _boxChanges() {
-  return Stream<BoxEvent>.multi((controller) {
-    final subscriptions = <StreamSubscription<BoxEvent>>[];
-    for (final box in <Box<dynamic>?>[_progressBox, _bitsBox, _settingsBox]) {
-      final changes = box?.watch();
-      if (changes != null) {
-        subscriptions.add(changes.listen(controller.add));
-      }
-    }
-    controller.onCancel = () async {
-      for (final subscription in subscriptions) {
-        await subscription.cancel();
-      }
-    };
-  });
 }
 
 final statsAggregatorProvider = Provider<StatsAggregator>((ref) {

@@ -263,8 +263,6 @@ void main() {
       expect(initial.totalViews, 0);
       expect(initial.catalogBits, 1);
 
-      // Đợi generator kịp gắn listener vào box.watch() sau lần yield đầu.
-      await Future<void>.delayed(const Duration(milliseconds: 10));
       await Hive.box<ChildBitProgress>(HiveSetup.progressBox)
           .put('child_1_b1', _progress('child_1', 'b1', 7));
 
@@ -276,12 +274,15 @@ void main() {
   });
 
   group('StatsPanel', () {
-    testWidgets('hiển thị số liệu thật, không hardcode', (tester) async {
+    // Hive ghi xuống đĩa: chuẩn bị ngoài fake async của testWidgets.
+    setUp(() async {
       await Hive.box(HiveSetup.settingsBox).put('active_profile_id', 'child_1');
       await Hive.box<Bit>(HiveSetup.bitsBox).put('b1', _bit('b1', 'biology'));
       await Hive.box<ChildBitProgress>(HiveSetup.progressBox)
           .put('child_1_b1', _progress('child_1', 'b1', 12));
+    });
 
+    testWidgets('hiển thị số liệu thật, không hardcode', (tester) async {
       await tester.pumpWidget(const ProviderScope(
         child: MaterialApp(
           home: Scaffold(
