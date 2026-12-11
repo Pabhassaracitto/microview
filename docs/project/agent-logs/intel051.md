@@ -22,6 +22,6 @@ EM NHẬN INTE-051-EDITLEVELS — nhánh arena/00bb79d0-microview
 ## Tiến độ
 
 - [x] Bước 0 khai báo danh tính + khung log (commit đầu tiên, PR nháp)
-- [ ] Code service + sheet + test
+- [x] Code service (`lib/domain/intelligence_edit_service.dart`) + sheet (`intelligence_edit_sheet.dart`) + 2 file test (FILE MỚI, không đụng file hiện có)
 - [ ] CI analyze + test xanh → log chốt
 - Kiểm tra cục bộ: sandbox không có Flutter/Dart SDK và không tải được SDK nên không chạy được `flutter analyze` / `flutter test` tại chỗ; sẽ dựa vào CI.
