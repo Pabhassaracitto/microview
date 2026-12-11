@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_bird_chim_chao_mao_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chào mào",
+    "name_en": "Red-whiskered Bulbul",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_chao_mao_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chào mào có chiếc mào lông đen dựng cao trên đầu và một đốm đỏ tươi như quả ớt nhỏ ở hai bên má"
+      },
+      {
+        "level": 2,
+        "fact": "Chào mào hót rất hay và thường đứng trên ngọn cây cao để hót chào buổi sáng"
+      },
+      {
+        "level": 3,
+        "fact": "Chiếc mào đen của chào mào dựng lên khi chim phấn khích hoặc gặp bạn cùng đàn"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_yen_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim yến",
+    "name_en": "Edible-nest Swiftlet",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_yen_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim yến có thân hình nhỏ, bộ lông nâu sẫm và đôi cánh dài nhọn cong như lưỡi liềm"
+      },
+      {
+        "level": 2,
+        "fact": "Chim yến làm tổ bằng nước bọt dính của mình, gắn chặt vào vách đá trong hang tối"
+      },
+      {
+        "level": 3,
+        "fact": "Chim yến bay suốt ngày trên trời để bắt muỗi và côn trùng nhỏ, đêm mới về tổ nghỉ"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_hoa_mi_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim họa mi",
+    "name_en": "Chinese Hwamei",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_hoa_mi_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim họa mi có bộ lông nâu vàng, vòng trắng quanh mắt như đeo kính và chiếc đuôi dài"
+      },
+      {
+        "level": 2,
+        "fact": "Chim họa mi nổi tiếng vì giọng hót líu lo, lúc lên lúc xuống như một bản nhạc"
+      },
+      {
+        "level": 3,
+        "fact": "Chim họa mi trống hót hay hơn và siêng hót hơn chim mái để gọi bạn giữa rừng"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_chich_cho_e_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chích chòe",
+    "name_en": "Oriental Magpie-Robin",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_chich_cho_e_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chích chòe có đầu, lưng và ngực màu đen bóng, bụng trắng và chiếc đuôi dài hay vểnh lên"
+      },
+      {
+        "level": 2,
+        "fact": "Chích chòe thường nhảy trên sân cỏ, vừa nhảy vừa vểnh đuôi như đang chào người đi đường"
+      },
+      {
+        "level": 3,
+        "fact": "Chích chòe trống hót rất hay vào sáng sớm, còn chim mái thì chỉ kêu chuyền chuyền nhỏ"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_sao_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim sáo",
+    "name_en": "Common Myna",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_sao_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim sáo có bộ lông nâu sẫm, chiếc mỏ vàng tươi và mảng da vàng quanh mắt"
+      },
+      {
+        "level": 2,
+        "fact": "Chim sáo rất thông minh, có thể học bắt chước tiếng người và tiếng các con vật khác"
+      },
+      {
+        "level": 3,
+        "fact": "Chim sáo thường đậu trên lưng trâu để bắt ve và côn trùng, đôi bên cùng có lợi"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_vanh_khuyen_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Vành khuyên",
+    "name_en": "Japanese White-eye",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_vanh_khuyen_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vành khuyên là chú chim nhỏ xíu, lưng xanh ô liu và có vòng lông trắng viền quanh mắt"
+      },
+      {
+        "level": 2,
+        "fact": "Vành khuyên thích hút mật hoa và ăn quả mọng nên hay bay theo từng đàn nhỏ"
+      },
+      {
+        "level": 3,
+        "fact": "Chiếc vòng trắng quanh mắt giúp vành khuyên nhận ra bạn cùng loài giữa đám lá xanh"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_hai_au_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim hải âu",
+    "name_en": "Seagull",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_hai_au_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim hải âu có thân trắng muốt, đôi cánh xám dài với đầu cánh đen và chiếc mỏ vàng"
+      },
+      {
+        "level": 2,
+        "fact": "Chim hải âu sống gần biển, bay lượn trên sóng để tìm cá và thường kêu to theo đàn"
+      },
+      {
+        "level": 3,
+        "fact": "Chim hải âu có thể uống nước biển mặn nhờ một tuyến đặc biệt lọc muối ra khỏi cơ thể"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_boi_ca_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim bói cá",
+    "name_en": "Common Kingfisher",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_boi_ca_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim bói cá nhỏ nhắn với bộ lông xanh ngọc lấp lánh và chiếc ngực màu cam ấm"
+      },
+      {
+        "level": 2,
+        "fact": "Chim bói cá có chiếc mỏ dài nhọn, lao thẳng xuống nước như mũi tên để bắt cá"
+      },
+      {
+        "level": 3,
+        "fact": "Mắt chim bói cá có lớp màng trong suốt che lại như kính lặn, giúp nhìn rõ cá dưới nước"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_go_kien_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim gõ kiến",
+    "name_en": "Great Spotted Woodpecker",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_go_kien_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim gõ kiến có bộ lông đen trắng, đốm đỏ trên đầu và bám thẳng đứng vào thân cây"
+      },
+      {
+        "level": 2,
+        "fact": "Chim gõ kiến dùng chiếc mỏ cứng gõ liên tục vào vỏ cây để tìm sâu và mở tổ"
+      },
+      {
+        "level": 3,
+        "fact": "Đầu chim gõ kiến có lớp xương đặc biệt giúp nó gõ cây hàng nghìn lần mỗi ngày mà không đau"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_bird_chim_bo_nong_001",
+    "realm": "biology",
+    "category": "birds",
+    "name_vi": "Chim bồ nông",
+    "name_en": "Pelican",
+    "image": "assets/tier2/bits/biology/birds/bio_bird_chim_bo_nong_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chim bồ nông to lớn với chiếc mỏ dài và cái túi da khổng lồ dưới mỏ"
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc túi dưới mỏ chim bồ nông co giãn được để hứng cá cùng cả nước hồ"
+      },
+      {
+        "level": 3,
+        "fact": "Chim bồ nông ép nước ra khỏi túi rồi nuốt cá, một lần có thể chứa tới vài lít nước"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  }
+]
