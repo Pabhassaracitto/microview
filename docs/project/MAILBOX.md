@@ -1,4 +1,4 @@
-<!-- MAILBOX: type=NOI-BO | repo=Pabhassaracitto/microview | pham-vi=giao-viec-trong-du-an | thu=THƯ-NN | ma-viec=PACK-* | moi-nhat-tren-cung | chi-cong-duoc-sua -->
+<!-- MAILBOX: type=NOI-BO | repo=Pabhassaracitto/microview | pham-vi=giao-viec-trong-du-an | thu=THƯ-NN | dia-chi=MV-NN | cong-cu=tool/mv_thu.py | ma-viec=PACK-* | moi-nhat-tren-cung | chi-cong-duoc-sua -->
 
 # 📮 MAILBOX — Hòm thư NỘI BỘ nhận việc (agent mới đọc file này ĐẦU TIÊN)
 
@@ -13,6 +13,34 @@
 > khi hết thư) — hoặc chỉ định thẳng: **"Nhận THƯ-09"** / dán prompt PACK như
 > cũ. Trạng thái thư do **CỔNG ghi** (có thể trễ vài phút) — **chứng nhận thật
 > sự của việc đã nhận là PR khai báo + log** (xem bước 2 bên dưới).
+
+## Địa chỉ gọn MV-NN — owner nhắn 1 từ là đủ (MV = Micro View)
+
+- **`MV38`** = MicroView · THƯ-38. Agent mới trong repo chạy:
+  `python3 tool/mv_thu.py MV38` — tự in mã việc, vị trí prompt, trạng thái, các bước nhận.
+  Nhận luôn: `python3 tool/mv_thu.py MV38 --nhanh arena/<id>-microview`.
+- **`MV - Nhận thư`** (hoặc `MV-NHẬN`): agent TỰ chọn thư 📬 CHỜ NHẬN có **SỐ NHỎ NHẤT**
+  và giữ chỗ (tự sửa 3 file điều phối MAILBOX + AGENT-SYNC + kanban):
+  `python3 tool/mv_thu.py MV-NHẬN --nhanh arena/<id>-microview`
+  — giữ chỗ chỉ có hiệu lực khi **PUSH**; push bị từ chối (có người nhanh hơn)
+  ⇒ `git pull --rebase` rồi chạy lại. Xem cả hòm: `python3 tool/mv_thu.py MV-DS`.
+
+## Vòng đời thư — LUẬT MỚI: PR ĐÃ MỞ = TỰ DO NHẬN THƯ KẾ (2026-12-11)
+
+| Trạng thái | Nghĩa | Thợ bị cấm nhận thư mới? |
+|---|---|---|
+| 📬 CHỜ NHẬN | trống — ai cũng nhận được | — |
+| 🔨 ĐANG LÀM | thợ giữ chỗ, CHƯA có PR | CHẶN cho **nhánh đó** (mở PR là hết chặn) |
+| ⏳ CHỜ CỔNG (PR #N) | PR đã mở & CI xanh, chờ cổng hấp thụ | KHÔNG — tự do nhận thư kế |
+| 🔴 CẦN FIX (PR #N) | CI đỏ / cổng yêu cầu sửa | KHÔNG — fix nhánh cũ song song, nhận thư mới bằng **NHÁNH MỚI** |
+| ✅ ĐÃ ĐÓNG | cổng đã hấp thụ vào main | — |
+
+**Thay bước 7 cũ:** sau khi PR việc hiện tại **ĐÃ MỞ** (kể cả chưa merge, kể cả
+đang 🔴), thợ ĐƯỢC nhận thư kế NGAY — cắt **nhánh MỚI** từ
+`origin/arena/f249f525-microview` **MỚI NHẤT**. Tuyệt đối KHÔNG tái dùng nhánh
+cũ (mang log điều phối cũ ⇒ guard [6] "KHAI BÁO LỆCH NHÁNH" đỏ oan). Một nhánh
+= một việc tại một thời điểm. Thư 🔴 phải được fix trong vòng **2 phiên liên
+tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 
 ## Quy trình 7 bước — NHẬN LIÊN TỤC (một session làm nhiều việc)
 
@@ -30,6 +58,7 @@
    `docs/project/agent-logs/<tên>.md` với câu Bước 0 làm dòng đầu
    (`EM NHẬN <MÃ VIỆC> — nhánh <nhánh-của-em>`), commit
    `<MÃ VIỆC>: khai báo + khung log`, **push + mở PR NHANH NHẤT có thể** vào
+   (hoặc để `mv_thu.py` giữ chỗ hộ: `python3 tool/mv_thu.py MV-NHẬN --nhanh <nhánh>`) —
    `arena/f249f525-microview` (PR tiêu đề bắt đầu bằng mã việc). Timestamp PR
    trên GitHub là thứ bậc khi tranh chấp.
 4. **LÀM THEO PROMPT** của pack (TASK-PACKS.md) — đúng luật nam châm, CI xanh.
@@ -49,14 +78,13 @@
 6. **GỬI & CHỜ MERGE:** CI xanh trên PR ⇒ dừng push (KHÔNG thêm commit vào
    nhánh đã có PR mở). Cổng nghiệm thu bằng **rebase-merge** (quy tắc tuyến
    tính — main và cổng luôn một cột `*`). Muốn nhanh: comment trên PR nhắc cổng.
-7. **QUAY LẠI BƯỚC 1 — LÀM TIẾP:** PR vừa merge xong ⇒ `git fetch origin`
-   + đưa nhánh của mình về nhánh cổng mới nhất (`git reset --hard
-   origin/arena/f249f525-microview`) ⇒ chọn thư tiếp theo ⇒ làm cho tới khi
-   HẾT THƯ. Việc kế có thể **chọn sẵn** ngay khi xong việc trước (ghi dòng
-   `HÀNG ĐỢI TIẾP: <MÃ>` vào log) để giữ chỗ — nhưng KHÔNG bắt đầu code việc
-   kế trước khi PR việc hiện tại đã merge (một nhánh = một việc tại một thời
-   điểm). Tranh chấp hi hữu (2 PR cùng mã): cổng giữ PR **tạo SỚM hơn**, đóng
-   PR sau kèm lý do — người mất việc nhận thư khác.
+7. **QUAY LẠI BƯỚC 1 — LÀM TIẾP (KHÔNG CHỜ MERGE):** PR việc hiện tại ĐÃ MỞ
+   & CI xanh (⏳) ⇒ chạy `python3 tool/mv_thu.py MV-NHẬN --nhanh
+   arena/<id-mới>-microview` nhận thư kế trên **nhánh MỚI** cắt từ cổng mới
+   nhất ⇒ làm tiếp ⇒ làm cho tới khi HẾT THƯ. PR đang 🔴 vẫn nhận được thư
+   mới bằng nhánh khác, nhưng phải quay lại fix nhánh đỏ trong 2 phiên liền
+   (không thì cổng thu hồi thư). Tranh chấp hi hữu (2 PR cùng mã): cổng giữ
+   PR **tạo SỚM hơn**, đóng PR sau kèm lý do — người mất việc nhận thư khác.
 
 ## Hòm thư — ĐỢT 3 nghiệm thu phần 1 + ĐỢT 4 xuất 2026-12-10 (main @ `b402e79`, 220 bits / v16)
 
@@ -82,11 +110,11 @@
 | THƯ-18 | `NAT-018-WEATHER` | PACK-18: Thời tiết & bầu trời (10 bits TIER 2 — nature/weather, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #70) |
 | THƯ-19 | `FOOD-019-FRUITSVN` | PACK-19: Trái cây Việt Nam (10 bits TIER 2 — food/fruits_vietnam, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #67) |
 | THƯ-20 | `JOB-020-PROFESSIONS` | PACK-20: Nghề nghiệp (10 bits TIER 2 — people/jobs, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #68) |
-| THƯ-21 | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 🟡 đang làm (PR #74) — CI đỏ guard [6] KHAI BÁO LỆCH NHÁNH: nhánh còn mang log điều phối cũ trước-rebase (nat018/tra017/foo019/doc027/bird022/job020 khai nhánh lineage cũ) → fix: `git fetch origin && git rebase origin/main` rồi push lại |
+| THƯ-21 | `HOM-021-HOUSEHOLD` | PACK-21: Đồ dùng trong nhà (10 bits TIER 2 — home/household, realm mới) | 🔴 CẦN FIX (PR #74) — guard [6] khai báo lệch nhánh (log cũ trước-rebase): `git fetch origin && git rebase origin/main` rồi push lại; thợ được nhận thư khác bằng NHÁNH MỚI trong lúc chờ |
 | THƯ-22 | `BIRD-022-BIRDS20` | PACK-22: Chim quanh ta (10 bits TIER 2 — biology/birds) | ✅ ĐÃ ĐÓNG (hấp thụ PR #76) |
 | THƯ-23 | `VALID-023-PACKCHECK` | PACK-23: tool/validate_packs.py — validator nội dung bits tự động (code task) | ✅ ĐÃ ĐÓNG (hấp thụ PR #71) |
-| THƯ-24 | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 🟡 đang làm (PR #73) — CI đỏ guard [6] KHAI BÁO LỆCH NHÁNH (log cũ lineage trước-rebase) → fix: `git fetch origin && git rebase origin/main` rồi push lại |
-| THƯ-25 | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 🟡 đang làm (PR #77) — CI đỏ guard [6] KHAI BÁO LỆCH NHÁNH (log cũ lineage trước-rebase) → fix: `git fetch origin && git rebase origin/main` rồi push lại |
+| THƯ-24 | `PST-024-PROBLEMSOLVING` | PACK-24: Problem Solving Mode PRD 5 (code task — lib file mới + test) | 🔴 CẦN FIX (PR #73) — guard [6] khai báo lệch nhánh (log cũ lineage trước-rebase): `git fetch origin && git rebase origin/main` rồi push lại; thợ được nhận thư khác bằng NHÁNH MỚI trong lúc chờ |
+| THƯ-25 | `PREF-025-PREFETCH` | PACK-25: Tier2 prefetch tải ngầm sau session (code task — file mới + test) | 🔴 CẦN FIX (PR #77) — guard [6] khai báo lệch nhánh (log cũ lineage trước-rebase): `git fetch origin && git rebase origin/main` rồi push lại; thợ được nhận thư khác bằng NHÁNH MỚI trong lúc chờ |
 | THƯ-26 | `WTST-026-WIDGETTESTS` | PACK-26: Widget test 3 màn chính (test-only) | ✅ ĐÃ ĐÓNG (hấp thụ PR #80) |
 | THƯ-27 | `DOC-027-INSTALLGUIDE` | PACK-27: Hướng dẫn cài APK v0.1.0 cho phụ huynh (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #78) |
 | THƯ-28 | `QA-028-CHECKLIST` | PACK-28: Checklist QA thủ công từng release + khung QA v0.1.0 (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #83) |
@@ -99,7 +127,7 @@
 | THƯ-35 | `GEO-035-LANDMARKS` | PACK-35: Công trình nổi tiếng thế giới (10 bits TIER 2 — geography/landmarks) | ✅ ĐÃ ĐÓNG (hấp thụ PR #89) |
 | THƯ-36 | `LAN-036-ALPHABET2` | PACK-36: Chữ cái Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | ✅ ĐÃ ĐÓNG (hấp thụ PR #90) |
 | THƯ-37 | `SETT-037-SETTINGS` | PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) | 📬 CHỜ NHẬN |
-| THƯ-38 | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | 🟡 thợ giữ chỗ (PR #95) — CI test pending, chờ xanh rồi hấp thụ |
+| THƯ-38 | `STAT-038-STATS` | PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) | ⏳ CHỜ CỔNG (PR #95) — CI test pending; cổng hấp thụ khi xanh |
 | THƯ-39 | `APPI-039-APPICON` | PACK-39: Icon app MicroView (code task — asset icon + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #96 — icon 1024², foreground 66%) |
 | THƯ-40 | `EXPO-040-BACKUP` | PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #94) |
 | THƯ-41 | `DOC-041-DATAGUIDE` | PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #97) |

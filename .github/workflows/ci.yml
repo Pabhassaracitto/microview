@@ -18,7 +18,9 @@ jobs:
       # cả 2 mode / không tự tạo file). Cổng chỉ xanh trên bản sạch = cổng
       # chưa được kiểm.
       - name: Tự kiểm cổng (14 ca phá)
-        run: python3 tool/test_ma_viec_guard.py
+        run: |
+          python3 tool/test_ma_viec_guard.py
+          python3 tool/test_mv_thu.py
 
       # CỔNG MÃ VIỆC (kế thừa In4Up) — chạy ĐẦU TIÊN trên mọi push/PR, không
       # lọc path: đỏ sau ~1s thay vì sau 25 phút. Nhánh chưa có file khung → xanh.
