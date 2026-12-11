@@ -79,6 +79,27 @@ class _IntelligenceEditSheetState extends State<IntelligenceEditSheet> {
     }
   }
 
+  Widget _levelField(int level) {
+    final controller = _controllers[level]!;
+    final empty = !IntelligenceEditService.isValidFact(controller.text);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: TextField(
+        key: Key('intel-edit-field-$level'),
+        controller: controller,
+        minLines: 1,
+        maxLines: 3,
+        enabled: !_saving,
+        onChanged: (_) => setState(() {}),
+        decoration: InputDecoration(
+          labelText: 'Level $level',
+          errorText: empty ? 'Dữ kiện không được để trống' : null,
+          border: const OutlineInputBorder(),
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final maxHeight = MediaQuery.of(context).size.height * 0.8;
@@ -101,31 +122,14 @@ class _IntelligenceEditSheetState extends State<IntelligenceEditSheet> {
             ),
             const SizedBox(height: 8),
             Flexible(
-              child: ListView.builder(
-                shrinkWrap: true,
-                itemCount: _levels.length,
-                itemBuilder: (context, index) {
-                  final level = _levels[index];
-                  final controller = _controllers[level]!;
-                  final empty =
-                      !IntelligenceEditService.isValidFact(controller.text);
-                  return Padding(
-                    padding: const EdgeInsets.only(bottom: 10),
-                    child: TextField(
-                      key: Key('intel-edit-field-$level'),
-                      controller: controller,
-                      minLines: 1,
-                      maxLines: 3,
-                      enabled: !_saving,
-                      onChanged: (_) => setState(() {}),
-                      decoration: InputDecoration(
-                        labelText: 'Level $level',
-                        errorText: empty ? 'Dữ kiện không được để trống' : null,
-                        border: const OutlineInputBorder(),
-                      ),
-                    ),
-                  );
-                },
+              child: SingleChildScrollView(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    for (final level in _levels)
+                      _levelField(level),
+                  ],
+                ),
               ),
             ),
             const SizedBox(height: 8),
