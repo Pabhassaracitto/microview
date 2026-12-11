@@ -63,7 +63,7 @@
 - [ ] `APPI-039-APPICON` (THƯ-39) — PACK-39: Icon app MicroView (code task — asset icon + wire gateway)
 - [ ] `EXPO-040-BACKUP` (THƯ-40) — PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway)
 - [ ] `DOC-041-DATAGUIDE` (THƯ-41) — PACK-41: Hướng dẫn soạn pack nội dung cho người mới (docs)
-- [ ] `AUDIT-042-IMGQA` (THƯ-42) — PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs)
+- [x] `AUDIT-042-IMGQA` (THƯ-42) — PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) *(✅ nghiệm thu (hấp thụ PR #91) — BAO-CAO-ANH-TIER2.md)*
 - [ ] `DOC-043-RUNBOOK` (THƯ-43) — PACK-43: Runbook phát hành phiên bản mới vN (docs)
 
 ## 📥 Backlog — P2 (Phase 2+, làm sau MVP)
