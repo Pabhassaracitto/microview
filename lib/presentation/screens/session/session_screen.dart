@@ -106,7 +106,7 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
           ref
               .read(sessionEngineProvider.notifier)
               .sessionBits
-              .map((b) => b.image)
+              .map((b) => b.imagePath)
               .toList(),
         ));
       }
