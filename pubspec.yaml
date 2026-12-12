@@ -1,6 +1,6 @@
 name: microview
 description: Glenn Doman Intelligence Bits System for families
-version: 0.1.0+1
+version: 1.0.0+1
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
@@ -9,38 +9,27 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
   hive_flutter: ^1.1.0
   hive: ^2.2.3
   just_audio: ^0.9.38
   cached_network_image: ^3.3.1
   flutter_local_notifications: ^17.0.0
   flutter_tts: ^4.0.2
-  web: ^1.1.0
   confetti: ^0.7.0
   lottie: ^3.1.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  build_runner: ^2.4.9
+  riverpod_generator: ^2.4.0
+  hive_generator: ^2.0.1
   flutter_lints: ^4.0.0
 
 flutter:
   uses-material-design: true
-  # QUAN TRỌNG: Flutter asset KHÔNG đệ quy — mỗi thư mục con phải khai báo
-  # tường minh (webp lồng sâu từng không được đóng gói → ảnh trắng trên web).
   assets:
     - assets/bits/
-    - assets/bits/biology/insects/
-    - assets/bits/biology/mammals/
-    - assets/bits/geography/countries_asia/
-    - assets/bits/music/instruments/
-    - assets/bits/art/paintings/
-    - assets/bits/history/figures_vietnam/
-    - assets/bits/science/concepts/
-    - assets/bits/mathematics/numbers_shapes/
-    - assets/bits/anatomy/body_parts/
-    - assets/bits/language/vietnamese_alphabet/
-    - assets/bits/literature/vietnamese_fairy_tales/
     - assets/audio/
-    - assets/audio/bits/
     - assets/data/

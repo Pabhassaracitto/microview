@@ -1,71 +1,31 @@
-import 'dart:io';
+// This is a basic Flutter widget test.
+//
+// To perform an interaction with a widget in your test, use the WidgetTester
+// utility in the flutter_test package. For example, you can send tap and scroll
+// gestures. You can also use WidgetTester to find child widgets in the widget
+// tree, read text, and verify that the values of widget properties are correct.
 
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:hive_flutter/hive_flutter.dart';
 import 'package:microview/app.dart';
-import 'package:microview/core/database/hive_setup.dart';
-import 'package:microview/data/models/bit.dart';
-import 'package:microview/data/models/child_bit_progress.dart';
-import 'package:microview/data/models/child_profile.dart';
-import 'package:microview/data/models/intelligence_program.dart';
 
-/// Smoke test thật cho MicroView (thay thế template counter cũ).
-///
-/// Dashboard (HomeScreen) giờ watch(homeProvider) → HomeNotifier đọc Hive
-/// boxes, nên test phải khởi tạo Hive với thư mục tạm + seed một hồ sơ
-/// trước khi pump app.
+import 'package:microview/main.dart';
+
 void main() {
-  setUpAll(() async {
-    final dir = await Directory.systemTemp.createTemp('microview_test');
-    Hive.init(dir.path);
-    Hive.registerAdapter(IntelligenceProgramAdapter());
-    Hive.registerAdapter(BitAdapter());
-    Hive.registerAdapter(ChildBitProgressAdapter());
-    Hive.registerAdapter(ChildProfileAdapter());
-    Hive.registerAdapter(BitSourceAdapter());
-    Hive.registerAdapter(BitPhaseAdapter());
-    await Hive.openBox<Bit>(HiveSetup.bitsBox);
-    await Hive.openBox<ChildProfile>(HiveSetup.profilesBox);
-    await Hive.openBox<ChildBitProgress>(HiveSetup.progressBox);
-    await Hive.openBox(HiveSetup.settingsBox);
+  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
+    // Build our app and trigger a frame.
+    await tester.pumpWidget(const MicroView());
 
-    // Seed một hồ sơ để Dashboard có dữ liệu thật.
-    await Hive.box<ChildProfile>(HiveSetup.profilesBox).put(
-      'test_child',
-      ChildProfile(
-        id: 'test_child',
-        name: 'Bé Test',
-        birthDate: DateTime(2022, 1, 1),
-        createdAt: DateTime.now(),
-      ),
-    );
-    await Hive.box(HiveSetup.settingsBox).put('active_profile_id', 'test_child');
-  });
+    // Verify that our counter starts at 0.
+    expect(find.text('0'), findsOneWidget);
+    expect(find.text('1'), findsNothing);
 
-  tearDownAll(() async {
-    try {
-      await Hive.close();
-      await Hive.deleteFromDisk();
-    } catch (_) {
-      // bỏ qua lỗi dọn dẹp trong môi trường test
-    }
-  });
+    // Tap the '+' icon and trigger a frame.
+    await tester.tap(find.byIcon(Icons.add));
+    await tester.pump();
 
-  testWidgets('Home hiển thị dữ liệu hồ sơ thật (không hardcode)',
-      (tester) async {
-    await tester.pumpWidget(const ProviderScope(child: MicroView()));
-    await tester.pumpAndSettle();
-
-    // AppBar + nút bắt đầu session
-    expect(find.text('MicroView'), findsOneWidget);
-    expect(find.text('BẮT ĐẦU NGAY'), findsOneWidget);
-
-    // Tên hồ sơ vừa seed — chứng minh Dashboard dùng dữ liệu thật
-    expect(find.text('Bé Test'), findsOneWidget);
-
-    // Chips thống kê phase với hồ sơ mới chưa có tiến độ
-    expect(find.text('🌱 0'), findsWidgets);
-    expect(find.text('✅ 0'), findsWidgets);
+    // Verify that our counter has incremented.
+    expect(find.text('0'), findsNothing);
+    expect(find.text('1'), findsOneWidget);
   });
 }

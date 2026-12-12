@@ -1,28 +1,27 @@
-import 'dart:async';
-
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:hive/hive.dart';
+import 'package:hive_flutter/hive_flutter.dart';
 import 'package:microview/app.dart';
+import 'package:microview/domain/notification_service.dart';
+
 import 'package:microview/core/database/hive_setup.dart';
 import 'package:microview/core/data/seed_data_service.dart';
 import 'package:microview/core/providers/repository_providers.dart';
-import 'package:microview/domain/notification_service.dart';
-import 'package:microview/domain/reminder_rotation_coordinator.dart';
 
-void main() {
-  // Bản release web không hiển thị lỗi runtime (chỉ màn hình trắng/xám).
-  // Mọi lỗi được đưa ra console + màn hình boot để dễ chẩn đoán.
-  FlutterError.onError = (details) {
-    FlutterError.presentError(details);
-    debugPrint('FlutterError: ${details.exception}');
-  };
-  runZonedGuarded(() {
-    runApp(const ProviderScope(child: MicroViewBootstrap()));
-  }, (error, stack) {
-    debugPrint('Uncaught zone error: $error');
-  });
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  // Initialize Hive and Adapters
+  await HiveSetup.initialize();
+
+  // Initialize Services
+  await NotificationService.initialize();
+
+  runApp(
+    const ProviderScope(
+      child: MicroViewBootstrap(),
+    ),
+  );
 }
 
 class MicroViewBootstrap extends ConsumerStatefulWidget {
@@ -34,7 +33,6 @@ class MicroViewBootstrap extends ConsumerStatefulWidget {
 
 class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
   bool _isInitialized = false;
-  String? _bootError;
 
   @override
   void initState() {
@@ -43,99 +41,36 @@ class _MicroViewBootstrapState extends ConsumerState<MicroViewBootstrap> {
   }
 
   Future<void> _initializeApp() async {
-    // 1. Hive — bắt buộc. Thất bại/treo (vd. IndexedDB bị chặn) → hiện lỗi
-    //    lên màn hình thay vì màn hình trắng vĩnh viễn.
-    try {
-      await HiveSetup.initialize().timeout(const Duration(seconds: 12));
-    } catch (e) {
-      if (mounted) {
-        setState(() => _bootError =
-            'Hive khởi tạo thất bại (web cần IndexedDB):\n$e');
-      }
-      return;
+    print("--- Khởi tạo Ứng dụng ---");
+
+    final bitRepo = ref.read(bitRepositoryProvider);
+    final profileRepo = ref.read(profileRepositoryProvider);
+    final seedService = SeedDataService(bitRepo, profileRepo);
+
+    print("Trước khi seed - Bits: ${bitRepo.totalCount}");
+    print("Trước khi seed - Profiles: ${profileRepo.getAll().length}");
+
+    if (!seedService.isSeeded) {
+      await seedService.loadStarterPack();
     }
 
-    // 2. Notification — không chặn (đã guard kIsWeb bên trong).
-    try {
-      await NotificationService.initialize();
-    } catch (e) {
-      debugPrint('NotificationService lỗi (không chặn): $e');
-    }
+    // Đảm bảo Profile luôn được seed nếu trống
+    await seedService.seedProfileIfEmpty(profileRepo);
 
-    // 3. Seed dữ liệu ban đầu — không chặn: lỗi seed vẫn cho vào app.
-    //    ensureSeeded(): seed lần đầu / seed đè khi version cũ / dọn bits
-    //    legacy (ảnh URL mạng chết) rồi nạp lại — máy user tự chữa lành.
-    try {
-      final bitRepo = ref.read(bitRepositoryProvider);
-      final profileRepo = ref.read(profileRepositoryProvider);
-      final seedService = SeedDataService(bitRepo);
-      await seedService.ensureSeeded(profileRepo);
-      await seedService.seedProfileIfEmpty(profileRepo);
-    } catch (e, s) {
-      debugPrint('Seed lỗi (không chặn): $e\n$s');
-      SeedDataService.lastError ??= '$e';
-    }
+    print("Sau khi seed - Bits: ${bitRepo.totalCount}");
+    print("Sau khi seed - Profiles: ${profileRepo.getAll().length}");
 
-    // 4. Nhắc lịch 3 buổi/ngày (P1-9 phần 2 — PACK-44, PRD 6.5) — LUÂN CHUYỂN
-    //    per-category: mỗi buổi chọn category ít được nhắc nhất (gateway wire).
-    //    Đặt lại mỗi lần mở app (hôm nay + ngày mai, one-shot).
-    try {
-      final profileRepo = ref.read(profileRepositoryProvider);
-      final bitRepo = ref.read(bitRepositoryProvider);
-      final settingsBox = Hive.box<dynamic>(HiveSetup.settingsBox);
-      await ReminderRotationCoordinator(
-        profileRepo,
-        bitRepo,
-        settingsBox,
-      ).reschedule();
-    } catch (e) {
-      debugPrint('Nhắc lịch lỗi (không chặn): $e');
-    }
-
-    if (mounted) setState(() => _isInitialized = true);
+    setState(() => _isInitialized = true);
   }
 
   @override
   Widget build(BuildContext context) {
-    if (_bootError != null) {
-      return MaterialApp(
-        debugShowCheckedModeBanner: false,
-        home: Scaffold(
-          backgroundColor: const Color(0xFFF8F9FA),
-          body: Center(
-            child: Padding(
-              padding: const EdgeInsets.all(24),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  const Text('⚠️', style: TextStyle(fontSize: 48)),
-                  const SizedBox(height: 12),
-                  const Text('MicroView không khởi động được',
-                      style: TextStyle(
-                          fontSize: 18, fontWeight: FontWeight.bold)),
-                  const SizedBox(height: 8),
-                  Text(_bootError!,
-                      textAlign: TextAlign.center,
-                      style: const TextStyle(
-                          fontSize: 12, color: Color(0xFF757575))),
-                  const SizedBox(height: 16),
-                  const Text('Chụp màn hình này gửi chủ dự án để xử lý.',
-                      style:
-                          TextStyle(fontSize: 12, color: Color(0xFF4CAF50))),
-                ],
-              ),
-            ),
-          ),
-        ),
-      );
-    }
-
     if (!_isInitialized) {
       return const MaterialApp(
-        debugShowCheckedModeBanner: false,
         home: Scaffold(
-          backgroundColor: Color(0xFFF8F9FA),
-          body: Center(child: CircularProgressIndicator()),
+          body: Center(
+            child: CircularProgressIndicator(),
+          ),
         ),
       );
     }
