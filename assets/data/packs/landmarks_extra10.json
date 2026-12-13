@@ -1,0 +1,242 @@
+[
+  {
+    "id": "geo_land_mount_fuji_011",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Núi Phú Sĩ",
+    "name_en": "Mount Fuji",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_mount_fuji_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Núi Phú Sĩ là ngọn núi cao hình nón có đỉnh phủ tuyết trắng nổi bật giữa trời xanh."
+      },
+      {
+        "level": 2,
+        "fact": "Phú Sĩ là ngọn núi cao nhất Nhật Bản, cao khoảng 3.776 mét, và đỉnh tuyết trắng của núi đẹp nhất vào mùa đông."
+      },
+      {
+        "level": 3,
+        "fact": "Phú Sĩ là một ngọn núi lửa còn hoạt động; người Nhật coi đây là biểu tượng thiêng liêng và vẽ núi trong rất nhiều bức tranh nổi tiếng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_st_basil_012",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Nhà thờ Thánh Vasily",
+    "name_en": "Saint Basil's Cathedral",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_st_basil_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà thờ Thánh Vasily có nhiều củ hành nhiều màu sắc như xanh, đỏ và vàng xếp quanh một củ hành lớn ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Nhà thờ nằm ngay cạnh Quảng trường Đỏ ở thủ đô Moscow của nước Nga và được xây từ hơn 400 năm trước."
+      },
+      {
+        "level": 3,
+        "fact": "Theo truyền thuyết, sau khi nhà thờ hoàn thành, vị vua nước Nga đã hỏi kiến trúc sư rằng ông có thể xây một công trình đẹp hơn thế không — để giữ công trình này là duy nhất."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_angkor_wat_013",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Đền Angkor Wat",
+    "name_en": "Angkor Wat",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_angkor_wat_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đền Angkor Wat có nhiều tháp hình búp sen bằng đá và những hành lang dài nằm giữa rừng cây xanh ở Campuchia."
+      },
+      {
+        "level": 2,
+        "fact": "Angkor Wat là công trình tôn giáo lớn nhất thế giới, được xây từ thế kỷ 12 để thờ thần Vishnu."
+      },
+      {
+        "level": 3,
+        "fact": "Tường đá của đền được chạm khắc hàng nghìn hình người và động vật; ngôi đền còn xuất hiện trên lá cờ của Campuchia."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_berlin_wall_014",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Bức tường Berlin",
+    "name_en": "Berlin Wall",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_berlin_wall_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tường Berlin là một bức tường bê tông được vẽ kín những hình nhiều màu sắc và một chú chim bồ câu trắng."
+      },
+      {
+        "level": 2,
+        "fact": "Bức tường từng chia đôi thành phố Berlin của nước Đức suốt 28 năm, rồi bị người dân cùng nhau phá bỏ vào năm 1989."
+      },
+      {
+        "level": 3,
+        "fact": "Những mảng tường còn lại được các họa sĩ khắp thế giới vẽ thành tranh hòa bình; chim bồ câu trắng là biểu tượng của hòa bình."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_sydney_opera_015",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Nhà hát Opera Sydney",
+    "name_en": "Sydney Opera House",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_sydney_opera_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà hát Opera Sydney có những mái hình cánh buồm trắng xếp lớp bên cạnh mặt nước xanh."
+      },
+      {
+        "level": 2,
+        "fact": "Nhà hát nằm ở thành phố Sydney của nước Úc và mất 14 năm để xây xong, khánh thành năm 1973."
+      },
+      {
+        "level": 3,
+        "fact": "Kiến trúc sư Jørn Utzon lấy ý tưởng từ những cánh buồm trên vịnh; nhà hát được UNESCO công nhận là Di sản Thế giới."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_christ_redeemer_016",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Tượng Chúa Kitô Cứu Thế",
+    "name_en": "Christ the Redeemer",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_christ_redeemer_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tượng Chúa Kitô Cứu Thế là bức tượng bằng đá màu xám đứng trên đỉnh núi, hai tay dang rộng sang hai bên."
+      },
+      {
+        "level": 2,
+        "fact": "Tượng đứng trên đỉnh núi Corcovado ở thành phố Rio de Janeiro của Bra-xin, cao khoảng 30 mét."
+      },
+      {
+        "level": 3,
+        "fact": "Tượng được làm từ bê tông phủ đá xà phòng và hoàn thành năm 1931; hai cánh tay dang rộng được xem như cái ôm chào đón cả thành phố."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_burj_khalifa_017",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Tháp Burj Khalifa",
+    "name_en": "Burj Khalifa",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_burj_khalifa_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tháp Burj Khalifa rất cao, thân tháp hẹp dần lên tới đỉnh nhọn như một cây kim bằng kính xanh."
+      },
+      {
+        "level": 2,
+        "fact": "Burj Khalifa ở thành phố Dubai là tòa nhà cao nhất thế giới, cao hơn 828 mét với hơn 160 tầng."
+      },
+      {
+        "level": 3,
+        "fact": "Thang máy trong tháp chạy rất nhanh và tòa nhà có đài quan sát trên cao để ngắm cả thành phố từ trên mây."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_tower_bridge_018",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Cầu Tháp Luân Đôn",
+    "name_en": "Tower Bridge",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_tower_bridge_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cầu Tháp Luân Đôn có hai ngọn tháp đá cao và những sợi dây xanh nối sang hai bên bờ sông."
+      },
+      {
+        "level": 2,
+        "fact": "Cây cầu bắc qua sông Thames ở thủ đô Luân Đôn của nước Anh và đã mở cửa từ năm 1894."
+      },
+      {
+        "level": 3,
+        "fact": "Phần giữa cầu có thể nâng lên làm hai để tàu lớn đi qua; ngày nay cầu mở khoảng hơn 700 lần mỗi năm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_petra_019",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Thành phố cổ Petra",
+    "name_en": "Petra",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_petra_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Petra là một công trình đá màu hồng đào được tạc thẳng vào vách núi, có cột và mái hình tam giác."
+      },
+      {
+        "level": 2,
+        "fact": "Petra nằm ở đất nước Jordan và có biệt danh là Thành phố Hoa Hồng vì màu đá đặc biệt của nó."
+      },
+      {
+        "level": 3,
+        "fact": "Người Nabataean đã tạc cả thành phố vào đá cách đây hơn 2.000 năm, với hệ thống dẫn nước tài tình giữa sa mạc khô hạn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_machu_picchu_020",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Khu di tích Machu Picchu",
+    "name_en": "Machu Picchu",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_machu_picchu_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Machu Picchu có những ngôi nhà đá mái tranh nằm trên các bậc ruộng xanh, phía sau là đỉnh núi cao."
+      },
+      {
+        "level": 2,
+        "fact": "Machu Picchu là thành phố cổ của người Inca trên dãy Andes ở Peru, nằm cao hơn 2.400 mét so với mặt biển."
+      },
+      {
+        "level": 3,
+        "fact": "Người Inca xây tường đá khít đến mức không cần vữa, và thành phố bị lãng quên trong rừng cho đến khi được tìm lại năm 1911."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

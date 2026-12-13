@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_din_pteranodon_011",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long cánh Pteranodon",
+    "name_en": "Pteranodon",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_pteranodon_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Pteranodon có đôi cánh da rộng như cánh dơi, cái mào nhọn vểnh ra sau đầu và chiếc mỏ dài không răng."
+      },
+      {
+        "level": 2,
+        "fact": "Nó là bò sát bay chứ không phải khủng long: sải cánh của nó rộng tới khoảng bảy mét, lớn như một chiếc xe buýt nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Pteranodon lượn trên mặt biển để bắt cá, rồi nuốt con mồi vào chiếc túi da ở cổ họng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_styracosaurus_012",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long diềm gai Styracosaurus",
+    "name_en": "Styracosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_styracosaurus_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Styracosaurus có một chiếc sừng dài trên mũi và vòng diềm quanh đầu cắm đầy những gai nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Nó đi bằng bốn chân, ăn lá cây và dùng vòng diềm gai để dọa kẻ thù."
+      },
+      {
+        "level": 3,
+        "fact": "Styracosaurus thuộc họ sừng Ceratopsidae, cùng họ với khủng long ba sừng Triceratops."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_iguanodon_013",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long răng kỳ đà Iguanodon",
+    "name_en": "Iguanodon",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_iguanodon_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Iguanodon có ngón tay cái nhọn như chiếc gai, hàm răng như răng kỳ đà và có thể đứng trên hai chân sau."
+      },
+      {
+        "level": 2,
+        "fact": "Nó ăn cỏ và lá cây, có thể cúi xuống gặm cỏ thấp hoặc vươn lên hái lá trên cao."
+      },
+      {
+        "level": 3,
+        "fact": "Iguanodon sống ở châu Âu khoảng 125 triệu năm trước và là một trong những khủng long đầu tiên được đặt tên."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_mosasaurus_014",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long biển Mosasaurus",
+    "name_en": "Mosasaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_mosasaurus_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mosasaurus có thân dài như con rắn, bốn chân biến thành mái chèo và cái đầu lớn với hàm răng sắc."
+      },
+      {
+        "level": 2,
+        "fact": "Nó là bò sát biển khổng lồ: hóa thạch cho thấy nó dài tới khoảng mười bảy mét."
+      },
+      {
+        "level": 3,
+        "fact": "Mosasaurus sống ở biển vào cuối kỷ Phấn Trắng, cùng thời điểm với khủng long trên đất liền."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_plesiosaurus_015",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long cổ rắn Plesiosaurus",
+    "name_en": "Plesiosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_plesiosaurus_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Plesiosaurus có chiếc cổ rất dài, cái đầu nhỏ và bốn chân lớn hình mái chèo."
+      },
+      {
+        "level": 2,
+        "fact": "Nó bơi uốn lượn bằng bốn chân mái chèo như đang bay lượn trong nước."
+      },
+      {
+        "level": 3,
+        "fact": "Plesiosaurus là bò sát biển sống vào đầu kỷ Jura, khoảng 200 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_gallimimus_016",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long chạy nhanh Gallimimus",
+    "name_en": "Gallimimus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_gallimimus_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gallimimus có thân mảnh, cổ và chân dài, cái mỏ không răng giống mỏ chim."
+      },
+      {
+        "level": 2,
+        "fact": "Nó chạy rất nhanh trên hai chân sau, có thể nhanh tới khoảng năm mươi ki-lô-mét một giờ."
+      },
+      {
+        "level": 3,
+        "fact": "Gallimimus sống theo đàn ở Mông Cổ vào cuối kỷ Phấn Trắng và ăn cả thực vật lẫn động vật nhỏ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_protoceratops_017",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long diềm cổ Protoceratops",
+    "name_en": "Protoceratops",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_protoceratops_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Protoceratops nhỏ như con cừu, có chiếc diềm xương rộng sau đầu và cái mỏ cứng như mỏ vẹt."
+      },
+      {
+        "level": 2,
+        "fact": "Nó dùng mỏ cứng để cắn cây cỏ và dùng diềm cổ để khoe với bạn cùng loài."
+      },
+      {
+        "level": 3,
+        "fact": "Tổ Protoceratops chứa tới khoảng mười lăm quả trứng xếp thành vòng tròn đã được tìm thấy ở sa mạc Gobi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_dilophosaurus_018",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long mào đôi Dilophosaurus",
+    "name_en": "Dilophosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_dilophosaurus_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dilophosaurus có hai chiếc mào mỏng cong vút trên đỉnh đầu và hàm răng sắc nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Nó là một trong những khủng long ăn thịt lớn đầu tiên, sống vào đầu kỷ Jura khoảng 190 triệu năm trước."
+      },
+      {
+        "level": 3,
+        "fact": "Dilophosaurus săn mồi ở Bắc Mỹ, và đôi mào của nó có thể dùng để thu hút bạn tình."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_troodon_019",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long răng cưa Troodon",
+    "name_en": "Troodon",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_troodon_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Troodon nhỏ và nhanh nhẹn, có đôi mắt to và hàm răng nhỏ với mép răng cưa."
+      },
+      {
+        "level": 2,
+        "fact": "So với thân hình, não của Troodon lớn nhất trong các loài khủng long được biết đến."
+      },
+      {
+        "level": 3,
+        "fact": "Troodon đẻ trứng thành từng cặp trong tổ trên mặt đất và sống ở Bắc Mỹ vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_therizinosaurus_020",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long vuốt dài Therizinosaurus",
+    "name_en": "Therizinosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_therizinosaurus_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Therizinosaurus có cái bụng tròn to và ba chiếc vuốt dài như lưỡi hái trên mỗi bàn tay."
+      },
+      {
+        "level": 2,
+        "fact": "Những chiếc vuốt của nó dài tới khoảng một mét, dài nhất trong các loài động vật từng được biết đến."
+      },
+      {
+        "level": 3,
+        "fact": "Dù trông đáng sợ, Therizinosaurus lại ăn lá cây và sống ở Mông Cổ vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

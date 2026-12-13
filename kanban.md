@@ -95,32 +95,32 @@
 ## 📬 Đợt thư 8 — xuất 2026-12-13 (main @ 240442b = 450 bits / v23)
 
 - [ ] `SEA-066-SEA20` (THƯ-66) — PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) *(📬 trống — đợt 8)*
-- [ ] `EURO-067-EUROPE20` (THƯ-67) — PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) *(📬 trống — đợt 8)*
-- [ ] `WFIG-068-WORLDFIG20` (THƯ-68) — PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) *(📬 trống — đợt 8)*
-- [ ] `SPACE-069-SPACE20` (THƯ-69) — PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) *(📬 trống — đợt 8)*
+- [x] `EURO-067-EUROPE20` (THƯ-67) — PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) *(✅ hấp thụ PR #144 qua cổng #162)*
+- [x] `WFIG-068-WORLDFIG20` (THƯ-68) — PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) *(✅ hấp thụ PR #138 qua cổng #162)*
+- [x] `SPACE-069-SPACE20` (THƯ-69) — PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) *(✅ hấp thụ PR #143 qua cổng #162)*
 - [ ] `REP-070-REPT20` (THƯ-70) — PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) *(📬 trống — đợt 8)*
-- [ ] `LMK-071-LANDMARK20` (THƯ-71) — PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) *(📬 trống — đợt 8)*
-- [ ] `WTALE-072-WORLDTALE20` (THƯ-72) — PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) *(📬 trống — đợt 8)*
-- [ ] `PLA-073-PLANTS20` (THƯ-73) — PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) *(📬 trống — đợt 8)*
-- [ ] `DINO-074-DINOS20` (THƯ-74) — PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) *(📬 trống — đợt 8)*
-- [ ] `FOLK-075-FOLK20` (THƯ-75) — PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) *(📬 trống — đợt 8)*
-- [ ] `VNP-076-VNPLACES20` (THƯ-76) — PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) *(📬 trống — đợt 8)*
+- [x] `LMK-071-LANDMARK20` (THƯ-71) — PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) *(✅ hấp thụ PR #146 qua cổng #162)*
+- [x] `WTALE-072-WORLDTALE20` (THƯ-72) — PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) *(✅ hấp thụ PR #137 qua cổng #162)*
+- [x] `PLA-073-PLANTS20` (THƯ-73) — PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) *(✅ hấp thụ PR #140 qua cổng #162)*
+- [x] `DINO-074-DINOS20` (THƯ-74) — PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) *(✅ hấp thụ PR #147 qua cổng #162)*
+- [x] `FOLK-075-FOLK20` (THƯ-75) — PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) *(✅ hấp thụ PR #151 qua cổng #162)*
+- [x] `VNP-076-VNPLACES20` (THƯ-76) — PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) *(✅ hấp thụ PR #141 qua cổng #162)*
 - [ ] `DOC-077-DOCSREFRESH` (THƯ-77) — PACK-77: Cập nhật README cho phụ huynh (docs-only) *(📬 trống — đợt 8)*
 - [ ] `AUDIT-078-IMGQA2` (THƯ-78) — PACK-78: Đo % chủ thể + contrast 100 ảnh TIER 2 mới đợt 6+7 (báo cáo — docs, không sửa ảnh) *(📬 trống — đợt 8)*
 
 ## 📬 Đợt thư 9 — xuất 2026-12-13 (main @ cff0efb = 450 bits / v23)
 
 - [ ] `ANA-079-ANAT20` (THƯ-79) — PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) *(📬 trống — đợt 9)*
-- [ ] `BODY-080-BODYP20` (THƯ-80) — PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) *(📬 trống — đợt 9)*
-- [ ] `CON-081-CONCPT20` (THƯ-81) — PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) *(📬 trống — đợt 9)*
+- [x] `BODY-080-BODYP20` (THƯ-80) — PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) *(✅ hấp thụ PR #152 qua cổng #162)*
+- [x] `CON-081-CONCPT20` (THƯ-81) — PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) *(✅ hấp thụ PR #153 qua cổng #162)*
 - [ ] `SCI-082-SCINAT20` (THƯ-82) — PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) *(📬 trống — đợt 9)*
-- [ ] `LIT-083-VIETTAL20` (THƯ-83) — PACK-83: Truyện cổ tích Việt Nam — bộ 1 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(📬 trống — đợt 9)*
-- [ ] `TAL-084-VIETTALB` (THƯ-84) — PACK-84: Truyện cổ tích Việt Nam — bộ 2 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(📬 trống — đợt 9)*
-- [ ] `MATH-085-SHAPE20` (THƯ-85) — PACK-85: Hình học & khối 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) *(📬 trống — đợt 9)*
-- [ ] `NSHA-086-NUM20` (THƯ-86) — PACK-86: Số 11–20 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) *(📬 trống — đợt 9)*
-- [ ] `PRO-087-PROF20` (THƯ-87) — PACK-87: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) *(📬 trống — đợt 9)*
-- [ ] `ALP-088-DIGRAPH` (THƯ-88) — PACK-88: Chữ ghép tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) *(📬 trống — đợt 9)*
-- [ ] `ALP-089-ALPHAFIN` (THƯ-89) — PACK-89: Hoàn thiện bảng chữ cái tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) *(📬 trống — đợt 9)*
+- [x] `LIT-083-VIETTAL20` (THƯ-83) — PACK-83: Truyện cổ tích Việt Nam — bộ 1 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(✅ hấp thụ PR #154 qua cổng #162)*
+- [x] `TAL-084-VIETTALB` (THƯ-84) — PACK-84: Truyện cổ tích Việt Nam — bộ 2 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(✅ hấp thụ PR #160 qua cổng #162)*
+- [x] `MATH-085-SHAPE20` (THƯ-85) — PACK-85: Hình học & khối 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) *(✅ hấp thụ PR #155 qua cổng #162)*
+- [x] `NSHA-086-NUM20` (THƯ-86) — PACK-86: Số 11–20 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) *(✅ hấp thụ PR #157 qua cổng #162)*
+- [x] `PRO-087-PROF20` (THƯ-87) — PACK-87: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) *(✅ hấp thụ PR #159 qua cổng #162)*
+- [x] `ALP-088-DIGRAPH` (THƯ-88) — PACK-88: Chữ ghép tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) *(✅ hấp thụ PR #158 qua cổng #162)*
+- [x] `ALP-089-ALPHAFIN` (THƯ-89) — PACK-89: Hoàn thiện bảng chữ cái tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) *(✅ hấp thụ PR #161 qua cổng #162)*
 - [ ] `FEAT-090-CROPFALL` (THƯ-90) — PACK-90: AC-26: fallback manual crop cho Custom Bit Creator (PRD — code task) *(📬 trống — đợt 9)*
 - [ ] `FEAT-091-PARPREV` (THƯ-91) — PACK-91: AC-24: phụ huynh xem trước cả 10 levels (PRD — code task) *(📬 trống — đợt 9)*
 - [ ] `BRAND-092-APPICON` (THƯ-92) — PACK-92: App icon Android/iOS/web (master 1024 + script gen — không thêm package) *(📬 trống — đợt 9)*

@@ -134,29 +134,29 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/9c6bb99f-microview`~~ (hấp thụ PR #133) | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | ✅ đã lên main qua cổng — xóa flutter_export2605042144.txt + .idea/ khỏi track; bỏ edit điều phối của thợ | — | — | — |
 | ~~`arena/5ce4f2dd-microview`~~ (hấp thụ PR #134) | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | ✅ đã lên main qua cổng — GIỮ confetti (flame quá nặng cho pháo giấy 2–3s) + sửa PRD 7.1 + báo cáo; cổng cập nhật kanban | — | — | — |
 | — | `SEA-066-SEA20` | PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `EURO-067-EUROPE20` | PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `WFIG-068-WORLDFIG20` | PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `SPACE-069-SPACE20` | PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| ~~`arena/6b5d1622-microview`~~ (hấp thụ PR #144) | `EURO-067-EUROPE20` | PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/46560e3b-microview`~~ (hấp thụ PR #138) | `WFIG-068-WORLDFIG20` | PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/198b3489-microview`~~ (hấp thụ PR #143) | `SPACE-069-SPACE20` | PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
 | — | `REP-070-REPT20` | PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `LMK-071-LANDMARK20` | PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `WTALE-072-WORLDTALE20` | PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `PLA-073-PLANTS20` | PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `DINO-074-DINOS20` | PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `FOLK-075-FOLK20` | PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `VNP-076-VNPLACES20` | PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| ~~`arena/840690ab-microview`~~ (hấp thụ PR #146) | `LMK-071-LANDMARK20` | PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/813d889f-microview`~~ (hấp thụ PR #137) | `WTALE-072-WORLDTALE20` | PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/c5f557c0-microview`~~ (hấp thụ PR #140) | `PLA-073-PLANTS20` | PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/21f2d725-microview`~~ (hấp thụ PR #147) | `DINO-074-DINOS20` | PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/7db6ab8c-microview`~~ (hấp thụ PR #151) | `FOLK-075-FOLK20` | PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/94acb192-microview`~~ (hấp thụ PR #141) | `VNP-076-VNPLACES20` | PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
 | — | `DOC-077-DOCSREFRESH` | PACK-77: Cập nhật README cho phụ huynh (docs-only) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 | — | `AUDIT-078-IMGQA2` | PACK-78: Đo % chủ thể + contrast 100 ảnh TIER 2 mới đợt 6+7 (báo cáo — docs, không sửa ảnh) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 | — | `ANA-079-ANAT20` | PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
-| — | `BODY-080-BODYP20` | PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
-| — | `CON-081-CONCPT20` | PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| ~~`arena/be9a0535-microview`~~ (hấp thụ PR #152) | `BODY-080-BODYP20` | PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/729a3692-microview`~~ (hấp thụ PR #153) | `CON-081-CONCPT20` | PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
 | — | `SCI-082-SCINAT20` | PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
-| — | `LIT-083-VIETTAL20` | PACK-83: Truyện cổ tích Việt Nam — bộ 1 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
-| — | `TAL-084-VIETTALB` | PACK-84: Truyện cổ tích Việt Nam — bộ 2 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
-| — | `MATH-085-SHAPE20` | PACK-85: Hình học & khối 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
-| — | `NSHA-086-NUM20` | PACK-86: Số 11–20 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
-| — | `PRO-087-PROF20` | PACK-87: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
-| — | `ALP-088-DIGRAPH` | PACK-88: Chữ ghép tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
-| — | `ALP-089-ALPHAFIN` | PACK-89: Hoàn thiện bảng chữ cái tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| ~~`arena/8e394eb1-microview`~~ (hấp thụ PR #154) | `LIT-083-VIETTAL20` | PACK-83: Truyện cổ tích Việt Nam — bộ 1 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/b6a0a848-microview`~~ (hấp thụ PR #160) | `TAL-084-VIETTALB` | PACK-84: Truyện cổ tích Việt Nam — bộ 2 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/19930170-microview`~~ (hấp thụ PR #155) | `MATH-085-SHAPE20` | PACK-85: Hình học & khối 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/9169b63a-microview`~~ (hấp thụ PR #157) | `NSHA-086-NUM20` | PACK-86: Số 11–20 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/52f38e0d-microview`~~ (hấp thụ PR #159) | `PRO-087-PROF20` | PACK-87: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/659d1443-microview`~~ (hấp thụ PR #158) | `ALP-088-DIGRAPH` | PACK-88: Chữ ghép tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
+| ~~`arena/0a0d6f25-microview`~~ (hấp thụ PR #161) | `ALP-089-ALPHAFIN` | PACK-89: Hoàn thiện bảng chữ cái tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | ✅ đã lên main qua cổng PR #162 — pack + 10 webp; cổng synth 10 MP3 + starter v24/630 bits | — | — | — |
 | — | `FEAT-090-CROPFALL` | PACK-90: AC-26: fallback manual crop cho Custom Bit Creator (PRD — code task) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
 | — | `FEAT-091-PARPREV` | PACK-91: AC-24: phụ huynh xem trước cả 10 levels (PRD — code task) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
 | — | `BRAND-092-APPICON` | PACK-92: App icon Android/iOS/web (master 1024 + script gen — không thêm package) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |

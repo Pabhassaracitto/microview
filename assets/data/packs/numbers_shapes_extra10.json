@@ -1,0 +1,152 @@
+[
+  {
+    "id": "mat_num_eleven_011",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 11",
+    "name_en": "Number Eleven",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_eleven_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Có mười một quả táo trên thẻ, sáu quả ở hàng trên và năm quả ở hàng dưới." },
+      { "level": 2, "fact": "Mười một là số lẻ vì không chia đều thành hai nhóm bằng nhau." },
+      { "level": 3, "fact": "Số mười một gồm một chục và một đơn vị." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_twelve_012",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 12",
+    "name_en": "Number Twelve",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_twelve_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Có mười hai ngôi sao trên thẻ, xếp thành hai hàng, mỗi hàng sáu ngôi sao." },
+      { "level": 2, "fact": "Một năm có mười hai tháng." },
+      { "level": 3, "fact": "Mười hai bằng sáu cộng sáu." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_thirteen_013",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 13",
+    "name_en": "Number Thirteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_thirteen_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Có mười ba quả bóng bay trên thẻ, bảy quả ở hàng trên và sáu quả ở hàng dưới." },
+      { "level": 2, "fact": "Mười ba đứng ngay sau mười hai và ngay trước mười bốn khi đếm." },
+      { "level": 3, "fact": "Mười ba bằng bảy cộng sáu." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_fourteen_014",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 14",
+    "name_en": "Number Fourteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_fourteen_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Có mười bốn quả dâu tây trên thẻ, chia thành hai hàng, mỗi hàng bảy quả." },
+      { "level": 2, "fact": "Hai tuần có mười bốn ngày." },
+      { "level": 3, "fact": "Mười bốn là hai nhóm bảy." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_fifteen_015",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 15",
+    "name_en": "Number Fifteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_fifteen_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Có mười lăm bông hoa trên thẻ, xếp thành ba hàng, mỗi hàng năm bông." },
+      { "level": 2, "fact": "Mười lăm phút bằng một phần tư của một giờ." },
+      { "level": 3, "fact": "Mười lăm là ba nhóm năm." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_sixteen_016",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 16",
+    "name_en": "Number Sixteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_sixteen_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Có mười sáu quả bóng tròn trên thẻ, chia thành hai hàng, mỗi hàng tám quả." },
+      { "level": 2, "fact": "Mười sáu là số chẵn vì chia đều thành hai nhóm tám." },
+      { "level": 3, "fact": "Mười sáu bằng bốn nhân bốn." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_seventeen_017",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 17",
+    "name_en": "Number Seventeen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_seventeen_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Có mười bảy con bướm trên thẻ, hai hàng trên mỗi hàng sáu con và hàng dưới năm con." },
+      { "level": 2, "fact": "Mười bảy đứng ngay sau mười sáu và ngay trước mười tám khi đếm." },
+      { "level": 3, "fact": "Số mười bảy gồm một chục và bảy đơn vị." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_eighteen_018",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 18",
+    "name_en": "Number Eighteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_eighteen_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Có mười tám chiếc lá trên thẻ, xếp thành ba hàng, mỗi hàng sáu chiếc." },
+      { "level": 2, "fact": "Mười tám là số chẵn vì chia đều thành hai nhóm chín." },
+      { "level": 3, "fact": "Mười tám là ba nhóm sáu." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_nineteen_019",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 19",
+    "name_en": "Number Nineteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_nineteen_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Có mười chín chiếc bút chì trên thẻ, bảy chiếc ở hàng trên và mỗi hàng dưới sáu chiếc." },
+      { "level": 2, "fact": "Mười chín là số liền trước hai mươi khi đếm." },
+      { "level": 3, "fact": "Số mười chín gồm một chục và chín đơn vị." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_twenty_020",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 20",
+    "name_en": "Number Twenty",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_twenty_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Có hai mươi khối vuông trên thẻ, xếp thành bốn hàng, mỗi hàng năm khối." },
+      { "level": 2, "fact": "Hai mươi là hai chục." },
+      { "level": 3, "fact": "Hai mươi bằng bốn nhóm năm." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

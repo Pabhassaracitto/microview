@@ -1,0 +1,242 @@
+[
+  {
+    "id": "geo_vnp_thienmu_011",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Chùa Thiên Mụ",
+    "name_en": "Thien Mu Pagoda",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_thienmu_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tòa tháp gạch có những tầng mái nhỏ dần về phía ngọn"
+      },
+      {
+        "level": 2,
+        "fact": "Tháp Phước Duyên có bảy tầng và nằm trong khuôn viên chùa Thiên Mụ ở Huế"
+      },
+      {
+        "level": 3,
+        "fact": "Nhìn từ trên xuống, mỗi tầng tháp có tám cạnh, tạo thành hình bát giác"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_sapa_012",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Ruộng bậc thang Sa Pa",
+    "name_en": "Sa Pa Rice Terraces",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_sapa_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những dải lúa vàng và xanh uốn cong như bậc thang trên sườn núi"
+      },
+      {
+        "level": 2,
+        "fact": "Ở Sa Pa, người dân làm từng thửa ruộng phẳng trên đất dốc để trồng lúa"
+      },
+      {
+        "level": 3,
+        "fact": "Bờ đất quanh mỗi thửa ruộng giúp giữ nước lại để lúa có đủ nước mà lớn lên"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_haivan_013",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Đèo Hải Vân",
+    "name_en": "Hai Van Pass",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_haivan_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Con đường uốn lượn giữa một bên là núi xanh và một bên là biển"
+      },
+      {
+        "level": 2,
+        "fact": "Đèo Hải Vân nối Huế với Đà Nẵng"
+      },
+      {
+        "level": 3,
+        "fact": "Không khí ẩm từ biển gặp núi phải đi lên cao, lạnh dần và có thể tạo thành mây phủ đỉnh đèo"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_bangioc_014",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Thác Bản Giốc",
+    "name_en": "Ban Gioc Waterfall",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_bangioc_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều dòng nước trắng xóa đổ qua các bậc đá xuống hồ nước xanh"
+      },
+      {
+        "level": 2,
+        "fact": "Thác Bản Giốc nằm trên dòng sông Quây Sơn ở Cao Bằng"
+      },
+      {
+        "level": 3,
+        "fact": "Khi nước đổ xuống và cuốn theo không khí, vô số bọt nhỏ tán xạ ánh sáng làm dòng thác trông trắng xóa"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_sondoong_015",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Hang Sơn Đoòng",
+    "name_en": "Son Doong Cave",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_sondoong_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một luồng sáng từ trên cao chiếu xuống những tán cây trong hang đá"
+      },
+      {
+        "level": 2,
+        "fact": "Trong hang Sơn Đoòng ở Vườn quốc gia Phong Nha – Kẻ Bàng có cả một khu rừng"
+      },
+      {
+        "level": 3,
+        "fact": "Một phần trần hang sụp xuống tạo thành hố sụt, để ánh nắng lọt vào cho cây quang hợp"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_myson_016",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Thánh địa Mỹ Sơn",
+    "name_en": "My Son Sanctuary",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_myson_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những ngọn tháp gạch màu đỏ nâu có cửa cao và nhiều hoa văn"
+      },
+      {
+        "level": 2,
+        "fact": "Người Chăm xưa xây các đền tháp Mỹ Sơn trong một thung lũng có núi bao quanh"
+      },
+      {
+        "level": 3,
+        "fact": "Các đền tháp được xây qua nhiều thế kỷ nên hoa văn trên từng tháp giúp các nhà nghiên cứu nhận ra những thời kỳ khác nhau"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_dadia_017",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Gành Đá Đĩa",
+    "name_en": "Ganh Da Dia Basalt Cliffs",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_dadia_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những cột đá sẫm màu xếp sát nhau bên sóng biển"
+      },
+      {
+        "level": 2,
+        "fact": "Ở Gành Đá Đĩa, nhiều cột đá có mặt trên hình sáu cạnh như ô tổ ong"
+      },
+      {
+        "level": 3,
+        "fact": "Dung nham nóng nguội dần và co lại, tạo ra những khe nứt chia khối đá thành nhiều cột"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_khuevan_018",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Khuê Văn Các",
+    "name_en": "Khue Van Pavilion",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_khuevan_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gác nhỏ màu đỏ có cửa sổ tròn và đứng trên những trụ đá"
+      },
+      {
+        "level": 2,
+        "fact": "Khuê Văn Các nằm trong khu Văn Miếu – Quốc Tử Giám ở Hà Nội"
+      },
+      {
+        "level": 3,
+        "fact": "Tên gác gợi nhắc đến sao Khuê, ngôi sao mà người xưa xem là biểu tượng của văn chương"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_kega_019",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Hải đăng Kê Gà",
+    "name_en": "Ke Ga Lighthouse",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_kega_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngọn tháp đá cao có một phòng đèn nhỏ ở trên cùng"
+      },
+      {
+        "level": 2,
+        "fact": "Hải đăng Kê Gà nằm trên một hòn đảo nhỏ gần bờ biển"
+      },
+      {
+        "level": 3,
+        "fact": "Ánh đèn đặt trên cao giúp người đi biển nhìn thấy hải đăng từ xa dù mặt biển cong theo Trái Đất"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_muine_020",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Đồi cát đỏ Mũi Né",
+    "name_en": "Mui Ne Red Sand Dunes",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_muine_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trên những đồi cát màu đỏ cam có nhiều đường gợn sóng nhỏ"
+      },
+      {
+        "level": 2,
+        "fact": "Ở Mũi Né, hình dáng các đồi cát có thể thay đổi sau những ngày gió mạnh"
+      },
+      {
+        "level": 3,
+        "fact": "Gió đẩy các hạt cát lên sườn đồi, rồi cát trượt xuống phía bên kia khiến đỉnh đồi dần dịch chuyển"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "lan_alp_ch_011",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép CH",
+    "name_en": "Vietnamese digraph CH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ch_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "CH: Chó — chữ CH thật to đứng cạnh chú chó con nâu tai cụp."
+      },
+      {
+        "level": 2,
+        "fact": "CH đứng đầu các tiếng chó, chim và chanh; C và H được viết liền nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng chó, CH là âm đầu; vần o theo sau và dấu sắc nằm trên chữ O."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_gh_012",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép GH",
+    "name_en": "Vietnamese digraph GH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_gh_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "GH: Ghế — chiếc ghế gỗ nhỏ có lưng tựa nằm bên dưới chữ GH."
+      },
+      {
+        "level": 2,
+        "fact": "GH mở đầu các tiếng ghế, ghim và ghi; hai chữ luôn đứng cạnh nhau."
+      },
+      {
+        "level": 3,
+        "fact": "GH thường đứng trước E, Ê hoặc I, như trong ghế, ghê và ghi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_kh_013",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép KH",
+    "name_en": "Vietnamese digraph KH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_kh_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "KH: Khỉ — chú khỉ nâu đang cười bên cạnh chữ KH."
+      },
+      {
+        "level": 2,
+        "fact": "KH đứng đầu các tiếng khỉ, khăn và khế; K đứng ngay trước H."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng khỉ, KH là âm đầu được viết bằng hai chữ cái đứng liền nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ng_014",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép NG",
+    "name_en": "Vietnamese digraph NG",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ng_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "NG: Ngựa — chú ngựa nâu có bờm vàng bên dưới chữ NG."
+      },
+      {
+        "level": 2,
+        "fact": "NG mở đầu các tiếng ngựa, ngõ và ngủ; chữ N đứng trước chữ G."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng ngựa, NG là âm đầu đứng trước vần ựa; ta đọc liền từ đầu tiếng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_nh_015",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép NH",
+    "name_en": "Vietnamese digraph NH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_nh_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "NH: Nhà — ngôi nhà nhỏ mái đỏ được vẽ bên cạnh chữ NH."
+      },
+      {
+        "level": 2,
+        "fact": "NH đứng đầu các tiếng nhà, nho và nhện; N và H được viết liền nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng nhà, NH là âm đầu; vần a theo sau và dấu huyền nằm trên chữ A."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ph_016",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép PH",
+    "name_en": "Vietnamese digraph PH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ph_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "PH: Phở — bát phở nóng có sợi bánh trắng và rau xanh bên dưới chữ PH."
+      },
+      {
+        "level": 2,
+        "fact": "PH đứng đầu các tiếng phở, phấn và phao; P đi liền với H."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng phở, chữ ơ mang dấu hỏi; đây là một trong năm dấu thanh tiếng Việt."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_th_017",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép TH",
+    "name_en": "Vietnamese digraph TH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_th_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "TH: Thỏ — chú thỏ trắng tai hồng đang ngồi bên cạnh chữ TH."
+      },
+      {
+        "level": 2,
+        "fact": "TH mở đầu các tiếng thỏ, thư và thước; T đứng ngay trước H."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng thỏ, TH là âm đầu; vần o theo sau và dấu hỏi nằm trên chữ O."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_tr_018",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép TR",
+    "name_en": "Vietnamese digraph TR",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_tr_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "TR: Trâu — chú trâu xám có đôi sừng cong được vẽ bên dưới chữ TR."
+      },
+      {
+        "level": 2,
+        "fact": "TR đứng đầu các tiếng trâu, tre và trống; T và R được viết liền nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng trâu, TR là âm đầu, còn vần au theo sau để tạo thành tiếng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_qu_019",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép QU",
+    "name_en": "Vietnamese digraph QU",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_qu_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "QU: Quýt — quả quýt cam vàng có chiếc lá xanh nằm bên dưới chữ QU."
+      },
+      {
+        "level": 2,
+        "fact": "Trong tiếng Việt, chữ Q đi cùng U để viết QU, như trong quýt, quê và quả."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng quýt, QU đứng ở đầu tiếng và dấu sắc nằm trên chữ Y."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_gi_020",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép GI",
+    "name_en": "Vietnamese digraph GI",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_gi_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "GI: Giày — chiếc giày thể thao đỏ có dây trắng nằm bên cạnh chữ GI."
+      },
+      {
+        "level": 2,
+        "fact": "GI đứng đầu các tiếng giày, gió và giấy; G đứng trước I."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng giày, GI đứng trước vần ày; dấu huyền nằm trên chữ A."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "geo_eur_finland_011",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Nước Phần Lan",
+    "name_en": "Finland",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_finland_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Helsinki, thủ đô của Phần Lan, có một nhà thờ lớn màu trắng với mái vòm xanh lá cây."
+      },
+      {
+        "level": 2,
+        "fact": "Nhà thờ Helsinki nằm ở Quảng trường Thượng viện, nơi có nhiều công trình lịch sử."
+      },
+      {
+        "level": 3,
+        "fact": "Kiến trúc sư Carl Ludvig Engel thiết kế nhà thờ; công trình được hoàn thành năm 1852."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_denmark_012",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Vương quốc Đan Mạch",
+    "name_en": "Denmark",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_denmark_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nyhavn ở thủ đô Copenhagen có những ngôi nhà nhiều màu sắc nằm dọc một con kênh."
+      },
+      {
+        "level": 2,
+        "fact": "Nyhavn được đào vào thế kỷ mười bảy để nối trung tâm Copenhagen với bến cảng."
+      },
+      {
+        "level": 3,
+        "fact": "Nhà văn Hans Christian Andersen từng sống tại một số ngôi nhà ở Nyhavn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_ireland_013",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Cộng hòa Ireland",
+    "name_en": "Ireland",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_ireland_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lâu đài Dublin có những tháp đá và mái nhọn nổi bật ngay giữa thủ đô Ireland."
+      },
+      {
+        "level": 2,
+        "fact": "Lâu đài được xây dựng vào đầu thế kỷ mười ba theo lệnh của vua John của nước Anh."
+      },
+      {
+        "level": 3,
+        "fact": "Tòa tháp Record Tower là phần lâu đài thời trung cổ còn nguyên vẹn lâu đời nhất."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_belgium_014",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Vương quốc Bỉ",
+    "name_en": "Belgium",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_belgium_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Atomium ở Brussels có những khối cầu lớn nối với nhau bằng các ống kim loại."
+      },
+      {
+        "level": 2,
+        "fact": "Atomium được dựng cho Hội chợ Thế giới năm 1958 tổ chức tại Brussels."
+      },
+      {
+        "level": 3,
+        "fact": "Các khối cầu mô phỏng một ô mạng tinh thể sắt được phóng đại khoảng 165 tỷ lần."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_czechia_015",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Cộng hòa Séc",
+    "name_en": "Czechia",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_czechia_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đồng hồ thiên văn trên tháp Tòa thị chính cổ nằm ở thành phố Praha của Séc."
+      },
+      {
+        "level": 2,
+        "fact": "Đồng hồ thiên văn Praha bắt đầu hoạt động vào năm 1410."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi giờ, các hình tượng nhỏ trên đồng hồ chuyển động trong màn trình diễn quen thuộc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_croatia_016",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Cộng hòa Croatia",
+    "name_en": "Croatia",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_croatia_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thành cổ Dubrovnik của Croatia được bao quanh bởi những bức tường đá và tháp canh."
+      },
+      {
+        "level": 2,
+        "fact": "Những bức tường thành được xây dựng và mở rộng qua nhiều thế kỷ để bảo vệ thành phố."
+      },
+      {
+        "level": 3,
+        "fact": "Dubrovnik nằm bên bờ biển Adriatic và nổi tiếng với khu phố cổ được gìn giữ lâu đời."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_norway_017",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Vương quốc Na Uy",
+    "name_en": "Norway",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_norway_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà thờ gỗ Na Uy có những mái nhọn nhiều tầng và các cột gỗ dựng đứng."
+      },
+      {
+        "level": 2,
+        "fact": "Những nhà thờ này dùng kỹ thuật ghép cột và ván gỗ đặc trưng của vùng Scandinavia."
+      },
+      {
+        "level": 3,
+        "fact": "Nhà thờ gỗ Urnes, được xây khoảng thế kỷ mười hai, là di sản thế giới UNESCO."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_poland_018",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Cộng hòa Ba Lan",
+    "name_en": "Poland",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_poland_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lâu đài Hoàng gia Warsaw ở Ba Lan có mặt tiền đỏ và một tháp đồng hồ cao."
+      },
+      {
+        "level": 2,
+        "fact": "Lâu đài từng là nơi ở của các vị vua Ba Lan và nằm cạnh Quảng trường Lâu đài."
+      },
+      {
+        "level": 3,
+        "fact": "Lâu đài bị phá hủy trong Chiến tranh Thế giới thứ hai rồi được người dân tái thiết."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_hungary_019",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Hungary",
+    "name_en": "Hungary",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_hungary_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tòa nhà Quốc hội Hungary ở Budapest có mái vòm lớn và nhiều chóp nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Tòa nhà Quốc hội nằm bên bờ sông Danube, chảy qua thủ đô Budapest."
+      },
+      {
+        "level": 3,
+        "fact": "Công trình được hoàn thành vào năm 1904 và là một trong những tòa nhà quốc hội lớn nhất châu Âu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_austria_020",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Cộng hòa Áo",
+    "name_en": "Austria",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_austria_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cung điện Schönbrunn ở Vienna có mặt tiền màu vàng và mái xanh đậm."
+      },
+      {
+        "level": 2,
+        "fact": "Cung điện Schönbrunn từng là nơi nghỉ mùa hè của hoàng gia Habsburg."
+      },
+      {
+        "level": 3,
+        "fact": "Vườn thú Schönbrunn trong khuôn viên cung điện mở cửa từ năm 1752."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]
