@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:microview/data/models/bit.dart';
+import 'package:microview/domain/low_battery_service.dart';
 import 'package:microview/domain/session_engine.dart';
 import 'package:microview/domain/tier2_prefetch_service.dart';
 import 'widgets/bit_card_widget.dart';
@@ -25,12 +26,19 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
   int _preloadDone = 0;
   bool _preloadStarted = false;
 
+  /// AC-47: chống spam toast pin yếu — 1 lần/phiên học. Vòng đời instance này
+  /// bằng vòng đời màn session nên sang phiên mới là nhắc lại được.
+  final LowBatteryNotice _lowBattery = LowBatteryNotice();
+
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
-    // Post-frame: cần context đã mount cho precacheImage.
+    // Post-frame: cần context đã mount cho precacheImage + SnackBar.
     WidgetsBinding.instance.addPostFrameCallback((_) => _preloadImages());
+    // AC-47: vào session mà pin < 10% ⇒ toast nhắc sạc (không chặn session).
+    WidgetsBinding.instance
+        .addPostFrameCallback((_) => _maybeShowLowBatteryToast());
   }
 
   @override
@@ -92,6 +100,31 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
     if (mounted) {
       ref.read(sessionEngineProvider.notifier).startPlayback();
     }
+  }
+
+  /// AC-47 (PRD v4 — bảng lỗi "Low battery <10%"): khi BẮT ĐẦU session, đọc pin;
+  /// nếu `< 10%` hiện toast 3s "Pin yếu - nên sạc trước khi học".
+  ///
+  /// Fire-and-forget, KHÔNG chặn session: lỗi/không đọc được pin (web, desktop,
+  /// plugin thiếu) ⇒ im lặng. `LowBatteryNotice` bảo đảm 1 lần/phiên học.
+  Future<void> _maybeShowLowBatteryToast() async {
+    bool show;
+    try {
+      show = await _lowBattery
+          .shouldNotify(ref.read(batteryLevelSourceProvider));
+    } catch (_) {
+      return; // đọc pin lỗi không bao giờ được làm hỏng phiên học
+    }
+    if (!mounted || !show) return;
+
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(
+        content: Text(kLowBatteryMessage),
+        duration: kLowBatteryToastDuration,
+        behavior: SnackBarBehavior.floating,
+        backgroundColor: Color(0xFFEF6C00),
+      ),
+    );
   }
 
   @override
