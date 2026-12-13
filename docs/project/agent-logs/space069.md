@@ -87,8 +87,17 @@ thật — không lặp mô tả của bit cũ.
 
 | Mốc | Trạng thái |
 |---|---|
-| Khai báo + giữ chỗ (push nhánh + PR) | 🟡 đã push |
+| Khai báo + giữ chỗ (push nhánh + PR) | ✅ đã push (41676ac) |
 | 10/10 ảnh TIER 2 | ✅ 0 REJECT (`validate_images.py` · contrast 2.59–8.78) |
 | Pack JSON + validator | ✅ `validate_packs.py` FAIL 0 · `validate_flashcards.py` FAIL 0 |
 | PR | [#143](https://github.com/Pabhassaracitto/microview/pull/143) → `main` |
-| CI xanh | ⏳ chờ CI (không tự merge — PR là CỔNG nghiệm thu) |
+| CI xanh | ✅ analyze + test PASS (run 49106375832) |
+| Nghiệm thu | ⏳ CHỜ CỔNG — **thợ KHÔNG tự merge** (luật đợt 8) |
+
+## Bàn giao cho CỔNG (phần CẦN GATEWAY — thợ không làm)
+
+- Hợp nhất 10 bits `sci_spa_*_011…020` vào `assets/data/starter_pack.json`.
+- Điền `audio_vi = assets/audio/bits/<id>.mp3` + synth 10 MP3 giọng Việt.
+- Seed version +1 → **v24 · 560 bits** khi hấp thụ đủ 11 pack đợt 8.
+- Xoá/giữ file log này tuỳ cổng; nhánh `arena/198b3489-microview` KHÔNG
+  force-push sau mốc CI xanh (37db979).
