@@ -1,0 +1,242 @@
+[
+  {
+    "id": "foo_fru_rambutan_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả chôm chôm",
+    "name_en": "Rambutan",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_rambutan_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vỏ chôm chôm chín có màu đỏ và nhiều gai mềm cong."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong vỏ là phần cùi trắng bao quanh một hạt."
+      },
+      {
+        "level": 3,
+        "fact": "Chôm chôm cùng họ Bồ hòn với nhãn và vải."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_jackfruit_002",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả mít",
+    "name_en": "Jackfruit",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_jackfruit_002.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả mít có vỏ xanh vàng với nhiều gai nhỏ sát nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong quả mít có nhiều múi vàng, mỗi múi thường chứa một hạt."
+      },
+      {
+        "level": 3,
+        "fact": "Mít là quả phức, hình thành từ nhiều hoa trong một cụm hoa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_pomelo_003",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả bưởi",
+    "name_en": "Pomelo",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_pomelo_003.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả bưởi có vỏ xanh vàng và dáng gần tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Dưới lớp vỏ ngoài là một lớp cùi trắng dày bao quanh các múi."
+      },
+      {
+        "level": 3,
+        "fact": "Vỏ ngoài của bưởi có các túi nhỏ chứa tinh dầu thơm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_starfruit_004",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả khế",
+    "name_en": "Starfruit",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_starfruit_004.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả khế vàng có những đường gờ nổi chạy dọc thân quả."
+      },
+      {
+        "level": 2,
+        "fact": "Khi cắt ngang, quả khế thường có hình ngôi sao năm cánh."
+      },
+      {
+        "level": 3,
+        "fact": "Vị chua của khế một phần đến từ các axit hữu cơ có trong quả."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_passionfruit_005",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả chanh dây tím",
+    "name_en": "Purple passion fruit",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_passionfruit_005.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả chanh dây tím có vỏ tròn, màu tím sẫm và hơi nhăn."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong quả có nhiều hạt được bao quanh bởi lớp cơm mọng nước."
+      },
+      {
+        "level": 3,
+        "fact": "Cây chanh dây là dây leo, dùng tua cuốn để bám vào giàn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_dragonfruit_006",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả thanh long",
+    "name_en": "Dragon fruit",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_dragonfruit_006.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vỏ thanh long có màu hồng đỏ và những tai xanh nhô ra."
+      },
+      {
+        "level": 2,
+        "fact": "Thịt thanh long có nhiều hạt đen nhỏ nằm rải rác."
+      },
+      {
+        "level": 3,
+        "fact": "Thanh long thuộc họ Xương rồng, hoa thường nở vào ban đêm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_sugarapple_007",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả na (mãng cầu ta)",
+    "name_en": "Sugar apple",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_sugarapple_007.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vỏ quả na xanh nhạt có nhiều phần nổi tròn giống những chiếc vảy."
+      },
+      {
+        "level": 2,
+        "fact": "Thịt quả na chín mềm, màu trắng và có nhiều hạt đen."
+      },
+      {
+        "level": 3,
+        "fact": "Cây na có thể rụng lá vào mùa khô, giúp giảm lượng nước mất qua lá."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_sapodilla_008",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả hồng xiêm",
+    "name_en": "Sapodilla",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_sapodilla_008.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả hồng xiêm có hình bầu dục và vỏ nâu nhám."
+      },
+      {
+        "level": 2,
+        "fact": "Thịt hồng xiêm chín có màu nâu vàng và vị ngọt."
+      },
+      {
+        "level": 3,
+        "fact": "Quả hồng xiêm chưa chín chứa nhựa mủ, nên thường được để chín mềm mới ăn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_persimmon_009",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả hồng",
+    "name_en": "Persimmon",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_persimmon_009.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả hồng chín có màu cam và đài lá rộng ở đầu quả."
+      },
+      {
+        "level": 2,
+        "fact": "Có giống hồng cần chín mềm mới hết vị chát, có giống ăn được khi còn giòn."
+      },
+      {
+        "level": 3,
+        "fact": "Chất tannin hòa tan gây vị chát của nhiều giống hồng khi quả còn xanh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_soursop_010",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả mãng cầu Xiêm",
+    "name_en": "Soursop",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_soursop_010.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả mãng cầu Xiêm có vỏ xanh và nhiều gai ngắn cong."
+      },
+      {
+        "level": 2,
+        "fact": "Thịt quả màu trắng, có vị chua ngọt và chứa nhiều hạt sẫm màu."
+      },
+      {
+        "level": 3,
+        "fact": "Mãng cầu Xiêm và na cùng thuộc chi Na, nhưng là hai loài khác nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]
