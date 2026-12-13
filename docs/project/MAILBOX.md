@@ -157,7 +157,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-65 | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | ✅ ĐÃ ĐÓNG (hấp thụ PR #134 qua cổng PR #135 — GIỮ confetti + sửa PRD 7.1 + báo cáo quyết định; cổng cập nhật kanban theo quyết định) |
 | THƯ-66 | `SEA-066-SEA20` | PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-67 | `EURO-067-EUROPE20` | PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
-| THƯ-68 | `WFIG-068-WORLDFIG20` | PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-68 | `WFIG-068-WORLDFIG20` | PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) | 🔨 đang làm (arena/46560e3b-microview — MV-NHẬN 2026-12-13) |
 | THƯ-69 | `SPACE-069-SPACE20` | PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-70 | `REP-070-REPT20` | PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-71 | `LMK-071-LANDMARK20` | PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |

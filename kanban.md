@@ -96,7 +96,7 @@
 
 - [ ] `SEA-066-SEA20` (THƯ-66) — PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) *(📬 trống — đợt 8)*
 - [ ] `EURO-067-EUROPE20` (THƯ-67) — PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) *(📬 trống — đợt 8)*
-- [ ] `WFIG-068-WORLDFIG20` (THƯ-68) — PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) *(📬 trống — đợt 8)*
+- [ ] `WFIG-068-WORLDFIG20` (THƯ-68) — PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) *(🔨 arena/46560e3b-microview — MV-NHẬN 2026-12-13)*
 - [ ] `SPACE-069-SPACE20` (THƯ-69) — PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) *(📬 trống — đợt 8)*
 - [ ] `REP-070-REPT20` (THƯ-70) — PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) *(📬 trống — đợt 8)*
 - [ ] `LMK-071-LANDMARK20` (THƯ-71) — PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) *(📬 trống — đợt 8)*
