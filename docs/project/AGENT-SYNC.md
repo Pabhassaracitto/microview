@@ -134,7 +134,7 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/9c6bb99f-microview`~~ (hấp thụ PR #133) | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | ✅ đã lên main qua cổng — xóa flutter_export2605042144.txt + .idea/ khỏi track; bỏ edit điều phối của thợ | — | — | — |
 | ~~`arena/5ce4f2dd-microview`~~ (hấp thụ PR #134) | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | ✅ đã lên main qua cổng — GIỮ confetti (flame quá nặng cho pháo giấy 2–3s) + sửa PRD 7.1 + báo cáo; cổng cập nhật kanban | — | — | — |
 | — | `SEA-066-SEA20` | PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `EURO-067-EUROPE20` | PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `EURO-067-EUROPE20` | PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) | 🔨 giữ chỗ — arena/6b5d1622-microview (MV-NHẬN 2026-12-13) | — | — | — |
 | — | `WFIG-068-WORLDFIG20` | PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 | — | `SPACE-069-SPACE20` | PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 | — | `REP-070-REPT20` | PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
