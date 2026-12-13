@@ -113,7 +113,7 @@
 - [x] `ANA-079-ANAT20` (THƯ-79) — PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) *(✅ hấp thụ PR #156 qua cổng #163)*
 - [x] `BODY-080-BODYP20` (THƯ-80) — PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) *(✅ hấp thụ PR #152 qua cổng #162)*
 - [x] `CON-081-CONCPT20` (THƯ-81) — PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) *(✅ hấp thụ PR #153 qua cổng #162)*
-- [ ] `SCI-082-SCINAT20` (THƯ-82) — PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) *(📬 trống — đợt 9)*
+- [x] `SCI-082-SCINAT20` (THƯ-82) — PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) *(✅ hấp thụ PR #164 qua cổng #165)*
 - [x] `LIT-083-VIETTAL20` (THƯ-83) — PACK-83: Truyện cổ tích Việt Nam — bộ 1 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(✅ hấp thụ PR #154 qua cổng #162)*
 - [x] `TAL-084-VIETTALB` (THƯ-84) — PACK-84: Truyện cổ tích Việt Nam — bộ 2 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(✅ hấp thụ PR #160 qua cổng #162)*
 - [x] `MATH-085-SHAPE20` (THƯ-85) — PACK-85: Hình học & khối 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) *(✅ hấp thụ PR #155 qua cổng #162)*

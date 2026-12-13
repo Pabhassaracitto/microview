@@ -1,0 +1,242 @@
+[
+  {
+    "id": "sci_con_day_night_011",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Chu kỳ ngày và đêm trên Trái Đất",
+    "name_en": "Day and Night on Earth",
+    "image": "assets/tier2/bits/science/concepts/sci_con_day_night_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ở một nơi trên Trái Đất, bầu trời có lúc sáng ban ngày và lúc tối ban đêm."
+      },
+      {
+        "level": 2,
+        "fact": "Trái Đất tự quay khiến mỗi vùng lần lượt hướng về phía Mặt Trời rồi quay ra xa."
+      },
+      {
+        "level": 3,
+        "fact": "Một vòng tự quay của Trái Đất mất gần 24 giờ; phía hướng về Mặt Trời là ban ngày, phía khuất sáng là ban đêm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_germs_012",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Vi khuẩn li ti quanh chúng ta",
+    "name_en": "Tiny Germs Around Us",
+    "image": "assets/tier2/bits/science/concepts/sci_con_germs_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vi khuẩn nhỏ đến mức mắt thường không nhìn thấy; kính hiển vi giúp ta quan sát chúng."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiều vi khuẩn sống trên da, trong đất và trong cơ thể; một số có ích, còn một số có thể gây bệnh."
+      },
+      {
+        "level": 3,
+        "fact": "Rửa tay bằng xà phòng và nước giúp cuốn trôi nhiều vi khuẩn cùng bụi bẩn khỏi bàn tay."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_five_senses_013",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Năm giác quan giúp bé khám phá",
+    "name_en": "The Five Senses",
+    "image": "assets/tier2/bits/science/concepts/sci_con_five_senses_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mắt nhìn, tai nghe, mũi ngửi, lưỡi nếm và da cảm nhận khi chạm vào đồ vật."
+      },
+      {
+        "level": 2,
+        "fact": "Các giác quan gửi thông tin đến não để giúp chúng ta nhận biết âm thanh, mùi vị và cảm giác."
+      },
+      {
+        "level": 3,
+        "fact": "Não kết hợp tín hiệu từ nhiều giác quan để hiểu điều đang xảy ra quanh cơ thể."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_float_sink_014",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Vật nổi và vật chìm trong nước",
+    "name_en": "Floating and Sinking",
+    "image": "assets/tier2/bits/science/concepts/sci_con_float_sink_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khúc gỗ nổi trên mặt nước, còn viên đá nằm dưới đáy chiếc bình."
+      },
+      {
+        "level": 2,
+        "fact": "Nước đẩy vật lên; vật nổi khi lực đẩy của nước đủ cân bằng trọng lượng của vật."
+      },
+      {
+        "level": 3,
+        "fact": "Khối lượng riêng trung bình của vật so với nước ảnh hưởng đến việc vật nổi hay chìm; hình rỗng có thể giúp thuyền nổi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_freezing_015",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Nước lỏng đóng băng thành đá lạnh",
+    "name_en": "Water Freezing into Ice",
+    "image": "assets/tier2/bits/science/concepts/sci_con_freezing_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nước trong khay lạnh đông lại thành những viên đá cứng."
+      },
+      {
+        "level": 2,
+        "fact": "Khi nước mất nhiệt và đủ lạnh, các hạt nước sắp xếp thành cấu trúc rắn của băng."
+      },
+      {
+        "level": 3,
+        "fact": "Ở áp suất không khí thông thường, nước tinh khiết đóng băng gần 0 độ C; băng chiếm thể tích lớn hơn nước lỏng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_evaporation_016",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Nước bốc hơi dưới nắng ấm",
+    "name_en": "Water Evaporating in Warm Sun",
+    "image": "assets/tier2/bits/science/concepts/sci_con_evaporation_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quần áo ướt khô dần khi được phơi ở nơi thoáng và có nắng."
+      },
+      {
+        "level": 2,
+        "fact": "Một phần nước lỏng biến thành hơi nước và hòa vào không khí, kể cả khi nước chưa sôi."
+      },
+      {
+        "level": 3,
+        "fact": "Các phân tử nước ở bề mặt nhận đủ năng lượng có thể thoát vào không khí; nhiệt và gió thường làm nước bay hơi nhanh hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_fire_017",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Ngọn lửa cần đủ ba yếu tố",
+    "name_en": "What a Flame Needs",
+    "image": "assets/tier2/bits/science/concepts/sci_con_fire_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngọn lửa màu vàng cam tỏa sáng phía trên những khúc củi đang cháy."
+      },
+      {
+        "level": 2,
+        "fact": "Lửa cần có chất cháy, ô-xi trong không khí và nhiệt để duy trì sự cháy."
+      },
+      {
+        "level": 3,
+        "fact": "Loại bỏ một trong ba yếu tố của tam giác lửa có thể làm đám cháy tắt; trẻ em không chạm vào lửa hay diêm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_air_018",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Không khí vô hình quanh chúng ta",
+    "name_en": "The Invisible Air Around Us",
+    "image": "assets/tier2/bits/science/concepts/sci_con_air_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gió làm quả bóng bay và chong chóng chuyển động dù không khí không nhìn thấy được."
+      },
+      {
+        "level": 2,
+        "fact": "Không khí chiếm chỗ và tạo áp suất; gió là không khí đang chuyển động."
+      },
+      {
+        "level": 3,
+        "fact": "Không khí là hỗn hợp khí, chủ yếu gồm ni-tơ và ô-xy; cánh buồm và chong chóng có thể nhận lực từ gió."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_plant_growth_019",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Cây non lớn lên nhờ ánh sáng",
+    "name_en": "A Young Plant Grows",
+    "image": "assets/tier2/bits/science/concepts/sci_con_plant_growth_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây non vươn thân lên, bung lá xanh và mọc rễ trong đất."
+      },
+      {
+        "level": 2,
+        "fact": "Cây cần nước, ánh sáng, không khí và chất khoáng để sống và phát triển."
+      },
+      {
+        "level": 3,
+        "fact": "Lá dùng năng lượng ánh sáng để quang hợp, tạo đường từ nước và khí các-bô-níc rồi giải phóng ô-xy."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_ant_colony_020",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Đàn kiến cùng xây tổ dưới đất",
+    "name_en": "An Ant Colony Underground",
+    "image": "assets/tier2/bits/science/concepts/sci_con_ant_colony_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đàn kiến nối đuôi nhau đi trên mặt đất và chui vào những đường hầm trong tổ."
+      },
+      {
+        "level": 2,
+        "fact": "Tổ kiến có nhiều khoang và lối đi; các con kiến trong đàn cùng chăm sóc tổ và tìm thức ăn."
+      },
+      {
+        "level": 3,
+        "fact": "Kiến là côn trùng sống theo đàn; kiến chúa đẻ trứng, còn nhiều kiến thợ kiếm ăn và chăm sóc ấu trùng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

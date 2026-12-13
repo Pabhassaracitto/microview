@@ -164,14 +164,14 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-72 | `WTALE-072-WORLDTALE20` | PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) | ✅ ĐÃ ĐÓNG (hấp thụ PR #137 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-73 | `PLA-073-PLANTS20` | PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) | ✅ ĐÃ ĐÓNG (hấp thụ PR #140 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-74 | `DINO-074-DINOS20` | PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #147 qua cổng PR #162 — pack + 10 webp; tranh chấp giữ PR tạo SỚM — đóng PR #148; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
-| THƯ-75 | `FOLK-075-FOLK20` | PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) | ✅ ĐÃ ĐÓNG (hấp thụ PR #151 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
+| THƯ-75 | `FOLK-075-FOLK20` | PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) | ✅ ĐÃ ĐÓNG (hấp thụ PR #151 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits; cổng cập nhật thêm ảnh lime_spoon_race_020 bố cục đẹp hơn từ nhánh thợ — qua cổng #165) |
 | THƯ-76 | `VNP-076-VNPLACES20` | PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) | ✅ ĐÃ ĐÓNG (hấp thụ PR #141 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-77 | `DOC-077-DOCSREFRESH` | PACK-77: Cập nhật README cho phụ huynh (docs-only) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-78 | `AUDIT-078-IMGQA2` | PACK-78: Đo % chủ thể + contrast 100 ảnh TIER 2 mới đợt 6+7 (báo cáo — docs, không sửa ảnh) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-79 | `ANA-079-ANAT20` | PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #156 qua cổng PR #163 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v25/660 bits) |
 | THƯ-80 | `BODY-080-BODYP20` | PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #152 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-81 | `CON-081-CONCPT20` | PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #153 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
-| THƯ-82 | `SCI-082-SCINAT20` | PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-82 | `SCI-082-SCINAT20` | PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #164 qua cổng PR #165 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v26/670 bits) |
 | THƯ-83 | `LIT-083-VIETTAL20` | PACK-83: Truyện cổ tích Việt Nam — bộ 1 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | ✅ ĐÃ ĐÓNG (hấp thụ PR #154 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-84 | `TAL-084-VIETTALB` | PACK-84: Truyện cổ tích Việt Nam — bộ 2 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | ✅ ĐÃ ĐÓNG (hấp thụ PR #160 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-85 | `MATH-085-SHAPE20` | PACK-85: Hình học & khối 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | ✅ ĐÃ ĐÓNG (hấp thụ PR #155 qua cổng PR #162 — pack + 10 webp; thợ đặt suffix _001 thay vì _011 — chấp nhận (id unique, khớp ảnh); cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
@@ -233,7 +233,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > 83..89) + 3 nốt: 66 (PHỤC HỒI từ PR #149 đóng nhầm khi chưa nghiệm thu — nhánh còn nên cổng hấp thụ được),
 > 70 (#142), 79 (#156). Tranh chấp SEA-066: #145 draft 6/10 ảnh quá hạn giữ chỗ (luật 2 phiên) — nội dung
 > #149 đủ 10/10 được hấp thụ; #145 đóng kèm thư, không phạt ⇒ starter **660 bits / v25**, 660 MP3.
-> **CÒN 📬 9 thư: THƯ-77, 78, 82, 90, 91, 92, 93, 94, 95** (đều chưa có PR/nội dung thật).
+> **CÒN 📬 8 thư: THƯ-77, 78, 90, 91, 92, 93, 94, 95** (chưa có PR/nội dung thật — THƯ-82 đã đóng qua cổng #165).
 
 
 - ⚠️ Thư ✅ = đừng làm lại; một session đang giữ 1 việc thì không nhận thêm
