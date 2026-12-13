@@ -108,6 +108,26 @@
 - [ ] `DOC-077-DOCSREFRESH` (THƯ-77) — PACK-77: Cập nhật README cho phụ huynh (docs-only) *(📬 trống — đợt 8)*
 - [ ] `AUDIT-078-IMGQA2` (THƯ-78) — PACK-78: Đo % chủ thể + contrast 100 ảnh TIER 2 mới đợt 6+7 (báo cáo — docs, không sửa ảnh) *(📬 trống — đợt 8)*
 
+## 📬 Đợt thư 9 — xuất 2026-12-13 (main @ cff0efb = 450 bits / v23)
+
+- [ ] `ANA-079-ANAT20` (THƯ-79) — PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) *(📬 trống — đợt 9)*
+- [ ] `BODY-080-BODYP20` (THƯ-80) — PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) *(📬 trống — đợt 9)*
+- [ ] `CON-081-CONCPT20` (THƯ-81) — PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) *(📬 trống — đợt 9)*
+- [ ] `SCI-082-SCINAT20` (THƯ-82) — PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) *(📬 trống — đợt 9)*
+- [ ] `LIT-083-VIETTAL20` (THƯ-83) — PACK-83: Truyện cổ tích Việt Nam — bộ 1 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(📬 trống — đợt 9)*
+- [ ] `TAL-084-VIETTALB` (THƯ-84) — PACK-84: Truyện cổ tích Việt Nam — bộ 2 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(📬 trống — đợt 9)*
+- [ ] `MATH-085-SHAPE20` (THƯ-85) — PACK-85: Hình học & khối 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) *(📬 trống — đợt 9)*
+- [ ] `NSHA-086-NUM20` (THƯ-86) — PACK-86: Số 11–20 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) *(📬 trống — đợt 9)*
+- [ ] `PRO-087-PROF20` (THƯ-87) — PACK-87: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) *(📬 trống — đợt 9)*
+- [ ] `ALP-088-DIGRAPH` (THƯ-88) — PACK-88: Chữ ghép tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) *(📬 trống — đợt 9)*
+- [ ] `ALP-089-ALPHAFIN` (THƯ-89) — PACK-89: Hoàn thiện bảng chữ cái tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) *(📬 trống — đợt 9)*
+- [ ] `FEAT-090-CROPFALL` (THƯ-90) — PACK-90: AC-26: fallback manual crop cho Custom Bit Creator (PRD — code task) *(📬 trống — đợt 9)*
+- [ ] `FEAT-091-PARPREV` (THƯ-91) — PACK-91: AC-24: phụ huynh xem trước cả 10 levels (PRD — code task) *(📬 trống — đợt 9)*
+- [ ] `BRAND-092-APPICON` (THƯ-92) — PACK-92: App icon Android/iOS/web (master 1024 + script gen — không thêm package) *(📬 trống — đợt 9)*
+- [ ] `CHORE-093-LOTTIE` (THƯ-93) — PACK-93: Dọn dependency lottie không dùng (chore — pubspec) *(📬 trống — đợt 9)*
+- [ ] `DOC-094-THOGUIDE` (THƯ-94) — PACK-94: Hướng dẫn thợ mới 1 trang (docs-only) *(📬 trống — đợt 9)*
+- [ ] `AUDIT-095-DATAQA` (THƯ-95) — PACK-95: Audit dữ liệu 450 bits: trùng/tồn tại/facts/realm (báo cáo — docs) *(📬 trống — đợt 9)*
+
 - [x] **Hợp nhất đợt thư 4 phần 1 (2026-12-11): 290 bits / v17** — 7 pack TIER 2 hấp thụ (BIO-016 sea + GEO-030 châu Âu + HIS-032 thế giới + SCI-033 vũ trụ + BIO-034 bò sát + GEO-035 công trình + LAN-036 chữ cái 10→20) + synth 70 MP3 + 6 category labels + công cụ VALID-023 PASS + cổng fix 5 lỗi (tên Ý + 4 ảnh vũ trụ)
 
 ## 📥 Backlog — P2 (Phase 2+, làm sau MVP)

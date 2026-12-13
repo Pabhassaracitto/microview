@@ -168,6 +168,23 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-76 | `VNP-076-VNPLACES20` | PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-77 | `DOC-077-DOCSREFRESH` | PACK-77: Cập nhật README cho phụ huynh (docs-only) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-78 | `AUDIT-078-IMGQA2` | PACK-78: Đo % chủ thể + contrast 100 ảnh TIER 2 mới đợt 6+7 (báo cáo — docs, không sửa ảnh) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-79 | `ANA-079-ANAT20` | PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-80 | `BODY-080-BODYP20` | PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-81 | `CON-081-CONCPT20` | PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-82 | `SCI-082-SCINAT20` | PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-83 | `LIT-083-VIETTAL20` | PACK-83: Truyện cổ tích Việt Nam — bộ 1 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-84 | `TAL-084-VIETTALB` | PACK-84: Truyện cổ tích Việt Nam — bộ 2 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-85 | `MATH-085-SHAPE20` | PACK-85: Hình học & khối 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-86 | `NSHA-086-NUM20` | PACK-86: Số 11–20 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-87 | `PRO-087-PROF20` | PACK-87: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-88 | `ALP-088-DIGRAPH` | PACK-88: Chữ ghép tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-89 | `ALP-089-ALPHAFIN` | PACK-89: Hoàn thiện bảng chữ cái tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-90 | `FEAT-090-CROPFALL` | PACK-90: AC-26: fallback manual crop cho Custom Bit Creator (PRD — code task) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-91 | `FEAT-091-PARPREV` | PACK-91: AC-24: phụ huynh xem trước cả 10 levels (PRD — code task) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-92 | `BRAND-092-APPICON` | PACK-92: App icon Android/iOS/web (master 1024 + script gen — không thêm package) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-93 | `CHORE-093-LOTTIE` | PACK-93: Dọn dependency lottie không dùng (chore — pubspec) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-94 | `DOC-094-THOGUIDE` | PACK-94: Hướng dẫn thợ mới 1 trang (docs-only) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-95 | `AUDIT-095-DATAQA` | PACK-95: Audit dữ liệu 450 bits: trùng/tồn tại/facts/realm (báo cáo — docs) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
@@ -203,6 +220,14 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > 76 vietnam_places — đủ hết mọi mục còn 10 bits → starter 560 bits / v24 khi hấp thụ đủ) +
 > 1 docs (77 README phụ huynh) + 1 audit ảnh (78 đo 100 ảnh mới đợt 6+7). Nhớ: khai báo + PUSH
 > nhánh + mở PR về main ngay — PUSH mới là giữ chỗ; contrast chủ thể ≥1.5 là ngưỡng CỨNG.
+>
+> **ĐỢT 9 (THƯ-79..95): 17 thư MỚI xuất 2026-12-13 (main @ `cff0efb` = 450 bits / v23)** — nhận SONG SONG:
+> 11 pack mở rộng 10→20 CUỐI CÙNG (79 anatomy / 80 body_parts / 81 concepts / 82 science /
+> 83 truyện cổ tích VN b1 / 84 truyện b2 / 85 hình học / 86 số 11–20 / 87 professions /
+> 88 chữ ghép / 89 hoàn thiện chữ cái — đủ hết mọi mục còn 10 bits → starter 670 bits / v25
+> khi hấp thụ đủ cả đợt 8+9) + 90 AC-26 manual crop + 91 AC-24 xem trước levels + 92 app icon
+> + 93 dọn lottie + 94 hướng dẫn thợ + 95 audit dữ liệu. Nhớ: khai báo + PUSH nhánh + mở PR
+> về main ngay; nền trắng ≥75% + contrast chủ thể ≥1.5 là ngưỡng CỨNG.
 
 
 - ⚠️ Thư ✅ = đừng làm lại; một session đang giữ 1 việc thì không nhận thêm

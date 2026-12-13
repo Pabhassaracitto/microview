@@ -146,6 +146,23 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | — | `VNP-076-VNPLACES20` | PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 | — | `DOC-077-DOCSREFRESH` | PACK-77: Cập nhật README cho phụ huynh (docs-only) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 | — | `AUDIT-078-IMGQA2` | PACK-78: Đo % chủ thể + contrast 100 ảnh TIER 2 mới đợt 6+7 (báo cáo — docs, không sửa ảnh) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `ANA-079-ANAT20` | PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `BODY-080-BODYP20` | PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `CON-081-CONCPT20` | PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `SCI-082-SCINAT20` | PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `LIT-083-VIETTAL20` | PACK-83: Truyện cổ tích Việt Nam — bộ 1 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `TAL-084-VIETTALB` | PACK-84: Truyện cổ tích Việt Nam — bộ 2 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `MATH-085-SHAPE20` | PACK-85: Hình học & khối 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `NSHA-086-NUM20` | PACK-86: Số 11–20 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `PRO-087-PROF20` | PACK-87: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `ALP-088-DIGRAPH` | PACK-88: Chữ ghép tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `ALP-089-ALPHAFIN` | PACK-89: Hoàn thiện bảng chữ cái tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `FEAT-090-CROPFALL` | PACK-90: AC-26: fallback manual crop cho Custom Bit Creator (PRD — code task) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `FEAT-091-PARPREV` | PACK-91: AC-24: phụ huynh xem trước cả 10 levels (PRD — code task) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `BRAND-092-APPICON` | PACK-92: App icon Android/iOS/web (master 1024 + script gen — không thêm package) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `CHORE-093-LOTTIE` | PACK-93: Dọn dependency lottie không dùng (chore — pubspec) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `DOC-094-THOGUIDE` | PACK-94: Hướng dẫn thợ mới 1 trang (docs-only) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
+| — | `AUDIT-095-DATAQA` | PACK-95: Audit dữ liệu 450 bits: trùng/tồn tại/facts/realm (báo cáo — docs) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
 
 ## Mã việc & quyết định nhận việc
 
