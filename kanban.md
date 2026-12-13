@@ -61,21 +61,21 @@
 - [x] `SETT-037-SETTINGS` (THƯ-37) — PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) *(✅ hấp thụ PR #100 qua cổng)*
 - [x] `SLOT-044-PERCAT` (THƯ-44) — PACK-44: Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway) *(⏳ PR #106 giữ chỗ — chờ push nội dung)* *(✅ hấp thụ PR #106 qua cổng — cổng wire rotation)*
 - [x] `VIMG-045-IMGVALID` (THƯ-45) — PACK-45: tool/validate_images.py — kiểm ảnh TIER 2 tồn tại + nền trắng ≥75% (code task — lấp điểm mù CI) *(✅ hấp thụ PR #107 qua cổng)*
-- [ ] `AUDIT-046-SUBJRATIO` (THƯ-46) — PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) *(📬 trống — thu hồi từ fcf9bec8 sau 2 phiên không push)*
+- [x] `AUDIT-046-SUBJRATIO` (THƯ-46) — PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) *(✅ hấp thụ PR #125 qua cổng — 18 đạt / 50 thấp / 12 cao)*
 - [x] `SCI-047-CONCEPTS20` (THƯ-47) — PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts) *(✅ hấp thụ PR #108 qua cổng)*
 - [x] `MATH-048-NUMBERS20` (THƯ-48) — PACK-48: Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) *(✅ hấp thụ PR #111 qua cổng)*
 - [x] `ANAT-049-BODYPARTS20` (THƯ-49) — PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) *(✅ hấp thụ PR #112 qua cổng)*
 - [x] `LIT-050-VNFAIRY20` (THƯ-50) — PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) *(✅ hấp thụ PR #115 qua cổng — synth 10 MP3 + starter v20)*
 - [x] `INTE-051-EDITLEVELS` (THƯ-51) — PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway) *(✅ hấp thụ PR #109 qua cổng)*
 - [x] `BIO-052-PLANTS10` (THƯ-52) — PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) *(✅ hấp thụ PR #118 qua cổng — synth 10 MP3 + label + starter v21)*
-- [ ] `DINO-053-DINOS10` (THƯ-53) — PACK-53: Khủng long (10 bits TIER 2 — biology/dinosaurs, realm mới) *(📬 trống)*
-- [ ] `CUL-054-FOLKGAMES` (THƯ-54) — PACK-54: Trò chơi dân gian VN (10 bits TIER 2 — culture/folk_games, realm mới) *(📬 trống)*
+- [x] `DINO-053-DINOS10` (THƯ-53) — PACK-53: Khủng long (10 bits TIER 2 — biology/dinosaurs, realm mới) *(✅ hấp thụ nhánh c4bb0627 qua cổng PR #126 — synth 10 MP3 + label + starter v22)*
+- [x] `CUL-054-FOLKGAMES` (THƯ-54) — PACK-54: Trò chơi dân gian VN (10 bits TIER 2 — culture/folk_games, realm mới) *(✅ hấp thụ nhánh 911ff464 qua cổng PR #126 — RealmId.culture 🎭 + synth 10 MP3 + starter v22)*
 - [x] `BIRD-055-BIRDS20` (THƯ-55) — PACK-55: Chim quanh ta 10→20 (10 bits TIER 2 — biology/birds) *(✅ hấp thụ PR #120 qua cổng — synth 10 MP3 + starter v21)*
-- [ ] `GEO-056-VNPLACES` (THƯ-56) — PACK-56: Địa danh Việt Nam (10 bits TIER 2 — geography/vietnam_places, realm mới) *(📬 trống)*
-- [ ] `TRA-057-VEHICLES20` (THƯ-57) — PACK-57: Xe cộ & giao thông 10→20 (10 bits TIER 2 — transport/vehicles) *(📬 trống)*
+- [x] `GEO-056-VNPLACES` (THƯ-56) — PACK-56: Địa danh Việt Nam (10 bits TIER 2 — geography/vietnam_places, realm mới) *(✅ hấp thụ nhánh 9e90a2b0 qua cổng PR #126 — synth 10 MP3 + label + starter v22)*
+- [x] `TRA-057-VEHICLES20` (THƯ-57) — PACK-57: Xe cộ & giao thông 10→20 (10 bits TIER 2 — transport/vehicles) *(✅ hấp thụ nhánh 0bfc4bb9 qua cổng PR #126 — synth 10 MP3 + starter v22)*
 - [x] `NAT-058-WEATHER20` (THƯ-58) — PACK-58: Thời tiết & bầu trời 10→20 (10 bits TIER 2 — nature/weather) *(✅ hấp thụ PR #119 qua cổng — synth 10 MP3 + starter v21)*
 - [x] **Fix dữ liệu cổng (2026-12-11): household 10 bits bị rời khỏi starter từ THƯ-21 (asset + MP3 có, bits thiếu)** — re-merge 10 bits + RealmId.home ('Trong nhà' 🏠) + label 'Đồ dùng trong nhà' → starter 380 bits / v21
-- [ ] `CUSB-059-CUSTOMBIT` (THƯ-59) — PACK-59: Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task file mới + wire gateway) *(📬 trống)*
+- [x] `CUSB-059-CUSTOMBIT` (THƯ-59) — PACK-59: Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task file mới + wire gateway) *(✅ hấp thụ nhánh 0a2293f1 qua cổng PR #126 — /custom-bit + ➕ + realm custom + image_picker)*
 - [x] `STAT-038-STATS` (THƯ-38) — PACK-38: Dashboard thống kê thật (code task — P1-1, file mới + wire gateway) *(✅ hấp thụ PR #95 — wire StatsPanel vào Home)*
 - [x] `APPI-039-APPICON` (THƯ-39) — PACK-39: Icon app MicroView (code task — asset icon + wire gateway) *(✅ hấp thụ PR #96)*
 - [x] `EXPO-040-BACKUP` (THƯ-40) — PACK-40: Xuất dữ liệu backup JSON (code task — file mới + wire gateway) *(✅ hấp thụ PR #94)*

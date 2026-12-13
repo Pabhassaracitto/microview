@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:microview/presentation/screens/custom/custom_bit_screen.dart';
 import 'package:microview/presentation/screens/home/home_screen.dart';
 import 'package:microview/presentation/screens/intelligence/intelligence_screen.dart';
 import 'package:microview/presentation/screens/problem_solving/problem_solving_screen.dart';
@@ -25,6 +26,7 @@ class MicroView extends StatelessWidget {
       initialRoute: '/',
       routes: {
         '/': (context) => const HomeScreen(),
+        '/custom-bit': (context) => const CustomBitScreen(),
         '/session': (context) => const SessionScreen(),
         '/schedule': (context) => const ScheduleScreen(),
         '/intelligence': (context) => const IntelligenceScreen(),

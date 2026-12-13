@@ -1,6 +1,10 @@
 /// Nhãn hiển thị tiếng Việt cho categoryId trong starter pack — dùng chung
 /// giữa HomeScreen và IntelligenceScreen.
 const Map<String, String> kCategoryLabels = {
+  'custom': 'Riêng của bé',
+  'dinosaurs': 'Khủng long',
+  'folk_games': 'Trò chơi dân gian',
+  'vietnam_places': 'Địa danh Việt Nam',
   'insects': 'Côn trùng',
   'mammals': 'Động vật có vú',
   'countries_asia': 'Quốc gia châu Á',

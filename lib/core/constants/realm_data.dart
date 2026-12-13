@@ -1,6 +1,6 @@
 enum RealmId {
   biology, history, geography, music, art, mathematics, anatomy, science, language, literature,
-  transport, nature, food, people, home,
+  transport, nature, food, people, home, culture, custom,
 }
 
 class RealmInfo {
@@ -126,4 +126,8 @@ const List<RealmInfo> kAllRealms = [
     availableInMvp: true,
     defaultCategories: ['Đồ dùng trong nhà'],
   ),
+  RealmInfo(id: RealmId.culture, nameVi: 'Văn hóa', emoji: '🎭',
+    availableInMvp: true, defaultCategories: ['Trò chơi dân gian']),
+  RealmInfo(id: RealmId.custom, nameVi: 'Riêng của bé', emoji: '👪',
+    availableInMvp: true, defaultCategories: ['Riêng của bé']),
 ];
