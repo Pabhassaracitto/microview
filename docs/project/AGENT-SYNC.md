@@ -141,7 +141,7 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | — | `LMK-071-LANDMARK20` | PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 | — | `WTALE-072-WORLDTALE20` | PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 | — | `PLA-073-PLANTS20` | PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
-| — | `DINO-074-DINOS20` | PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `DINO-074-DINOS20` | PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) | 🔨 giữ chỗ — arena/7f3de009-microview (MV-NHẬN 2026-12-13) | — | — | — |
 | — | `FOLK-075-FOLK20` | PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 | — | `VNP-076-VNPLACES20` | PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 | — | `DOC-077-DOCSREFRESH` | PACK-77: Cập nhật README cho phụ huynh (docs-only) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
