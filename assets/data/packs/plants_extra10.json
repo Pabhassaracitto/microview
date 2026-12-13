@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_pla_hoa_dam_but_011",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa dâm bụt",
+    "name_en": "Chinese hibiscus",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_dam_but_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Năm cánh đỏ xòe rộng quanh một trụ dài có nhiều chấm vàng."
+      },
+      {
+        "level": 2,
+        "fact": "Những chấm vàng là các bao phấn chứa rất nhiều hạt phấn nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Các chỉ nhị của hoa dâm bụt dính với nhau thành một ống bao quanh vòi nhụy."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_nha_dam_012",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây nha đam",
+    "name_en": "Aloe vera",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_nha_dam_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những chiếc lá xanh dày, nhọn ở đầu, xòe ra như một ngôi sao."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong mỗi chiếc lá có một lớp gel trong suốt chứa nhiều nước."
+      },
+      {
+        "level": 3,
+        "fact": "Nha đam thường mở các lỗ nhỏ trên lá vào ban đêm để lấy khí cacbonic mà ít mất nước hơn ban ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_tulip_013",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa tulip",
+    "name_en": "Tulip",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_tulip_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bông hoa tím khum như chiếc cốc trên một cuống xanh dài."
+      },
+      {
+        "level": 2,
+        "fact": "Cây tulip mọc lên từ một củ nằm dưới đất."
+      },
+      {
+        "level": 3,
+        "fact": "Các lớp lá dày trong củ dự trữ chất dinh dưỡng giúp chồi mới lớn lên vào mùa xuân."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_duong_xi_014",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây dương xỉ",
+    "name_en": "Fern",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_duong_xi_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai hàng lá chét xanh mọc dọc theo một cuống cong, bên cạnh là một chồi cuộn tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Khi lớn lên, lá non dương xỉ từ từ duỗi ra như một cuộn giấy được mở dần."
+      },
+      {
+        "level": 3,
+        "fact": "Dương xỉ không có hoa hay hạt mà sinh sản bằng bào tử, thường nằm trong các túi nhỏ ở mặt dưới lá."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_giay_015",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa giấy",
+    "name_en": "Bougainvillea",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_giay_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Giữa những mảng hồng đậm có mấy bông trắng nhỏ xíu."
+      },
+      {
+        "level": 2,
+        "fact": "Phần màu hồng trông như cánh hoa thật ra là những chiếc lá đặc biệt gọi là lá bắc."
+      },
+      {
+        "level": 3,
+        "fact": "Lá bắc có màu rực rỡ giúp thu hút côn trùng đến những bông hoa nhỏ ở giữa để thụ phấn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_xuong_rong_be_016",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Xương rồng bẹ",
+    "name_en": "Prickly pear cactus",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_xuong_rong_be_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai phiến xanh bầu dục vươn lên như đôi tai thỏ, một bên có bông hoa màu cam."
+      },
+      {
+        "level": 2,
+        "fact": "Những phiến xanh dẹt trông giống lá nhưng lại là thân cây."
+      },
+      {
+        "level": 3,
+        "fact": "Thân xanh vừa tích trữ nước vừa dùng ánh sáng mặt trời để tạo ra đường nuôi cây."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_tia_to_017",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây tía tô",
+    "name_en": "Perilla",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_tia_to_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lá tía tô có mép răng cưa, có chiếc để lộ mặt dưới màu tím."
+      },
+      {
+        "level": 2,
+        "fact": "Vò nhẹ một chiếc lá tía tô sẽ thấy mùi thơm đặc trưng."
+      },
+      {
+        "level": 3,
+        "fact": "Trên lá có những lông tuyến nhỏ chứa tinh dầu, khi lá bị vò thì tinh dầu thoát ra và tỏa hương."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_dau_biec_018",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa đậu biếc",
+    "name_en": "Butterfly pea",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_dau_biec_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cánh hoa xanh biếc có một vệt sáng màu ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Nước màu xanh từ hoa đậu biếc chuyển sang tím khi gặp nước chanh."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa chứa nhóm sắc tố gọi là anthocyanin, có thể đổi màu khi độ axit của nước thay đổi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_dong_tien_019",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa đồng tiền",
+    "name_en": "Gerbera daisy",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_dong_tien_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều cánh đỏ dài và hẹp xếp thành vòng quanh tâm tròn sẫm màu."
+      },
+      {
+        "level": 2,
+        "fact": "Thứ trông như một bông hoa đồng tiền thật ra là cả một cụm hoa nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Các hoa ở rìa có phần cánh dài như lưỡi, còn những hoa nhỏ ở giữa có dạng ống."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_ca_phe_020",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây cà phê",
+    "name_en": "Coffee plant",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_ca_phe_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những quả đỏ bóng mọc sát nhau dọc theo cành có lá xanh đậm."
+      },
+      {
+        "level": 2,
+        "fact": "Trong mỗi quả cà phê thường có hai hạt nằm áp mặt phẳng vào nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Đôi khi chỉ một hạt phát triển trong quả nên hạt ấy có dáng tròn hơn, gọi là hạt cà phê culi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]
