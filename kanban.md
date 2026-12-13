@@ -98,7 +98,7 @@
 - [x] `EURO-067-EUROPE20` (THƯ-67) — PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) *(✅ hấp thụ PR #144 qua cổng #162)*
 - [x] `WFIG-068-WORLDFIG20` (THƯ-68) — PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) *(✅ hấp thụ PR #138 qua cổng #162)*
 - [x] `SPACE-069-SPACE20` (THƯ-69) — PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) *(✅ hấp thụ PR #143 qua cổng #162)*
-- [ ] `REP-070-REPT20` (THƯ-70) — PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) *(📬 trống — đợt 8)*
+- [ ] `REP-070-REPT20` (THƯ-70) — PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) *(🔨 arena/0d569cb6-microview — MV-NHẬN 2026-12-13)*
 - [x] `LMK-071-LANDMARK20` (THƯ-71) — PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) *(✅ hấp thụ PR #146 qua cổng #162)*
 - [x] `WTALE-072-WORLDTALE20` (THƯ-72) — PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) *(✅ hấp thụ PR #137 qua cổng #162)*
 - [x] `PLA-073-PLANTS20` (THƯ-73) — PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) *(✅ hấp thụ PR #140 qua cổng #162)*
