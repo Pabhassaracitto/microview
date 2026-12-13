@@ -187,7 +187,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-95 | `AUDIT-095-DATAQA` | PACK-95: Audit dữ liệu 450 bits: trùng/tồn tại/facts/realm (báo cáo — docs) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
 | THƯ-96 | `AUDIT-096-IMGQA3` | PACK-96: Audit 220 ảnh TIER 2 mới đợt 8+9: % chủ thể + contrast (báo cáo — docs, không sửa ảnh) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
 | THƯ-97 | `FEAT-097-SESAUTOPAUSE` | PACK-97: AC-46: session interrupted → auto-pause + resume từ Bit tiếp theo (code task) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
-| THƯ-98 | `FEAT-098-LOWBATT` | PACK-98: AC-47: toast pin yếu <10% khi vào session (code task nhỏ) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
+| THƯ-98 | `FEAT-098-LOWBATT` | PACK-98: AC-47: toast pin yếu <10% khi vào session (code task nhỏ) | 🔨 đang làm (arena/7d7a4139-microview — MV-NHẬN 2026-12-13) |
 | THƯ-99 | `FEAT-099-IMGPLACEHOLDER` | PACK-99: AC-42: ảnh corrupt/missing → placeholder + tên, session tiếp tục (code task) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
 | THƯ-100 | `FEAT-100-SKIPDAY` | PACK-100: AC-35: option 'Bỏ qua hôm nay' (no penalty) (code task) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
 | THƯ-101 | `DOC-101-RELEASEQA` | PACK-101: Chạy RELEASE-QA-CHECKLIST cho v0.2.0 → báo cáo QA (docs) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
