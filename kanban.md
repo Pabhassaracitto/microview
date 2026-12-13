@@ -90,7 +90,7 @@
 - [ ] `HOM-062-HOUSE20` (THƯ-62) — PACK-62: Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household) *(📬 trống — đợt 7)*
 - [ ] `AC43-063-AUDIOP2` (THƯ-63) — PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) *(📬 trống — đợt 7)*
 - [ ] `OPS-064-REPOCLEAN` (THƯ-64) — PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) *(📬 trống — đợt 7)*
-- [ ] `DEP-065-CELEB` (THƯ-65) — PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) *(📬 trống — đợt 7)*
+- [ ] `DEP-065-CELEB` (THƯ-65) — PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) *(🔨 arena/5ce4f2dd-microview — MV-NHẬN 2026-12-13)*
 
 - [x] **Hợp nhất đợt thư 4 phần 1 (2026-12-11): 290 bits / v17** — 7 pack TIER 2 hấp thụ (BIO-016 sea + GEO-030 châu Âu + HIS-032 thế giới + SCI-033 vũ trụ + BIO-034 bò sát + GEO-035 công trình + LAN-036 chữ cái 10→20) + synth 70 MP3 + 6 category labels + công cụ VALID-023 PASS + cổng fix 5 lỗi (tên Ý + 4 ảnh vũ trụ)
 
