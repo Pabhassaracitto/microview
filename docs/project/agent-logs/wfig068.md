@@ -71,3 +71,11 @@ storybook, viền nét đậm) cho cả pack.
 
 - Hợp nhất 10 bits vào `assets/data/starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1 (v24).
 - Nhãn category `world_figures` đã có sẵn — không cần thêm `RealmInfo`.
+
+## CI nhánh — trạng thái hiện tại (đang 🔴 CÓ CHỦ ĐÍCH)
+
+- `3aaa4fb` (sau khi rebase lên cổng mới `364c9fd`): job `test` 🟢 · job `analyze` 🔴 **duy nhất ở bước
+  `Validate ảnh TIER 2`** vì thiếu `his_wfig_earhart_017.webp` — đúng dự kiến, sẽ xanh khi ảnh thứ 10 vào.
+- Đã fix 1 lỗi CI thật: PR bị guard [6] đỏ oan (`sea066.md` — log của thợ SEA-066 vừa được cổng merge vào nhánh nền
+  sau khi em mở PR) ⇒ rebase nhánh em lên `origin/arena/f249f525-microview` mới nhất, guard lại OK 78 mã.
+- Việc còn lại: tạo lại ảnh Amelia Earhart → đo → thêm file → CI xanh → chờ cổng.
