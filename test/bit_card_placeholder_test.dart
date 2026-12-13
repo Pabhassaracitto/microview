@@ -254,8 +254,10 @@ void main() {
         reason: 'AC-42: ảnh lỗi ⇒ session vẫn chạy, không dừng ở preparing');
     expect(container.read(sessionEngineProvider).currentIndex, 0);
     expect(find.byType(BitCardWidget), findsOneWidget);
-    expect(find.text(brokenName), findsOneWidget,
-        reason: 'placeholder hiện tên Bit lỗi (nhãn dưới ảnh đã ẩn)');
+    expect(find.byType(BitImagePlaceholder), findsOneWidget,
+        reason: 'ảnh bit 1 lỗi ⇒ placeholder pastel + tên, không icon xám');
+    expect(find.text(brokenName), findsWidgets,
+        reason: 'placeholder phải hiển thị TÊN Bit lỗi');
 
     // Hết thời lượng thẻ ⇒ tiến tới bit kế tiếp (session CHẠY TIẾP).
     await tester.pump(const Duration(milliseconds: 620));
