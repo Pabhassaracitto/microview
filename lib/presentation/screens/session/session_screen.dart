@@ -1,10 +1,12 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:microview/data/models/bit.dart';
 import 'package:microview/domain/session_engine.dart';
 import 'package:microview/domain/tier2_prefetch_service.dart';
+import 'package:microview/domain/tier2_service.dart';
 import 'widgets/bit_card_widget.dart';
 import 'widgets/celebration_overlay.dart';
 
@@ -73,16 +75,50 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
 
     Future<void> preloadOne(Bit bit) async {
       try {
-        final ImageProvider provider;
-        if (bit.imagePath.startsWith('http')) {
-          provider = NetworkImage(bit.imagePath);
+        final path = bit.imagePath;
+        // AC-42 (PACK-99): nạp TRƯỚC đúng nguồn từng loại. Trước đây TIER 2
+        // và ảnh base64 của Custom Bit bị đẩy vào AssetImage ⇒ luôn "lỗi"
+        // (chờ đủ timeout 8s/thẻ, không log gì) dù thẻ vẫn hiển thị được.
+        if (path.isEmpty) {
+          debugPrint('AC-42: Bit ${bit.id} không có imagePath ⇒ placeholder, '
+              'session tiếp tục.');
+        } else if (path.startsWith('data:image/')) {
+          // Custom Bit: ảnh base64 nằm ngay trong dữ liệu — giải mã cục bộ,
+          // không I/O ⇒ không cần precache (thẻ tự giải mã khi hiển thị).
+        } else if (Tier2Service.isTier2Path(path)) {
+          // TIER 2 tải on-demand: native trả path file trong cache (đọc đĩa —
+          // không cần precache, Tier2Image dựng Image.file từ cache); web trả
+          // URL Pages ⇒ precache qua mạng. Không tải được ⇒ null.
+          final resolved = await defaultTier2Service
+              .resolve(path)
+              .timeout(const Duration(seconds: 8));
+          if (resolved == null || resolved.isEmpty) {
+            debugPrint('AC-42: preload ảnh TIER 2 thất bại (Bit ${bit.id}, '
+                'path "$path") ⇒ placeholder, session tiếp tục.');
+          } else if (resolved.startsWith('http')) {
+            await precacheImage(NetworkImage(resolved), context,
+                    onError: (error, stack) => debugPrint(
+                        'AC-42: preload ảnh TIER 2 lỗi (Bit ${bit.id}) '
+                        '⇒ placeholder. $error'))
+                .timeout(const Duration(seconds: 8));
+          }
+        } else if (path.startsWith('http')) {
+          await precacheImage(NetworkImage(path), context,
+                  onError: (error, stack) => debugPrint(
+                      'AC-42: preload ảnh mạng lỗi (Bit ${bit.id}) '
+                      '⇒ placeholder. $error'))
+              .timeout(const Duration(seconds: 8));
         } else {
-          provider = AssetImage(bit.imagePath);
+          await precacheImage(AssetImage(path), context,
+                  onError: (error, stack) => debugPrint(
+                      'AC-42: preload asset lỗi/thiếu (Bit ${bit.id}, '
+                      'path "$path") ⇒ placeholder. $error'))
+              .timeout(const Duration(seconds: 8));
         }
-        await precacheImage(provider, context)
-            .timeout(const Duration(seconds: 8));
-      } catch (_) {
-        // AC-42: ảnh lỗi/treo → vẫn chạy session với placeholder.
+      } catch (e) {
+        // AC-42: ảnh lỗi/treo ⇒ vẫn chạy session với placeholder + tên.
+        debugPrint('AC-42: preload ảnh lỗi (Bit ${bit.id}, '
+            'path "${bit.imagePath}") ⇒ placeholder, session tiếp tục. $e');
       }
       if (mounted) setState(() => _preloadDone++);
     }
