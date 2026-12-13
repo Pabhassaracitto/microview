@@ -2,7 +2,7 @@ EM NHẬN DEP-065-CELEB — nhánh arena/5ce4f2dd-microview
 
 # THƯ-65 · PACK-65 — Quyết định dep celebration: flame vs confetti (PRD 7.1)
 
-Đã push khai báo (PR #134) — đang làm việc, chờ CI xanh mới ghi ✅.
+✅ đã push — PR #134 · CI 🟢 analyze + test (run 49097931691).
 
 ## Việc
 
@@ -40,7 +40,8 @@ confetti nhẹ, đúng khổ, đã chạy + có test.
 ## Kiểm tra cục bộ
 
 - `python3 tool/test_ma_viec_guard.py` + `tool/test_mv_thu.py`: PASS (xem CI).
-- Không chạy Flutter analyze/test cục bộ (không có SDK) — CI chạy trên PR.
+- Không chạy Flutter analyze/test cục bộ (không có SDK) — CI trên PR #134:
+  🟢 analyze + 🟢 test (run 49097931691).
 
 ## CẦN GATEWAY
 
