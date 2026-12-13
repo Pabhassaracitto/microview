@@ -153,7 +153,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-61 | `JOB-061-PROF20` | PACK-61: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
 | THƯ-62 | `HOM-062-HOUSE20` | PACK-62: Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
 | THƯ-63 | `AC43-063-AUDIOP2` | PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
-| THƯ-64 | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
+| THƯ-64 | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | 🔨 đang làm (arena/9c6bb99f-microview — MV-NHẬN 2026-12-13) |
 | THƯ-65 | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
