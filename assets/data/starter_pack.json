@@ -10854,5 +10854,4325 @@
       }
     ],
     "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_cinderella_011",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Cô bé Lọ Lem",
+    "name_en": "Cinderella",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_cinderella_011.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_cinderella_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một chiếc giày xanh lấp lánh nằm trên quả bí ngô màu cam."
+      },
+      {
+        "level": 2,
+        "fact": "Trong truyện của Charles Perrault, bà tiên biến quả bí ngô thành cỗ xe đưa Lọ Lem đi dự hội."
+      },
+      {
+        "level": 3,
+        "fact": "Đúng nửa đêm, cỗ xe lại biến thành bí ngô, nhưng chiếc giày thủy tinh Lọ Lem đánh rơi vẫn còn. Nhờ chiếc giày vừa khít ấy, hoàng tử tìm được cô."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_frog_prince_012",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Hoàng tử ếch",
+    "name_en": "The Frog Prince",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_frog_prince_012.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_frog_prince_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú ếch xanh đội vương miện vàng, bên cạnh là một quả bóng tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Khi quả bóng vàng rơi xuống giếng, ếch lặn xuống nhặt giúp công chúa."
+      },
+      {
+        "level": 3,
+        "fact": "Trong truyện của anh em Grimm, ếch chỉ xin được làm bạn với công chúa. Khi cô quên lời hứa, nhà vua nhắc cô phải giữ lời."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_puss_boots_013",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Chú mèo đi hia",
+    "name_en": "Puss in Boots",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_puss_boots_013.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_puss_boots_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú mèo lông vàng cam đội mũ có lông vũ và đi đôi hia đỏ cao tới đầu gối."
+      },
+      {
+        "level": 2,
+        "fact": "Người con út của bác thợ xay chỉ được thừa kế một chú mèo. Mèo xin chủ một chiếc túi và một đôi hia."
+      },
+      {
+        "level": 3,
+        "fact": "Mèo mang quà đến cho nhà vua và lần nào cũng nói đó là quà của Hầu tước xứ Carabas. Đó là cái tên mèo nghĩ ra để nhà vua tưởng chủ mình là quý tộc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_ugly_duckling_014",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Chú vịt con xấu xí",
+    "name_en": "The Ugly Duckling",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_ugly_duckling_014.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_ugly_duckling_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một chú chim non lông xám đứng bên mảnh vỏ trứng, hai bàn chân xòe rộng."
+      },
+      {
+        "level": 2,
+        "fact": "Chú nở trong ổ vịt nhưng lại lớn hơn và có màu lông khác hẳn những chú vịt con cùng ổ."
+      },
+      {
+        "level": 3,
+        "fact": "Đến mùa xuân, nhìn bóng mình dưới nước, chú nhận ra mình là thiên nga. Chú vốn là thiên nga từ khi còn trong trứng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_rapunzel_015",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Nàng Rapunzel tóc dài",
+    "name_en": "Rapunzel",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_rapunzel_015.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_rapunzel_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Từ cửa sổ trên cao, một bím tóc vàng dài buông xuống tận chân tháp."
+      },
+      {
+        "level": 2,
+        "fact": "Tòa tháp nhốt Rapunzel không có cửa ra vào, cũng chẳng có cầu thang."
+      },
+      {
+        "level": 3,
+        "fact": "Hoàng tử nghe tiếng hát của Rapunzel nên tìm đến tháp. Thấy bà phù thủy gọi nàng thả tóc xuống để leo lên, chàng học theo cách ấy."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_princess_pea_016",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Nàng công chúa và hạt đậu",
+    "name_en": "The Princess and the Pea",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_princess_pea_016.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_princess_pea_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một nàng công chúa nằm trên chồng đệm cao có nhiều lớp đủ màu."
+      },
+      {
+        "level": 2,
+        "fact": "Hoàng hậu giấu một hạt đậu dưới hai mươi tấm đệm rồi xếp thêm hai mươi tấm nệm lông lên trên."
+      },
+      {
+        "level": 3,
+        "fact": "Sáng ra, cô gái kể rằng có vật gì cứng khiến cô trằn trọc cả đêm. Trong truyện của Andersen, hoàng hậu xem đó là dấu hiệu cô là công chúa thật."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_thumbelina_017",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Cô bé tí hon",
+    "name_en": "Thumbelina",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_thumbelina_017.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_thumbelina_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cô bé mặc váy xanh ngồi lọt thỏm giữa những cánh hoa đỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Cô bé chỉ cao bằng ngón tay cái nên một nửa vỏ hạt óc chó cũng đủ làm nôi cho cô."
+      },
+      {
+        "level": 3,
+        "fact": "Mùa đông, cô bé đắp chăn cho một chú chim én bị rét. Khi khỏe lại, chim én chở cô trên lưng đến xứ sở đầy hoa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_red_shoes_018",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Đôi giày đỏ",
+    "name_en": "The Red Shoes",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_red_shoes_018.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_red_shoes_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai chiếc giày đỏ có nơ xinh và những chiếc khuy vàng tròn nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Trong truyện của Andersen, cô bé Karen mang đôi giày đỏ và bắt đầu nhảy múa."
+      },
+      {
+        "level": 3,
+        "fact": "Lúc đầu Karen rất thích đôi giày, nhưng rồi đôi chân cứ nhảy mãi dù cô muốn nghỉ. Điều từng làm cô vui lại khiến cô sợ hãi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_sweet_porridge_019",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Nồi cháo thần kỳ",
+    "name_en": "Sweet Porridge",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_sweet_porridge_019.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_sweet_porridge_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cháo vàng sánh trào qua miệng chiếc nồi xanh có hai quai và hình trái tim."
+      },
+      {
+        "level": 2,
+        "fact": "Một bà lão tặng cô bé chiếc nồi biết tự nấu cháo kê khi nghe đúng câu lệnh."
+      },
+      {
+        "level": 3,
+        "fact": "Mẹ cô bé nhớ câu bảo nồi nấu nhưng quên câu bảo nồi dừng. Cháo tràn khắp phố cho tới khi cô bé về và nói đúng câu còn thiếu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_golden_fish_020",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Ông lão đánh cá và con cá vàng",
+    "name_en": "The Tale of the Fisherman and the Fish",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_golden_fish_020.webp",
+    "audio_vi": "assets/audio/bits/lit_wta_golden_fish_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú cá vàng đội vương miện đính viên ngọc đỏ, đuôi xòe như chiếc quạt."
+      },
+      {
+        "level": 2,
+        "fact": "Ông lão kéo lưới lên và nghe cá vàng cất tiếng xin được trở về biển. Ông thả cá đi mà không đòi quà."
+      },
+      {
+        "level": 3,
+        "fact": "Lần đầu, bà vợ chỉ xin chiếc máng mới thay cho máng vỡ. Sau nhiều lần đòi hỏi, bà muốn cá vàng phải hầu hạ mình và cuối cùng lại chỉ còn chiếc máng vỡ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_darwin_011",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Charles Darwin",
+    "name_en": "Charles Darwin",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_darwin_011.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_darwin_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Charles Darwin sinh năm 1809 tại nước Anh, trong một gia đình bác sĩ khá giả."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, cậu bé Darwin mê sưu tầm vỏ sò và bọ cánh cứng, rồi đi vòng quanh thế giới trên tàu Beagle suốt 5 năm."
+      },
+      {
+        "level": 3,
+        "fact": "Ông là nhà tự nhiên học đưa ra thuyết tiến hóa nhờ chọn lọc tự nhiên, viết cuốn 'Nguồn gốc các loài' năm 1859."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_tesla_012",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Nikola Tesla",
+    "name_en": "Nikola Tesla",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_tesla_012.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_tesla_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nikola Tesla sinh năm 1856 tại ngôi làng Smiljan, khi đó thuộc Đế quốc Áo (nay là Croatia)."
+      },
+      {
+        "level": 2,
+        "fact": "Thuở nhỏ, Tesla đã nhẩm được các phép tính dài trong đầu và sau này sang Mỹ làm việc cùng Thomas Edison."
+      },
+      {
+        "level": 3,
+        "fact": "Ông là người tiên phong của dòng điện xoay chiều, và đơn vị đo từ trường 'tesla' được đặt theo tên ông."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_shakespeare_013",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "William Shakespeare",
+    "name_en": "William Shakespeare",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_shakespeare_013.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_shakespeare_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "William Shakespeare sinh năm 1564 tại thị trấn Stratford-upon-Avon nước Anh."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, ông thích đứng xem các đoàn kịch lưu diễn, rồi lên London vừa làm diễn viên vừa viết kịch."
+      },
+      {
+        "level": 3,
+        "fact": "Ông được xem là nhà viết kịch vĩ đại nhất tiếng Anh, với 'Romeo và Juliet' và 'Hamlet'."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_gandhi_014",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Mahatma Gandhi",
+    "name_en": "Mahatma Gandhi",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_gandhi_014.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_gandhi_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mahatma Gandhi sinh năm 1869 tại thị trấn Porbandar, miền tây Ấn Độ."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, ông sang Anh học luật và từng làm luật sư nhiều năm ở Nam Phi."
+      },
+      {
+        "level": 3,
+        "fact": "Ông lãnh đạo phong trào đấu tranh bất bạo động, đưa Ấn Độ giành độc lập năm 1947."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_mandela_015",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Nelson Mandela",
+    "name_en": "Nelson Mandela",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_mandela_015.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_mandela_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nelson Mandela sinh năm 1918 tại làng Mvezo, Nam Phi."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, ông học luật và bị giam 27 năm trong tù vì đấu tranh chống chế độ phân biệt chủng tộc."
+      },
+      {
+        "level": 3,
+        "fact": "Ông trở thành tổng thống da màu đầu tiên của Nam Phi năm 1994, sau khi nhận Giải Nobel Hòa bình năm 1993."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_cleopatra_016",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Nữ hoàng Cleopatra",
+    "name_en": "Cleopatra",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_cleopatra_016.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_cleopatra_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cleopatra sinh khoảng năm 69 trước Công nguyên tại thành Alexandria, Ai Cập."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, bà học rất giỏi và nói được nhiều thứ tiếng, trong khi các vị vua Ai Cập khác chỉ nói tiếng Hy Lạp."
+      },
+      {
+        "level": 3,
+        "fact": "Bà là nữ pharaoh cuối cùng của Ai Cập cổ đại, trị vì vương quốc trong khoảng 21 năm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_earhart_017",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Amelia Earhart",
+    "name_en": "Amelia Earhart",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_earhart_017.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_earhart_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Amelia Earhart sinh năm 1897 tại bang Kansas, nước Mỹ."
+      },
+      {
+        "level": 2,
+        "fact": "Thuở nhỏ, cô bé Amelia rất tinh nghịch, mê đọc sách và mơ ước một ngày được bay trên bầu trời."
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1932, bà là người phụ nữ đầu tiên bay một mình qua Đại Tây Dương."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_armstrong_018",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Neil Armstrong",
+    "name_en": "Neil Armstrong",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_armstrong_018.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_armstrong_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Neil Armstrong sinh năm 1930 tại bang Ohio, nước Mỹ."
+      },
+      {
+        "level": 2,
+        "fact": "Thuở nhỏ, ông mê mô hình máy bay và được học lái máy bay khi mới 16 tuổi, trước cả khi có bằng lái xe."
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1969, ông là người đầu tiên đặt chân lên Mặt Trăng trong chuyến bay Apollo 11."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_keller_019",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Helen Keller",
+    "name_en": "Helen Keller",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_keller_019.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_keller_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Helen Keller sinh năm 1880 tại bang Alabama, nước Mỹ."
+      },
+      {
+        "level": 2,
+        "fact": "Bà bị mất cả thính giác lẫn thị giác khi mới 19 tháng tuổi và được cô Anne Sullivan dạy chữ bằng cách viết vào lòng bàn tay."
+      },
+      {
+        "level": 3,
+        "fact": "Bà trở thành nhà văn, diễn giả nổi tiếng và là người vừa khiếm thính vừa khiếm thị đầu tiên tốt nghiệp đại học."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_confucius_020",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Khổng Tử",
+    "name_en": "Confucius",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_confucius_020.webp",
+    "audio_vi": "assets/audio/bits/his_wfig_confucius_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khổng Tử sinh năm 551 trước Công nguyên tại nước Lỗ, Trung Quốc."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, ông rất ham học và từng giữ các việc nhỏ như trông kho, chăn nuôi gia súc để kiếm sống."
+      },
+      {
+        "level": 3,
+        "fact": "Ông là nhà giáo và nhà tư tưởng lớn thời cổ đại, học trò ghi lại lời dạy của ông trong sách 'Luận Ngữ'."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_dam_but_011",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa dâm bụt",
+    "name_en": "Chinese hibiscus",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_dam_but_011.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_hoa_dam_but_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Năm cánh đỏ xòe rộng quanh một trụ dài có nhiều chấm vàng."
+      },
+      {
+        "level": 2,
+        "fact": "Những chấm vàng là các bao phấn chứa rất nhiều hạt phấn nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Các chỉ nhị của hoa dâm bụt dính với nhau thành một ống bao quanh vòi nhụy."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_nha_dam_012",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây nha đam",
+    "name_en": "Aloe vera",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_nha_dam_012.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_cay_nha_dam_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những chiếc lá xanh dày, nhọn ở đầu, xòe ra như một ngôi sao."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong mỗi chiếc lá có một lớp gel trong suốt chứa nhiều nước."
+      },
+      {
+        "level": 3,
+        "fact": "Nha đam thường mở các lỗ nhỏ trên lá vào ban đêm để lấy khí cacbonic mà ít mất nước hơn ban ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_tulip_013",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa tulip",
+    "name_en": "Tulip",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_tulip_013.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_hoa_tulip_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bông hoa tím khum như chiếc cốc trên một cuống xanh dài."
+      },
+      {
+        "level": 2,
+        "fact": "Cây tulip mọc lên từ một củ nằm dưới đất."
+      },
+      {
+        "level": 3,
+        "fact": "Các lớp lá dày trong củ dự trữ chất dinh dưỡng giúp chồi mới lớn lên vào mùa xuân."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_duong_xi_014",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây dương xỉ",
+    "name_en": "Fern",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_duong_xi_014.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_cay_duong_xi_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai hàng lá chét xanh mọc dọc theo một cuống cong, bên cạnh là một chồi cuộn tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Khi lớn lên, lá non dương xỉ từ từ duỗi ra như một cuộn giấy được mở dần."
+      },
+      {
+        "level": 3,
+        "fact": "Dương xỉ không có hoa hay hạt mà sinh sản bằng bào tử, thường nằm trong các túi nhỏ ở mặt dưới lá."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_giay_015",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa giấy",
+    "name_en": "Bougainvillea",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_giay_015.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_hoa_giay_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Giữa những mảng hồng đậm có mấy bông trắng nhỏ xíu."
+      },
+      {
+        "level": 2,
+        "fact": "Phần màu hồng trông như cánh hoa thật ra là những chiếc lá đặc biệt gọi là lá bắc."
+      },
+      {
+        "level": 3,
+        "fact": "Lá bắc có màu rực rỡ giúp thu hút côn trùng đến những bông hoa nhỏ ở giữa để thụ phấn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_xuong_rong_be_016",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Xương rồng bẹ",
+    "name_en": "Prickly pear cactus",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_xuong_rong_be_016.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_xuong_rong_be_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai phiến xanh bầu dục vươn lên như đôi tai thỏ, một bên có bông hoa màu cam."
+      },
+      {
+        "level": 2,
+        "fact": "Những phiến xanh dẹt trông giống lá nhưng lại là thân cây."
+      },
+      {
+        "level": 3,
+        "fact": "Thân xanh vừa tích trữ nước vừa dùng ánh sáng mặt trời để tạo ra đường nuôi cây."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_tia_to_017",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây tía tô",
+    "name_en": "Perilla",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_tia_to_017.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_cay_tia_to_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lá tía tô có mép răng cưa, có chiếc để lộ mặt dưới màu tím."
+      },
+      {
+        "level": 2,
+        "fact": "Vò nhẹ một chiếc lá tía tô sẽ thấy mùi thơm đặc trưng."
+      },
+      {
+        "level": 3,
+        "fact": "Trên lá có những lông tuyến nhỏ chứa tinh dầu, khi lá bị vò thì tinh dầu thoát ra và tỏa hương."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_dau_biec_018",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa đậu biếc",
+    "name_en": "Butterfly pea",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_dau_biec_018.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_hoa_dau_biec_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cánh hoa xanh biếc có một vệt sáng màu ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Nước màu xanh từ hoa đậu biếc chuyển sang tím khi gặp nước chanh."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa chứa nhóm sắc tố gọi là anthocyanin, có thể đổi màu khi độ axit của nước thay đổi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_hoa_dong_tien_019",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Hoa đồng tiền",
+    "name_en": "Gerbera daisy",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_hoa_dong_tien_019.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_hoa_dong_tien_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều cánh đỏ dài và hẹp xếp thành vòng quanh tâm tròn sẫm màu."
+      },
+      {
+        "level": 2,
+        "fact": "Thứ trông như một bông hoa đồng tiền thật ra là cả một cụm hoa nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Các hoa ở rìa có phần cánh dài như lưỡi, còn những hoa nhỏ ở giữa có dạng ống."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_pla_cay_ca_phe_020",
+    "realm": "biology",
+    "category": "plants",
+    "name_vi": "Cây cà phê",
+    "name_en": "Coffee plant",
+    "image": "assets/tier2/bits/biology/plants/bio_pla_cay_ca_phe_020.webp",
+    "audio_vi": "assets/audio/bits/bio_pla_cay_ca_phe_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những quả đỏ bóng mọc sát nhau dọc theo cành có lá xanh đậm."
+      },
+      {
+        "level": 2,
+        "fact": "Trong mỗi quả cà phê thường có hai hạt nằm áp mặt phẳng vào nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Đôi khi chỉ một hạt phát triển trong quả nên hạt ấy có dáng tròn hơn, gọi là hạt cà phê culi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_thienmu_011",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Chùa Thiên Mụ",
+    "name_en": "Thien Mu Pagoda",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_thienmu_011.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_thienmu_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tòa tháp gạch có những tầng mái nhỏ dần về phía ngọn"
+      },
+      {
+        "level": 2,
+        "fact": "Tháp Phước Duyên có bảy tầng và nằm trong khuôn viên chùa Thiên Mụ ở Huế"
+      },
+      {
+        "level": 3,
+        "fact": "Nhìn từ trên xuống, mỗi tầng tháp có tám cạnh, tạo thành hình bát giác"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_sapa_012",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Ruộng bậc thang Sa Pa",
+    "name_en": "Sa Pa Rice Terraces",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_sapa_012.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_sapa_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những dải lúa vàng và xanh uốn cong như bậc thang trên sườn núi"
+      },
+      {
+        "level": 2,
+        "fact": "Ở Sa Pa, người dân làm từng thửa ruộng phẳng trên đất dốc để trồng lúa"
+      },
+      {
+        "level": 3,
+        "fact": "Bờ đất quanh mỗi thửa ruộng giúp giữ nước lại để lúa có đủ nước mà lớn lên"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_haivan_013",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Đèo Hải Vân",
+    "name_en": "Hai Van Pass",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_haivan_013.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_haivan_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Con đường uốn lượn giữa một bên là núi xanh và một bên là biển"
+      },
+      {
+        "level": 2,
+        "fact": "Đèo Hải Vân nối Huế với Đà Nẵng"
+      },
+      {
+        "level": 3,
+        "fact": "Không khí ẩm từ biển gặp núi phải đi lên cao, lạnh dần và có thể tạo thành mây phủ đỉnh đèo"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_bangioc_014",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Thác Bản Giốc",
+    "name_en": "Ban Gioc Waterfall",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_bangioc_014.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_bangioc_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều dòng nước trắng xóa đổ qua các bậc đá xuống hồ nước xanh"
+      },
+      {
+        "level": 2,
+        "fact": "Thác Bản Giốc nằm trên dòng sông Quây Sơn ở Cao Bằng"
+      },
+      {
+        "level": 3,
+        "fact": "Khi nước đổ xuống và cuốn theo không khí, vô số bọt nhỏ tán xạ ánh sáng làm dòng thác trông trắng xóa"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_sondoong_015",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Hang Sơn Đoòng",
+    "name_en": "Son Doong Cave",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_sondoong_015.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_sondoong_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một luồng sáng từ trên cao chiếu xuống những tán cây trong hang đá"
+      },
+      {
+        "level": 2,
+        "fact": "Trong hang Sơn Đoòng ở Vườn quốc gia Phong Nha – Kẻ Bàng có cả một khu rừng"
+      },
+      {
+        "level": 3,
+        "fact": "Một phần trần hang sụp xuống tạo thành hố sụt, để ánh nắng lọt vào cho cây quang hợp"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_myson_016",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Thánh địa Mỹ Sơn",
+    "name_en": "My Son Sanctuary",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_myson_016.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_myson_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những ngọn tháp gạch màu đỏ nâu có cửa cao và nhiều hoa văn"
+      },
+      {
+        "level": 2,
+        "fact": "Người Chăm xưa xây các đền tháp Mỹ Sơn trong một thung lũng có núi bao quanh"
+      },
+      {
+        "level": 3,
+        "fact": "Các đền tháp được xây qua nhiều thế kỷ nên hoa văn trên từng tháp giúp các nhà nghiên cứu nhận ra những thời kỳ khác nhau"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_dadia_017",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Gành Đá Đĩa",
+    "name_en": "Ganh Da Dia Basalt Cliffs",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_dadia_017.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_dadia_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những cột đá sẫm màu xếp sát nhau bên sóng biển"
+      },
+      {
+        "level": 2,
+        "fact": "Ở Gành Đá Đĩa, nhiều cột đá có mặt trên hình sáu cạnh như ô tổ ong"
+      },
+      {
+        "level": 3,
+        "fact": "Dung nham nóng nguội dần và co lại, tạo ra những khe nứt chia khối đá thành nhiều cột"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_khuevan_018",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Khuê Văn Các",
+    "name_en": "Khue Van Pavilion",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_khuevan_018.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_khuevan_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gác nhỏ màu đỏ có cửa sổ tròn và đứng trên những trụ đá"
+      },
+      {
+        "level": 2,
+        "fact": "Khuê Văn Các nằm trong khu Văn Miếu – Quốc Tử Giám ở Hà Nội"
+      },
+      {
+        "level": 3,
+        "fact": "Tên gác gợi nhắc đến sao Khuê, ngôi sao mà người xưa xem là biểu tượng của văn chương"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_kega_019",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Hải đăng Kê Gà",
+    "name_en": "Ke Ga Lighthouse",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_kega_019.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_kega_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngọn tháp đá cao có một phòng đèn nhỏ ở trên cùng"
+      },
+      {
+        "level": 2,
+        "fact": "Hải đăng Kê Gà nằm trên một hòn đảo nhỏ gần bờ biển"
+      },
+      {
+        "level": 3,
+        "fact": "Ánh đèn đặt trên cao giúp người đi biển nhìn thấy hải đăng từ xa dù mặt biển cong theo Trái Đất"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_muine_020",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Đồi cát đỏ Mũi Né",
+    "name_en": "Mui Ne Red Sand Dunes",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_muine_020.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_muine_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trên những đồi cát màu đỏ cam có nhiều đường gợn sóng nhỏ"
+      },
+      {
+        "level": 2,
+        "fact": "Ở Mũi Né, hình dáng các đồi cát có thể thay đổi sau những ngày gió mạnh"
+      },
+      {
+        "level": 3,
+        "fact": "Gió đẩy các hạt cát lên sườn đồi, rồi cát trượt xuống phía bên kia khiến đỉnh đồi dần dịch chuyển"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_trai_dat_011",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Quả địa cầu Trái Đất",
+    "name_en": "Earth Globe",
+    "image": "assets/tier2/bits/science/space/sci_spa_trai_dat_011.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_trai_dat_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả địa cầu là mô hình Trái Đất thu nhỏ, màu xanh lam và xanh lá, có những mảng mây trắng cuộn trên mặt biển"
+      },
+      {
+        "level": 2,
+        "fact": "Trái Đất quay một vòng quanh mình trong khoảng 24 giờ, nên ta thấy ngày rồi thấy đêm lần lượt tới"
+      },
+      {
+        "level": 3,
+        "fact": "Trái Đất được lớp khí quyển trong suốt giữ lại nhờ lực hấp dẫn; lớp khí này vừa cho bé thở vừa che bớt tia nắng mạnh từ Mặt Trời"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_mat_trang_012",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Mặt Trăng tròn đầy",
+    "name_en": "Full Moon",
+    "image": "assets/tier2/bits/science/space/sci_spa_mat_trang_012.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_mat_trang_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đêm rằm, Mặt Trăng tròn đầy như quả cầu màu xám lốm đốm những hố tròn to nhỏ, sáng dịu trên bầu trời"
+      },
+      {
+        "level": 2,
+        "fact": "Mặt Trăng không tự phát sáng mà hắt lại ánh nắng của Mặt Trời, nên mỗi đêm ta thấy nó đổi hình dạng từ tròn sang khuyết"
+      },
+      {
+        "level": 3,
+        "fact": "Mặt Trăng quay quanh Trái Đất mất khoảng 27 ngày; chính sức hút của Mặt Trăng kéo nước biển dâng lên hạ xuống thành thuỷ triều"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_kim_013",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Kim",
+    "name_en": "Venus",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_kim_013.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_sao_kim_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Kim là quả cầu vàng óng phủ những dải mây cuộn xoáy, đẹp như một viên ngọc phát sáng"
+      },
+      {
+        "level": 2,
+        "fact": "Sao Kim là hành tinh nóng nhất trong Hệ Mặt Trời, nóng hơn cả Sao Thủy dù nó ở xa Mặt Trời hơn"
+      },
+      {
+        "level": 3,
+        "fact": "Lớp mây dày đặc của Sao Kim giữ nhiệt lại như chăn bông, khiến mặt đất ở đó nóng tới khoảng 460 độ C"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_thuy_014",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Thủy",
+    "name_en": "Mercury",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_thuy_014.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_sao_thuy_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Thủy là quả cầu nhỏ màu nâu xám, mặt ngoài chi chít những hố lõm và gò đá"
+      },
+      {
+        "level": 2,
+        "fact": "Sao Thủy là hành tinh gần Mặt Trời nhất và cũng là hành tinh nhỏ nhất trong Hệ Mặt Trời"
+      },
+      {
+        "level": 3,
+        "fact": "Sao Thủy quay rất chậm quanh mình, nên một ngày ở đó dài bằng khoảng 59 ngày trên Trái Đất"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_hai_vuong_015",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Hải Vương",
+    "name_en": "Neptune",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_hai_vuong_015.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_sao_hai_vuong_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Hải Vương là quả cầu xanh thẫm như màu nước biển sâu, có những vệt mây trắng mảnh"
+      },
+      {
+        "level": 2,
+        "fact": "Sao Hải Vương là hành tinh xa Mặt Trời nhất trong Hệ Mặt Trời, nên ở đó rất lạnh và tối"
+      },
+      {
+        "level": 3,
+        "fact": "Gió trên Sao Hải Vương thổi nhanh nhất trong Hệ Mặt Trời, có lúc mạnh gấp nhiều lần gió bão trên Trái Đất"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_moc_016",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Mộc",
+    "name_en": "Jupiter",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_moc_016.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_sao_moc_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Mộc là quả cầu to nhất Hệ Mặt Trời, khoác những dải màu nâu, kem và cam xếp song song"
+      },
+      {
+        "level": 2,
+        "fact": "Trên Sao Mộc có một vết đỏ khổng lồ, đó là cơn bão xoáy đã thổi liên tục hàng trăm năm"
+      },
+      {
+        "level": 3,
+        "fact": "Sao Mộc nặng hơn tất cả các hành tinh còn lại cộng lại; nó có hơn 90 mặt trăng nhỏ quay quanh"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_tinh_van_orion_017",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Tinh vân Orion",
+    "name_en": "Orion Nebula",
+    "image": "assets/tier2/bits/science/space/sci_spa_tinh_van_orion_017.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_tinh_van_orion_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tinh vân Orion là đám mây khí rực rỡ màu hồng tím và xanh ngọc, sáng lấp lánh như có đèn bên trong"
+      },
+      {
+        "level": 2,
+        "fact": "Tinh vân là nơi sinh ra những ngôi sao mới; đám mây khí và bụi ở đây dày tới mức tự co lại thành sao"
+      },
+      {
+        "level": 3,
+        "fact": "Tinh vân Orion cách Trái Đất khoảng 1.300 năm ánh sáng — ánh sáng ta thấy đêm nay đã rời đó từ thời xưa"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_bang_018",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao băng vụt sáng",
+    "name_en": "Meteor Shower",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_bang_018.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_sao_bang_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao băng là một vệt sáng dài màu vàng cam vụt ngang trời đêm, đầu sáng rực rồi tắt rất nhanh"
+      },
+      {
+        "level": 2,
+        "fact": "Sao băng không phải ngôi sao rơi; đó là hòn đá nhỏ từ vũ trụ lao vào không khí và cháy sáng"
+      },
+      {
+        "level": 3,
+        "fact": "Hòn đá ấy bay nhanh tới hàng chục ki-lô-mét mỗi giây, cọ vào không khí sinh nhiệt nên phát sáng thành vệt"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_nha_du_hanh_vu_tru_019",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Bộ đồ du hành vũ trụ",
+    "name_en": "Space Suit",
+    "image": "assets/tier2/bits/science/space/sci_spa_nha_du_hanh_vu_tru_019.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_nha_du_hanh_vu_tru_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bộ đồ du hành vũ trụ là bộ áo liền quần trắng có mũ kín, tấm kính tối và chiếc ba lô to đeo sau lưng"
+      },
+      {
+        "level": 2,
+        "fact": "Bộ áo ấy giữ không khí để thở và giữ thân nhiệt, nhờ vậy người mặc đi được ra ngoài khoảng không"
+      },
+      {
+        "level": 3,
+        "fact": "Ở trên trạm không gian, nhà du hành phải tập thể dục mỗi ngày để cơ bắp không yếu đi vì không có sức nặng"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_kinh_thien_van_020",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Kính thiên văn",
+    "name_en": "Telescope",
+    "image": "assets/tier2/bits/science/space/sci_spa_kinh_thien_van_020.webp",
+    "audio_vi": "assets/audio/bits/sci_spa_kinh_thien_van_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kính thiên văn là ống dài màu xanh đậm đặt trên chân ba càng, một đầu hướng lên bầu trời"
+      },
+      {
+        "level": 2,
+        "fact": "Kính thiên văn gom ánh sáng từ vật ở xa, nhờ vậy bé nhìn được Mặt Trăng có hố và các ngôi sao mờ"
+      },
+      {
+        "level": 3,
+        "fact": "Kính thiên văn lớn đặt trên núi cao hoặc bay trong vũ trụ để tránh mây và ánh đèn thành phố"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_finland_011",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Nước Phần Lan",
+    "name_en": "Finland",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_finland_011.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_finland_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Helsinki, thủ đô của Phần Lan, có một nhà thờ lớn màu trắng với mái vòm xanh lá cây."
+      },
+      {
+        "level": 2,
+        "fact": "Nhà thờ Helsinki nằm ở Quảng trường Thượng viện, nơi có nhiều công trình lịch sử."
+      },
+      {
+        "level": 3,
+        "fact": "Kiến trúc sư Carl Ludvig Engel thiết kế nhà thờ; công trình được hoàn thành năm 1852."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_denmark_012",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Vương quốc Đan Mạch",
+    "name_en": "Denmark",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_denmark_012.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_denmark_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nyhavn ở thủ đô Copenhagen có những ngôi nhà nhiều màu sắc nằm dọc một con kênh."
+      },
+      {
+        "level": 2,
+        "fact": "Nyhavn được đào vào thế kỷ mười bảy để nối trung tâm Copenhagen với bến cảng."
+      },
+      {
+        "level": 3,
+        "fact": "Nhà văn Hans Christian Andersen từng sống tại một số ngôi nhà ở Nyhavn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_ireland_013",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Cộng hòa Ireland",
+    "name_en": "Ireland",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_ireland_013.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_ireland_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lâu đài Dublin có những tháp đá và mái nhọn nổi bật ngay giữa thủ đô Ireland."
+      },
+      {
+        "level": 2,
+        "fact": "Lâu đài được xây dựng vào đầu thế kỷ mười ba theo lệnh của vua John của nước Anh."
+      },
+      {
+        "level": 3,
+        "fact": "Tòa tháp Record Tower là phần lâu đài thời trung cổ còn nguyên vẹn lâu đời nhất."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_belgium_014",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Vương quốc Bỉ",
+    "name_en": "Belgium",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_belgium_014.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_belgium_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Atomium ở Brussels có những khối cầu lớn nối với nhau bằng các ống kim loại."
+      },
+      {
+        "level": 2,
+        "fact": "Atomium được dựng cho Hội chợ Thế giới năm 1958 tổ chức tại Brussels."
+      },
+      {
+        "level": 3,
+        "fact": "Các khối cầu mô phỏng một ô mạng tinh thể sắt được phóng đại khoảng 165 tỷ lần."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_czechia_015",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Cộng hòa Séc",
+    "name_en": "Czechia",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_czechia_015.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_czechia_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đồng hồ thiên văn trên tháp Tòa thị chính cổ nằm ở thành phố Praha của Séc."
+      },
+      {
+        "level": 2,
+        "fact": "Đồng hồ thiên văn Praha bắt đầu hoạt động vào năm 1410."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi giờ, các hình tượng nhỏ trên đồng hồ chuyển động trong màn trình diễn quen thuộc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_croatia_016",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Cộng hòa Croatia",
+    "name_en": "Croatia",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_croatia_016.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_croatia_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thành cổ Dubrovnik của Croatia được bao quanh bởi những bức tường đá và tháp canh."
+      },
+      {
+        "level": 2,
+        "fact": "Những bức tường thành được xây dựng và mở rộng qua nhiều thế kỷ để bảo vệ thành phố."
+      },
+      {
+        "level": 3,
+        "fact": "Dubrovnik nằm bên bờ biển Adriatic và nổi tiếng với khu phố cổ được gìn giữ lâu đời."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_norway_017",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Vương quốc Na Uy",
+    "name_en": "Norway",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_norway_017.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_norway_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà thờ gỗ Na Uy có những mái nhọn nhiều tầng và các cột gỗ dựng đứng."
+      },
+      {
+        "level": 2,
+        "fact": "Những nhà thờ này dùng kỹ thuật ghép cột và ván gỗ đặc trưng của vùng Scandinavia."
+      },
+      {
+        "level": 3,
+        "fact": "Nhà thờ gỗ Urnes, được xây khoảng thế kỷ mười hai, là di sản thế giới UNESCO."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_poland_018",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Cộng hòa Ba Lan",
+    "name_en": "Poland",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_poland_018.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_poland_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lâu đài Hoàng gia Warsaw ở Ba Lan có mặt tiền đỏ và một tháp đồng hồ cao."
+      },
+      {
+        "level": 2,
+        "fact": "Lâu đài từng là nơi ở của các vị vua Ba Lan và nằm cạnh Quảng trường Lâu đài."
+      },
+      {
+        "level": 3,
+        "fact": "Lâu đài bị phá hủy trong Chiến tranh Thế giới thứ hai rồi được người dân tái thiết."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_hungary_019",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Hungary",
+    "name_en": "Hungary",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_hungary_019.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_hungary_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tòa nhà Quốc hội Hungary ở Budapest có mái vòm lớn và nhiều chóp nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Tòa nhà Quốc hội nằm bên bờ sông Danube, chảy qua thủ đô Budapest."
+      },
+      {
+        "level": 3,
+        "fact": "Công trình được hoàn thành vào năm 1904 và là một trong những tòa nhà quốc hội lớn nhất châu Âu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_eur_austria_020",
+    "realm": "geography",
+    "category": "europe_countries",
+    "name_vi": "Cộng hòa Áo",
+    "name_en": "Austria",
+    "image": "assets/tier2/bits/geography/europe_countries/geo_eur_austria_020.webp",
+    "audio_vi": "assets/audio/bits/geo_eur_austria_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cung điện Schönbrunn ở Vienna có mặt tiền màu vàng và mái xanh đậm."
+      },
+      {
+        "level": 2,
+        "fact": "Cung điện Schönbrunn từng là nơi nghỉ mùa hè của hoàng gia Habsburg."
+      },
+      {
+        "level": 3,
+        "fact": "Vườn thú Schönbrunn trong khuôn viên cung điện mở cửa từ năm 1752."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_mount_fuji_011",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Núi Phú Sĩ",
+    "name_en": "Mount Fuji",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_mount_fuji_011.webp",
+    "audio_vi": "assets/audio/bits/geo_land_mount_fuji_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Núi Phú Sĩ là ngọn núi cao hình nón có đỉnh phủ tuyết trắng nổi bật giữa trời xanh."
+      },
+      {
+        "level": 2,
+        "fact": "Phú Sĩ là ngọn núi cao nhất Nhật Bản, cao khoảng 3.776 mét, và đỉnh tuyết trắng của núi đẹp nhất vào mùa đông."
+      },
+      {
+        "level": 3,
+        "fact": "Phú Sĩ là một ngọn núi lửa còn hoạt động; người Nhật coi đây là biểu tượng thiêng liêng và vẽ núi trong rất nhiều bức tranh nổi tiếng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_st_basil_012",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Nhà thờ Thánh Vasily",
+    "name_en": "Saint Basil's Cathedral",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_st_basil_012.webp",
+    "audio_vi": "assets/audio/bits/geo_land_st_basil_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà thờ Thánh Vasily có nhiều củ hành nhiều màu sắc như xanh, đỏ và vàng xếp quanh một củ hành lớn ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Nhà thờ nằm ngay cạnh Quảng trường Đỏ ở thủ đô Moscow của nước Nga và được xây từ hơn 400 năm trước."
+      },
+      {
+        "level": 3,
+        "fact": "Theo truyền thuyết, sau khi nhà thờ hoàn thành, vị vua nước Nga đã hỏi kiến trúc sư rằng ông có thể xây một công trình đẹp hơn thế không — để giữ công trình này là duy nhất."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_angkor_wat_013",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Đền Angkor Wat",
+    "name_en": "Angkor Wat",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_angkor_wat_013.webp",
+    "audio_vi": "assets/audio/bits/geo_land_angkor_wat_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đền Angkor Wat có nhiều tháp hình búp sen bằng đá và những hành lang dài nằm giữa rừng cây xanh ở Campuchia."
+      },
+      {
+        "level": 2,
+        "fact": "Angkor Wat là công trình tôn giáo lớn nhất thế giới, được xây từ thế kỷ 12 để thờ thần Vishnu."
+      },
+      {
+        "level": 3,
+        "fact": "Tường đá của đền được chạm khắc hàng nghìn hình người và động vật; ngôi đền còn xuất hiện trên lá cờ của Campuchia."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_berlin_wall_014",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Bức tường Berlin",
+    "name_en": "Berlin Wall",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_berlin_wall_014.webp",
+    "audio_vi": "assets/audio/bits/geo_land_berlin_wall_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bức tường Berlin là một bức tường bê tông được vẽ kín những hình nhiều màu sắc và một chú chim bồ câu trắng."
+      },
+      {
+        "level": 2,
+        "fact": "Bức tường từng chia đôi thành phố Berlin của nước Đức suốt 28 năm, rồi bị người dân cùng nhau phá bỏ vào năm 1989."
+      },
+      {
+        "level": 3,
+        "fact": "Những mảng tường còn lại được các họa sĩ khắp thế giới vẽ thành tranh hòa bình; chim bồ câu trắng là biểu tượng của hòa bình."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_sydney_opera_015",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Nhà hát Opera Sydney",
+    "name_en": "Sydney Opera House",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_sydney_opera_015.webp",
+    "audio_vi": "assets/audio/bits/geo_land_sydney_opera_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà hát Opera Sydney có những mái hình cánh buồm trắng xếp lớp bên cạnh mặt nước xanh."
+      },
+      {
+        "level": 2,
+        "fact": "Nhà hát nằm ở thành phố Sydney của nước Úc và mất 14 năm để xây xong, khánh thành năm 1973."
+      },
+      {
+        "level": 3,
+        "fact": "Kiến trúc sư Jørn Utzon lấy ý tưởng từ những cánh buồm trên vịnh; nhà hát được UNESCO công nhận là Di sản Thế giới."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_christ_redeemer_016",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Tượng Chúa Kitô Cứu Thế",
+    "name_en": "Christ the Redeemer",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_christ_redeemer_016.webp",
+    "audio_vi": "assets/audio/bits/geo_land_christ_redeemer_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tượng Chúa Kitô Cứu Thế là bức tượng bằng đá màu xám đứng trên đỉnh núi, hai tay dang rộng sang hai bên."
+      },
+      {
+        "level": 2,
+        "fact": "Tượng đứng trên đỉnh núi Corcovado ở thành phố Rio de Janeiro của Bra-xin, cao khoảng 30 mét."
+      },
+      {
+        "level": 3,
+        "fact": "Tượng được làm từ bê tông phủ đá xà phòng và hoàn thành năm 1931; hai cánh tay dang rộng được xem như cái ôm chào đón cả thành phố."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_burj_khalifa_017",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Tháp Burj Khalifa",
+    "name_en": "Burj Khalifa",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_burj_khalifa_017.webp",
+    "audio_vi": "assets/audio/bits/geo_land_burj_khalifa_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tháp Burj Khalifa rất cao, thân tháp hẹp dần lên tới đỉnh nhọn như một cây kim bằng kính xanh."
+      },
+      {
+        "level": 2,
+        "fact": "Burj Khalifa ở thành phố Dubai là tòa nhà cao nhất thế giới, cao hơn 828 mét với hơn 160 tầng."
+      },
+      {
+        "level": 3,
+        "fact": "Thang máy trong tháp chạy rất nhanh và tòa nhà có đài quan sát trên cao để ngắm cả thành phố từ trên mây."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_tower_bridge_018",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Cầu Tháp Luân Đôn",
+    "name_en": "Tower Bridge",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_tower_bridge_018.webp",
+    "audio_vi": "assets/audio/bits/geo_land_tower_bridge_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cầu Tháp Luân Đôn có hai ngọn tháp đá cao và những sợi dây xanh nối sang hai bên bờ sông."
+      },
+      {
+        "level": 2,
+        "fact": "Cây cầu bắc qua sông Thames ở thủ đô Luân Đôn của nước Anh và đã mở cửa từ năm 1894."
+      },
+      {
+        "level": 3,
+        "fact": "Phần giữa cầu có thể nâng lên làm hai để tàu lớn đi qua; ngày nay cầu mở khoảng hơn 700 lần mỗi năm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_petra_019",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Thành phố cổ Petra",
+    "name_en": "Petra",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_petra_019.webp",
+    "audio_vi": "assets/audio/bits/geo_land_petra_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Petra là một công trình đá màu hồng đào được tạc thẳng vào vách núi, có cột và mái hình tam giác."
+      },
+      {
+        "level": 2,
+        "fact": "Petra nằm ở đất nước Jordan và có biệt danh là Thành phố Hoa Hồng vì màu đá đặc biệt của nó."
+      },
+      {
+        "level": 3,
+        "fact": "Người Nabataean đã tạc cả thành phố vào đá cách đây hơn 2.000 năm, với hệ thống dẫn nước tài tình giữa sa mạc khô hạn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "geo_land_machu_picchu_020",
+    "realm": "geography",
+    "category": "landmarks",
+    "name_vi": "Khu di tích Machu Picchu",
+    "name_en": "Machu Picchu",
+    "image": "assets/tier2/bits/geography/landmarks/geo_land_machu_picchu_020.webp",
+    "audio_vi": "assets/audio/bits/geo_land_machu_picchu_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Machu Picchu có những ngôi nhà đá mái tranh nằm trên các bậc ruộng xanh, phía sau là đỉnh núi cao."
+      },
+      {
+        "level": 2,
+        "fact": "Machu Picchu là thành phố cổ của người Inca trên dãy Andes ở Peru, nằm cao hơn 2.400 mét so với mặt biển."
+      },
+      {
+        "level": 3,
+        "fact": "Người Inca xây tường đá khít đến mức không cần vữa, và thành phố bị lãng quên trong rừng cho đến khi được tìm lại năm 1911."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_pteranodon_011",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long cánh Pteranodon",
+    "name_en": "Pteranodon",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_pteranodon_011.webp",
+    "audio_vi": "assets/audio/bits/bio_din_pteranodon_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Pteranodon có đôi cánh da rộng như cánh dơi, cái mào nhọn vểnh ra sau đầu và chiếc mỏ dài không răng."
+      },
+      {
+        "level": 2,
+        "fact": "Nó là bò sát bay chứ không phải khủng long: sải cánh của nó rộng tới khoảng bảy mét, lớn như một chiếc xe buýt nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Pteranodon lượn trên mặt biển để bắt cá, rồi nuốt con mồi vào chiếc túi da ở cổ họng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_styracosaurus_012",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long diềm gai Styracosaurus",
+    "name_en": "Styracosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_styracosaurus_012.webp",
+    "audio_vi": "assets/audio/bits/bio_din_styracosaurus_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Styracosaurus có một chiếc sừng dài trên mũi và vòng diềm quanh đầu cắm đầy những gai nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Nó đi bằng bốn chân, ăn lá cây và dùng vòng diềm gai để dọa kẻ thù."
+      },
+      {
+        "level": 3,
+        "fact": "Styracosaurus thuộc họ sừng Ceratopsidae, cùng họ với khủng long ba sừng Triceratops."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_iguanodon_013",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long răng kỳ đà Iguanodon",
+    "name_en": "Iguanodon",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_iguanodon_013.webp",
+    "audio_vi": "assets/audio/bits/bio_din_iguanodon_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Iguanodon có ngón tay cái nhọn như chiếc gai, hàm răng như răng kỳ đà và có thể đứng trên hai chân sau."
+      },
+      {
+        "level": 2,
+        "fact": "Nó ăn cỏ và lá cây, có thể cúi xuống gặm cỏ thấp hoặc vươn lên hái lá trên cao."
+      },
+      {
+        "level": 3,
+        "fact": "Iguanodon sống ở châu Âu khoảng 125 triệu năm trước và là một trong những khủng long đầu tiên được đặt tên."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_mosasaurus_014",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long biển Mosasaurus",
+    "name_en": "Mosasaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_mosasaurus_014.webp",
+    "audio_vi": "assets/audio/bits/bio_din_mosasaurus_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mosasaurus có thân dài như con rắn, bốn chân biến thành mái chèo và cái đầu lớn với hàm răng sắc."
+      },
+      {
+        "level": 2,
+        "fact": "Nó là bò sát biển khổng lồ: hóa thạch cho thấy nó dài tới khoảng mười bảy mét."
+      },
+      {
+        "level": 3,
+        "fact": "Mosasaurus sống ở biển vào cuối kỷ Phấn Trắng, cùng thời điểm với khủng long trên đất liền."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_plesiosaurus_015",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long cổ rắn Plesiosaurus",
+    "name_en": "Plesiosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_plesiosaurus_015.webp",
+    "audio_vi": "assets/audio/bits/bio_din_plesiosaurus_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Plesiosaurus có chiếc cổ rất dài, cái đầu nhỏ và bốn chân lớn hình mái chèo."
+      },
+      {
+        "level": 2,
+        "fact": "Nó bơi uốn lượn bằng bốn chân mái chèo như đang bay lượn trong nước."
+      },
+      {
+        "level": 3,
+        "fact": "Plesiosaurus là bò sát biển sống vào đầu kỷ Jura, khoảng 200 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_gallimimus_016",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long chạy nhanh Gallimimus",
+    "name_en": "Gallimimus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_gallimimus_016.webp",
+    "audio_vi": "assets/audio/bits/bio_din_gallimimus_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gallimimus có thân mảnh, cổ và chân dài, cái mỏ không răng giống mỏ chim."
+      },
+      {
+        "level": 2,
+        "fact": "Nó chạy rất nhanh trên hai chân sau, có thể nhanh tới khoảng năm mươi ki-lô-mét một giờ."
+      },
+      {
+        "level": 3,
+        "fact": "Gallimimus sống theo đàn ở Mông Cổ vào cuối kỷ Phấn Trắng và ăn cả thực vật lẫn động vật nhỏ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_protoceratops_017",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long diềm cổ Protoceratops",
+    "name_en": "Protoceratops",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_protoceratops_017.webp",
+    "audio_vi": "assets/audio/bits/bio_din_protoceratops_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Protoceratops nhỏ như con cừu, có chiếc diềm xương rộng sau đầu và cái mỏ cứng như mỏ vẹt."
+      },
+      {
+        "level": 2,
+        "fact": "Nó dùng mỏ cứng để cắn cây cỏ và dùng diềm cổ để khoe với bạn cùng loài."
+      },
+      {
+        "level": 3,
+        "fact": "Tổ Protoceratops chứa tới khoảng mười lăm quả trứng xếp thành vòng tròn đã được tìm thấy ở sa mạc Gobi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_dilophosaurus_018",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long mào đôi Dilophosaurus",
+    "name_en": "Dilophosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_dilophosaurus_018.webp",
+    "audio_vi": "assets/audio/bits/bio_din_dilophosaurus_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dilophosaurus có hai chiếc mào mỏng cong vút trên đỉnh đầu và hàm răng sắc nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Nó là một trong những khủng long ăn thịt lớn đầu tiên, sống vào đầu kỷ Jura khoảng 190 triệu năm trước."
+      },
+      {
+        "level": 3,
+        "fact": "Dilophosaurus săn mồi ở Bắc Mỹ, và đôi mào của nó có thể dùng để thu hút bạn tình."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_troodon_019",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long răng cưa Troodon",
+    "name_en": "Troodon",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_troodon_019.webp",
+    "audio_vi": "assets/audio/bits/bio_din_troodon_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Troodon nhỏ và nhanh nhẹn, có đôi mắt to và hàm răng nhỏ với mép răng cưa."
+      },
+      {
+        "level": 2,
+        "fact": "So với thân hình, não của Troodon lớn nhất trong các loài khủng long được biết đến."
+      },
+      {
+        "level": 3,
+        "fact": "Troodon đẻ trứng thành từng cặp trong tổ trên mặt đất và sống ở Bắc Mỹ vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_therizinosaurus_020",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long vuốt dài Therizinosaurus",
+    "name_en": "Therizinosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_therizinosaurus_020.webp",
+    "audio_vi": "assets/audio/bits/bio_din_therizinosaurus_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Therizinosaurus có cái bụng tròn to và ba chiếc vuốt dài như lưỡi hái trên mỗi bàn tay."
+      },
+      {
+        "level": 2,
+        "fact": "Những chiếc vuốt của nó dài tới khoảng một mét, dài nhất trong các loài động vật từng được biết đến."
+      },
+      {
+        "level": 3,
+        "fact": "Dù trông đáng sợ, Therizinosaurus lại ăn lá cây và sống ở Mông Cổ vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_lantern_parade_011",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Rước đèn trung thu",
+    "name_en": "Mid-Autumn Lantern Parade",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_lantern_parade_011.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_lantern_parade_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các bạn nhỏ cầm đèn lồng hình ngôi sao đi cùng nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Đèn ông sao thường được làm từ tre và giấy màu."
+      },
+      {
+        "level": 3,
+        "fact": "Rước đèn là hoạt động quen thuộc trong dịp Tết Trung thu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_bamboo_dance_012",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi nhảy sạp",
+    "name_en": "Bamboo Pole Dance",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_bamboo_dance_012.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_bamboo_dance_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một bạn nhảy qua những cây sạp tre đặt song song."
+      },
+      {
+        "level": 2,
+        "fact": "Những người ngồi hai bên gõ các cây sạp theo nhịp."
+      },
+      {
+        "level": 3,
+        "fact": "Người nhảy cần quan sát và bước đúng nhịp để tránh chạm vào sạp."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_bamboo_swing_013",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi đánh đu",
+    "name_en": "Bamboo Swing",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_bamboo_swing_013.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_bamboo_swing_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bạn nhỏ ngồi trên chiếc đu tre có khung cao."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi đung đưa qua lại trên chiếc đu."
+      },
+      {
+        "level": 3,
+        "fact": "Tại một số lễ hội mùa xuân, đánh đu là hoạt động vui chơi dân gian."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_ring_toss_014",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi ném vòng",
+    "name_en": "Ring Toss",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_ring_toss_014.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_ring_toss_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bạn nhỏ ném chiếc vòng về phía một chiếc cọc."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi cố gắng ném để vòng lọt vào cọc."
+      },
+      {
+        "level": 3,
+        "fact": "Khoảng cách ném có thể thay đổi để phù hợp với người chơi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_sawing_song_015",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi kéo cưa lừa xẻ",
+    "name_en": "Sawing Song Game",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_sawing_song_015.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_sawing_song_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai bạn ngồi đối diện, nắm tay và kéo qua kéo lại."
+      },
+      {
+        "level": 2,
+        "fact": "Các bạn thường đọc bài đồng dao kéo cưa lừa xẻ khi chơi."
+      },
+      {
+        "level": 3,
+        "fact": "Nhịp kéo tay phối hợp với lời đồng dao giúp hai bạn chơi cùng nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_hopscotch_016",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi nhảy lò cò",
+    "name_en": "Hopscotch",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_hopscotch_016.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_hopscotch_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các bạn nhảy qua những ô được vẽ trên mặt đất."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi có thể nhảy bằng một chân trong từng ô."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi nơi có thể vẽ ô và quy định lượt nhảy khác nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_marbles_017",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi bắn bi",
+    "name_en": "Marbles",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_marbles_017.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_marbles_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các bạn ngồi gần mặt đất và chơi những viên bi tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi dùng ngón tay búng viên bi về phía mục tiêu."
+      },
+      {
+        "level": 3,
+        "fact": "Bi ve thường được làm bằng thủy tinh và có nhiều màu sắc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_spinning_top_018",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi đánh con quay",
+    "name_en": "Spinning Top Game",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_spinning_top_018.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_spinning_top_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bạn nhỏ dùng dây để làm con quay xoay trên mặt đất."
+      },
+      {
+        "level": 2,
+        "fact": "Dây được quấn quanh con quay trước khi người chơi thả quay."
+      },
+      {
+        "level": 3,
+        "fact": "Khi quay, con quay giữ thăng bằng trên đầu nhọn trong một lúc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_sack_race_019",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi nhảy bao bố",
+    "name_en": "Sack Race",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_sack_race_019.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_sack_race_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai bạn đứng trong bao và nhảy về phía trước."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi giữ miệng bao để bao không tuột xuống."
+      },
+      {
+        "level": 3,
+        "fact": "Trò chơi cần sự khéo léo giữ thăng bằng khi di chuyển."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_lime_spoon_race_020",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi chạy giữ chanh trên thìa",
+    "name_en": "Lime and Spoon Race",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_lime_spoon_race_020.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_lime_spoon_race_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các bạn cầm thìa có quả chanh nhỏ và đi về phía trước."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi cố giữ quả chanh không rơi khỏi thìa."
+      },
+      {
+        "level": 3,
+        "fact": "Tùy luật chơi, các đội có thể lần lượt chuyển lượt cho đồng đội."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_elbow_011",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Khuỷu tay",
+    "name_en": "Elbow",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_elbow_011.webp",
+    "audio_vi": "assets/audio/bits/ana_body_elbow_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khuỷu tay là chỗ nhô ra phía sau khi bé gập tay."
+      },
+      {
+        "level": 2,
+        "fact": "Nhờ khuỷu tay gập được như bản lề cửa, bé có thể đưa thìa lên miệng."
+      },
+      {
+        "level": 3,
+        "fact": "Ở khuỷu tay, một xương cánh tay gặp hai xương cẳng tay là xương quay và xương trụ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_shoulder_012",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Bờ vai",
+    "name_en": "Shoulder",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_shoulder_012.webp",
+    "audio_vi": "assets/audio/bits/ana_body_shoulder_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bờ vai cong từ bên cổ xuống đầu cánh tay."
+      },
+      {
+        "level": 2,
+        "fact": "Bé có thể xoay cánh tay thành một vòng tròn lớn quanh vai."
+      },
+      {
+        "level": 3,
+        "fact": "Đầu trên của xương cánh tay tròn như quả bóng, nằm trong một hõm nông trên xương bả vai."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_lip_013",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Đôi môi",
+    "name_en": "Lips",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_lip_013.webp",
+    "audio_vi": "assets/audio/bits/ana_body_lip_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đôi môi có hai phần, môi trên uốn lượn ở giữa và môi dưới cong tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé nói tiếng “mẹ”, hai môi chạm nhau để tạo âm “m”."
+      },
+      {
+        "level": 3,
+        "fact": "Một vòng cơ quanh miệng co lại giúp bé chúm môi khi thổi bong bóng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_chin_014",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Cằm người",
+    "name_en": "Chin",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_chin_014.webp",
+    "audio_vi": "assets/audio/bits/ana_body_chin_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cằm là phần nhô ra ngay dưới môi dưới."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé há miệng, cằm cũng hạ xuống theo."
+      },
+      {
+        "level": 3,
+        "fact": "Xương hàm dưới tạo nên phần nhô của cằm và cử động nhờ hai khớp ở ngay trước hai tai."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_cheek_015",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Má người",
+    "name_en": "Cheek",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_cheek_015.webp",
+    "audio_vi": "assets/audio/bits/ana_body_cheek_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Má là vùng tròn mềm ở hai bên mặt, nằm giữa mũi và tai."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé ngậm miệng và thổi không khí vào hai má, hai má phồng lên."
+      },
+      {
+        "level": 3,
+        "fact": "Khi bé nhai, cơ ở má đẩy thức ăn trở lại giữa hai hàm răng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_eyebrow_016",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Lông mày",
+    "name_en": "Eyebrow",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_eyebrow_016.webp",
+    "audio_vi": "assets/audio/bits/ana_body_eyebrow_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lông mày là dải lông cong phía trên mắt, thon dần về phía đuôi."
+      },
+      {
+        "level": 2,
+        "fact": "Khi ngạc nhiên, bé có thể nhướng cả hai bên lông mày lên cao."
+      },
+      {
+        "level": 3,
+        "fact": "Các sợi lông mọc xiên giúp hướng những giọt mồ hôi từ trán sang hai bên, tránh chảy vào mắt."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_eyelash_017",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Lông mi",
+    "name_en": "Eyelashes",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_eyelash_017.webp",
+    "audio_vi": "assets/audio/bits/ana_body_eyelash_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lông mi là hàng lông ngắn mọc dọc theo bờ mí mắt."
+      },
+      {
+        "level": 2,
+        "fact": "Mí mắt trên thường có nhiều lông mi hơn mí mắt dưới."
+      },
+      {
+        "level": 3,
+        "fact": "Khi có vật chạm vào lông mi, các dây thần kinh báo tin để mí mắt khép lại thật nhanh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_heel_018",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Gót chân",
+    "name_en": "Heel",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_heel_018.webp",
+    "audio_vi": "assets/audio/bits/ana_body_heel_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gót chân là phần tròn ở phía sau cùng của bàn chân."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé đi bộ, gót chân thường chạm đất trước các ngón chân."
+      },
+      {
+        "level": 3,
+        "fact": "Dưới xương gót có một lớp mỡ dày như tấm đệm, giúp giảm lực va chạm khi chân chạm đất."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_ankle_019",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Cổ chân",
+    "name_en": "Ankle",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_ankle_019.webp",
+    "audio_vi": "assets/audio/bits/ana_body_ankle_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cổ chân là chỗ nối cẳng chân với bàn chân, có mắt cá nhô lên ở bên cạnh."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé nhón chân, khớp cổ chân cử động để gót chân nhấc khỏi mặt đất."
+      },
+      {
+        "level": 3,
+        "fact": "Hai mắt cá ở hai bên cổ chân là đầu dưới của hai xương cẳng chân, gọi là xương chày và xương mác."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_belly_020",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Vùng bụng",
+    "name_en": "Abdomen",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_belly_020.webp",
+    "audio_vi": "assets/audio/bits/ana_body_belly_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bụng nằm dưới ngực, có chiếc rốn nhỏ ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé nằm yên và hít vào, bụng thường nhô lên một chút."
+      },
+      {
+        "level": 3,
+        "fact": "Khi hít vào, cơ hoành nằm dưới phổi hạ xuống, đẩy các cơ quan trong bụng xuống và làm thành bụng nhô ra."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_force_011",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Lực đẩy làm xe đồ chơi chạy",
+    "name_en": "Pushing Force Moving a Toy Car",
+    "image": "assets/tier2/bits/science/concepts/sci_con_force_011.webp",
+    "audio_vi": "assets/audio/bits/sci_con_force_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn tay đang đẩy chiếc xe đồ chơi màu đỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Lực là cái đẩy hoặc kéo làm cho vật chuyển động hoặc dừng lại."
+      },
+      {
+        "level": 3,
+        "fact": "Khi được đẩy mạnh hơn, chiếc xe có thể tăng tốc nhanh hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_energy_012",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Năng lượng từ pin mặt trời",
+    "name_en": "Energy from a Solar Panel",
+    "image": "assets/tier2/bits/science/concepts/sci_con_energy_012.webp",
+    "audio_vi": "assets/audio/bits/sci_con_energy_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tấm pin màu xanh đậm nằm dưới ánh mặt trời."
+      },
+      {
+        "level": 2,
+        "fact": "Pin mặt trời biến ánh sáng mặt trời thành điện để chạy đèn và quạt."
+      },
+      {
+        "level": 3,
+        "fact": "Khi hoạt động, pin mặt trời tạo ra điện mà không thải khói vào không khí."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_hot_cold_013",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Ly nước nóng và ly nước lạnh",
+    "name_en": "Hot Cup and Cold Cup of Water",
+    "image": "assets/tier2/bits/science/concepts/sci_con_hot_cold_013.webp",
+    "audio_vi": "assets/audio/bits/sci_con_hot_cold_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiếc ly đỏ bốc hơi còn chiếc ly xanh đựng những viên đá."
+      },
+      {
+        "level": 2,
+        "fact": "Nước nóng có thể gây bỏng, vì vậy bé cần nhờ người lớn giúp đỡ."
+      },
+      {
+        "level": 3,
+        "fact": "Để trong phòng, nước nóng nguội dần về gần nhiệt độ trong phòng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_friction_014",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Hai bàn tay cọ xát vào nhau",
+    "name_en": "Two Hands Rubbing Together",
+    "image": "assets/tier2/bits/science/concepts/sci_con_friction_014.webp",
+    "audio_vi": "assets/audio/bits/sci_con_friction_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai bàn tay đang áp vào nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Ma sát là lực cản khi hai bề mặt cọ xát vào nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Cọ xát càng nhanh thì bàn tay càng ấm lên vì ma sát tạo ra nhiệt."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_speed_015",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Xe chạy nhanh và rùa đi chậm",
+    "name_en": "Fast Car and Slow Turtle",
+    "image": "assets/tier2/bits/science/concepts/sci_con_speed_015.webp",
+    "audio_vi": "assets/audio/bits/sci_con_speed_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiếc xe đua màu đỏ ở cạnh chú rùa màu xanh."
+      },
+      {
+        "level": 2,
+        "fact": "Tốc độ cho biết một vật di chuyển nhanh hay chậm trong một khoảng thời gian."
+      },
+      {
+        "level": 3,
+        "fact": "Trong cùng một khoảng thời gian, vật đi nhanh hơn sẽ đi được xa hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_balance_016",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Chiếc bập bênh giữ thăng bằng",
+    "name_en": "A Seesaw Keeping Balance",
+    "image": "assets/tier2/bits/science/concepts/sci_con_balance_016.webp",
+    "audio_vi": "assets/audio/bits/sci_con_balance_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai bạn nhỏ ngồi ở hai đầu chiếc bập bênh nằm ngang."
+      },
+      {
+        "level": 2,
+        "fact": "Bập bênh cân bằng khi tác dụng làm nghiêng ở hai bên bằng nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Vị trí ngồi gần hay xa điểm tựa cũng ảnh hưởng đến độ nghiêng của bập bênh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_big_small_017",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Quả bóng to và quả bóng nhỏ",
+    "name_en": "Big Ball and Small Ball",
+    "image": "assets/tier2/bits/science/concepts/sci_con_big_small_017.webp",
+    "audio_vi": "assets/audio/bits/sci_con_big_small_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một quả bóng lớn màu xanh và một quả bóng nhỏ màu đỏ đặt cạnh nhau."
+      },
+      {
+        "level": 2,
+        "fact": "To và nhỏ là hai từ chỉ kích thước khác nhau của vật."
+      },
+      {
+        "level": 3,
+        "fact": "Nếu cùng loại và được bơm như nhau, quả bóng lớn chứa nhiều không khí hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_more_less_018",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Nhiều quả táo và ít quả táo",
+    "name_en": "Many Apples and Few Apples",
+    "image": "assets/tier2/bits/science/concepts/sci_con_more_less_018.webp",
+    "audio_vi": "assets/audio/bits/sci_con_more_less_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một đống nhiều quả táo đỏ và một quả táo duy nhất đặt riêng."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiều và ít là hai từ chỉ số lượng khác nhau của vật."
+      },
+      {
+        "level": 3,
+        "fact": "Đếm số quả táo giúp bé biết bên nào có nhiều hơn và bên nào có ít hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_push_pull_019",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Bé kéo xe đồ chơi bằng dây",
+    "name_en": "Pulling a Toy Wagon by a Rope",
+    "image": "assets/tier2/bits/science/concepts/sci_con_push_pull_019.webp",
+    "audio_vi": "assets/audio/bits/sci_con_push_pull_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bé kéo chiếc xe đồ chơi bằng sợi dây thừng màu đỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Kéo là tác dụng lực hướng về phía người kéo."
+      },
+      {
+        "level": 3,
+        "fact": "Khi bé đi tới, sợi dây kéo chiếc xe đi theo bé."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_light_reflection_020",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Gương phản chiếu ánh sáng mặt trời",
+    "name_en": "Mirror Reflecting Sunlight",
+    "image": "assets/tier2/bits/science/concepts/sci_con_light_reflection_020.webp",
+    "audio_vi": "assets/audio/bits/sci_con_light_reflection_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiếc gương tròn phản chiếu ánh sáng mặt trời lấp lánh."
+      },
+      {
+        "level": 2,
+        "fact": "Gương phản chiếu ánh sáng nên bé nhìn thấy hình của mình trong gương."
+      },
+      {
+        "level": 3,
+        "fact": "Ánh sáng mặt trời chiếu vào gương sẽ bật trở lại theo hướng khác."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_thang_bom_011",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Thằng Bờm",
+    "name_en": "Thang Bom and His Palm-Leaf Fan",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_thang_bom_011.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_thang_bom_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cậu bé chân đất, đội nón lá, một tay cầm chiếc quạt mo, một tay cầm nắm xôi."
+      },
+      {
+        "level": 2,
+        "fact": "Trong bài ca dao, phú ông lần lượt đổi ba bò chín trâu, một xâu cá mè, một bè gỗ lim, con chim ri để lấy quạt mo của Bờm."
+      },
+      {
+        "level": 3,
+        "fact": "Bờm từ chối hết, cuối cùng chỉ nhận nắm xôi rồi cười — lời dân gian nhắc mình biết đủ và quý thứ giản dị."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_tao_quan_012",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Táo Quân",
+    "name_en": "Tao Quan, the Kitchen God",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_tao_quan_012.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_tao_quan_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ông già râu trắng dài, áo đỏ thêu vàng, hai tay cầm cuốn sổ vàng."
+      },
+      {
+        "level": 2,
+        "fact": "Dân gian tin ông Táo trông coi bếp lửa mỗi nhà và ghi lại việc tốt, việc chưa tốt trong năm."
+      },
+      {
+        "level": 3,
+        "fact": "Ngày 23 tháng Chạp, nhà nhà cúng ông Táo rồi thả cá chép — lễ tiễn Táo Quân về trời báo việc với Ngọc Hoàng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_lac_long_quan_013",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Lạc Long Quân và Âu Cơ",
+    "name_en": "Lac Long Quan and Au Co",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_lac_long_quan_013.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_lac_long_quan_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vị vua rồng mặc giáp vàng, đầu rồng có râu, đứng cạnh nàng tiên áo hồng thướt tha."
+      },
+      {
+        "level": 2,
+        "fact": "Truyền thuyết kể Lạc Long Quân kết duyên cùng Âu Cơ; nàng sinh ra một bọc trăm trứng, nở thành một trăm người con."
+      },
+      {
+        "level": 3,
+        "fact": "Năm mươi người con theo cha xuống biển, năm mươi người theo mẹ lên núi — người Việt tự nhận là con Rồng cháu Tiên."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_hoa_mao_ga_014",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích hoa mào gà",
+    "name_en": "The Legend of the Cockscomb Flower",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_hoa_mao_ga_014.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_hoa_mao_ga_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú gà trống mào đỏ, lông xanh biếc đứng cạnh cây hoa mào gà đỏ rực."
+      },
+      {
+        "level": 2,
+        "fact": "Bông hoa mào gà xếp thành chùm như chiếc mào của gà trống — cái tên ra đời từ hình dáng ấy."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa mào gà nở màu đỏ, vàng hoặc hồng; mỗi bông chứa rất nhiều hạt nhỏ li ti."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_con_ong_015",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con ong",
+    "name_en": "The Legend of the Bee",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_con_ong_015.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_con_ong_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú ong to khoẻ, thân vàng đen, cánh mỏng trong suốt bay trên bông hoa trắng."
+      },
+      {
+        "level": 2,
+        "fact": "Ong hút mật hoa mang về tổ làm thành mật ngọt, và nhờ thế giúp hoa thụ phấn."
+      },
+      {
+        "level": 3,
+        "fact": "Một đàn ong có ong chúa, ong thợ và ong đực; ong thợ bay hàng chục chuyến mỗi ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_chim_chia_voi_016",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích chim chìa vôi",
+    "name_en": "The Legend of the Wagtail",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_chim_chia_voi_016.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_chim_chia_voi_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú chim nhỏ lưng đen, bụng trắng, đuôi dài chẻ đôi như chiếc chìa vôi của thợ nề."
+      },
+      {
+        "level": 2,
+        "fact": "Chìa vôi là dụng cụ xây có mũi nhọn hình chữ V — đuôi chim cũng chẻ đôi đúng hình ấy."
+      },
+      {
+        "level": 3,
+        "fact": "Chim chìa vôi hay đứng gần nước, đuôi ve vẩy lên xuống khi kiếm ăn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_con_cua_017",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con cua",
+    "name_en": "The Legend of the Crab",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_con_cua_017.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_con_cua_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú cua vỏ đỏ cam, hai càng to có răng cưa, tám chân bò ngang."
+      },
+      {
+        "level": 2,
+        "fact": "Cua bò ngang vì các khớp chân chỉ gập được sang hai bên, không gập về phía trước."
+      },
+      {
+        "level": 3,
+        "fact": "Cua lớn lên bằng cách lột bỏ lớp vỏ cứng rồi mọc lớp vỏ mới to hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_tac_ke_018",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con tắc kè",
+    "name_en": "The Legend of the Gecko",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_tac_ke_018.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_tac_ke_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Con tắc kè da vàng nâu lốm đốm đỏ, ngón chân có đệm bám chặt vào vỏ cây."
+      },
+      {
+        "level": 2,
+        "fact": "Tắc kè bám được tường nhẵn nhờ hàng triệu sợi lông cực nhỏ dưới ngón chân."
+      },
+      {
+        "level": 3,
+        "fact": "Khi gặp nguy, tắc kè có thể tự đứt đuôi để chạy thoát, rồi mọc lại chiếc đuôi mới."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_chuon_chuon_019",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích chuồn chuồn",
+    "name_en": "The Legend of the Dragonfly",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_chuon_chuon_019.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_chuon_chuon_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú chuồn chuồn bụng đỏ, mắt to tròn, bốn cánh mỏng có gân xếp đôi bên mình."
+      },
+      {
+        "level": 2,
+        "fact": "Hai đôi cánh vỗ độc lập giúp chuồn chuồn bay lùi và đứng yên một chỗ giữa không trung."
+      },
+      {
+        "level": 3,
+        "fact": "Chuồn chuồn non sống dưới nước nhiều tháng; khi lột xác xong mới bay lên bờ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_cay_lua_020",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích cây lúa",
+    "name_en": "The Legend of the Rice Plant",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_cay_lua_020.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_cay_lua_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bụi lúa xanh mọc thành chùm, những bông chín vàng nặng trĩu hạt cúi xuống."
+      },
+      {
+        "level": 2,
+        "fact": "Hạt lúa nấu thành cơm — món ăn chính của người Việt; cây lúa lớn lên ở ruộng ngập nước."
+      },
+      {
+        "level": 3,
+        "fact": "Việt Nam là một trong những nước xuất khẩu gạo lớn nhất thế giới, hạt gạo nuôi cả làng quê."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_oval_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình bầu dục",
+    "name_en": "Oval",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_oval_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_oval_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình bầu dục giống hình tròn nhưng dài ra hai bên và không có góc nào."
+      },
+      {
+        "level": 2,
+        "fact": "Quả trứng và sân vận động nhìn từ trên xuống đều gần giống hình bầu dục."
+      },
+      {
+        "level": 3,
+        "fact": "Hình bầu dục có hai trục đối xứng là trục dài và trục ngắn cắt nhau tại tâm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_star_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình ngôi sao",
+    "name_en": "Star",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_star_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_star_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình ngôi sao năm cánh có năm đỉnh nhọn chĩa ra ngoài."
+      },
+      {
+        "level": 2,
+        "fact": "Ngôi sao trên lá cờ và huy hiệu thường có năm cánh để bé dễ nhận ra."
+      },
+      {
+        "level": 3,
+        "fact": "Ngôi sao năm cánh có năm góc nhọn, mỗi góc nhọn khoảng 36 độ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_heart_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình trái tim",
+    "name_en": "Heart",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_heart_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_heart_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình trái tim có hai vòng tròn nhỏ ở trên và nhọn dần xuống dưới."
+      },
+      {
+        "level": 2,
+        "fact": "Hình trái tim là biểu tượng của tình yêu và thường xuất hiện trên thiệp chúc mừng."
+      },
+      {
+        "level": 3,
+        "fact": "Trái tim thật của người có bốn ngăn và đập khoảng một trăm nghìn lần mỗi ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_hexagon_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình lục giác",
+    "name_en": "Hexagon",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_hexagon_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_hexagon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình lục giác có sáu cạnh bằng nhau và sáu góc."
+      },
+      {
+        "level": 2,
+        "fact": "Tổ ong có các ô hình lục giác giúp ong tiết kiệm sáp mà vẫn chắc chắn."
+      },
+      {
+        "level": 3,
+        "fact": "Hình lục giác đều có tổng các góc trong bằng 720 độ và mỗi góc bằng 120 độ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_pentagon_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình ngũ giác",
+    "name_en": "Pentagon",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_pentagon_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_pentagon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình ngũ giác có năm cạnh và năm góc."
+      },
+      {
+        "level": 2,
+        "fact": "Quả bóng đá và nhà hình ngũ giác đều gợi nhớ tới hình ngũ giác đều."
+      },
+      {
+        "level": 3,
+        "fact": "Hình ngũ giác đều có mỗi góc trong bằng 108 độ và năm cạnh dài bằng nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_trapezoid_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình thang",
+    "name_en": "Trapezoid",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_trapezoid_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_trapezoid_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình thang có hai cạnh đối diện song song với nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt bàn và mái nhà hình thang giúp bé nhận ra hình này trong đời sống."
+      },
+      {
+        "level": 3,
+        "fact": "Hình thang cân có hai cạnh bên bằng nhau và hai góc kề đáy bằng nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_semicircle_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình bán nguyệt",
+    "name_en": "Semicircle",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_semicircle_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_semicircle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình bán nguyệt là một nửa của hình tròn, có một cạnh thẳng và một đường cong."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt trăng khuyết và chiếc quạt gấp đều có dạng gần giống hình bán nguyệt."
+      },
+      {
+        "level": 3,
+        "fact": "Chu vi hình bán nguyệt bằng nửa chu vi hình tròn cộng với đường kính."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_pyramid_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Khối chóp",
+    "name_en": "Pyramid",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_pyramid_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_pyramid_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khối chóp có một mặt đáy là hình vuông và các mặt bên là hình tam giác gặp nhau ở đỉnh."
+      },
+      {
+        "level": 2,
+        "fact": "Kim tự tháp ở Ai Cập là khối chóp khổng lồ được xây cách đây hàng nghìn năm."
+      },
+      {
+        "level": 3,
+        "fact": "Khối chóp vuông có năm mặt, tám cạnh và năm đỉnh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_cuboid_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Khối hộp chữ nhật",
+    "name_en": "Cuboid",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_cuboid_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_cuboid_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khối hộp chữ nhật có sáu mặt đều là hình chữ nhật."
+      },
+      {
+        "level": 2,
+        "fact": "Hộp giày, viên gạch và hộp sữa đều có dạng khối hộp chữ nhật."
+      },
+      {
+        "level": 3,
+        "fact": "Khối hộp chữ nhật có mười hai cạnh và tám đỉnh, các mặt đối diện bằng nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_torus_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Khối vành khuyên",
+    "name_en": "Torus",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_torus_001.webp",
+    "audio_vi": "assets/audio/bits/mat_num_torus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khối vành khuyên giống chiếc bánh vòng, có một lỗ tròn ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc phao bơi và chiếc bánh vòng đều có dạng vành khuyên."
+      },
+      {
+        "level": 3,
+        "fact": "Khối vành khuyên không có mặt phẳng nào và bề mặt của nó cong hoàn toàn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_eleven_011",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 11",
+    "name_en": "Number Eleven",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_eleven_011.webp",
+    "audio_vi": "assets/audio/bits/mat_num_eleven_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Có mười một quả táo trên thẻ, sáu quả ở hàng trên và năm quả ở hàng dưới."
+      },
+      {
+        "level": 2,
+        "fact": "Mười một là số lẻ vì không chia đều thành hai nhóm bằng nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Số mười một gồm một chục và một đơn vị."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_twelve_012",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 12",
+    "name_en": "Number Twelve",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_twelve_012.webp",
+    "audio_vi": "assets/audio/bits/mat_num_twelve_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Có mười hai ngôi sao trên thẻ, xếp thành hai hàng, mỗi hàng sáu ngôi sao."
+      },
+      {
+        "level": 2,
+        "fact": "Một năm có mười hai tháng."
+      },
+      {
+        "level": 3,
+        "fact": "Mười hai bằng sáu cộng sáu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_thirteen_013",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 13",
+    "name_en": "Number Thirteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_thirteen_013.webp",
+    "audio_vi": "assets/audio/bits/mat_num_thirteen_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Có mười ba quả bóng bay trên thẻ, bảy quả ở hàng trên và sáu quả ở hàng dưới."
+      },
+      {
+        "level": 2,
+        "fact": "Mười ba đứng ngay sau mười hai và ngay trước mười bốn khi đếm."
+      },
+      {
+        "level": 3,
+        "fact": "Mười ba bằng bảy cộng sáu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_fourteen_014",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 14",
+    "name_en": "Number Fourteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_fourteen_014.webp",
+    "audio_vi": "assets/audio/bits/mat_num_fourteen_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Có mười bốn quả dâu tây trên thẻ, chia thành hai hàng, mỗi hàng bảy quả."
+      },
+      {
+        "level": 2,
+        "fact": "Hai tuần có mười bốn ngày."
+      },
+      {
+        "level": 3,
+        "fact": "Mười bốn là hai nhóm bảy."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_fifteen_015",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 15",
+    "name_en": "Number Fifteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_fifteen_015.webp",
+    "audio_vi": "assets/audio/bits/mat_num_fifteen_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Có mười lăm bông hoa trên thẻ, xếp thành ba hàng, mỗi hàng năm bông."
+      },
+      {
+        "level": 2,
+        "fact": "Mười lăm phút bằng một phần tư của một giờ."
+      },
+      {
+        "level": 3,
+        "fact": "Mười lăm là ba nhóm năm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_sixteen_016",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 16",
+    "name_en": "Number Sixteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_sixteen_016.webp",
+    "audio_vi": "assets/audio/bits/mat_num_sixteen_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Có mười sáu quả bóng tròn trên thẻ, chia thành hai hàng, mỗi hàng tám quả."
+      },
+      {
+        "level": 2,
+        "fact": "Mười sáu là số chẵn vì chia đều thành hai nhóm tám."
+      },
+      {
+        "level": 3,
+        "fact": "Mười sáu bằng bốn nhân bốn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_seventeen_017",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 17",
+    "name_en": "Number Seventeen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_seventeen_017.webp",
+    "audio_vi": "assets/audio/bits/mat_num_seventeen_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Có mười bảy con bướm trên thẻ, hai hàng trên mỗi hàng sáu con và hàng dưới năm con."
+      },
+      {
+        "level": 2,
+        "fact": "Mười bảy đứng ngay sau mười sáu và ngay trước mười tám khi đếm."
+      },
+      {
+        "level": 3,
+        "fact": "Số mười bảy gồm một chục và bảy đơn vị."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_eighteen_018",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 18",
+    "name_en": "Number Eighteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_eighteen_018.webp",
+    "audio_vi": "assets/audio/bits/mat_num_eighteen_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Có mười tám chiếc lá trên thẻ, xếp thành ba hàng, mỗi hàng sáu chiếc."
+      },
+      {
+        "level": 2,
+        "fact": "Mười tám là số chẵn vì chia đều thành hai nhóm chín."
+      },
+      {
+        "level": 3,
+        "fact": "Mười tám là ba nhóm sáu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_nineteen_019",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 19",
+    "name_en": "Number Nineteen",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_nineteen_019.webp",
+    "audio_vi": "assets/audio/bits/mat_num_nineteen_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Có mười chín chiếc bút chì trên thẻ, bảy chiếc ở hàng trên và mỗi hàng dưới sáu chiếc."
+      },
+      {
+        "level": 2,
+        "fact": "Mười chín là số liền trước hai mươi khi đếm."
+      },
+      {
+        "level": 3,
+        "fact": "Số mười chín gồm một chục và chín đơn vị."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_twenty_020",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Số 20",
+    "name_en": "Number Twenty",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_twenty_020.webp",
+    "audio_vi": "assets/audio/bits/mat_num_twenty_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Có hai mươi khối vuông trên thẻ, xếp thành bốn hàng, mỗi hàng năm khối."
+      },
+      {
+        "level": 2,
+        "fact": "Hai mươi là hai chục."
+      },
+      {
+        "level": 3,
+        "fact": "Hai mươi bằng bốn nhóm năm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ch_011",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép CH",
+    "name_en": "Vietnamese digraph CH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ch_011.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_ch_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "CH: Chó — chữ CH thật to đứng cạnh chú chó con nâu tai cụp."
+      },
+      {
+        "level": 2,
+        "fact": "CH đứng đầu các tiếng chó, chim và chanh; C và H được viết liền nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng chó, CH là âm đầu; vần o theo sau và dấu sắc nằm trên chữ O."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_gh_012",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép GH",
+    "name_en": "Vietnamese digraph GH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_gh_012.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_gh_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "GH: Ghế — chiếc ghế gỗ nhỏ có lưng tựa nằm bên dưới chữ GH."
+      },
+      {
+        "level": 2,
+        "fact": "GH mở đầu các tiếng ghế, ghim và ghi; hai chữ luôn đứng cạnh nhau."
+      },
+      {
+        "level": 3,
+        "fact": "GH thường đứng trước E, Ê hoặc I, như trong ghế, ghê và ghi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_kh_013",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép KH",
+    "name_en": "Vietnamese digraph KH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_kh_013.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_kh_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "KH: Khỉ — chú khỉ nâu đang cười bên cạnh chữ KH."
+      },
+      {
+        "level": 2,
+        "fact": "KH đứng đầu các tiếng khỉ, khăn và khế; K đứng ngay trước H."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng khỉ, KH là âm đầu được viết bằng hai chữ cái đứng liền nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ng_014",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép NG",
+    "name_en": "Vietnamese digraph NG",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ng_014.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_ng_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "NG: Ngựa — chú ngựa nâu có bờm vàng bên dưới chữ NG."
+      },
+      {
+        "level": 2,
+        "fact": "NG mở đầu các tiếng ngựa, ngõ và ngủ; chữ N đứng trước chữ G."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng ngựa, NG là âm đầu đứng trước vần ựa; ta đọc liền từ đầu tiếng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_nh_015",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép NH",
+    "name_en": "Vietnamese digraph NH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_nh_015.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_nh_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "NH: Nhà — ngôi nhà nhỏ mái đỏ được vẽ bên cạnh chữ NH."
+      },
+      {
+        "level": 2,
+        "fact": "NH đứng đầu các tiếng nhà, nho và nhện; N và H được viết liền nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng nhà, NH là âm đầu; vần a theo sau và dấu huyền nằm trên chữ A."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_ph_016",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép PH",
+    "name_en": "Vietnamese digraph PH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_ph_016.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_ph_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "PH: Phở — bát phở nóng có sợi bánh trắng và rau xanh bên dưới chữ PH."
+      },
+      {
+        "level": 2,
+        "fact": "PH đứng đầu các tiếng phở, phấn và phao; P đi liền với H."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng phở, chữ ơ mang dấu hỏi; đây là một trong năm dấu thanh tiếng Việt."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_th_017",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép TH",
+    "name_en": "Vietnamese digraph TH",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_th_017.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_th_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "TH: Thỏ — chú thỏ trắng tai hồng đang ngồi bên cạnh chữ TH."
+      },
+      {
+        "level": 2,
+        "fact": "TH mở đầu các tiếng thỏ, thư và thước; T đứng ngay trước H."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng thỏ, TH là âm đầu; vần o theo sau và dấu hỏi nằm trên chữ O."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_tr_018",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép TR",
+    "name_en": "Vietnamese digraph TR",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_tr_018.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_tr_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "TR: Trâu — chú trâu xám có đôi sừng cong được vẽ bên dưới chữ TR."
+      },
+      {
+        "level": 2,
+        "fact": "TR đứng đầu các tiếng trâu, tre và trống; T và R được viết liền nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng trâu, TR là âm đầu, còn vần au theo sau để tạo thành tiếng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_qu_019",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép QU",
+    "name_en": "Vietnamese digraph QU",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_qu_019.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_qu_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "QU: Quýt — quả quýt cam vàng có chiếc lá xanh nằm bên dưới chữ QU."
+      },
+      {
+        "level": 2,
+        "fact": "Trong tiếng Việt, chữ Q đi cùng U để viết QU, như trong quýt, quê và quả."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng quýt, QU đứng ở đầu tiếng và dấu sắc nằm trên chữ Y."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_gi_020",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ ghép GI",
+    "name_en": "Vietnamese digraph GI",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_gi_020.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_gi_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "GI: Giày — chiếc giày thể thao đỏ có dây trắng nằm bên cạnh chữ GI."
+      },
+      {
+        "level": 2,
+        "fact": "GI đứng đầu các tiếng giày, gió và giấy; G đứng trước I."
+      },
+      {
+        "level": 3,
+        "fact": "Trong tiếng giày, GI đứng trước vần ày; dấu huyền nằm trên chữ A."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_nurse_011",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Y tá",
+    "name_en": "Nurse",
+    "image": "assets/tier2/bits/people/jobs/job_pro_nurse_011.webp",
+    "audio_vi": "assets/audio/bits/job_pro_nurse_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Y tá mặc đồng phục sạch sẽ và chăm sóc người bệnh trong bệnh viện."
+      },
+      {
+        "level": 2,
+        "fact": "Y tá đo nhiệt độ và huyết áp để biết sức khỏe của người bệnh."
+      },
+      {
+        "level": 3,
+        "fact": "Y tá nhắc người bệnh uống thuốc đúng giờ và đúng liều theo chỉ dẫn của bác sĩ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_mechanic_012",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ sửa xe",
+    "name_en": "Auto Mechanic",
+    "image": "assets/tier2/bits/people/jobs/job_pro_mechanic_012.webp",
+    "audio_vi": "assets/audio/bits/job_pro_mechanic_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ sửa xe kiểm tra và sửa chữa ô tô, xe máy khi bị hỏng."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ sửa xe dùng cờ lê và tua vít để tháo lắp các bộ phận của xe."
+      },
+      {
+        "level": 3,
+        "fact": "Thợ sửa xe thay dầu và kiểm tra lốp để xe chạy an toàn hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_baker_013",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ làm bánh",
+    "name_en": "Baker",
+    "image": "assets/tier2/bits/people/jobs/job_pro_baker_013.webp",
+    "audio_vi": "assets/audio/bits/job_pro_baker_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ làm bánh trộn bột và nướng bánh thơm ngon trong lò."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ làm bánh dùng khuôn để tạo hình bánh đẹp mắt."
+      },
+      {
+        "level": 3,
+        "fact": "Bột nhào cần thời gian ủ để men nở và bánh mềm xốp hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_tailor_014",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ may",
+    "name_en": "Tailor",
+    "image": "assets/tier2/bits/people/jobs/job_pro_tailor_014.webp",
+    "audio_vi": "assets/audio/bits/job_pro_tailor_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ may dùng kim và chỉ để may quần áo đẹp."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ may đo cơ thể khách hàng để cắt vải vừa vặn."
+      },
+      {
+        "level": 3,
+        "fact": "Máy may chạy bằng điện giúp thợ may đường chỉ thẳng và nhanh hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_librarian_015",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thủ thư",
+    "name_en": "Librarian",
+    "image": "assets/tier2/bits/people/jobs/job_pro_librarian_015.webp",
+    "audio_vi": "assets/audio/bits/job_pro_librarian_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thủ thư sắp xếp và giữ gìn sách trong thư viện gọn gàng."
+      },
+      {
+        "level": 2,
+        "fact": "Thủ thư giúp bạn tìm đúng cuốn sách mình cần đọc."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi cuốn sách trong thư viện có mã riêng để dễ tìm và mượn trả."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_scientist_016",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nhà khoa học",
+    "name_en": "Scientist",
+    "image": "assets/tier2/bits/people/jobs/job_pro_scientist_016.webp",
+    "audio_vi": "assets/audio/bits/job_pro_scientist_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà khoa học làm thí nghiệm để khám phá thế giới xung quanh."
+      },
+      {
+        "level": 2,
+        "fact": "Nhà khoa học quan sát và ghi chép kết quả thí nghiệm cẩn thận."
+      },
+      {
+        "level": 3,
+        "fact": "Nhà khoa học lặp lại thí nghiệm nhiều lần để kiểm chứng kết quả."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_musician_017",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nhạc sĩ",
+    "name_en": "Musician",
+    "image": "assets/tier2/bits/people/jobs/job_pro_musician_017.webp",
+    "audio_vi": "assets/audio/bits/job_pro_musician_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhạc sĩ chơi nhạc cụ và sáng tạo giai điệu hay."
+      },
+      {
+        "level": 2,
+        "fact": "Nhạc sĩ luyện tập mỗi ngày để ngón tay chơi nhạc linh hoạt hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Nhạc sĩ đọc bản nhạc để biết nốt nào cần chơi và chơi trong bao lâu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_dancer_018",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Vũ công",
+    "name_en": "Dancer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_dancer_018.webp",
+    "audio_vi": "assets/audio/bits/job_pro_dancer_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vũ công nhảy múa uyển chuyển theo điệu nhạc."
+      },
+      {
+        "level": 2,
+        "fact": "Vũ công luyện tập các bước nhảy và giữ thăng bằng tốt."
+      },
+      {
+        "level": 3,
+        "fact": "Vũ công tập co giãn cơ thể để thực hiện những động tác khó."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_photographer_019",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nhiếp ảnh gia",
+    "name_en": "Photographer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_photographer_019.webp",
+    "audio_vi": "assets/audio/bits/job_pro_photographer_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiếp ảnh gia dùng máy ảnh để chụp lại khoảnh khắc đẹp."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiếp ảnh gia chọn góc chụp và ánh sáng để bức ảnh đẹp hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Máy ảnh ghi lại hình ảnh bằng cách thu ánh sáng qua ống kính."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_gardener_020",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Người làm vườn",
+    "name_en": "Gardener",
+    "image": "assets/tier2/bits/people/jobs/job_pro_gardener_020.webp",
+    "audio_vi": "assets/audio/bits/job_pro_gardener_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Người làm vườn trồng và chăm sóc cây, hoa trong vườn."
+      },
+      {
+        "level": 2,
+        "fact": "Người làm vườn tưới nước và bắt sâu cho cây khỏe mạnh."
+      },
+      {
+        "level": 3,
+        "fact": "Cây cần ánh nắng, nước và đất tốt để lớn lên và ra hoa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_thang_cuoi_011",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Chú Cuội ngồi gốc cây đa",
+    "name_en": "Cuội on the Banyan Branch",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_thang_cuoi_011.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_thang_cuoi_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú Cuội mặc áo nâu ngồi trên cành cây đa lớn, tay ôm chiếc giỏ đan, bên cạnh có chú thỏ trắng và vầng trăng vàng."
+      },
+      {
+        "level": 2,
+        "fact": "Truyện kể Cuội có cây thuốc quý cứu được người, nhưng cây bật lên trời và Cuội bám theo, từ đó ở lại cung trăng."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi lần trăng rằm, người xưa nhìn những vết lốm đốm trên mặt trăng rồi tưởng tượng ra chú Cuội ngồi dưới gốc đa — một cách giải thích bầu trời rất thơ của ông bà ta."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_cay_neu_012",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Cây nêu ngày Tết",
+    "name_en": "The New Year Bamboo Pole",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_cay_neu_012.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_cay_neu_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây nêu là một cây tre cao, trên ngọn treo lá xanh, một lá cờ đỏ và chiếc lồng đèn nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Ngày Tết, nhiều gia đình dựng cây nêu trước sân nhà; theo truyện cổ, cây nêu giúp xua đuổi ma quỷ quấy phá."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện kể nhờ Đức Phật chỉ cách dựng cây nêu và rắc vôi trắng trước cửa, lũ quỷ sợ cờ đỏ và tiếng pháo nên phải tránh xa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_banh_day_013",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Bánh dày chàng Lang Liêu",
+    "name_en": "The Round Rice Cake Bánh Dày",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_banh_day_013.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_banh_day_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiếc bánh dày tròn, trắng mịn đặt trên lá chuối xanh, bên cạnh là bánh chưng vuông buộc lạt và vài hạt gạo rơi."
+      },
+      {
+        "level": 2,
+        "fact": "Bánh dày tượng trưng cho bầu trời tròn, còn bánh chưng vuông tượng trưng cho mặt đất."
+      },
+      {
+        "level": 3,
+        "fact": "Chàng Lang Liêu nghèo nhất nhưng dùng chính gạo mình trồng để làm bánh dâng vua cha; bánh dày và bánh chưng từ đó trở thành món Tết quen thuộc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_chua_mot_cot_014",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Chùa Một Cột Hà Nội",
+    "name_en": "The One Pillar Pagoda",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_chua_mot_cot_014.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_chua_mot_cot_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngôi chùa gỗ đỏ nhỏ có mái cong đứng trên một cột đá, phía dưới là hồ sen vuông với hoa sen hồng."
+      },
+      {
+        "level": 2,
+        "fact": "Chùa nằm ở Hà Nội, tên chữ là Diên Hựu, được dựng từ thời vua Lý Thái Tông."
+      },
+      {
+        "level": 3,
+        "fact": "Tương truyền vua nằm mơ thấy Phật Quan Âm ngồi trên đài sen, nên cho dựng chùa thành hình bông sen — kiến trúc “một cột” rất riêng của Việt Nam."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_hoa_dao_015",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Hoa đào ngày Tết",
+    "name_en": "Peach Blossoms at New Year",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_hoa_dao_015.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_hoa_dao_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cành đào nâu mang nhiều hoa năm cánh màu hồng, vài nụ đỏ đậm và những chiếc lá xanh nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Hoa đào nở vào mùa xuân, được nhiều gia đình miền Bắc chưng trong nhà ngày Tết."
+      },
+      {
+        "level": 3,
+        "fact": "Người xưa tin sắc đào thắm mang may mắn cho năm mới và xua điều không tốt; hồng đào vì thế cũng là màu của mùa xuân."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_chich_choe_016",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Chim chích choè",
+    "name_en": "The Magpie-Robin",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_chich_choe_016.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_chich_choe_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú chim nhỏ có lưng đen óng, bụng trắng, chiếc đuôi dài dựng lên, đang đậu trên cành nâu."
+      },
+      {
+        "level": 2,
+        "fact": "Chích choè sống gần nhà, thích nhảy nhót trên cành và hót vang mỗi sáng."
+      },
+      {
+        "level": 3,
+        "fact": "Trong truyện cổ, chích choè là người bạn nhỏ của người nông dân; chim ăn sâu bọ ngoài vườn nên dân làng quý và chừa cho chim chỗ đậu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_con_tom_017",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con tôm",
+    "name_en": "The Legend of the Prawn",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_con_tom_017.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_con_tom_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Con tôm màu cam đỏ cong mình, có mắt đen trên cuống, hai sợi râu dài và chiếc đuôi xoè hình quạt."
+      },
+      {
+        "level": 2,
+        "fact": "Tôm phải lột vỏ nhiều lần để lớn lên; vỏ mới lúc đầu còn mềm nên tôm phải nấp kỹ."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện “Sự tích con tôm” kể chú tôm mượn được bộ áo đẹp rồi vì tham mà phải cong lưng, bơi giật lùi — lời nhắc nhẹ nhàng về giữ lời hứa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_con_voi_018",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con voi",
+    "name_en": "The Legend of the Elephant",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_con_voi_018.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_con_voi_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Con voi da xám có đôi tai to, hai chiếc ngà dài, chiếc vòi cong lên và tấm khăn đỏ thêu vàng trên lưng."
+      },
+      {
+        "level": 2,
+        "fact": "Trong truyện cổ, voi giúp dân làng kéo gỗ, dựng nhà và chở những vật nặng."
+      },
+      {
+        "level": 3,
+        "fact": "Voi rất thông minh, nhớ đường và sống theo đàn; voi châu Á có tai nhỏ hơn voi châu Phi và thường được nuôi để kéo gỗ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_qua_oi_019",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Quả ổi trong vườn",
+    "name_en": "The Guava in the Garden",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_qua_oi_019.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_qua_oi_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả ổi tròn, vỏ xanh hơi sần, bổ đôi thấy ruột trắng với nhiều hạt nhỏ li ti."
+      },
+      {
+        "level": 2,
+        "fact": "Ổi chín có mùi thơm, ăn giòn và chứa nhiều vitamin C."
+      },
+      {
+        "level": 3,
+        "fact": "Dân gian có truyện kể về quả ổi trong vườn nhà, nhắc bé nhớ ơn người đã trồng cây để mình có quả ngọt hái mỗi ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_hoa_mai_020",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Hoa mai vàng ngày Tết",
+    "name_en": "Golden Apricot Blossoms",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_hoa_mai_020.webp",
+    "audio_vi": "assets/audio/bits/lit_tal_hoa_mai_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cành mai nâu mang nhiều hoa năm cánh màu vàng rực, chen vài nụ xanh non."
+      },
+      {
+        "level": 2,
+        "fact": "Hoa mai nở đúng dịp Tết ở miền Nam; nhà nhà chưng cành mai để cầu may mắn."
+      },
+      {
+        "level": 3,
+        "fact": "Cành mai càng nhiều hoa càng được xem là điềm lành cho năm mới, nên người trồng chăm mai từ cuối năm để hoa bung đúng ngày Tết."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_q_011",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Q",
+    "name_en": "Letter Q",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_q_011.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_q_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Q: Quả bóng — quả bóng nhiều màu tròn xinh bắt đầu bằng chữ Q."
+      },
+      {
+        "level": 2,
+        "fact": "Quả bóng tròn xoe, ném xuống đất là nảy lên thật cao."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ Q trong tiếng Việt luôn đi cùng chữ U thành 'qu' như trong từ Quả bóng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_r_012",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ R",
+    "name_en": "Letter R",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_r_012.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_r_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "R: Rau — bó rau xanh tươi bắt đầu bằng chữ R."
+      },
+      {
+        "level": 2,
+        "fact": "Rau có nhiều loại ngon như rau muống, cải xanh và cà rốt."
+      },
+      {
+        "level": 3,
+        "fact": "Trong rau có nhiều vitamin quý giúp bé lớn nhanh và khỏe mạnh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_s_013",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ S",
+    "name_en": "Letter S",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_s_013.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_s_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "S: Sữa — ly sữa trắng thơm bắt đầu bằng chữ S."
+      },
+      {
+        "level": 2,
+        "fact": "Sữa thường lấy từ bò, có vị béo ngọt dịu và màu trắng đục."
+      },
+      {
+        "level": 3,
+        "fact": "Sữa giàu canxi giúp xương và răng của bé chắc khỏe."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_t_014",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ T",
+    "name_en": "Letter T",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_t_014.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_t_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "T: Truyện — cuốn truyện cổ tích bắt đầu bằng chữ T."
+      },
+      {
+        "level": 2,
+        "fact": "Mở cuốn truyện ra là gặp hình lâu đài và những điều kỳ diệu."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện cổ tích thường mở đầu bằng câu 'Ngày xửa ngày xưa' thật hấp dẫn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_u_015",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ U",
+    "name_en": "Letter U",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_u_015.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_u_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "U: Ú òa — trò ú òa ngộ nghĩnh bắt đầu bằng chữ U."
+      },
+      {
+        "level": 2,
+        "fact": "Bé lấy hai tay che mặt rồi mở ra và cười thật to 'ú òa!'."
+      },
+      {
+        "level": 3,
+        "fact": "Trẻ nhỏ thích ú òa vì tưởng khuôn mặt biến mất rồi lại hiện ra thật bất ngờ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_uhorn_016",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Ư",
+    "name_en": "Letter U with Horn",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_uhorn_016.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_uhorn_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ư: Ủng — đôi ủng đi mưa vàng óng bắt đầu bằng chữ Ư."
+      },
+      {
+        "level": 2,
+        "fact": "Ủng cao su cao quá mắt cá chân giúp chân bé khô ráo khi trời mưa to."
+      },
+      {
+        "level": 3,
+        "fact": "Chữ Ư đội chiếc sừng nhỏ trên đầu nên khác hẳn chữ U tròn trơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_v_017",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ V",
+    "name_en": "Letter V",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_v_017.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_v_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "V: Vịt — chú vịt con vàng ươm bắt đầu bằng chữ V."
+      },
+      {
+        "level": 2,
+        "fact": "Vịt có chiếc mỏ và chân màu cam, bơi dưới nước bằng đôi chân có màng."
+      },
+      {
+        "level": 3,
+        "fact": "Lông vịt được phủ một lớp mỡ mỏng nên nước rơi xuống là lăn đi mất."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_x_018",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ X",
+    "name_en": "Letter X",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_x_018.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_x_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "X: Xương rồng — cây xương rồng mũm mĩm bắt đầu bằng chữ X."
+      },
+      {
+        "level": 2,
+        "fact": "Xương rồng giữ nước trong thân mọng để sống giữa nắng nóng khô cằn."
+      },
+      {
+        "level": 3,
+        "fact": "Gai xương rồng thật ra là lá đã biến đổi để cây không bị mất nước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_y_019",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Y",
+    "name_en": "Letter Y",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_y_019.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_y_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Y: Yoga — bài tập yoga nhẹ nhàng bắt đầu bằng chữ Y."
+      },
+      {
+        "level": 2,
+        "fact": "Trong tư thế cây, bé đứng vững một chân và giơ hai tay lên như cành cây."
+      },
+      {
+        "level": 3,
+        "fact": "Tập yoga giúp bé dẻo dai, giữ thăng bằng tốt và thở sâu hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_w_020",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ W",
+    "name_en": "Letter W",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_w_020.webp",
+    "audio_vi": "assets/audio/bits/lan_alp_w_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "W: Waffle — chiếc bánh waffle vàng giòn bắt đầu bằng chữ W."
+      },
+      {
+        "level": 2,
+        "fact": "Bánh waffle có nhiều ô vuông lõm, thường ăn kèm mật ong và trái cây."
+      },
+      {
+        "level": 3,
+        "fact": "W là chữ mượn trong bảng chữ cái, chỉ gặp trong từ ngoại như waffle."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
   }
 ]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "sci_spa_trai_dat_011",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Quả địa cầu Trái Đất",
+    "name_en": "Earth Globe",
+    "image": "assets/tier2/bits/science/space/sci_spa_trai_dat_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả địa cầu là mô hình Trái Đất thu nhỏ, màu xanh lam và xanh lá, có những mảng mây trắng cuộn trên mặt biển"
+      },
+      {
+        "level": 2,
+        "fact": "Trái Đất quay một vòng quanh mình trong khoảng 24 giờ, nên ta thấy ngày rồi thấy đêm lần lượt tới"
+      },
+      {
+        "level": 3,
+        "fact": "Trái Đất được lớp khí quyển trong suốt giữ lại nhờ lực hấp dẫn; lớp khí này vừa cho bé thở vừa che bớt tia nắng mạnh từ Mặt Trời"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_mat_trang_012",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Mặt Trăng tròn đầy",
+    "name_en": "Full Moon",
+    "image": "assets/tier2/bits/science/space/sci_spa_mat_trang_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đêm rằm, Mặt Trăng tròn đầy như quả cầu màu xám lốm đốm những hố tròn to nhỏ, sáng dịu trên bầu trời"
+      },
+      {
+        "level": 2,
+        "fact": "Mặt Trăng không tự phát sáng mà hắt lại ánh nắng của Mặt Trời, nên mỗi đêm ta thấy nó đổi hình dạng từ tròn sang khuyết"
+      },
+      {
+        "level": 3,
+        "fact": "Mặt Trăng quay quanh Trái Đất mất khoảng 27 ngày; chính sức hút của Mặt Trăng kéo nước biển dâng lên hạ xuống thành thuỷ triều"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_kim_013",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Kim",
+    "name_en": "Venus",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_kim_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Kim là quả cầu vàng óng phủ những dải mây cuộn xoáy, đẹp như một viên ngọc phát sáng"
+      },
+      {
+        "level": 2,
+        "fact": "Sao Kim là hành tinh nóng nhất trong Hệ Mặt Trời, nóng hơn cả Sao Thủy dù nó ở xa Mặt Trời hơn"
+      },
+      {
+        "level": 3,
+        "fact": "Lớp mây dày đặc của Sao Kim giữ nhiệt lại như chăn bông, khiến mặt đất ở đó nóng tới khoảng 460 độ C"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_thuy_014",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Thủy",
+    "name_en": "Mercury",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_thuy_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Thủy là quả cầu nhỏ màu nâu xám, mặt ngoài chi chít những hố lõm và gò đá"
+      },
+      {
+        "level": 2,
+        "fact": "Sao Thủy là hành tinh gần Mặt Trời nhất và cũng là hành tinh nhỏ nhất trong Hệ Mặt Trời"
+      },
+      {
+        "level": 3,
+        "fact": "Sao Thủy quay rất chậm quanh mình, nên một ngày ở đó dài bằng khoảng 59 ngày trên Trái Đất"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_hai_vuong_015",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Hải Vương",
+    "name_en": "Neptune",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_hai_vuong_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Hải Vương là quả cầu xanh thẫm như màu nước biển sâu, có những vệt mây trắng mảnh"
+      },
+      {
+        "level": 2,
+        "fact": "Sao Hải Vương là hành tinh xa Mặt Trời nhất trong Hệ Mặt Trời, nên ở đó rất lạnh và tối"
+      },
+      {
+        "level": 3,
+        "fact": "Gió trên Sao Hải Vương thổi nhanh nhất trong Hệ Mặt Trời, có lúc mạnh gấp nhiều lần gió bão trên Trái Đất"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_moc_016",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao Mộc",
+    "name_en": "Jupiter",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_moc_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao Mộc là quả cầu to nhất Hệ Mặt Trời, khoác những dải màu nâu, kem và cam xếp song song"
+      },
+      {
+        "level": 2,
+        "fact": "Trên Sao Mộc có một vết đỏ khổng lồ, đó là cơn bão xoáy đã thổi liên tục hàng trăm năm"
+      },
+      {
+        "level": 3,
+        "fact": "Sao Mộc nặng hơn tất cả các hành tinh còn lại cộng lại; nó có hơn 90 mặt trăng nhỏ quay quanh"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_tinh_van_orion_017",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Tinh vân Orion",
+    "name_en": "Orion Nebula",
+    "image": "assets/tier2/bits/science/space/sci_spa_tinh_van_orion_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tinh vân Orion là đám mây khí rực rỡ màu hồng tím và xanh ngọc, sáng lấp lánh như có đèn bên trong"
+      },
+      {
+        "level": 2,
+        "fact": "Tinh vân là nơi sinh ra những ngôi sao mới; đám mây khí và bụi ở đây dày tới mức tự co lại thành sao"
+      },
+      {
+        "level": 3,
+        "fact": "Tinh vân Orion cách Trái Đất khoảng 1.300 năm ánh sáng — ánh sáng ta thấy đêm nay đã rời đó từ thời xưa"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_sao_bang_018",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Sao băng vụt sáng",
+    "name_en": "Meteor Shower",
+    "image": "assets/tier2/bits/science/space/sci_spa_sao_bang_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sao băng là một vệt sáng dài màu vàng cam vụt ngang trời đêm, đầu sáng rực rồi tắt rất nhanh"
+      },
+      {
+        "level": 2,
+        "fact": "Sao băng không phải ngôi sao rơi; đó là hòn đá nhỏ từ vũ trụ lao vào không khí và cháy sáng"
+      },
+      {
+        "level": 3,
+        "fact": "Hòn đá ấy bay nhanh tới hàng chục ki-lô-mét mỗi giây, cọ vào không khí sinh nhiệt nên phát sáng thành vệt"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_nha_du_hanh_vu_tru_019",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Bộ đồ du hành vũ trụ",
+    "name_en": "Space Suit",
+    "image": "assets/tier2/bits/science/space/sci_spa_nha_du_hanh_vu_tru_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bộ đồ du hành vũ trụ là bộ áo liền quần trắng có mũ kín, tấm kính tối và chiếc ba lô to đeo sau lưng"
+      },
+      {
+        "level": 2,
+        "fact": "Bộ áo ấy giữ không khí để thở và giữ thân nhiệt, nhờ vậy người mặc đi được ra ngoài khoảng không"
+      },
+      {
+        "level": 3,
+        "fact": "Ở trên trạm không gian, nhà du hành phải tập thể dục mỗi ngày để cơ bắp không yếu đi vì không có sức nặng"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_spa_kinh_thien_van_020",
+    "realm": "science",
+    "category": "space",
+    "name_vi": "Kính thiên văn",
+    "name_en": "Telescope",
+    "image": "assets/tier2/bits/science/space/sci_spa_kinh_thien_van_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kính thiên văn là ống dài màu xanh đậm đặt trên chân ba càng, một đầu hướng lên bầu trời"
+      },
+      {
+        "level": 2,
+        "fact": "Kính thiên văn gom ánh sáng từ vật ở xa, nhờ vậy bé nhìn được Mặt Trăng có hố và các ngôi sao mờ"
+      },
+      {
+        "level": 3,
+        "fact": "Kính thiên văn lớn đặt trên núi cao hoặc bay trong vũ trụ để tránh mây và ánh đèn thành phố"
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

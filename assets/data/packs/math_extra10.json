@@ -1,0 +1,242 @@
+[
+  {
+    "id": "mat_num_oval_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình bầu dục",
+    "name_en": "Oval",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_oval_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình bầu dục giống hình tròn nhưng dài ra hai bên và không có góc nào."
+      },
+      {
+        "level": 2,
+        "fact": "Quả trứng và sân vận động nhìn từ trên xuống đều gần giống hình bầu dục."
+      },
+      {
+        "level": 3,
+        "fact": "Hình bầu dục có hai trục đối xứng là trục dài và trục ngắn cắt nhau tại tâm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_star_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình ngôi sao",
+    "name_en": "Star",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_star_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình ngôi sao năm cánh có năm đỉnh nhọn chĩa ra ngoài."
+      },
+      {
+        "level": 2,
+        "fact": "Ngôi sao trên lá cờ và huy hiệu thường có năm cánh để bé dễ nhận ra."
+      },
+      {
+        "level": 3,
+        "fact": "Ngôi sao năm cánh có năm góc nhọn, mỗi góc nhọn khoảng 36 độ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_heart_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình trái tim",
+    "name_en": "Heart",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_heart_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình trái tim có hai vòng tròn nhỏ ở trên và nhọn dần xuống dưới."
+      },
+      {
+        "level": 2,
+        "fact": "Hình trái tim là biểu tượng của tình yêu và thường xuất hiện trên thiệp chúc mừng."
+      },
+      {
+        "level": 3,
+        "fact": "Trái tim thật của người có bốn ngăn và đập khoảng một trăm nghìn lần mỗi ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_hexagon_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình lục giác",
+    "name_en": "Hexagon",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_hexagon_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình lục giác có sáu cạnh bằng nhau và sáu góc."
+      },
+      {
+        "level": 2,
+        "fact": "Tổ ong có các ô hình lục giác giúp ong tiết kiệm sáp mà vẫn chắc chắn."
+      },
+      {
+        "level": 3,
+        "fact": "Hình lục giác đều có tổng các góc trong bằng 720 độ và mỗi góc bằng 120 độ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_pentagon_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình ngũ giác",
+    "name_en": "Pentagon",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_pentagon_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình ngũ giác có năm cạnh và năm góc."
+      },
+      {
+        "level": 2,
+        "fact": "Quả bóng đá và nhà hình ngũ giác đều gợi nhớ tới hình ngũ giác đều."
+      },
+      {
+        "level": 3,
+        "fact": "Hình ngũ giác đều có mỗi góc trong bằng 108 độ và năm cạnh dài bằng nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_trapezoid_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình thang",
+    "name_en": "Trapezoid",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_trapezoid_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình thang có hai cạnh đối diện song song với nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt bàn và mái nhà hình thang giúp bé nhận ra hình này trong đời sống."
+      },
+      {
+        "level": 3,
+        "fact": "Hình thang cân có hai cạnh bên bằng nhau và hai góc kề đáy bằng nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_semicircle_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Hình bán nguyệt",
+    "name_en": "Semicircle",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_semicircle_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hình bán nguyệt là một nửa của hình tròn, có một cạnh thẳng và một đường cong."
+      },
+      {
+        "level": 2,
+        "fact": "Mặt trăng khuyết và chiếc quạt gấp đều có dạng gần giống hình bán nguyệt."
+      },
+      {
+        "level": 3,
+        "fact": "Chu vi hình bán nguyệt bằng nửa chu vi hình tròn cộng với đường kính."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_pyramid_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Khối chóp",
+    "name_en": "Pyramid",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_pyramid_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khối chóp có một mặt đáy là hình vuông và các mặt bên là hình tam giác gặp nhau ở đỉnh."
+      },
+      {
+        "level": 2,
+        "fact": "Kim tự tháp ở Ai Cập là khối chóp khổng lồ được xây cách đây hàng nghìn năm."
+      },
+      {
+        "level": 3,
+        "fact": "Khối chóp vuông có năm mặt, tám cạnh và năm đỉnh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_cuboid_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Khối hộp chữ nhật",
+    "name_en": "Cuboid",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_cuboid_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khối hộp chữ nhật có sáu mặt đều là hình chữ nhật."
+      },
+      {
+        "level": 2,
+        "fact": "Hộp giày, viên gạch và hộp sữa đều có dạng khối hộp chữ nhật."
+      },
+      {
+        "level": 3,
+        "fact": "Khối hộp chữ nhật có mười hai cạnh và tám đỉnh, các mặt đối diện bằng nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "mat_num_torus_001",
+    "realm": "mathematics",
+    "category": "numbers_shapes",
+    "name_vi": "Khối vành khuyên",
+    "name_en": "Torus",
+    "image": "assets/tier2/bits/mathematics/numbers_shapes/mat_num_torus_001.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khối vành khuyên giống chiếc bánh vòng, có một lỗ tròn ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc phao bơi và chiếc bánh vòng đều có dạng vành khuyên."
+      },
+      {
+        "level": 3,
+        "fact": "Khối vành khuyên không có mặt phẳng nào và bề mặt của nó cong hoàn toàn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

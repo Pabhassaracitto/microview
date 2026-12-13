@@ -1,0 +1,242 @@
+[
+  {
+    "id": "lit_tal_thang_cuoi_011",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Chú Cuội ngồi gốc cây đa",
+    "name_en": "Cuội on the Banyan Branch",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_thang_cuoi_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú Cuội mặc áo nâu ngồi trên cành cây đa lớn, tay ôm chiếc giỏ đan, bên cạnh có chú thỏ trắng và vầng trăng vàng."
+      },
+      {
+        "level": 2,
+        "fact": "Truyện kể Cuội có cây thuốc quý cứu được người, nhưng cây bật lên trời và Cuội bám theo, từ đó ở lại cung trăng."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi lần trăng rằm, người xưa nhìn những vết lốm đốm trên mặt trăng rồi tưởng tượng ra chú Cuội ngồi dưới gốc đa — một cách giải thích bầu trời rất thơ của ông bà ta."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_cay_neu_012",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Cây nêu ngày Tết",
+    "name_en": "The New Year Bamboo Pole",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_cay_neu_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây nêu là một cây tre cao, trên ngọn treo lá xanh, một lá cờ đỏ và chiếc lồng đèn nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Ngày Tết, nhiều gia đình dựng cây nêu trước sân nhà; theo truyện cổ, cây nêu giúp xua đuổi ma quỷ quấy phá."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện kể nhờ Đức Phật chỉ cách dựng cây nêu và rắc vôi trắng trước cửa, lũ quỷ sợ cờ đỏ và tiếng pháo nên phải tránh xa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_banh_day_013",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Bánh dày chàng Lang Liêu",
+    "name_en": "The Round Rice Cake Bánh Dày",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_banh_day_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiếc bánh dày tròn, trắng mịn đặt trên lá chuối xanh, bên cạnh là bánh chưng vuông buộc lạt và vài hạt gạo rơi."
+      },
+      {
+        "level": 2,
+        "fact": "Bánh dày tượng trưng cho bầu trời tròn, còn bánh chưng vuông tượng trưng cho mặt đất."
+      },
+      {
+        "level": 3,
+        "fact": "Chàng Lang Liêu nghèo nhất nhưng dùng chính gạo mình trồng để làm bánh dâng vua cha; bánh dày và bánh chưng từ đó trở thành món Tết quen thuộc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_chua_mot_cot_014",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Chùa Một Cột Hà Nội",
+    "name_en": "The One Pillar Pagoda",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_chua_mot_cot_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngôi chùa gỗ đỏ nhỏ có mái cong đứng trên một cột đá, phía dưới là hồ sen vuông với hoa sen hồng."
+      },
+      {
+        "level": 2,
+        "fact": "Chùa nằm ở Hà Nội, tên chữ là Diên Hựu, được dựng từ thời vua Lý Thái Tông."
+      },
+      {
+        "level": 3,
+        "fact": "Tương truyền vua nằm mơ thấy Phật Quan Âm ngồi trên đài sen, nên cho dựng chùa thành hình bông sen — kiến trúc “một cột” rất riêng của Việt Nam."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_hoa_dao_015",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Hoa đào ngày Tết",
+    "name_en": "Peach Blossoms at New Year",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_hoa_dao_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cành đào nâu mang nhiều hoa năm cánh màu hồng, vài nụ đỏ đậm và những chiếc lá xanh nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Hoa đào nở vào mùa xuân, được nhiều gia đình miền Bắc chưng trong nhà ngày Tết."
+      },
+      {
+        "level": 3,
+        "fact": "Người xưa tin sắc đào thắm mang may mắn cho năm mới và xua điều không tốt; hồng đào vì thế cũng là màu của mùa xuân."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_chich_choe_016",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Chim chích choè",
+    "name_en": "The Magpie-Robin",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_chich_choe_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú chim nhỏ có lưng đen óng, bụng trắng, chiếc đuôi dài dựng lên, đang đậu trên cành nâu."
+      },
+      {
+        "level": 2,
+        "fact": "Chích choè sống gần nhà, thích nhảy nhót trên cành và hót vang mỗi sáng."
+      },
+      {
+        "level": 3,
+        "fact": "Trong truyện cổ, chích choè là người bạn nhỏ của người nông dân; chim ăn sâu bọ ngoài vườn nên dân làng quý và chừa cho chim chỗ đậu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_con_tom_017",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con tôm",
+    "name_en": "The Legend of the Prawn",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_con_tom_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Con tôm màu cam đỏ cong mình, có mắt đen trên cuống, hai sợi râu dài và chiếc đuôi xoè hình quạt."
+      },
+      {
+        "level": 2,
+        "fact": "Tôm phải lột vỏ nhiều lần để lớn lên; vỏ mới lúc đầu còn mềm nên tôm phải nấp kỹ."
+      },
+      {
+        "level": 3,
+        "fact": "Truyện “Sự tích con tôm” kể chú tôm mượn được bộ áo đẹp rồi vì tham mà phải cong lưng, bơi giật lùi — lời nhắc nhẹ nhàng về giữ lời hứa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_con_voi_018",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con voi",
+    "name_en": "The Legend of the Elephant",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_con_voi_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Con voi da xám có đôi tai to, hai chiếc ngà dài, chiếc vòi cong lên và tấm khăn đỏ thêu vàng trên lưng."
+      },
+      {
+        "level": 2,
+        "fact": "Trong truyện cổ, voi giúp dân làng kéo gỗ, dựng nhà và chở những vật nặng."
+      },
+      {
+        "level": 3,
+        "fact": "Voi rất thông minh, nhớ đường và sống theo đàn; voi châu Á có tai nhỏ hơn voi châu Phi và thường được nuôi để kéo gỗ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_qua_oi_019",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Quả ổi trong vườn",
+    "name_en": "The Guava in the Garden",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_qua_oi_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả ổi tròn, vỏ xanh hơi sần, bổ đôi thấy ruột trắng với nhiều hạt nhỏ li ti."
+      },
+      {
+        "level": 2,
+        "fact": "Ổi chín có mùi thơm, ăn giòn và chứa nhiều vitamin C."
+      },
+      {
+        "level": 3,
+        "fact": "Dân gian có truyện kể về quả ổi trong vườn nhà, nhắc bé nhớ ơn người đã trồng cây để mình có quả ngọt hái mỗi ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_hoa_mai_020",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Hoa mai vàng ngày Tết",
+    "name_en": "Golden Apricot Blossoms",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_hoa_mai_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cành mai nâu mang nhiều hoa năm cánh màu vàng rực, chen vài nụ xanh non."
+      },
+      {
+        "level": 2,
+        "fact": "Hoa mai nở đúng dịp Tết ở miền Nam; nhà nhà chưng cành mai để cầu may mắn."
+      },
+      {
+        "level": 3,
+        "fact": "Cành mai càng nhiều hoa càng được xem là điềm lành cho năm mới, nên người trồng chăm mai từ cuối năm để hoa bung đúng ngày Tết."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

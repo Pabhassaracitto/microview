@@ -1,0 +1,152 @@
+[
+  {
+    "id": "lan_alp_q_011",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Q",
+    "name_en": "Letter Q",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_q_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Q: Quả bóng — quả bóng nhiều màu tròn xinh bắt đầu bằng chữ Q." },
+      { "level": 2, "fact": "Quả bóng tròn xoe, ném xuống đất là nảy lên thật cao." },
+      { "level": 3, "fact": "Chữ Q trong tiếng Việt luôn đi cùng chữ U thành 'qu' như trong từ Quả bóng." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_r_012",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ R",
+    "name_en": "Letter R",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_r_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "R: Rau — bó rau xanh tươi bắt đầu bằng chữ R." },
+      { "level": 2, "fact": "Rau có nhiều loại ngon như rau muống, cải xanh và cà rốt." },
+      { "level": 3, "fact": "Trong rau có nhiều vitamin quý giúp bé lớn nhanh và khỏe mạnh." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_s_013",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ S",
+    "name_en": "Letter S",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_s_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "S: Sữa — ly sữa trắng thơm bắt đầu bằng chữ S." },
+      { "level": 2, "fact": "Sữa thường lấy từ bò, có vị béo ngọt dịu và màu trắng đục." },
+      { "level": 3, "fact": "Sữa giàu canxi giúp xương và răng của bé chắc khỏe." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_t_014",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ T",
+    "name_en": "Letter T",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_t_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "T: Truyện — cuốn truyện cổ tích bắt đầu bằng chữ T." },
+      { "level": 2, "fact": "Mở cuốn truyện ra là gặp hình lâu đài và những điều kỳ diệu." },
+      { "level": 3, "fact": "Truyện cổ tích thường mở đầu bằng câu 'Ngày xửa ngày xưa' thật hấp dẫn." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_u_015",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ U",
+    "name_en": "Letter U",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_u_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "U: Ú òa — trò ú òa ngộ nghĩnh bắt đầu bằng chữ U." },
+      { "level": 2, "fact": "Bé lấy hai tay che mặt rồi mở ra và cười thật to 'ú òa!'." },
+      { "level": 3, "fact": "Trẻ nhỏ thích ú òa vì tưởng khuôn mặt biến mất rồi lại hiện ra thật bất ngờ." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_uhorn_016",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Ư",
+    "name_en": "Letter U with Horn",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_uhorn_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Ư: Ủng — đôi ủng đi mưa vàng óng bắt đầu bằng chữ Ư." },
+      { "level": 2, "fact": "Ủng cao su cao quá mắt cá chân giúp chân bé khô ráo khi trời mưa to." },
+      { "level": 3, "fact": "Chữ Ư đội chiếc sừng nhỏ trên đầu nên khác hẳn chữ U tròn trơn." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_v_017",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ V",
+    "name_en": "Letter V",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_v_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "V: Vịt — chú vịt con vàng ươm bắt đầu bằng chữ V." },
+      { "level": 2, "fact": "Vịt có chiếc mỏ và chân màu cam, bơi dưới nước bằng đôi chân có màng." },
+      { "level": 3, "fact": "Lông vịt được phủ một lớp mỡ mỏng nên nước rơi xuống là lăn đi mất." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_x_018",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ X",
+    "name_en": "Letter X",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_x_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "X: Xương rồng — cây xương rồng mũm mĩm bắt đầu bằng chữ X." },
+      { "level": 2, "fact": "Xương rồng giữ nước trong thân mọng để sống giữa nắng nóng khô cằn." },
+      { "level": 3, "fact": "Gai xương rồng thật ra là lá đã biến đổi để cây không bị mất nước." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_y_019",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ Y",
+    "name_en": "Letter Y",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_y_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "Y: Yoga — bài tập yoga nhẹ nhàng bắt đầu bằng chữ Y." },
+      { "level": 2, "fact": "Trong tư thế cây, bé đứng vững một chân và giơ hai tay lên như cành cây." },
+      { "level": 3, "fact": "Tập yoga giúp bé dẻo dai, giữ thăng bằng tốt và thở sâu hơn." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lan_alp_w_020",
+    "realm": "language",
+    "category": "vietnamese_alphabet",
+    "name_vi": "Chữ W",
+    "name_en": "Letter W",
+    "image": "assets/tier2/bits/language/vietnamese_alphabet/lan_alp_w_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      { "level": 1, "fact": "W: Waffle — chiếc bánh waffle vàng giòn bắt đầu bằng chữ W." },
+      { "level": 2, "fact": "Bánh waffle có nhiều ô vuông lõm, thường ăn kèm mật ong và trái cây." },
+      { "level": 3, "fact": "W là chữ mượn trong bảng chữ cái, chỉ gặp trong từ ngoại như waffle." }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

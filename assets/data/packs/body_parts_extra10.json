@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ana_body_elbow_011",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Khuỷu tay",
+    "name_en": "Elbow",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_elbow_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khuỷu tay là chỗ nhô ra phía sau khi bé gập tay."
+      },
+      {
+        "level": 2,
+        "fact": "Nhờ khuỷu tay gập được như bản lề cửa, bé có thể đưa thìa lên miệng."
+      },
+      {
+        "level": 3,
+        "fact": "Ở khuỷu tay, một xương cánh tay gặp hai xương cẳng tay là xương quay và xương trụ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_shoulder_012",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Bờ vai",
+    "name_en": "Shoulder",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_shoulder_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bờ vai cong từ bên cổ xuống đầu cánh tay."
+      },
+      {
+        "level": 2,
+        "fact": "Bé có thể xoay cánh tay thành một vòng tròn lớn quanh vai."
+      },
+      {
+        "level": 3,
+        "fact": "Đầu trên của xương cánh tay tròn như quả bóng, nằm trong một hõm nông trên xương bả vai."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_lip_013",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Đôi môi",
+    "name_en": "Lips",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_lip_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Đôi môi có hai phần, môi trên uốn lượn ở giữa và môi dưới cong tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé nói tiếng “mẹ”, hai môi chạm nhau để tạo âm “m”."
+      },
+      {
+        "level": 3,
+        "fact": "Một vòng cơ quanh miệng co lại giúp bé chúm môi khi thổi bong bóng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_chin_014",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Cằm người",
+    "name_en": "Chin",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_chin_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cằm là phần nhô ra ngay dưới môi dưới."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé há miệng, cằm cũng hạ xuống theo."
+      },
+      {
+        "level": 3,
+        "fact": "Xương hàm dưới tạo nên phần nhô của cằm và cử động nhờ hai khớp ở ngay trước hai tai."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_cheek_015",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Má người",
+    "name_en": "Cheek",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_cheek_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Má là vùng tròn mềm ở hai bên mặt, nằm giữa mũi và tai."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé ngậm miệng và thổi không khí vào hai má, hai má phồng lên."
+      },
+      {
+        "level": 3,
+        "fact": "Khi bé nhai, cơ ở má đẩy thức ăn trở lại giữa hai hàm răng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_eyebrow_016",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Lông mày",
+    "name_en": "Eyebrow",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_eyebrow_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lông mày là dải lông cong phía trên mắt, thon dần về phía đuôi."
+      },
+      {
+        "level": 2,
+        "fact": "Khi ngạc nhiên, bé có thể nhướng cả hai bên lông mày lên cao."
+      },
+      {
+        "level": 3,
+        "fact": "Các sợi lông mọc xiên giúp hướng những giọt mồ hôi từ trán sang hai bên, tránh chảy vào mắt."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_eyelash_017",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Lông mi",
+    "name_en": "Eyelashes",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_eyelash_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Lông mi là hàng lông ngắn mọc dọc theo bờ mí mắt."
+      },
+      {
+        "level": 2,
+        "fact": "Mí mắt trên thường có nhiều lông mi hơn mí mắt dưới."
+      },
+      {
+        "level": 3,
+        "fact": "Khi có vật chạm vào lông mi, các dây thần kinh báo tin để mí mắt khép lại thật nhanh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_heel_018",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Gót chân",
+    "name_en": "Heel",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_heel_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gót chân là phần tròn ở phía sau cùng của bàn chân."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé đi bộ, gót chân thường chạm đất trước các ngón chân."
+      },
+      {
+        "level": 3,
+        "fact": "Dưới xương gót có một lớp mỡ dày như tấm đệm, giúp giảm lực va chạm khi chân chạm đất."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_ankle_019",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Cổ chân",
+    "name_en": "Ankle",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_ankle_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cổ chân là chỗ nối cẳng chân với bàn chân, có mắt cá nhô lên ở bên cạnh."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé nhón chân, khớp cổ chân cử động để gót chân nhấc khỏi mặt đất."
+      },
+      {
+        "level": 3,
+        "fact": "Hai mắt cá ở hai bên cổ chân là đầu dưới của hai xương cẳng chân, gọi là xương chày và xương mác."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_belly_020",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Vùng bụng",
+    "name_en": "Abdomen",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_belly_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bụng nằm dưới ngực, có chiếc rốn nhỏ ở giữa."
+      },
+      {
+        "level": 2,
+        "fact": "Khi bé nằm yên và hít vào, bụng thường nhô lên một chút."
+      },
+      {
+        "level": 3,
+        "fact": "Khi hít vào, cơ hoành nằm dưới phổi hạ xuống, đẩy các cơ quan trong bụng xuống và làm thành bụng nhô ra."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

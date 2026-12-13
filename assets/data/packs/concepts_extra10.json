@@ -1,0 +1,242 @@
+[
+  {
+    "id": "sci_con_force_011",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Lực đẩy làm xe đồ chơi chạy",
+    "name_en": "Pushing Force Moving a Toy Car",
+    "image": "assets/tier2/bits/science/concepts/sci_con_force_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn tay đang đẩy chiếc xe đồ chơi màu đỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Lực là cái đẩy hoặc kéo làm cho vật chuyển động hoặc dừng lại."
+      },
+      {
+        "level": 3,
+        "fact": "Khi được đẩy mạnh hơn, chiếc xe có thể tăng tốc nhanh hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_energy_012",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Năng lượng từ pin mặt trời",
+    "name_en": "Energy from a Solar Panel",
+    "image": "assets/tier2/bits/science/concepts/sci_con_energy_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tấm pin màu xanh đậm nằm dưới ánh mặt trời."
+      },
+      {
+        "level": 2,
+        "fact": "Pin mặt trời biến ánh sáng mặt trời thành điện để chạy đèn và quạt."
+      },
+      {
+        "level": 3,
+        "fact": "Khi hoạt động, pin mặt trời tạo ra điện mà không thải khói vào không khí."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_hot_cold_013",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Ly nước nóng và ly nước lạnh",
+    "name_en": "Hot Cup and Cold Cup of Water",
+    "image": "assets/tier2/bits/science/concepts/sci_con_hot_cold_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiếc ly đỏ bốc hơi còn chiếc ly xanh đựng những viên đá."
+      },
+      {
+        "level": 2,
+        "fact": "Nước nóng có thể gây bỏng, vì vậy bé cần nhờ người lớn giúp đỡ."
+      },
+      {
+        "level": 3,
+        "fact": "Để trong phòng, nước nóng nguội dần về gần nhiệt độ trong phòng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_friction_014",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Hai bàn tay cọ xát vào nhau",
+    "name_en": "Two Hands Rubbing Together",
+    "image": "assets/tier2/bits/science/concepts/sci_con_friction_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai bàn tay đang áp vào nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Ma sát là lực cản khi hai bề mặt cọ xát vào nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Cọ xát càng nhanh thì bàn tay càng ấm lên vì ma sát tạo ra nhiệt."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_speed_015",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Xe chạy nhanh và rùa đi chậm",
+    "name_en": "Fast Car and Slow Turtle",
+    "image": "assets/tier2/bits/science/concepts/sci_con_speed_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiếc xe đua màu đỏ ở cạnh chú rùa màu xanh."
+      },
+      {
+        "level": 2,
+        "fact": "Tốc độ cho biết một vật di chuyển nhanh hay chậm trong một khoảng thời gian."
+      },
+      {
+        "level": 3,
+        "fact": "Trong cùng một khoảng thời gian, vật đi nhanh hơn sẽ đi được xa hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_balance_016",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Chiếc bập bênh giữ thăng bằng",
+    "name_en": "A Seesaw Keeping Balance",
+    "image": "assets/tier2/bits/science/concepts/sci_con_balance_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai bạn nhỏ ngồi ở hai đầu chiếc bập bênh nằm ngang."
+      },
+      {
+        "level": 2,
+        "fact": "Bập bênh cân bằng khi tác dụng làm nghiêng ở hai bên bằng nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Vị trí ngồi gần hay xa điểm tựa cũng ảnh hưởng đến độ nghiêng của bập bênh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_big_small_017",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Quả bóng to và quả bóng nhỏ",
+    "name_en": "Big Ball and Small Ball",
+    "image": "assets/tier2/bits/science/concepts/sci_con_big_small_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một quả bóng lớn màu xanh và một quả bóng nhỏ màu đỏ đặt cạnh nhau."
+      },
+      {
+        "level": 2,
+        "fact": "To và nhỏ là hai từ chỉ kích thước khác nhau của vật."
+      },
+      {
+        "level": 3,
+        "fact": "Nếu cùng loại và được bơm như nhau, quả bóng lớn chứa nhiều không khí hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_more_less_018",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Nhiều quả táo và ít quả táo",
+    "name_en": "Many Apples and Few Apples",
+    "image": "assets/tier2/bits/science/concepts/sci_con_more_less_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một đống nhiều quả táo đỏ và một quả táo duy nhất đặt riêng."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiều và ít là hai từ chỉ số lượng khác nhau của vật."
+      },
+      {
+        "level": 3,
+        "fact": "Đếm số quả táo giúp bé biết bên nào có nhiều hơn và bên nào có ít hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_push_pull_019",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Bé kéo xe đồ chơi bằng dây",
+    "name_en": "Pulling a Toy Wagon by a Rope",
+    "image": "assets/tier2/bits/science/concepts/sci_con_push_pull_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bé kéo chiếc xe đồ chơi bằng sợi dây thừng màu đỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Kéo là tác dụng lực hướng về phía người kéo."
+      },
+      {
+        "level": 3,
+        "fact": "Khi bé đi tới, sợi dây kéo chiếc xe đi theo bé."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "sci_con_light_reflection_020",
+    "realm": "science",
+    "category": "concepts",
+    "name_vi": "Gương phản chiếu ánh sáng mặt trời",
+    "name_en": "Mirror Reflecting Sunlight",
+    "image": "assets/tier2/bits/science/concepts/sci_con_light_reflection_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiếc gương tròn phản chiếu ánh sáng mặt trời lấp lánh."
+      },
+      {
+        "level": 2,
+        "fact": "Gương phản chiếu ánh sáng nên bé nhìn thấy hình của mình trong gương."
+      },
+      {
+        "level": 3,
+        "fact": "Ánh sáng mặt trời chiếu vào gương sẽ bật trở lại theo hướng khác."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]
