@@ -1,0 +1,242 @@
+[
+  {
+    "id": "cul_fol_lantern_parade_011",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Rước đèn trung thu",
+    "name_en": "Mid-Autumn Lantern Parade",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_lantern_parade_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các bạn nhỏ cầm đèn lồng hình ngôi sao đi cùng nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Đèn ông sao thường được làm từ tre và giấy màu."
+      },
+      {
+        "level": 3,
+        "fact": "Rước đèn là hoạt động quen thuộc trong dịp Tết Trung thu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_bamboo_dance_012",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi nhảy sạp",
+    "name_en": "Bamboo Pole Dance",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_bamboo_dance_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một bạn nhảy qua những cây sạp tre đặt song song."
+      },
+      {
+        "level": 2,
+        "fact": "Những người ngồi hai bên gõ các cây sạp theo nhịp."
+      },
+      {
+        "level": 3,
+        "fact": "Người nhảy cần quan sát và bước đúng nhịp để tránh chạm vào sạp."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_bamboo_swing_013",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi đánh đu",
+    "name_en": "Bamboo Swing",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_bamboo_swing_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bạn nhỏ ngồi trên chiếc đu tre có khung cao."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi đung đưa qua lại trên chiếc đu."
+      },
+      {
+        "level": 3,
+        "fact": "Tại một số lễ hội mùa xuân, đánh đu là hoạt động vui chơi dân gian."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_ring_toss_014",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi ném vòng",
+    "name_en": "Ring Toss",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_ring_toss_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bạn nhỏ ném chiếc vòng về phía một chiếc cọc."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi cố gắng ném để vòng lọt vào cọc."
+      },
+      {
+        "level": 3,
+        "fact": "Khoảng cách ném có thể thay đổi để phù hợp với người chơi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_sawing_song_015",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi kéo cưa lừa xẻ",
+    "name_en": "Sawing Song Game",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_sawing_song_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai bạn ngồi đối diện, nắm tay và kéo qua kéo lại."
+      },
+      {
+        "level": 2,
+        "fact": "Các bạn thường đọc bài đồng dao kéo cưa lừa xẻ khi chơi."
+      },
+      {
+        "level": 3,
+        "fact": "Nhịp kéo tay phối hợp với lời đồng dao giúp hai bạn chơi cùng nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_hopscotch_016",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi nhảy lò cò",
+    "name_en": "Hopscotch",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_hopscotch_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các bạn nhảy qua những ô được vẽ trên mặt đất."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi có thể nhảy bằng một chân trong từng ô."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi nơi có thể vẽ ô và quy định lượt nhảy khác nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_marbles_017",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi bắn bi",
+    "name_en": "Marbles",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_marbles_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các bạn ngồi gần mặt đất và chơi những viên bi tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi dùng ngón tay búng viên bi về phía mục tiêu."
+      },
+      {
+        "level": 3,
+        "fact": "Bi ve thường được làm bằng thủy tinh và có nhiều màu sắc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_spinning_top_018",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi đánh con quay",
+    "name_en": "Spinning Top Game",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_spinning_top_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bạn nhỏ dùng dây để làm con quay xoay trên mặt đất."
+      },
+      {
+        "level": 2,
+        "fact": "Dây được quấn quanh con quay trước khi người chơi thả quay."
+      },
+      {
+        "level": 3,
+        "fact": "Khi quay, con quay giữ thăng bằng trên đầu nhọn trong một lúc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_sack_race_019",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi nhảy bao bố",
+    "name_en": "Sack Race",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_sack_race_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai bạn đứng trong bao và nhảy về phía trước."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi giữ miệng bao để bao không tuột xuống."
+      },
+      {
+        "level": 3,
+        "fact": "Trò chơi cần sự khéo léo giữ thăng bằng khi di chuyển."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_lime_spoon_race_020",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi chạy giữ chanh trên thìa",
+    "name_en": "Lime and Spoon Race",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_lime_spoon_race_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các bạn cầm thìa có quả chanh nhỏ và đi về phía trước."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi cố giữ quả chanh không rơi khỏi thìa."
+      },
+      {
+        "level": 3,
+        "fact": "Tùy luật chơi, các đội có thể lần lượt chuyển lượt cho đồng đội."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]
