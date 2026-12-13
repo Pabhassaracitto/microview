@@ -1,5 +1,6 @@
 import 'package:battery_plus/battery_plus.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:microview/domain/battery_platform.dart';
 
 /// AC-47 (PRD v4 — bảng lỗi "Low battery <10%"): ngưỡng pin yếu, câu toast và
 /// thời lượng toast. Chỉ NHẮC — session học KHÔNG bị chặn (mức Warning).
@@ -14,8 +15,13 @@ abstract class BatteryLevelSource {
   Future<int?> currentLevelPercent();
 }
 
-/// Bản thật dùng `battery_plus` (Android/iOS/web/desktop).
+/// Bản thật dùng `battery_plus` trên thiết bị có pin (Android/iOS, web).
+///
 /// Mọi lỗi đều nuốt về `null` — đọc pin không bao giờ được làm hỏng session.
+/// Desktop/CI (`isBatteryCapableDevice == false`) ⇒ trả `null` NGAY: không gọi
+/// plugin, không tạo timer (bài học từ CI: `battery_plus` treo vô hạn trên host
+/// Linux không có pin ⇒ timer timeout còn treo ⇒ test báo "Timer is still
+/// pending").
 class BatteryPlusLevelSource implements BatteryLevelSource {
   BatteryPlusLevelSource({Battery? battery}) : _battery = battery ?? Battery();
 
@@ -23,6 +29,7 @@ class BatteryPlusLevelSource implements BatteryLevelSource {
 
   @override
   Future<int?> currentLevelPercent() async {
+    if (!isBatteryCapableDevice) return null;
     try {
       return await _battery.batteryLevel.timeout(const Duration(seconds: 2));
     } catch (_) {

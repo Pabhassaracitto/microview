@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:microview/domain/battery_platform.dart';
 import 'package:microview/domain/low_battery_service.dart';
 import 'package:microview/presentation/screens/session/session_screen.dart';
 
@@ -72,6 +73,15 @@ void main() {
         await LowBatteryNotice().shouldNotify(_FakeBatterySource(85)),
         isFalse,
       );
+    });
+
+    test('host không có pin (desktop/CI) ⇒ nguồn thật trả null, không chạm plugin',
+        () async {
+      // CI chạy `flutter test` trên Linux: đọc pin phải "không biết" NGAY, không
+      // tạo future/timer treo (bài học từ CI đỏ của PR #173 —
+      // "A Timer is still pending even after the widget tree was disposed").
+      if (isBatteryCapableDevice) return; // máy thật có pin: bỏ qua ca này
+      expect(await BatteryPlusLevelSource().currentLevelPercent(), isNull);
     });
 
     test('không đọc được pin (null / lỗi) ⇒ không nhắc, không crash', () async {
