@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_din_styracosaurus_011",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long sừng gai Styracosaurus",
+    "name_en": "Styracosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_styracosaurus_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Styracosaurus có chiếc sừng dài trên mũi, vài sừng ngắn phía trên mắt và tấm diềm xương viền nhiều gai sau đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Mỏ cong cùng các hàng răng giúp nó cắt và nghiền thực vật; Styracosaurus là khủng long ăn cỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Hóa thạch Styracosaurus được tìm thấy ở Alberta, Canada; loài này sống vào cuối kỷ Phấn Trắng, khoảng 75 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_iguanodon_012",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long ngón cái Iguanodon",
+    "name_en": "Iguanodon",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_iguanodon_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Iguanodon có mõm dạng mỏ, thân chắc khỏe, đuôi dài và một chiếc gai hình nón ở mỗi ngón cái."
+      },
+      {
+        "level": 2,
+        "fact": "Nó có thể đi bằng hai chân hoặc bốn chân; chiếc gai ngón cái có lẽ giúp tự vệ."
+      },
+      {
+        "level": 3,
+        "fact": "Iguanodon là một trong những loài khủng long được đặt tên sớm nhất; nhà tự nhiên học Gideon Mantell mô tả nó năm 1825."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_gallimimus_013",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long chân đà điểu Gallimimus",
+    "name_en": "Gallimimus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_gallimimus_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gallimimus có đầu nhỏ với mỏ không răng, cổ dài, đôi chân dài và chiếc đuôi thon để giữ thăng bằng."
+      },
+      {
+        "level": 2,
+        "fact": "Gallimimus thuộc nhóm khủng long chân đà điểu; các thành viên nhóm này có cơ thể nhẹ và đôi chân thích nghi với việc chạy."
+      },
+      {
+        "level": 3,
+        "fact": "Hóa thạch Gallimimus được tìm thấy ở sa mạc Gobi, Mông Cổ; nó sống vào cuối kỷ Phấn Trắng, khoảng 70 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_protoceratops_014",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long mỏ vẹt Protoceratops",
+    "name_en": "Protoceratops",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_protoceratops_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Protoceratops có thân thấp đi bằng bốn chân, mỏ cong như mỏ vẹt và một tấm diềm xương ngắn sau đầu; nó không có sừng mũi lớn."
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc mỏ khỏe giúp nó cắt thực vật; Protoceratops nhỏ hơn nhiều loài họ hàng có sừng lớn như Triceratops."
+      },
+      {
+        "level": 3,
+        "fact": "Nhiều hóa thạch Protoceratops được tìm thấy trong đá sa mạc Gobi ở Mông Cổ, nơi từng là môi trường sống vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_dilophosaurus_015",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long mào đôi Dilophosaurus",
+    "name_en": "Dilophosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_dilophosaurus_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Dilophosaurus có hai mào xương mảnh chạy song song trên đỉnh đầu, hai chân khỏe và chiếc đuôi dài."
+      },
+      {
+        "level": 2,
+        "fact": "Các mào trên đầu khá mỏng; nhiều nhà khoa học cho rằng chúng giúp nhận diện hoặc phô bày hơn là dùng để húc."
+      },
+      {
+        "level": 3,
+        "fact": "Hóa thạch Dilophosaurus nổi tiếng được tìm thấy ở Arizona, Hoa Kỳ; loài này sống vào đầu kỷ Jura, khoảng 193 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_therizinosaurus_016",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long móng vuốt dài Therizinosaurus",
+    "name_en": "Therizinosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_therizinosaurus_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Therizinosaurus có cổ dài, bụng lớn và hai cánh tay dài kết thúc bằng những móng cong rất lớn."
+      },
+      {
+        "level": 2,
+        "fact": "Những móng dài là dấu hiệu nổi bật của nó; chiếc mỏ và bộ răng cho thấy Therizinosaurus ăn thực vật."
+      },
+      {
+        "level": 3,
+        "fact": "Therizinosaurus sống ở Mông Cổ vào cuối kỷ Phấn Trắng, khoảng 70 triệu năm trước; nhóm therizinosaur gồm các theropod có chế độ ăn thiên về thực vật."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_oviraptor_017",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long mào cao Oviraptor",
+    "name_en": "Oviraptor",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_oviraptor_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Oviraptor có chiếc mào cao, mỏ không răng, hai tay phủ lông vũ và chiếc đuôi dài."
+      },
+      {
+        "level": 2,
+        "fact": "Tên Oviraptor nghĩa là 'kẻ trộm trứng' vì hóa thạch được tìm thấy gần một ổ trứng; về sau, tư thế hóa thạch gợi ý nó có thể đang ấp trứng."
+      },
+      {
+        "level": 3,
+        "fact": "Oviraptor sống ở Mông Cổ vào cuối kỷ Phấn Trắng; hóa thạch họ hàng gần cho thấy nhiều loài trong nhóm này có lông vũ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_carnotaurus_018",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long sừng bò Carnotaurus",
+    "name_en": "Carnotaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_carnotaurus_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Carnotaurus có hai chiếc sừng ngắn phía trên mắt, mõm sâu, thân chạy bằng hai chân và hai tay trước rất nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Tên Carnotaurus có nghĩa là 'bò ăn thịt'; cặp sừng trên đầu là đặc điểm nổi bật hiếm thấy ở một thú săn mồi lớn."
+      },
+      {
+        "level": 3,
+        "fact": "Hóa thạch gần như hoàn chỉnh được tìm thấy ở Patagonia, Argentina; Carnotaurus sống vào cuối kỷ Phấn Trắng, khoảng 70 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_pachycephalosaurus_019",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long vòm sọ dày Pachycephalosaurus",
+    "name_en": "Pachycephalosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_pachycephalosaurus_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Pachycephalosaurus có vòm xương dày trên hộp sọ, thân đứng bằng hai chân và đôi tay trước ngắn."
+      },
+      {
+        "level": 2,
+        "fact": "Phần vòm sọ dày rất nổi bật, nhưng các nhà khoa học còn tranh luận nó được dùng để húc nhau hay có chức năng khác."
+      },
+      {
+        "level": 3,
+        "fact": "Hóa thạch Pachycephalosaurus được tìm thấy ở miền tây Bắc Mỹ; nó sống vào cuối kỷ Phấn Trắng, khoảng 70–66 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_din_amargasaurus_020",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long gai cổ Amargasaurus",
+    "name_en": "Amargasaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_amargasaurus_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Amargasaurus có cổ tương đối dài, thân đi bằng bốn chân và hai hàng gai xương cao chạy dọc phần cổ."
+      },
+      {
+        "level": 2,
+        "fact": "Các gai dài mọc lên từ đốt sống; hóa thạch chưa cho biết chắc chúng dùng để làm gì."
+      },
+      {
+        "level": 3,
+        "fact": "Hóa thạch Amargasaurus được tìm thấy ở Argentina; loài này sống vào đầu kỷ Phấn Trắng, khoảng 130 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

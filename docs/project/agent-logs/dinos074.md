@@ -2,9 +2,22 @@ EM NHẬN DINO-074-DINOS20 — nhánh arena/7f3de009-microview
 
 # DINO-074 · Khủng long 10→20
 
-Đã nhận THƯ-74 sau khi kiểm tra remote: THƯ-66 và THƯ-67 đã có PR mở; `DINO-074-DINOS20` chưa có PR hoặc log trùng và vẫn 📬 trên remote `main`.
+Đã nhận THƯ-74; trước khi nhận, kiểm tra remote `main` xác nhận task còn 📬 và không có PR trùng.
 
-## Tiến độ
+## Deliverables
 
-- Đang chuẩn bị pack `assets/data/packs/dinosaurs_extra10.json` gồm 10 bit mới với audio chưa synth (`audio_vi: null`) và 10 ảnh TIER 2.
-- Chờ kiểm tra nội dung, ảnh (nền trắng ≥75%, contrast ≥1.5:1) và validator trước khi chuyển PR sang sẵn sàng nghiệm thu.
+- `assets/data/packs/dinosaurs_extra10.json`: đúng 10 bit mới, ID `_011`–`_020`, realm `biology`, category `dinosaurs`, mỗi bit có ba tầng facts và `audio_vi: null`.
+- Thêm đúng 10 ảnh WEBP 1024×1024, quality 90 / method 6, dưới `assets/tier2/bits/biology/dinosaurs/`.
+- Bộ ảnh là minh họa vector nguyên bản, tô màu bão hòa, viền tối rõ và nền trắng. Bộ sinh ảnh đã chạm giới hạn lượt trong turn này nên dùng minh họa vector thay vì ảnh photorealistic.
+
+## QA
+
+- Pixel audit 256×256: nền trắng mới thấp nhất **78.1%** (ngưỡng 75%); độ tương phản nền trắng với độ sáng trung bình vùng chủ thể thấp nhất **2.58:1** (ngưỡng 1.5:1).
+- `.venv/bin/python tool/validate_packs.py`: **PASS**, 0 FAIL, 48 WARNING, 39 INFO. Mười cảnh báo mẫu ID `_001` là do validator hiện chỉ khớp hậu tố `_001`; task này yêu cầu `_011`–`_020`.
+- `.venv/bin/python tool/validate_images.py`: **PASS**, 0 FAIL; `dinosaurs` hiện có 20 bits / 20 ảnh TIER 2, nền trắng TB 84.4%, min 78.1%. Cảnh báo `<90%` chỉ là mức khuyến nghị, không phải REJECT.
+- `python3 tool/test_ma_viec_guard.py`: 14/14 PASS; `python3 tool/test_mv_thu.py`: 17/17 PASS; `.venv/bin/python tool/test_validate_images.py`: 9/9 PASS; `git diff --check`: PASS.
+- Flutter/Dart SDK không có trong môi trường local; CI analyze + test của PR đang là bước kiểm tra tiếp theo.
+
+## Ranh giới Gateway
+
+Không sửa `starter_pack.json`, audio, seed version, realm/category hay ứng dụng. Cổng/Gateway tiếp nhận 10 bit mới, điền `audio_vi`, synth và tăng seed version khi hợp nhất.
