@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:microview/core/constants/app_colors.dart';
 import 'package:microview/core/constants/doman_constants.dart';
 import 'package:microview/domain/settings_service.dart';
+import 'package:microview/presentation/screens/parent/parent_audio_screen.dart';
 
 /// Cài đặt cho phụ huynh. App mở settings box trước khi tạo màn hình.
 class SettingsScreen extends StatefulWidget {
@@ -101,6 +102,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 ],
               ),
             ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.mic),
+            title: const Text('Giọng nói của cha mẹ'),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+              settings: const RouteSettings(name: '/parent-audio'),
+              builder: (_) => const ParentAudioScreen(),
+            )),
           ),
           const SizedBox(height: 8),
           Card(

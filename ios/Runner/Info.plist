@@ -2,6 +2,7 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSMicrophoneUsageDescription</key><string>Ghi âm giọng của cha mẹ cho thẻ học của bé.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>Chọn ảnh để tạo thẻ riêng cho bé.</string>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
