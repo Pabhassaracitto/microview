@@ -92,6 +92,22 @@
 - [x] `OPS-064-REPOCLEAN` (THƯ-64) — PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) *(✅ hấp thụ PR #133 qua cổng PR #135)*
 - [x] `DEP-065-CELEB` (THƯ-65) — PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) *(✅ hấp thụ PR #134 qua cổng — giữ confetti + sửa PRD 7.1)*
 
+## 📬 Đợt thư 8 — xuất 2026-12-13 (main @ 240442b = 450 bits / v23)
+
+- [ ] `SEA-066-SEA20` (THƯ-66) — PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) *(📬 trống — đợt 8)*
+- [ ] `EURO-067-EUROPE20` (THƯ-67) — PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) *(📬 trống — đợt 8)*
+- [ ] `WFIG-068-WORLDFIG20` (THƯ-68) — PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) *(📬 trống — đợt 8)*
+- [ ] `SPACE-069-SPACE20` (THƯ-69) — PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) *(📬 trống — đợt 8)*
+- [ ] `REP-070-REPT20` (THƯ-70) — PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) *(📬 trống — đợt 8)*
+- [ ] `LMK-071-LANDMARK20` (THƯ-71) — PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) *(📬 trống — đợt 8)*
+- [ ] `WTALE-072-WORLDTALE20` (THƯ-72) — PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) *(📬 trống — đợt 8)*
+- [ ] `PLA-073-PLANTS20` (THƯ-73) — PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) *(📬 trống — đợt 8)*
+- [ ] `DINO-074-DINOS20` (THƯ-74) — PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) *(📬 trống — đợt 8)*
+- [ ] `FOLK-075-FOLK20` (THƯ-75) — PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) *(📬 trống — đợt 8)*
+- [ ] `VNP-076-VNPLACES20` (THƯ-76) — PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) *(📬 trống — đợt 8)*
+- [ ] `DOC-077-DOCSREFRESH` (THƯ-77) — PACK-77: Cập nhật README cho phụ huynh (docs-only) *(📬 trống — đợt 8)*
+- [ ] `AUDIT-078-IMGQA2` (THƯ-78) — PACK-78: Đo % chủ thể + contrast 100 ảnh TIER 2 mới đợt 6+7 (báo cáo — docs, không sửa ảnh) *(📬 trống — đợt 8)*
+
 - [x] **Hợp nhất đợt thư 4 phần 1 (2026-12-11): 290 bits / v17** — 7 pack TIER 2 hấp thụ (BIO-016 sea + GEO-030 châu Âu + HIS-032 thế giới + SCI-033 vũ trụ + BIO-034 bò sát + GEO-035 công trình + LAN-036 chữ cái 10→20) + synth 70 MP3 + 6 category labels + công cụ VALID-023 PASS + cổng fix 5 lỗi (tên Ý + 4 ảnh vũ trụ)
 
 ## 📥 Backlog — P2 (Phase 2+, làm sau MVP)
@@ -103,7 +119,7 @@
 - [ ] **Cloud sync Firebase + Family QR** *(PRD 7.4 TIER 3, Phase 2-3)*
 - [ ] Unlock Phase 2/3 realms *(AC-05)*
 - [ ] CI GitHub Actions: `flutter analyze` + `flutter test`
-- [ ] Dọn tiếp repo: `flutter_export2605042144.txt`, `.idea/` (bị track dù .gitignore có) *(→ THƯ-64 đợt thư 7)*
+- [x] Dọn tiếp repo: `flutter_export2605042144.txt`, `.idea/` (bị track dù .gitignore có) *(✅ THƯ-64 — hấp thụ PR #133 qua cổng PR #135)*
 - [ ] App icon thay mặc định Flutter
 
 ## 🚧 Blocked / Chờ quyết định

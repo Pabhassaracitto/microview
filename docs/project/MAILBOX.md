@@ -155,6 +155,19 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-63 | `AC43-063-AUDIOP2` | PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (thợ d272b343 merge PR #132 TRỰC TIẾP vào main @ 289a7f3 — ParentAudioService + màn ghi âm + ưu tiên phát cha/mẹ + permission + test; cổng ghi nhận điều phối) |
 | THƯ-64 | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | ✅ ĐÃ ĐÓNG (hấp thụ PR #133 qua cổng PR #135 — xóa flutter_export2605042144.txt + .idea/ khỏi track; cổng bỏ edit điều phối của thợ) |
 | THƯ-65 | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | ✅ ĐÃ ĐÓNG (hấp thụ PR #134 qua cổng PR #135 — GIỮ confetti + sửa PRD 7.1 + báo cáo quyết định; cổng cập nhật kanban theo quyết định) |
+| THƯ-66 | `SEA-066-SEA20` | PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-67 | `EURO-067-EUROPE20` | PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-68 | `WFIG-068-WORLDFIG20` | PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-69 | `SPACE-069-SPACE20` | PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-70 | `REP-070-REPT20` | PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-71 | `LMK-071-LANDMARK20` | PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-72 | `WTALE-072-WORLDTALE20` | PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-73 | `PLA-073-PLANTS20` | PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-74 | `DINO-074-DINOS20` | PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-75 | `FOLK-075-FOLK20` | PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-76 | `VNP-076-VNPLACES20` | PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-77 | `DOC-077-DOCSREFRESH` | PACK-77: Cập nhật README cho phụ huynh (docs-only) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-78 | `AUDIT-078-IMGQA2` | PACK-78: Đo % chủ thể + contrast 100 ảnh TIER 2 mới đợt 6+7 (báo cáo — docs, không sửa ảnh) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
@@ -167,7 +180,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > **ĐỢT 4 (THƯ-30..43): 14 thư MỚI xuất 2026-12-10** — nhận SONG SONG như
 > đợt 3: 7 pack nội dung TIER 2 (30–36) + 4 code task file-mới (37–40) +
 > 2 docs + 1 audit ảnh (41–43). Nhận thư 📬 CỔ NHẤT CÒN TRỐNG THẬT trên
-> bảng (bỏ qua 🟡 đã có người giữ, ✅ đã đóng). Đợt 7 (THƯ-60..65) đã xuất 2026-12-13 — xem note ĐỢT 7 dưới bảng.
+> bảng (bỏ qua 🟡 đã có người giữ, ✅ đã đóng). Đợt 7 (THƯ-60..65) đã ĐÓNG HẾT 2026-12-13 (đủ 6/6 — cổng PR #135 + thợ merge trực tiếp #132). Đợt 8 (THƯ-66..78) đã xuất — xem note dưới.
 > Với thư pack: kiểm trùng tên one-off trong prompt; với thư code: chỉ tạo
 > file mới đúng vùng được giao — không đụng nhau.
 
@@ -183,6 +196,13 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > AC-43 phần 2 · 65 quyết định dep celebration flame-vs-confetti) + 1 chore (64 dọn repo).
 > Nhận thư 📬 CỔ NHẤT CÒN TRỐNG THẬT trên bảng (bỏ qua 🟡 đã có người giữ, ✅ đã đóng).
 > Thợ code đụng ĐÚNG vùng được giao trong thư — không đụng nhau.
+>
+> **ĐỢT 8 (THƯ-66..78): 13 thư MỚI xuất 2026-12-13 (main @ `240442b` = 450 bits / v23)** — nhận SONG SONG:
+> 11 pack mở rộng 10→20 (66 sea_creatures / 67 europe_countries / 68 world_figures / 69 space /
+> 70 reptiles / 71 landmarks / 72 world_fairy_tales / 73 plants / 74 dinosaurs / 75 folk_games /
+> 76 vietnam_places — đủ hết mọi mục còn 10 bits → starter 560 bits / v24 khi hấp thụ đủ) +
+> 1 docs (77 README phụ huynh) + 1 audit ảnh (78 đo 100 ảnh mới đợt 6+7). Nhớ: khai báo + PUSH
+> nhánh + mở PR về main ngay — PUSH mới là giữ chỗ; contrast chủ thể ≥1.5 là ngưỡng CỨNG.
 
 
 - ⚠️ Thư ✅ = đừng làm lại; một session đang giữ 1 việc thì không nhận thêm

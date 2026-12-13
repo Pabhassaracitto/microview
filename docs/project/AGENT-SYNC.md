@@ -133,6 +133,19 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/d272b343-microview`~~ (thợ merge trực tiếp PR #132) | `AC43-063-AUDIOP2` | PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) | ✅ đã lên main @ 289a7f3 — ParentAudioService + parent_audio_screen + ưu tiên phát cha/mẹ + RECORD_AUDIO/NSMicrophone + test; cổng ghi nhận điều phối | — | — | — |
 | ~~`arena/9c6bb99f-microview`~~ (hấp thụ PR #133) | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | ✅ đã lên main qua cổng — xóa flutter_export2605042144.txt + .idea/ khỏi track; bỏ edit điều phối của thợ | — | — | — |
 | ~~`arena/5ce4f2dd-microview`~~ (hấp thụ PR #134) | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | ✅ đã lên main qua cổng — GIỮ confetti (flame quá nặng cho pháo giấy 2–3s) + sửa PRD 7.1 + báo cáo; cổng cập nhật kanban | — | — | — |
+| — | `SEA-066-SEA20` | PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `EURO-067-EUROPE20` | PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `WFIG-068-WORLDFIG20` | PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `SPACE-069-SPACE20` | PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `REP-070-REPT20` | PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `LMK-071-LANDMARK20` | PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `WTALE-072-WORLDTALE20` | PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `PLA-073-PLANTS20` | PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `DINO-074-DINOS20` | PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `FOLK-075-FOLK20` | PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `VNP-076-VNPLACES20` | PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `DOC-077-DOCSREFRESH` | PACK-77: Cập nhật README cho phụ huynh (docs-only) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
+| — | `AUDIT-078-IMGQA2` | PACK-78: Đo % chủ thể + contrast 100 ảnh TIER 2 mới đợt 6+7 (báo cáo — docs, không sửa ảnh) | 📬 trống — đợt 8 xuất 2026-12-13 | — | — | — |
 
 ## Mã việc & quyết định nhận việc
 
