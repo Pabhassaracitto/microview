@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_sea_cao_voi_sat_thu_011",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá voi sát thủ",
+    "name_en": "Orca",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cao_voi_sat_thu_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá voi sát thủ có lưng đen bóng và bụng trắng, với hai đốm trắng lớn hai bên đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Cá voi sát thủ thường đi săn theo đàn, bao vây cá nhỏ hoặc bơi gần bờ biển."
+      },
+      {
+        "level": 3,
+        "fact": "Cá voi sát thủ thực ra thuộc họ cá heo, và mỗi đàn có thể có tiếng gọi riêng để nhận ra nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cao_ngu_vay_xanh_012",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá ngừ vây xanh",
+    "name_en": "Bluefin Tuna",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cao_ngu_vay_xanh_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá ngừ vây xanh có thân dài và thon, lưng màu xanh thẫm, bụng bạc."
+      },
+      {
+        "level": 2,
+        "fact": "Cá ngừ vây xanh bơi rất nhanh nhờ thân thuôn và đuôi khỏe."
+      },
+      {
+        "level": 3,
+        "fact": "Cá ngừ vây xanh có thể lặn xuống vùng nước lạnh và bơi xa qua nhiều vùng biển."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cao_hoi_013",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá hồi",
+    "name_en": "Salmon",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cao_hoi_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá hồi có thân thon dài, vảy sáng bóng và đôi mắt to tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Khi đến mùa sinh sản, cá hồi bơi ngược dòng sông để về nơi mình sinh ra."
+      },
+      {
+        "level": 3,
+        "fact": "Trên đường ngược dòng, cá hồi có thể nhảy qua những bậc đá nhỏ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cao_noc_014",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá nóc",
+    "name_en": "Pufferfish",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cao_noc_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá nóc có thân tròn trịa, đôi mắt to và chiếc miệng nhỏ thường khép chặt."
+      },
+      {
+        "level": 2,
+        "fact": "Khi gặp nguy hiểm, cá nóc bơm nước vào cơ thể để phồng tròn như một quả bóng."
+      },
+      {
+        "level": 3,
+        "fact": "Nhiều loài cá nóc có độc tố trong cơ thể, nên con người không nên tự ý ăn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cua_hoang_de_015",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cua hoàng đế",
+    "name_en": "Emperor Crab",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cua_hoang_de_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cua hoàng đế có bộ giáp đỏ sẫm và những chiếc càng dài, khỏe."
+      },
+      {
+        "level": 2,
+        "fact": "Cua hoàng đế sống ở vùng biển lạnh, nơi đáy có cát hoặc bùn."
+      },
+      {
+        "level": 3,
+        "fact": "Cua hoàng đế bò chậm trên đáy biển để tìm con ốc và sinh vật nhỏ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_hai_quy_016",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Hải quỳ",
+    "name_en": "Sea Anemone",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_hai_quy_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hải quỳ trông như một bông hoa biển với nhiều cánh mềm dài quấn quanh miệng."
+      },
+      {
+        "level": 2,
+        "fact": "Hải quỳ dùng những cánh tay nhỏ để bắt cá nhỏ và sinh vật trôi qua."
+      },
+      {
+        "level": 3,
+        "fact": "Cá hề nhỏ bé thường trú trong hải quỳ nhờ lớp nhớt đặc biệt bảo vệ nó khỏi những tua nhỏ có gai."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cao_cuoi_017",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá cờ",
+    "name_en": "Lionfish",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cao_cuoi_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá cờ có thân vằn sọc đỏ, trắng và nâu, với bộ vây dài như lông."
+      },
+      {
+        "level": 2,
+        "fact": "Những chiếc vây của cá cờ có gai độc, nên nhiều loài cá khác thường tránh xa."
+      },
+      {
+        "level": 3,
+        "fact": "Cá cờ là loài săn mồi chờ sẵn, dùng vây để quẫy con mồi nhỏ lại gần miệng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_muc_hong_018",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Mực hồng",
+    "name_en": "Giant Squid",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_muc_hong_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mực hồng có thân dài, tròn và hai mắt rất lớn so với nhiều loài mực khác."
+      },
+      {
+        "level": 2,
+        "fact": "Mực hồng sống ở vùng biển sâu, nơi ánh sáng rất yếu."
+      },
+      {
+        "level": 3,
+        "fact": "Mực hồng dùng những xúc tu dài để giữ con mồi khi bơi nhanh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_sa_dieng_019",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Sứa điện",
+    "name_en": "Portuguese Man o' War",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_sa_dieng_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sứa điện có một chiếc phao xình giọt màu xanh tím trôi trên mặt nước."
+      },
+      {
+        "level": 2,
+        "fact": "Dưới chiếc phao là những sợi tua dài uốn lượn như những tấm lưới."
+      },
+      {
+        "level": 3,
+        "fact": "Những sợi tua này có thể gây bỏng rát khi chạm vào da."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_oc_xa_cuu_020",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Ốc xà cừ",
+    "name_en": "Nautilus",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_oc_xa_cuu_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ốc xà cừ có chiếc vỏ xoắn ốc với nhiều khoang nhỏ xếp thành từng tầng."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong vỏ, con ốc có thể điều chỉnh lượng khí trong các khoang để nổi lên hoặc chìm xuống."
+      },
+      {
+        "level": 3,
+        "fact": "Chiếc vỏ xoắn ốc giúp con ốc giữ thăng bằng và di chuyển êm trong nước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

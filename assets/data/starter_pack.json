@@ -15174,5 +15174,725 @@
       }
     ],
     "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_king_cobra_011",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rắn hổ mang",
+    "name_en": "King Cobra",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_king_cobra_011.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_king_cobra_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rắn hổ mang là loài rắn độc dài nhất thế giới, có thể dài hơn 5 mét."
+      },
+      {
+        "level": 2,
+        "fact": "Rắn hổ mang chủ yếu ăn các loài rắn khác, kể cả rắn độc."
+      },
+      {
+        "level": 3,
+        "fact": "Rắn hổ mang sống trong những khu rừng mưa ở Ấn Độ và Đông Nam Á."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_rock_python_012",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Trăn đá",
+    "name_en": "Indian Rock Python",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_rock_python_012.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_rock_python_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trăn đá là một trong những loài trăn lớn nhất, thân dài với những đốm lốn đốn màu nâu đen."
+      },
+      {
+        "level": 2,
+        "fact": "Trăn đá bắt mồi bằng cách quấn chặt rồi nuốt nguyên con, thường là chuột, chim hoặc dê."
+      },
+      {
+        "level": 3,
+        "fact": "Trăn đá sống ở rừng khô, đồng cỏ và vùng gần nước ở Nam Á."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_american_alligator_013",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Cá sấu Mỹ",
+    "name_en": "American Alligator",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_american_alligator_013.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_american_alligator_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá sấu Mỹ có chiếc mõm ngắn, rộng và hơi tròn, khác hẳn với cá sấu mõm nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Cá sấu Mỹ ăn cá, chim và nhiều động vật nhỏ khác ở bờ nước."
+      },
+      {
+        "level": 3,
+        "fact": "Cá sấu Mỹ sống ở sông, đầm lầy nước ngọt ở đông nam Hoa Kỳ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_leatherback_turtle_014",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rùa da",
+    "name_en": "Leatherback Sea Turtle",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_leatherback_turtle_014.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_leatherback_turtle_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rùa da là loài rùa lớn nhất thế giới và có chiếc mai mềm như da thay vì mai cứng."
+      },
+      {
+        "level": 2,
+        "fact": "Rùa da ăn chủ yếu sứa và các loài động vật biển mềm."
+      },
+      {
+        "level": 3,
+        "fact": "Rùa da bơi rất giỏi và có thể lặn sâu dưới đáy biển."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_water_monitor_015",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Kỳ nhông",
+    "name_en": "Asian Water Monitor",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_water_monitor_015.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_water_monitor_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kỳ nhông là loài thằn lằn lớn, thân dài với sống mảnh và chiếc đuôi dài bơi rất giỏi."
+      },
+      {
+        "level": 2,
+        "fact": "Kỳ nhông ăn cá, ếch, côn trùng và đôi khi cả động vật đã chết."
+      },
+      {
+        "level": 3,
+        "fact": "Kỳ nhông sống gần sông, kênh và đầm lầy ở Đông Nam Á."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_rattlesnake_016",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rắn đuôi chuông",
+    "name_en": "Western Diamondback Rattlesnake",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_rattlesnake_016.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_rattlesnake_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rắn đuôi chuông có khúc xạ ở đuôi, khi bị đe dọa nó rung đuôi kêu lách cách như chuông."
+      },
+      {
+        "level": 2,
+        "fact": "Rắn đuôi chuông ăn chuột, thỏ và các loài động vật nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Rắn đuôi chuông sống ở vùng cát, sa mạc và rừng khô ở Bắc Mỹ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_copperhead_017",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rắn cạp nong",
+    "name_en": "Copperhead",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_copperhead_017.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_copperhead_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rắn cạp nong có chiếc đầu màu nâu đồng và thân với những đốm hình cái giày rất đặc trưng."
+      },
+      {
+        "level": 2,
+        "fact": "Rắn cạp nong ăn chuột, ếch và côn trùng."
+      },
+      {
+        "level": 3,
+        "fact": "Rắn cạp nong sống ở rừng, đồi đá và vùng gần nước ở đông Hoa Kỳ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_yellow_bellied_sea_snake_018",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rắn biển bụng vàng",
+    "name_en": "Yellow-bellied Sea Snake",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_yellow_bellied_sea_snake_018.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_yellow_bellied_sea_snake_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rắn biển bụng vàng có thân phẳng, bơi rất ngoan và chiếc đuôi dẹt như mái chèo."
+      },
+      {
+        "level": 2,
+        "fact": "Rắn biển bụng vàng ăn cá và các loài động vật biển nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Rắn biển bụng vàng sống ngoài biển mở và thường bơi theo từng đàn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_garden_lizard_019",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Tắc kè",
+    "name_en": "Oriental Garden Lizard",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_garden_lizard_019.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_garden_lizard_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tắc kè có thân mảnh, móng dài bám tường rất giỏi và chiếc đầu nhọn đặc trưng."
+      },
+      {
+        "level": 2,
+        "fact": "Tắc kè ăn côn trùng nhỏ như châu chấu và dế."
+      },
+      {
+        "level": 3,
+        "fact": "Tắc kè thường nằm nghỉ trên tường, gốc cây và hàng rào."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_green_sea_turtle_020",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rùa biển xanh",
+    "name_en": "Green Sea Turtle",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_green_sea_turtle_020.webp",
+    "audio_vi": "assets/audio/bits/bio_rep_green_sea_turtle_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rùa biển xanh có chiếc mai màu nâu lục bắt mắt và thân bơi rất máy móc."
+      },
+      {
+        "level": 2,
+        "fact": "Rùa biển xanh trưởng thành ăn cỏ biển và rong biển."
+      },
+      {
+        "level": 3,
+        "fact": "Rùa biển xanh bơi khắp các vùng biển nhiệt đới trên thế giới."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_liver_011",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Gan người",
+    "name_en": "Human Liver",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_liver_011.webp",
+    "audio_vi": "assets/audio/bits/ana_body_liver_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Gan có màu nâu đỏ, hình tam giác to và nằm ở phía bên phải trong bụng."
+      },
+      {
+        "level": 2,
+        "fact": "Gan là nhà máy lọc máu chăm chỉ nhất trong cơ thể, giúp máu luôn sạch."
+      },
+      {
+        "level": 3,
+        "fact": "Gan còn giữ năng lượng từ thức ăn để khi bé đói, cơ thể vẫn có sức chạy nhảy."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_kidney_012",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Thận người",
+    "name_en": "Human Kidney",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_kidney_012.webp",
+    "audio_vi": "assets/audio/bits/ana_body_kidney_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thận gồm hai quả hình hạt đậu màu nâu đỏ nằm đối xứng hai bên cột sống."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi ngày hai quả thận lọc sạch máu và tạo ra nước tiểu cho cơ thể."
+      },
+      {
+        "level": 3,
+        "fact": "Thận giữ đúng lượng nước mà cơ thể cần, nên khi bé uống nhiều nước thì thận làm việc nhiều hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_blood_013",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Máu trong cơ thể",
+    "name_en": "Human Blood",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_blood_013.webp",
+    "audio_vi": "assets/audio/bits/ana_body_blood_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máu có màu đỏ tươi và những tế bào máu tròn xoe đang lơ lửng quanh giọt máu."
+      },
+      {
+        "level": 2,
+        "fact": "Những tế bào máu đỏ tí hon mang dưỡng khí đi nuôi khắp cơ thể."
+      },
+      {
+        "level": 3,
+        "fact": "Khi bé bị đứt tay, các tế bào máu tụ lại với nhau để làm đông và lành vết thương."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_muscle_014",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Cơ bắp tay",
+    "name_en": "Arm Muscle",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_muscle_014.webp",
+    "audio_vi": "assets/audio/bits/ana_body_muscle_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cơ bắp là phần thịt chắc khỏe nổi tròn lên khi bé gập cánh tay lại."
+      },
+      {
+        "level": 2,
+        "fact": "Cơ bắp co lại và duỗi ra để kéo xương, giúp cánh tay bé cử động được."
+      },
+      {
+        "level": 3,
+        "fact": "Cơ bắp càng được vận động nhiều thì càng khỏe, nên bé hãy chạy nhảy mỗi ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_mouth_015",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Khoang miệng",
+    "name_en": "Human Mouth",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_mouth_015.webp",
+    "audio_vi": "assets/audio/bits/ana_body_mouth_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khoang miệng mở ra để lộ hàm răng trắng và chiếc lưỡi màu hồng bên trong."
+      },
+      {
+        "level": 2,
+        "fact": "Răng cắn nhỏ thức ăn, còn lưỡi nếm được vị ngọt, chua, mặn và đắng."
+      },
+      {
+        "level": 3,
+        "fact": "Nước bọt trong miệng giúp làm mềm thức ăn trước khi bé nuốt xuống dạ dày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_face_016",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Khuôn mặt người",
+    "name_en": "Human Face",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_face_016.webp",
+    "audio_vi": "assets/audio/bits/ana_body_face_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khuôn mặt có đôi mắt, chiếc mũi, đôi môi và hai gò má xinh xắn."
+      },
+      {
+        "level": 2,
+        "fact": "Khuôn mặt có hơn bốn mươi cơ nhỏ xíu giúp bé cười, khóc và nháy mắt."
+      },
+      {
+        "level": 3,
+        "fact": "Nhìn khuôn mặt, bé có thể biết bạn đang vui hay buồn mà không cần nghe lời."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_neck_017",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Cổ người",
+    "name_en": "Human Neck",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_neck_017.webp",
+    "audio_vi": "assets/audio/bits/ana_body_neck_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cổ là phần nối chiếc đầu với thân người và hai bờ vai."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong cổ có những đốt xương cổ bảo vệ và giúp bé quay đầu nhìn khắp nơi."
+      },
+      {
+        "level": 3,
+        "fact": "Cổ còn có cuống họng để bé nói, hát và thở nhẹ nhàng mỗi ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_finger_018",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Ngón tay trỏ",
+    "name_en": "Index Finger",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_finger_018.webp",
+    "audio_vi": "assets/audio/bits/ana_body_finger_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngón tay trỏ vươn cao lên khi bé xòe tay và chỉ về phía trước mặt."
+      },
+      {
+        "level": 2,
+        "fact": "Ngón tay trỏ có ba đốt xương nhỏ nối nhau và một chiếc móng ở đầu ngón."
+      },
+      {
+        "level": 3,
+        "fact": "Đầu ngón tay trỏ rất nhạy cảm, giúp bé cảm nhận đồ vật mềm hay cứng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_bone_019",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Xương đùi",
+    "name_en": "Thighbone",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_bone_019.webp",
+    "audio_vi": "assets/audio/bits/ana_body_bone_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xương đùi là khúc xương to và dài, có hai đầu tròn ở hai bên."
+      },
+      {
+        "level": 2,
+        "fact": "Xương đùi là xương chắc khỏe nhất trong cơ thể, nối hông với đầu gối."
+      },
+      {
+        "level": 3,
+        "fact": "Bên trong xương đùi có tủy xương tạo ra những tế bào máu mới mỗi ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ana_body_joint_020",
+    "realm": "anatomy",
+    "category": "body_parts",
+    "name_vi": "Khớp háng",
+    "name_en": "Hip Joint",
+    "image": "assets/tier2/bits/anatomy/body_parts/ana_body_joint_020.webp",
+    "audio_vi": "assets/audio/bits/ana_body_joint_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khớp háng là nơi đầu xương đùi tròn xoay vừa khít với khối xương hông."
+      },
+      {
+        "level": 2,
+        "fact": "Nhờ khớp háng, bé có thể đá chân, ngồi xổm và nhảy nhót dễ dàng."
+      },
+      {
+        "level": 3,
+        "fact": "Khớp háng có sụn mềm bọc ngoài để hai đầu xương không bị cọ sát khi cử động."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cao_voi_sat_thu_011",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá voi sát thủ",
+    "name_en": "Orca",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cao_voi_sat_thu_011.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_cao_voi_sat_thu_011.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá voi sát thủ có lưng đen bóng và bụng trắng, với hai đốm trắng lớn hai bên đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Cá voi sát thủ thường đi săn theo đàn, bao vây cá nhỏ hoặc bơi gần bờ biển."
+      },
+      {
+        "level": 3,
+        "fact": "Cá voi sát thủ thực ra thuộc họ cá heo, và mỗi đàn có thể có tiếng gọi riêng để nhận ra nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cao_ngu_vay_xanh_012",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá ngừ vây xanh",
+    "name_en": "Bluefin Tuna",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cao_ngu_vay_xanh_012.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_cao_ngu_vay_xanh_012.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá ngừ vây xanh có thân dài và thon, lưng màu xanh thẫm, bụng bạc."
+      },
+      {
+        "level": 2,
+        "fact": "Cá ngừ vây xanh bơi rất nhanh nhờ thân thuôn và đuôi khỏe."
+      },
+      {
+        "level": 3,
+        "fact": "Cá ngừ vây xanh có thể lặn xuống vùng nước lạnh và bơi xa qua nhiều vùng biển."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cao_hoi_013",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá hồi",
+    "name_en": "Salmon",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cao_hoi_013.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_cao_hoi_013.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá hồi có thân thon dài, vảy sáng bóng và đôi mắt to tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Khi đến mùa sinh sản, cá hồi bơi ngược dòng sông để về nơi mình sinh ra."
+      },
+      {
+        "level": 3,
+        "fact": "Trên đường ngược dòng, cá hồi có thể nhảy qua những bậc đá nhỏ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cao_noc_014",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá nóc",
+    "name_en": "Pufferfish",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cao_noc_014.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_cao_noc_014.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá nóc có thân tròn trịa, đôi mắt to và chiếc miệng nhỏ thường khép chặt."
+      },
+      {
+        "level": 2,
+        "fact": "Khi gặp nguy hiểm, cá nóc bơm nước vào cơ thể để phồng tròn như một quả bóng."
+      },
+      {
+        "level": 3,
+        "fact": "Nhiều loài cá nóc có độc tố trong cơ thể, nên con người không nên tự ý ăn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cua_hoang_de_015",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cua hoàng đế",
+    "name_en": "Emperor Crab",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cua_hoang_de_015.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_cua_hoang_de_015.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cua hoàng đế có bộ giáp đỏ sẫm và những chiếc càng dài, khỏe."
+      },
+      {
+        "level": 2,
+        "fact": "Cua hoàng đế sống ở vùng biển lạnh, nơi đáy có cát hoặc bùn."
+      },
+      {
+        "level": 3,
+        "fact": "Cua hoàng đế bò chậm trên đáy biển để tìm con ốc và sinh vật nhỏ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_hai_quy_016",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Hải quỳ",
+    "name_en": "Sea Anemone",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_hai_quy_016.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_hai_quy_016.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hải quỳ trông như một bông hoa biển với nhiều cánh mềm dài quấn quanh miệng."
+      },
+      {
+        "level": 2,
+        "fact": "Hải quỳ dùng những cánh tay nhỏ để bắt cá nhỏ và sinh vật trôi qua."
+      },
+      {
+        "level": 3,
+        "fact": "Cá hề nhỏ bé thường trú trong hải quỳ nhờ lớp nhớt đặc biệt bảo vệ nó khỏi những tua nhỏ có gai."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_cao_cuoi_017",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Cá cờ",
+    "name_en": "Lionfish",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_cao_cuoi_017.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_cao_cuoi_017.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá cờ có thân vằn sọc đỏ, trắng và nâu, với bộ vây dài như lông."
+      },
+      {
+        "level": 2,
+        "fact": "Những chiếc vây của cá cờ có gai độc, nên nhiều loài cá khác thường tránh xa."
+      },
+      {
+        "level": 3,
+        "fact": "Cá cờ là loài săn mồi chờ sẵn, dùng vây để quẫy con mồi nhỏ lại gần miệng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_muc_hong_018",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Mực hồng",
+    "name_en": "Giant Squid",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_muc_hong_018.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_muc_hong_018.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mực hồng có thân dài, tròn và hai mắt rất lớn so với nhiều loài mực khác."
+      },
+      {
+        "level": 2,
+        "fact": "Mực hồng sống ở vùng biển sâu, nơi ánh sáng rất yếu."
+      },
+      {
+        "level": 3,
+        "fact": "Mực hồng dùng những xúc tu dài để giữ con mồi khi bơi nhanh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_sa_dieng_019",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Sứa điện",
+    "name_en": "Portuguese Man o' War",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_sa_dieng_019.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_sa_dieng_019.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Sứa điện có một chiếc phao xình giọt màu xanh tím trôi trên mặt nước."
+      },
+      {
+        "level": 2,
+        "fact": "Dưới chiếc phao là những sợi tua dài uốn lượn như những tấm lưới."
+      },
+      {
+        "level": 3,
+        "fact": "Những sợi tua này có thể gây bỏng rát khi chạm vào da."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_sea_oc_xa_cuu_020",
+    "realm": "biology",
+    "category": "sea_creatures",
+    "name_vi": "Ốc xà cừ",
+    "name_en": "Nautilus",
+    "image": "assets/tier2/bits/biology/sea_creatures/bio_sea_oc_xa_cuu_020.webp",
+    "audio_vi": "assets/audio/bits/bio_sea_oc_xa_cuu_020.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ốc xà cừ có chiếc vỏ xoắn ốc với nhiều khoang nhỏ xếp thành từng tầng."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong vỏ, con ốc có thể điều chỉnh lượng khí trong các khoang để nổi lên hoặc chìm xuống."
+      },
+      {
+        "level": 3,
+        "fact": "Chiếc vỏ xoắn ốc giúp con ốc giữ thăng bằng và di chuyển êm trong nước."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
   }
 ]

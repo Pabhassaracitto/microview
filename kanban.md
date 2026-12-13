@@ -94,11 +94,11 @@
 
 ## 📬 Đợt thư 8 — xuất 2026-12-13 (main @ 240442b = 450 bits / v23)
 
-- [ ] `SEA-066-SEA20` (THƯ-66) — PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) *(📬 trống — đợt 8)*
+- [x] `SEA-066-SEA20` (THƯ-66) — PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) *(✅ hấp thụ PR #149 qua cổng #163)*
 - [x] `EURO-067-EUROPE20` (THƯ-67) — PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) *(✅ hấp thụ PR #144 qua cổng #162)*
 - [x] `WFIG-068-WORLDFIG20` (THƯ-68) — PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) *(✅ hấp thụ PR #138 qua cổng #162)*
 - [x] `SPACE-069-SPACE20` (THƯ-69) — PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) *(✅ hấp thụ PR #143 qua cổng #162)*
-- [ ] `REP-070-REPT20` (THƯ-70) — PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) *(📬 trống — đợt 8)*
+- [x] `REP-070-REPT20` (THƯ-70) — PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) *(✅ hấp thụ PR #142 qua cổng #163)*
 - [x] `LMK-071-LANDMARK20` (THƯ-71) — PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) *(✅ hấp thụ PR #146 qua cổng #162)*
 - [x] `WTALE-072-WORLDTALE20` (THƯ-72) — PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) *(✅ hấp thụ PR #137 qua cổng #162)*
 - [x] `PLA-073-PLANTS20` (THƯ-73) — PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) *(✅ hấp thụ PR #140 qua cổng #162)*
@@ -110,7 +110,7 @@
 
 ## 📬 Đợt thư 9 — xuất 2026-12-13 (main @ cff0efb = 450 bits / v23)
 
-- [ ] `ANA-079-ANAT20` (THƯ-79) — PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) *(📬 trống — đợt 9)*
+- [x] `ANA-079-ANAT20` (THƯ-79) — PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) *(✅ hấp thụ PR #156 qua cổng #163)*
 - [x] `BODY-080-BODYP20` (THƯ-80) — PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) *(✅ hấp thụ PR #152 qua cổng #162)*
 - [x] `CON-081-CONCPT20` (THƯ-81) — PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) *(✅ hấp thụ PR #153 qua cổng #162)*
 - [ ] `SCI-082-SCINAT20` (THƯ-82) — PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) *(📬 trống — đợt 9)*
