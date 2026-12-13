@@ -61,7 +61,7 @@
 - [x] `SETT-037-SETTINGS` (THƯ-37) — PACK-37: Màn Cài đặt cho phụ huynh (code task — file mới + wire gateway) *(✅ hấp thụ PR #100 qua cổng)*
 - [x] `SLOT-044-PERCAT` (THƯ-44) — PACK-44: Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway) *(⏳ PR #106 giữ chỗ — chờ push nội dung)* *(✅ hấp thụ PR #106 qua cổng — cổng wire rotation)*
 - [x] `VIMG-045-IMGVALID` (THƯ-45) — PACK-45: tool/validate_images.py — kiểm ảnh TIER 2 tồn tại + nền trắng ≥75% (code task — lấp điểm mù CI) *(✅ hấp thụ PR #107 qua cổng)*
-- [ ] `AUDIT-046-SUBJRATIO` (THƯ-46) — PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) *(📬 trống — thu hồi từ fcf9bec8 sau 2 phiên không push)*
+- [ ] `AUDIT-046-SUBJRATIO` (THƯ-46) — PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) *(🔨 arena/fcf9bec8-microview — MV-NHẬN 2026-12-13)*
 - [x] `SCI-047-CONCEPTS20` (THƯ-47) — PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts) *(✅ hấp thụ PR #108 qua cổng)*
 - [x] `MATH-048-NUMBERS20` (THƯ-48) — PACK-48: Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) *(✅ hấp thụ PR #111 qua cổng)*
 - [x] `ANAT-049-BODYPARTS20` (THƯ-49) — PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) *(✅ hấp thụ PR #112 qua cổng)*
