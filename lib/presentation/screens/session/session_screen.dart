@@ -7,6 +7,7 @@ import 'package:microview/domain/session_engine.dart';
 import 'package:microview/domain/tier2_prefetch_service.dart';
 import 'widgets/bit_card_widget.dart';
 import 'widgets/celebration_overlay.dart';
+import 'widgets/session_resume_overlay.dart';
 
 /// Màn hình session Hands-Free (PRD 4.3): auto-play toàn bộ, điều khiển
 /// DUY NHẤT là ⏸ Tạm dừng. Không Skip, không Replay, không điểm số (AC-15).
@@ -22,12 +23,21 @@ class SessionScreen extends ConsumerStatefulWidget {
 
 class _SessionScreenState extends ConsumerState<SessionScreen>
     with WidgetsBindingObserver {
+  late final SessionEngine _engine;
   int _preloadDone = 0;
   bool _preloadStarted = false;
+  bool _preloadFinished = false;
+  bool _isForeground = true;
+  bool _showResumePrompt = false;
 
   @override
   void initState() {
     super.initState();
+    _engine = ref.read(sessionEngineProvider.notifier);
+    final lifecycle = WidgetsBinding.instance.lifecycleState;
+    if (lifecycle != null && lifecycle != AppLifecycleState.resumed) {
+      _isForeground = false;
+    }
     WidgetsBinding.instance.addObserver(this);
     // Post-frame: cần context đã mount cho precacheImage.
     WidgetsBinding.instance.addPostFrameCallback((_) => _preloadImages());
@@ -36,26 +46,39 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
-    // P1-10: thoát session giữa chừng → dừng timer + audio (AC-43/46).
-    ref.read(sessionEngineProvider.notifier).cancel();
+    // P1-10 / AC-46: dừng timer + audio ngay khi unmount (không gọi ref.read
+    // hay mutate provider state đồng bộ trong dispose).
+    _engine.stopMediaAndTimer();
     super.dispose();
   }
 
-  /// AC-46: bị ngắt (cuộc gọi, app ẩn xuống) → TỰ ĐỘNG tạm dừng;
-  /// quay lại → tự tiếp tục. Hands-free vẫn chỉ có nút pause (PRD 4.3).
+  /// AC-46: bị ngắt (cuộc gọi, app khác giành foreground) → TỰ ĐỘNG tạm dừng
+  /// (dừng timer + audio + animation, không tính lượt xem dở dang);
+  /// quay lại app → hiện overlay 'Tiếp tục học?' [Tiếp tục / Kết thúc phiên]
+  /// và tiếp tục từ Bit tiếp theo.
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (!mounted) return;
     final session = ref.read(sessionEngineProvider);
-    final engine = ref.read(sessionEngineProvider.notifier);
     if (state == AppLifecycleState.paused ||
         state == AppLifecycleState.hidden ||
-        state == AppLifecycleState.inactive) {
+        state == AppLifecycleState.inactive ||
+        state == AppLifecycleState.detached) {
+      _isForeground = false;
       if (session.state == SessionState.running) {
-        engine.pause();
+        _engine.pause(interrupted: true);
+        if (_showResumePrompt) {
+          setState(() => _showResumePrompt = false);
+        }
       }
     } else if (state == AppLifecycleState.resumed) {
-      if (session.state == SessionState.paused) {
-        engine.resume();
+      _isForeground = true;
+      if (session.state == SessionState.preparing && _preloadFinished) {
+        _engine.startPlayback();
+      } else if (session.state == SessionState.paused && session.interrupted) {
+        if (!_showResumePrompt) {
+          setState(() => _showResumePrompt = true);
+        }
       }
     }
   }
@@ -64,8 +87,7 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
     if (_preloadStarted) return;
     _preloadStarted = true;
 
-    final engine = ref.read(sessionEngineProvider.notifier);
-    final bits = engine.sessionBits;
+    final bits = _engine.sessionBits;
     final current = ref.read(sessionEngineProvider).state;
     if (bits.isEmpty || current != SessionState.preparing) {
       return;
@@ -88,9 +110,10 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
     }
 
     await Future.wait(bits.map(preloadOne));
+    _preloadFinished = true;
 
-    if (mounted) {
-      ref.read(sessionEngineProvider.notifier).startPlayback();
+    if (mounted && _isForeground) {
+      _engine.startPlayback();
     }
   }
 
@@ -101,26 +124,35 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
     // PACK-25 — CẦN GATEWAY: prefetch TIER 2 ngầm sau session (nuốt lỗi im
     // lặng, không đụng UI — service tự lọc path TIER 2 + cache hit bỏ qua).
     ref.listen<SessionProgress>(sessionEngineProvider, (prev, next) {
-      if (next.state == SessionState.completed) {
+      if (prev?.state != SessionState.completed &&
+          next.state == SessionState.completed) {
         unawaited(Tier2PrefetchService().prefetch(
-          ref
-              .read(sessionEngineProvider.notifier)
-              .sessionBits
-              .map((b) => b.imagePath)
-              .toList(),
+          _engine.sessionBits.map((b) => b.imagePath).toList(),
         ));
       }
     });
+
+    final showCard = (session.state == SessionState.preparing ||
+            session.state == SessionState.running ||
+            session.state == SessionState.paused) &&
+        session.currentBit != null;
+    final showResumeOverlay = _showResumePrompt &&
+        session.state == SessionState.paused &&
+        session.interrupted;
+    final showPauseFab = !showResumeOverlay &&
+        (session.state == SessionState.running ||
+            session.state == SessionState.paused);
 
     return Scaffold(
       backgroundColor: Colors.white,
       body: SafeArea(
         child: Stack(
           children: [
-            if (session.state == SessionState.preparing ||
-                session.state == SessionState.running ||
-                session.state == SessionState.paused)
-              BitCardWidget(bit: session.currentBit!),
+            if (showCard)
+              TickerMode(
+                enabled: session.state != SessionState.paused,
+                child: BitCardWidget(bit: session.currentBit!),
+              ),
 
             if (session.state == SessionState.preparing)
               // Overlay tiến trình tải ảnh — session chỉ bắt đầu khi sẵn sàng.
@@ -160,13 +192,15 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
               right: 10,
               child: IconButton(
                 icon: const Icon(Icons.close),
-                onPressed: () => Navigator.pop(context),
+                onPressed: () {
+                  _engine.cancel();
+                  Navigator.pop(context);
+                },
               ),
             ),
 
             // Điều khiển DUY NHẤT theo PRD 4.3: ⏸ / ▶
-            if (session.state == SessionState.running ||
-                session.state == SessionState.paused)
+            if (showPauseFab)
               Positioned(
                 bottom: 24,
                 right: 24,
@@ -174,11 +208,10 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
                   backgroundColor: const Color(0xFF4CAF50),
                   foregroundColor: Colors.white,
                   onPressed: () {
-                    final engine = ref.read(sessionEngineProvider.notifier);
                     if (session.state == SessionState.running) {
-                      engine.pause();
+                      _engine.pause();
                     } else {
-                      engine.resume();
+                      _engine.resume();
                     }
                   },
                   child: Icon(
@@ -187,6 +220,21 @@ class _SessionScreenState extends ConsumerState<SessionScreen>
                         : Icons.play_arrow,
                   ),
                 ),
+              ),
+
+            if (showResumeOverlay)
+              SessionResumeOverlay(
+                onResume: () {
+                  setState(() => _showResumePrompt = false);
+                  unawaited(_engine.resumeFromNextBit());
+                },
+                onEndSession: () {
+                  setState(() => _showResumePrompt = false);
+                  _engine.cancel();
+                  if (Navigator.canPop(context)) {
+                    Navigator.pop(context);
+                  }
+                },
               ),
           ],
         ),
