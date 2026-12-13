@@ -2788,7 +2788,7 @@ Kanban chờ quyết định: PRD 7.1 chỉ định `flame`, repo đang dùng `c
 
 ## PACK-66 · MÃ VIỆC `SEA-066-SEA20` — Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures)
 
-**Thư: THƯ-56** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-66** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN SEA-066-SEA20 — nhánh <tên-nhánh-arena-của-em>
@@ -2840,7 +2840,7 @@ Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
 
 ## PACK-67 · MÃ VIỆC `EURO-067-EUROPE20` — Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries)
 
-**Thư: THƯ-57** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-67** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN EURO-067-EUROPE20 — nhánh <tên-nhánh-arena-của-em>
@@ -2892,7 +2892,7 @@ Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
 
 ## PACK-68 · MÃ VIỆC `WFIG-068-WORLDFIG20` — Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures)
 
-**Thư: THƯ-58** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-68** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN WFIG-068-WORLDFIG20 — nhánh <tên-nhánh-arena-của-em>
@@ -2944,7 +2944,7 @@ Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
 
 ## PACK-69 · MÃ VIỆC `SPACE-069-SPACE20` — Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space)
 
-**Thư: THƯ-59** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-69** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN SPACE-069-SPACE20 — nhánh <tên-nhánh-arena-của-em>
@@ -2996,7 +2996,7 @@ Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
 
 ## PACK-70 · MÃ VIỆC `REP-070-REPT20` — Bò sát 10→20 (10 bits TIER 2 — biology/reptiles)
 
-**Thư: THƯ-60** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-70** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN REP-070-REPT20 — nhánh <tên-nhánh-arena-của-em>
@@ -3048,7 +3048,7 @@ Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
 
 ## PACK-71 · MÃ VIỆC `LMK-071-LANDMARK20` — Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks)
 
-**Thư: THƯ-61** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-71** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN LMK-071-LANDMARK20 — nhánh <tên-nhánh-arena-của-em>
@@ -3100,7 +3100,7 @@ Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
 
 ## PACK-72 · MÃ VIỆC `WTALE-072-WORLDTALE20` — Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales)
 
-**Thư: THƯ-62** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-72** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN WTALE-072-WORLDTALE20 — nhánh <tên-nhánh-arena-của-em>
@@ -3152,7 +3152,7 @@ Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
 
 ## PACK-73 · MÃ VIỆC `PLA-073-PLANTS20` — Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants)
 
-**Thư: THƯ-63** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-73** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN PLA-073-PLANTS20 — nhánh <tên-nhánh-arena-của-em>
@@ -3204,7 +3204,7 @@ Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
 
 ## PACK-74 · MÃ VIỆC `DINO-074-DINOS20` — Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs)
 
-**Thư: THƯ-64** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-74** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN DINO-074-DINOS20 — nhánh <tên-nhánh-arena-của-em>
@@ -3256,7 +3256,7 @@ Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
 
 ## PACK-75 · MÃ VIỆC `FOLK-075-FOLK20` — Trò chơi dân gian Việt Nam 10→20 (10 bits TIER 2 — culture/folk_games)
 
-**Thư: THƯ-65** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-75** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN FOLK-075-FOLK20 — nhánh <tên-nhánh-arena-của-em>
@@ -3308,7 +3308,7 @@ Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
 
 ## PACK-76 · MÃ VIỆC `VNP-076-VNPLACES20` — Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places)
 
-**Thư: THƯ-66** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
+**Thư: THƯ-76** (đợt thư 8 — xuất 2026-12-13, main @ `240442b` = 450 bits / v23).
 
 ```
 Bước 0 — khai báo: EM NHẬN VNP-076-VNPLACES20 — nhánh <tên-nhánh-arena-của-em>
@@ -3432,4 +3432,807 @@ jobs_extra/household_extra — đúng 10 ảnh/pack).
 ## Nghiệm thu
 - Báo cáo đủ 100 ảnh (8 pack × 10? không — 10 pack × 10), phương pháp tái lập được,
   số liệu khớp khi chạy lại lệnh trong báo cáo. CI xanh.
+```
+
+---
+
+## PACK-79 · MÃ VIỆC `ANA-079-ANAT20` — Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts)
+
+**Thư: THƯ-79** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN ANA-079-ANAT20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'ANA-079-ANAT20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='ANA-079-ANAT20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/anatomy_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `ana_body_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `ana_body_<slug>_011` … `_020` — slug tiếng Anh không dấu theo mẫu hiện có (eye, ear, stomach…).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/anatomy/body_parts/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Gan (liver), Thận (kidney), Máu (blood), Cơ bắp (muscle), Miệng (mouth), Khuôn mặt (face), Cổ (neck), Ngón tay (finger), Xương (bone), Khớp (joint).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/ana079.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-80 · MÃ VIỆC `BODY-080-BODYP20` — Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts)
+
+**Thư: THƯ-80** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN BODY-080-BODYP20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'BODY-080-BODYP20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='BODY-080-BODYP20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/body_parts_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `ana_body_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `ana_body_<slug>_011` … `_020` — slug tiếng Anh không dấu theo mẫu hiện có (tongue, hair, knee…) — KHÔNG trùng 10 slug của anatomy_10 (cùng prefix ana_body_).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/anatomy/body_parts/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Khuỷu tay (elbow), Vai (shoulder), Môi (lip), Cằm (chin), Má (cheek), Chân mày (eyebrow), Lông mi (eyelash), Gót chân (heel), Cổ chân (ankle), Bụng (belly).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/body080.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-81 · MÃ VIỆC `CON-081-CONCPT20` — Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts)
+
+**Thư: THƯ-81** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN CON-081-CONCPT20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'CON-081-CONCPT20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='CON-081-CONCPT20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/concepts_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `sci_con_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `sci_con_<slug>_011` … `_020` — slug tiếng Anh không dấu theo mẫu hiện có (gravity, buoyancy…) — KHÔNG trùng 10 slug của science_10 (cùng prefix sci_con_).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/science/concepts/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Lực (force), Năng lượng (energy), Nóng & lạnh (hot_cold), Ma sát (friction), Nhanh & chậm (speed), Thăng bằng (balance), To & nhỏ (big_small), Nhiều & ít (more_less), Đẩy & kéo (push_pull), Phản chiếu ánh sáng (light_reflection).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/con081.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-82 · MÃ VIỆC `SCI-082-SCINAT20` — Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts)
+
+**Thư: THƯ-82** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN SCI-082-SCINAT20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'SCI-082-SCINAT20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='SCI-082-SCINAT20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/science_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `sci_con_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `sci_con_<slug>_011` … `_020` — slug tiếng Anh không dấu theo mẫu hiện có (rainbow, volcano…) — KHÔNG trùng 10 slug của concepts_10 (cùng prefix sci_con_).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/science/concepts/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Ngày & đêm (day_night), Vi khuẩn (germs), Năm giác quan (five_senses), Nổi & chìm (float_sink), Đông đá (freezing), Bốc hơi (evaporation), Lửa (fire), Không khí (air), Cây lớn lên (plant_growth), Đàn kiến (ant_colony).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/sci082.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-83 · MÃ VIỆC `LIT-083-VIETTAL20` — Truyện cổ tích Việt Nam — bộ 1 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales)
+
+**Thư: THƯ-83** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN LIT-083-VIETTAL20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'LIT-083-VIETTAL20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='LIT-083-VIETTAL20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/literature_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `lit_tal_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `lit_tal_<slug>_011` … `_020` — slug không dấu theo mẫu hiện có (tam_cam, son_tinh, cay_khe…) — KHÔNG trùng 20 truyện đã có (literature_10 + vietnamese_fairy_tales_10).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/literature/vietnamese_fairy_tales/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Thằng Bờm (thang_bom), Táo Quân (tao_quan), Lạc Long Quân & Âu Cơ (lac_long_quan), Hoa mào gà (hoa_mao_ga), Sự tích con ong (con_ong), Chim chìa vôi (chia_voi), Sự tích con cua (con_cua), Sự tích tắc kè (tac_ke), Chuồn chuồn (chuon_chuon), Sự tích cây lúa (cay_lua).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/lit083.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-84 · MÃ VIỆC `TAL-084-VIETTALB` — Truyện cổ tích Việt Nam — bộ 2 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales)
+
+**Thư: THƯ-84** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN TAL-084-VIETTALB — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'TAL-084-VIETTALB' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='TAL-084-VIETTALB'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/vietnamese_fairy_tales_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `lit_tal_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `lit_tal_<slug>_011` … `_020` — slug không dấu theo mẫu hiện có (mai_an_tiem, thanh_giong…) — KHÔNG trùng 20 truyện đã có và KHÔNG trùng bộ 1 (PACK-83).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/literature/vietnamese_fairy_tales/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Thằng Cuội (thang_cuoi), Cây nêu (cay_neu), Bánh dày (banh_day), Chùa Một Cột (mot_cot), Sự tích con voi (con_voi), Chích choè (chich_choe), Hoa đào Tết (hoa_dao), Sự tích con tôm (con_tom), Sự tích con hổ (con_ho), Quả ổi (qua_oi).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/tal084.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-85 · MÃ VIỆC `MATH-085-SHAPE20` — Hình học & khối 10→20 (10 bits TIER 2 — mathematics/numbers_shapes)
+
+**Thư: THƯ-85** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN MATH-085-SHAPE20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'MATH-085-SHAPE20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='MATH-085-SHAPE20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/math_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `mat_num_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `mat_num_<slug>_011` … `_020` — slug tiếng Anh theo mẫu hiện có (circle, square, sphere…) — KHÔNG trùng 20 id cũ (math_10 + numbers_shapes_10).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/mathematics/numbers_shapes/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Hình bầu dục (oval), Hình ngôi sao (star), Hình trái tim (heart), Hình lục giác (hexagon), Hình ngũ giác (pentagon), Hình thang (trapezoid), Bán nguyệt (semicircle), Khối chóp (pyramid), Khối hộp chữ nhật (cuboid), Khối vành khuyên (torus).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/math085.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-86 · MÃ VIỆC `NSHA-086-NUM20` — Số 11–20 10→20 (10 bits TIER 2 — mathematics/numbers_shapes)
+
+**Thư: THƯ-86** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN NSHA-086-NUM20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'NSHA-086-NUM20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='NSHA-086-NUM20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/numbers_shapes_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `mat_num_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `mat_num_<slug>_011` … `_020` — slug tiếng Anh theo mẫu hiện có (one…ten, zero).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/mathematics/numbers_shapes/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Số 11 (eleven), Số 12 (twelve), Số 13 (thirteen), Số 14 (fourteen), Số 15 (fifteen), Số 16 (sixteen), Số 17 (seventeen), Số 18 (eighteen), Số 19 (nineteen), Số 20 (twenty).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/nsha086.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-87 · MÃ VIỆC `PRO-087-PROF20` — Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs)
+
+**Thư: THƯ-87** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN PRO-087-PROF20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'PRO-087-PROF20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='PRO-087-PROF20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/professions_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `job_pro_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `job_pro_<slug>_011` … `_020` — slug tiếng Anh theo mẫu hiện có (doctor, teacher…) — KHÔNG trùng 20 id cũ (professions_10 + jobs_extra10 đợt 7: veterinarian, astronaut, electrician, fisher, police_officer, soldier, builder, postal_carrier, dentist, barber).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/people/jobs/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Y tá (nurse), Thợ sửa xe (mechanic), Thợ làm bánh (baker), Thợ may (tailor), Thủ thư (librarian), Nhà khoa học (scientist), Nhạc sĩ (musician), Vũ công (dancer), Nhiếp ảnh gia (photographer), Người làm vườn (gardener).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/prof087.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-88 · MÃ VIỆC `ALP-088-DIGRAPH` — Chữ ghép tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet)
+
+**Thư: THƯ-88** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN ALP-088-DIGRAPH — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'ALP-088-DIGRAPH' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='ALP-088-DIGRAPH'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/language_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `lan_alp_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `lan_alp_<slug>_011` … `_020` — name_vi dạng 'Chữ ghép CH'; ảnh = chữ ghép lớn trên thẻ màu tươi (kèm được thì vẽ 1 gợi ý: ch → con chó). KHÔNG trùng 10 chữ đã có.
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/language/vietnamese_alphabet/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Chữ ghép CH (ch), GH (gh), KH (kh), NG (ng), NH (nh), PH (ph), TH (th), TR (tr), QU (qu), GI (gi).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/dig088.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-89 · MÃ VIỆC `ALP-089-ALPHAFIN` — Hoàn thiện bảng chữ cái tiếng Việt 10→20 (10 bits TIER 2 — language/vietnamese_alphabet)
+
+**Thư: THƯ-89** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN ALP-089-ALPHAFIN — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'ALP-089-ALPHAFIN' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='ALP-089-ALPHAFIN'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục đã có từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/vietnamese_alphabet_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem các id `lan_alp_*` trong starter_pack — kiểm trùng trước khi đặt tên).
+
+- Đặt id: `lan_alp_<slug>_011` … `_020` — slug theo mẫu hiện có (a, aw, acirc, dd, ocirc, ohorn…) — name_vi 'Chữ Q'… 'Chữ W'.
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/language/vietnamese_alphabet/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm + category GIỮ NGUYÊN như 10 bits hiện có (không tạo realm/category mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- **Contrast chủ thể ≥1.5:1 là ngưỡng CỨNG** (nạn nhân đợt 7: 5 ảnh đồ dùng
+  pastel nhạt bị REJECT) — viền/chịến chủ thể phải tối rõ, không pastel loang.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Chữ Q (q), R (r), S (s), T (t), U (u), Ư (uhorn), V (v), X (x), Y (y), W (w — mượn, dùng trong từ ngoại).
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/alp089.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1.
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75%, contrast ≥1.5 (validator cổng PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-90 · MÃ VIỆC `FEAT-090-CROPFALL` — AC-26: fallback manual crop cho Custom Bit Creator (PRD — code task)
+
+**Thư: THƯ-90** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN FEAT-090-CROPFALL — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'FEAT-090-CROPFALL' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='FEAT-090-CROPFALL'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+AC-26 (docs/PRD_v4.md): 'Background removal ≥80% accuracy (fallback: manual crop)'.
+Custom Bit Creator (route /custom-bit, PRD 6.3) hiện cho phụ huynh chọn ảnh + render base64
+nhưng CHƯA có fallback crop thủ công. Thêm bước crop thủ công:
+
+- Sau khi chọn ảnh, hiện màn crop vuông: khung cắt kéo được (resize/move) trên ảnh,
+  xuất ảnh vuông đã crop làm ảnh thẻ (base64) trước khi lưu bit.
+- Fallback: khi xử lý nền tự động không khả dụng/bé muốn tự chỉnh ⇒ dùng crop này;
+  nút 'Chỉnh khung' cho mở lại crop từ xem trước.
+- Code task: file MỚI trong `lib/features/custom_bit/` (crop widget/controller) + wire
+  vào route hiện có + widget test (crop→preview render, không đụng engine thật).
+
+## Ràng buộc
+- Chỉ tạo/sửa file trong `lib/features/custom_bit/` + wire route hiện có + test mới
+  + log `docs/project/agent-logs/crop090.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, pack JSON, pubspec (KHÔNG thêm package — crop tự viết),
+  docs điều phối (MAILBOX/AGENT-SYNC/kanban/TASK-PACKS/PRD), log thợ khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Review UX crop + nghiệm thu theo PRD AC-26; bump không cần seed.
+
+## Nghiệm thu
+- Flow chọn ảnh → crop → preview → lưu bit chạy được; test widget PASS.
+- CI nhánh thợ xanh (analyze + test); không broken bất kỳ test hiện có.
+```
+
+---
+
+## PACK-91 · MÃ VIỆC `FEAT-091-PARPREV` — AC-24: phụ huynh xem trước cả 10 levels (PRD — code task)
+
+**Thư: THƯ-91** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN FEAT-091-PARPREV — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'FEAT-091-PARPREV' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='FEAT-091-PARPREV'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+AC-24 (docs/PRD_v4.md): 'Parent có thể XEM TRƯỚC tất cả 10 levels (edit mode)'.
+Màn Intelligence hiện hiển thị Level hiện tại x/10 (QA A9) nhưng phụ huynh chưa xem
+trước được toàn bộ 10 levels. Thêm chế độ xem trước cho phụ huynh:
+
+- Nút 'Xem trước' (trên màn Intelligence — chỉ dành phụ huynh, không phải chế độ học
+  của bé): duyệt tuần tự 10 levels của danh mục đang chọn — thẻ + facts từng level,
+  có điều hướng prev/next và chỉ số 'Xem trước n/10'.
+- KHÔNG tính progress/xem thưởng/đổi level thật của bé — xem trước chỉ đọc.
+- Vào được từ màn Intelligence hoặc Settings (chọn 1 cách rõ, ghi log lý do).
+- Code task: file MỚI `lib/features/intelligence/` (preview screen/widget) + wire
+  + widget test (mở preview, lướt đủ 10 levels, không đổi progress).
+
+## Ràng buộc
+- Chỉ tạo/sửa file trong `lib/features/intelligence/` + wire + test mới
+  + log `docs/project/agent-logs/prev091.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, pack JSON, pubspec, docs điều phối, log thợ khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Review UX xem trước + nghiệm thu theo PRD AC-24.
+
+## Nghiệm thu
+- Xem trước đủ 10 levels, không tác động progress; test PASS; CI nhánh xanh.
+```
+
+---
+
+## PACK-92 · MÃ VIỆC `BRAND-092-APPICON` — App icon Android/iOS/web (master 1024 + script gen — không thêm package)
+
+**Thư: THƯ-92** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN BRAND-092-APPICON — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'BRAND-092-APPICON' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='BRAND-092-APPICON'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+App chưa có icon riêng (đang icon mặc định). Tạo bộ launcher icon:
+
+- Icon master 1024×1024 (PNG, nền đủ tương phản — chủ đề thẻ flashcard học
+  Doman + chữ 'M'; đề nghị: thẻ vàng-cam viền tối trên nền gradient xanh dương,
+  có thể đổi nếu đẹp hơn).
+- Script `tool/gen_icons.py` (Pillow — KHÔNG thêm package Dart): resize master ra
+  đúng các size hiện có và GHI ĐÈ: `android/app/src/main/res/mipmap-*/ic_launcher.png`
+  (+ foreground nếu có adaptive), iOS `ios/Runner/Assets.xcassets/AppIcon.appiconset/`
+  (đúng tên file trong Contents.json), web `web/favicon.png` + `web/icons/Icon-*.png`.
+- Master icon lưu `assets/icon/master_icon.png` (không khai báo pubspec assets —
+  file chỉ dùng khi sinh icon).
+
+## Ràng buộc
+- Chỉ tạo/sửa: `assets/icon/master_icon.png`, `tool/gen_icons.py`, các file icon
+  nêu trên + log `docs/project/agent-logs/icon092.md` (dòng đầu = Bước 0).
+- CẤM đụng pubspec/lock, `lib/`, docs điều phối, log thợ khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Review thẩm mỹ icon + quyết định giữ/sửa trước merge.
+
+## Nghiệm thu
+- Đủ size icon mọi nền tảng theo danh sách trong Contents.json/mipmap; script chạy lại được
+  (python3 tool/gen_icons.py). CI nhánh thợ xanh.
+```
+
+---
+
+## PACK-93 · MÃ VIỆC `CHORE-093-LOTTIE` — Dọn dependency lottie không dùng (chore — pubspec)
+
+**Thư: THƯ-93** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN CHORE-093-LOTTIE — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'CHORE-093-LOTTIE' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='CHORE-093-LOTTIE'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+`lottie: ^3.1.0` nằm trong pubspec.yaml nhưng lib/ KHÔNG dùng (grep 'lottie' lib/ = 0 match).
+Dọn dep chết:
+
+- Xác nhận lại: `grep -rn 'lottie' lib/ test/` = 0 match (ghi kết quả vào log).
+- Xóa dòng lottie khỏi pubspec.yaml, chạy `flutter pub get` cập nhật pubspec.lock.
+- Chạy `flutter analyze` + `flutter test` — xanh, không hư gì.
+
+## Ràng buộc
+- Chỉ đụng: pubspec.yaml, pubspec.lock + log `docs/project/agent-logs/lottie093.md`
+  (dòng đầu = Bước 0).
+- CẤM đụng: mọi file lib/, assets, docs điều phối, log thợ khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Không có — chore nhỏ, cổng review diff rồi merge.
+
+## Nghiệm thu
+- pubspec.yaml không còn lottie; pubspec.lock sạch; analyze + test xanh.
+```
+
+---
+
+## PACK-94 · MÃ VIỆC `DOC-094-THOGUIDE` — Hướng dẫn thợ mới 1 trang (docs-only)
+
+**Thư: THƯ-94** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN DOC-094-THOGUIDE — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'DOC-094-THOGUIDE' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='DOC-094-THOGUIDE'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Quy trình nhận thư đang nằm rải rác trong MAILBOX + từng letter. Gom thành 1 trang
+cho thợ mới: tạo `docs/project/HUONG-DAN-THO.md` (~1 trang, tiếng Việt):
+
+- Quy trình nhận thư 7 bước (tóm tắt từ MAILBOX.md — Bước 0 khai báo, nhánh mới từ
+  gate branch, PR về main, giữ chỗ bằng PUSH).
+- Luật giữ chỗ: khai báo + PUSH trong 2 phiên liền; quá hạn cổng thu hồi mở lại 📬.
+- Checklist trước khi mở PR: pack JSON list top-level + 10 bits + audio_vi null;
+  10 ảnh 1024² WEBP q90 m6, nền trắng ≥75%, contrast chủ thể ≥1.5 (ngưỡng CỨNG);
+  log agent-logs đúng tên; flutter analyze + test xanh.
+- Cách kiểm tranh chấp: grep mã trong AGENT-SYNC + git log --grep.
+- Ví dụ log Bước 0 ngắn.
+
+## Ràng buộc
+- Chỉ tạo `docs/project/HUONG-DAN-THO.md` + log
+  `docs/project/agent-logs/doc094.md` (dòng đầu = Bước 0).
+- CẤM đụng: mọi file khác (kể cả MAILBOX, TASK-PACKS, PRD, README).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Không có — docs-only, cổng review nội dung rồi merge.
+
+## Nghiệm thu
+- Nội dung khớp 100% với MAILBOX.md/TASK-PACKS.md hiện hành (cổng đối chiếu), không
+  bịa quy trình mới; không trùng lặp quá mức (dẫn chiếu MAILBOX thay vì chép cả bảng).
+```
+
+---
+
+## PACK-95 · MÃ VIỆC `AUDIT-095-DATAQA` — Audit dữ liệu 450 bits: trùng/tồn tại/facts/realm (báo cáo — docs)
+
+**Thư: THƯ-95** (đợt thư 9 — xuất 2026-12-13, main @ `cff0efb` = 450 bits / v23).
+
+```
+Bước 0 — khai báo: EM NHẬN AUDIT-095-DATAQA — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'AUDIT-095-DATAQA' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='AUDIT-095-DATAQA'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Audit chất lượng DỮ LIỆU toàn bộ starter_pack.json (450 bits trên main hiện tại) —
+báo cáo docs-only, KHÔNG sửa dữ liệu:
+
+- Kiểm: id unique toàn cục; name_vi trùng chính xác; image path tồn tại trên disk;
+  audio_vi path tồn tại (bit nào null — thống kê); intelligence_programs đủ 3 tầng
+  không rỗng; realm/category khớp danh sách realm_data.dart; created_at hợp lệ.
+- Báo cáo `docs/project/audit/BAO-CAO-DATA-QA.md`: số liệu từng hạng mục, bảng
+  vi phạm (id + hạng mục + chi tiết), method tái lập được (lệnh/grep đúng như báo cáo),
+  kết luận ưu tiên fix. Method tham khảo AUDIT-046 trong
+  docs/project/audit/BAO-CAO-ANH-SUBJECT-RATIO-DOT4.md (cách viết method).
+
+## Ràng buộc
+- Chỉ tạo `docs/project/audit/BAO-CAO-DATA-QA.md` + log
+  `docs/project/agent-logs/dataqa095.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, pack JSON, mọi file lib/, docs điều phối, log thợ khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Cổng đọc báo cáo, lập kế hoạch fix dữ liệu (thư sau nếu cần).
+
+## Nghiệm thu
+- Báo cáo đủ 450 bits, số liệu khớp khi chạy lại lệnh trong báo cáo. CI xanh.
 ```
