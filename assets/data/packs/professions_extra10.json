@@ -1,0 +1,242 @@
+[
+  {
+    "id": "job_pro_nurse_011",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Y tá",
+    "name_en": "Nurse",
+    "image": "assets/tier2/bits/people/jobs/job_pro_nurse_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Y tá mặc đồng phục sạch sẽ và chăm sóc người bệnh trong bệnh viện."
+      },
+      {
+        "level": 2,
+        "fact": "Y tá đo nhiệt độ và huyết áp để biết sức khỏe của người bệnh."
+      },
+      {
+        "level": 3,
+        "fact": "Y tá nhắc người bệnh uống thuốc đúng giờ và đúng liều theo chỉ dẫn của bác sĩ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_mechanic_012",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ sửa xe",
+    "name_en": "Auto Mechanic",
+    "image": "assets/tier2/bits/people/jobs/job_pro_mechanic_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ sửa xe kiểm tra và sửa chữa ô tô, xe máy khi bị hỏng."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ sửa xe dùng cờ lê và tua vít để tháo lắp các bộ phận của xe."
+      },
+      {
+        "level": 3,
+        "fact": "Thợ sửa xe thay dầu và kiểm tra lốp để xe chạy an toàn hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_baker_013",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ làm bánh",
+    "name_en": "Baker",
+    "image": "assets/tier2/bits/people/jobs/job_pro_baker_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ làm bánh trộn bột và nướng bánh thơm ngon trong lò."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ làm bánh dùng khuôn để tạo hình bánh đẹp mắt."
+      },
+      {
+        "level": 3,
+        "fact": "Bột nhào cần thời gian ủ để men nở và bánh mềm xốp hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_tailor_014",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ may",
+    "name_en": "Tailor",
+    "image": "assets/tier2/bits/people/jobs/job_pro_tailor_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ may dùng kim và chỉ để may quần áo đẹp."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ may đo cơ thể khách hàng để cắt vải vừa vặn."
+      },
+      {
+        "level": 3,
+        "fact": "Máy may chạy bằng điện giúp thợ may đường chỉ thẳng và nhanh hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_librarian_015",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thủ thư",
+    "name_en": "Librarian",
+    "image": "assets/tier2/bits/people/jobs/job_pro_librarian_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thủ thư sắp xếp và giữ gìn sách trong thư viện gọn gàng."
+      },
+      {
+        "level": 2,
+        "fact": "Thủ thư giúp bạn tìm đúng cuốn sách mình cần đọc."
+      },
+      {
+        "level": 3,
+        "fact": "Mỗi cuốn sách trong thư viện có mã riêng để dễ tìm và mượn trả."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_scientist_016",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nhà khoa học",
+    "name_en": "Scientist",
+    "image": "assets/tier2/bits/people/jobs/job_pro_scientist_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà khoa học làm thí nghiệm để khám phá thế giới xung quanh."
+      },
+      {
+        "level": 2,
+        "fact": "Nhà khoa học quan sát và ghi chép kết quả thí nghiệm cẩn thận."
+      },
+      {
+        "level": 3,
+        "fact": "Nhà khoa học lặp lại thí nghiệm nhiều lần để kiểm chứng kết quả."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_musician_017",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nhạc sĩ",
+    "name_en": "Musician",
+    "image": "assets/tier2/bits/people/jobs/job_pro_musician_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhạc sĩ chơi nhạc cụ và sáng tạo giai điệu hay."
+      },
+      {
+        "level": 2,
+        "fact": "Nhạc sĩ luyện tập mỗi ngày để ngón tay chơi nhạc linh hoạt hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Nhạc sĩ đọc bản nhạc để biết nốt nào cần chơi và chơi trong bao lâu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_dancer_018",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Vũ công",
+    "name_en": "Dancer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_dancer_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vũ công nhảy múa uyển chuyển theo điệu nhạc."
+      },
+      {
+        "level": 2,
+        "fact": "Vũ công luyện tập các bước nhảy và giữ thăng bằng tốt."
+      },
+      {
+        "level": 3,
+        "fact": "Vũ công tập co giãn cơ thể để thực hiện những động tác khó."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_photographer_019",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nhiếp ảnh gia",
+    "name_en": "Photographer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_photographer_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiếp ảnh gia dùng máy ảnh để chụp lại khoảnh khắc đẹp."
+      },
+      {
+        "level": 2,
+        "fact": "Nhiếp ảnh gia chọn góc chụp và ánh sáng để bức ảnh đẹp hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Máy ảnh ghi lại hình ảnh bằng cách thu ánh sáng qua ống kính."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_gardener_020",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Người làm vườn",
+    "name_en": "Gardener",
+    "image": "assets/tier2/bits/people/jobs/job_pro_gardener_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Người làm vườn trồng và chăm sóc cây, hoa trong vườn."
+      },
+      {
+        "level": 2,
+        "fact": "Người làm vườn tưới nước và bắt sâu cho cây khỏe mạnh."
+      },
+      {
+        "level": 3,
+        "fact": "Cây cần ánh nắng, nước và đất tốt để lớn lên và ra hoa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]
