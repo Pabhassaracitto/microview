@@ -1,0 +1,242 @@
+[
+  {
+    "id": "lit_tal_thang_bom_011",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Thằng Bờm",
+    "name_en": "Thang Bom and His Palm-Leaf Fan",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_thang_bom_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cậu bé chân đất, đội nón lá, một tay cầm chiếc quạt mo, một tay cầm nắm xôi."
+      },
+      {
+        "level": 2,
+        "fact": "Trong bài ca dao, phú ông lần lượt đổi ba bò chín trâu, một xâu cá mè, một bè gỗ lim, con chim ri để lấy quạt mo của Bờm."
+      },
+      {
+        "level": 3,
+        "fact": "Bờm từ chối hết, cuối cùng chỉ nhận nắm xôi rồi cười — lời dân gian nhắc mình biết đủ và quý thứ giản dị."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_tao_quan_012",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Táo Quân",
+    "name_en": "Tao Quan, the Kitchen God",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_tao_quan_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ông già râu trắng dài, áo đỏ thêu vàng, hai tay cầm cuốn sổ vàng."
+      },
+      {
+        "level": 2,
+        "fact": "Dân gian tin ông Táo trông coi bếp lửa mỗi nhà và ghi lại việc tốt, việc chưa tốt trong năm."
+      },
+      {
+        "level": 3,
+        "fact": "Ngày 23 tháng Chạp, nhà nhà cúng ông Táo rồi thả cá chép — lễ tiễn Táo Quân về trời báo việc với Ngọc Hoàng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_lac_long_quan_013",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Lạc Long Quân và Âu Cơ",
+    "name_en": "Lac Long Quan and Au Co",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_lac_long_quan_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vị vua rồng mặc giáp vàng, đầu rồng có râu, đứng cạnh nàng tiên áo hồng thướt tha."
+      },
+      {
+        "level": 2,
+        "fact": "Truyền thuyết kể Lạc Long Quân kết duyên cùng Âu Cơ; nàng sinh ra một bọc trăm trứng, nở thành một trăm người con."
+      },
+      {
+        "level": 3,
+        "fact": "Năm mươi người con theo cha xuống biển, năm mươi người theo mẹ lên núi — người Việt tự nhận là con Rồng cháu Tiên."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_hoa_mao_ga_014",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích hoa mào gà",
+    "name_en": "The Legend of the Cockscomb Flower",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_hoa_mao_ga_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú gà trống mào đỏ, lông xanh biếc đứng cạnh cây hoa mào gà đỏ rực."
+      },
+      {
+        "level": 2,
+        "fact": "Bông hoa mào gà xếp thành chùm như chiếc mào của gà trống — cái tên ra đời từ hình dáng ấy."
+      },
+      {
+        "level": 3,
+        "fact": "Hoa mào gà nở màu đỏ, vàng hoặc hồng; mỗi bông chứa rất nhiều hạt nhỏ li ti."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_con_ong_015",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con ong",
+    "name_en": "The Legend of the Bee",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_con_ong_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú ong to khoẻ, thân vàng đen, cánh mỏng trong suốt bay trên bông hoa trắng."
+      },
+      {
+        "level": 2,
+        "fact": "Ong hút mật hoa mang về tổ làm thành mật ngọt, và nhờ thế giúp hoa thụ phấn."
+      },
+      {
+        "level": 3,
+        "fact": "Một đàn ong có ong chúa, ong thợ và ong đực; ong thợ bay hàng chục chuyến mỗi ngày."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_chim_chia_voi_016",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích chim chìa vôi",
+    "name_en": "The Legend of the Wagtail",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_chim_chia_voi_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú chim nhỏ lưng đen, bụng trắng, đuôi dài chẻ đôi như chiếc chìa vôi của thợ nề."
+      },
+      {
+        "level": 2,
+        "fact": "Chìa vôi là dụng cụ xây có mũi nhọn hình chữ V — đuôi chim cũng chẻ đôi đúng hình ấy."
+      },
+      {
+        "level": 3,
+        "fact": "Chim chìa vôi hay đứng gần nước, đuôi ve vẩy lên xuống khi kiếm ăn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_con_cua_017",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con cua",
+    "name_en": "The Legend of the Crab",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_con_cua_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú cua vỏ đỏ cam, hai càng to có răng cưa, tám chân bò ngang."
+      },
+      {
+        "level": 2,
+        "fact": "Cua bò ngang vì các khớp chân chỉ gập được sang hai bên, không gập về phía trước."
+      },
+      {
+        "level": 3,
+        "fact": "Cua lớn lên bằng cách lột bỏ lớp vỏ cứng rồi mọc lớp vỏ mới to hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_tac_ke_018",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích con tắc kè",
+    "name_en": "The Legend of the Gecko",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_tac_ke_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Con tắc kè da vàng nâu lốm đốm đỏ, ngón chân có đệm bám chặt vào vỏ cây."
+      },
+      {
+        "level": 2,
+        "fact": "Tắc kè bám được tường nhẵn nhờ hàng triệu sợi lông cực nhỏ dưới ngón chân."
+      },
+      {
+        "level": 3,
+        "fact": "Khi gặp nguy, tắc kè có thể tự đứt đuôi để chạy thoát, rồi mọc lại chiếc đuôi mới."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_chuon_chuon_019",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích chuồn chuồn",
+    "name_en": "The Legend of the Dragonfly",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_chuon_chuon_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú chuồn chuồn bụng đỏ, mắt to tròn, bốn cánh mỏng có gân xếp đôi bên mình."
+      },
+      {
+        "level": 2,
+        "fact": "Hai đôi cánh vỗ độc lập giúp chuồn chuồn bay lùi và đứng yên một chỗ giữa không trung."
+      },
+      {
+        "level": 3,
+        "fact": "Chuồn chuồn non sống dưới nước nhiều tháng; khi lột xác xong mới bay lên bờ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_tal_cay_lua_020",
+    "realm": "literature",
+    "category": "vietnamese_fairy_tales",
+    "name_vi": "Sự tích cây lúa",
+    "name_en": "The Legend of the Rice Plant",
+    "image": "assets/tier2/bits/literature/vietnamese_fairy_tales/lit_tal_cay_lua_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bụi lúa xanh mọc thành chùm, những bông chín vàng nặng trĩu hạt cúi xuống."
+      },
+      {
+        "level": 2,
+        "fact": "Hạt lúa nấu thành cơm — món ăn chính của người Việt; cây lúa lớn lên ở ruộng ngập nước."
+      },
+      {
+        "level": 3,
+        "fact": "Việt Nam là một trong những nước xuất khẩu gạo lớn nhất thế giới, hạt gạo nuôi cả làng quê."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]
