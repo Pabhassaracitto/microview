@@ -31,3 +31,15 @@ EM NHẬN LMK-071-LANDMARK20 — nhánh arena/840690ab-microview
   ép nền trắng thuần (ngưỡng ≥235–244), crop sát chủ thể, scale để **diện tích mực ≈16% khung**
   (trần cao 74% / rộng 78%), dán giữa canvas 1024² trắng, lưu WebP q90 method 6.
 - Lệnh đo lại (chạy từ repo root) in đúng bảng số trong log này — xem mục Kết quả.
+
+## CI & tranh chấp cổng (2026-12-13)
+
+- Lần push đầu (base `364c9fd`) CI đỏ ở guard [6]: cổng bị **force-rewind** sang `d77fd2c`
+  (đợt 9) trong lúc PR mở ⇒ diff PR kéo theo `docs/project/agent-logs/sea066.md` (log của
+  thợ `arena/64180a0b-microview`, commit `c017187` bị bỏ khỏi cổng nhưng còn trong nhánh tôi)
+  ⇒ báo lệch nhánh. Cùng lỗi này làm đỏ PR #137/#138/#140/#141/#144 — lỗi hạ tầng, không phải nội dung.
+- Khắc phục: `git fetch origin '+refs/heads/*:refs/remotes/origin/*'` (refspec sandbox chỉ theo
+  `main` + nhánh mình nên gate local cũ), rồi `git rebase --onto origin/arena/f249f525-microview
+  <commit SEA-066>` — bỏ hẳn commit không thuộc việc mình. Force-with-lease CHỈ trên nhánh mình.
+- Kết quả: guard 95 mã OK (cả mode PR logs lẫn fallback) · CI **analyze PASS 1m10s + test PASS 57s**
+  trên head `26830fe` (run 49107253330). PR #146 vẫn để **CỔNG** nghiệm thu — không tự merge.
