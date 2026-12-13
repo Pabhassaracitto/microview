@@ -39,4 +39,4 @@ Tất cả 10 ảnh vượt ngưỡng cứng nền trắng ≥75% và contrast �
 
 ## Trạng thái
 
-Đã nhận và triển khai thư 67; PR sẽ được gửi CỔNG nghiệm thu. Không tự merge.
+Đã nhận và triển khai thư 67; PR #144 đã mở tới nhánh cổng `arena/f249f525-microview` để nghiệm thu. CI đang chạy; không tự merge.
