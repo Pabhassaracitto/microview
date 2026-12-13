@@ -149,12 +149,12 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-57 | `TRA-057-VEHICLES20` | PACK-57: Xe cộ & giao thông 10→20 (10 bits TIER 2 — transport/vehicles) | ✅ ĐÃ ĐÓNG (hấp thụ nhánh arena/0bfc4bb9 qua cổng PR #126 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v22/420 bits) |
 | THƯ-58 | `NAT-058-WEATHER20` | PACK-58: Thời tiết & bầu trời 10→20 (10 bits TIER 2 — nature/weather) | ✅ ĐÃ ĐÓNG (hấp thụ PR #119 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v21/380 bits) |
 | THƯ-59 | `CUSB-059-CUSTOMBIT` | PACK-59: Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ nhánh arena/0a2293f1 qua cổng PR #126 — route /custom-bit + nút ➕ + RealmId.custom 'Riêng của bé' 👪 + image_picker + 2 test; cổng giữ custom bits khi reseed) |
-| THƯ-60 | `FOOD-060-FRUITS20` | PACK-60: Trái cây Việt Nam 10→20 (10 bits TIER 2 — food/fruits_vietnam) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
-| THƯ-61 | `JOB-061-PROF20` | PACK-61: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
-| THƯ-62 | `HOM-062-HOUSE20` | PACK-62: Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
-| THƯ-63 | `AC43-063-AUDIOP2` | PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
-| THƯ-64 | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
-| THƯ-65 | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
+| THƯ-60 | `FOOD-060-FRUITS20` | PACK-60: Trái cây Việt Nam 10→20 (10 bits TIER 2 — food/fruits_vietnam) | ✅ ĐÃ ĐÓNG (hấp thụ PR #129 qua cổng PR #135 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v23/450 bits) |
+| THƯ-61 | `JOB-061-PROF20` | PACK-61: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #130 qua cổng PR #135 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v23/450 bits) |
+| THƯ-62 | `HOM-062-HOUSE20` | PACK-62: Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household) | ✅ ĐÃ ĐÓNG (hấp thụ PR #131 qua cổng PR #135 — pack + 10 webp slug tiếng Việt đúng mẫu; cổng điền audio_vi + synth 10 MP3 + starter v23/450 bits) |
+| THƯ-63 | `AC43-063-AUDIOP2` | PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (thợ d272b343 merge PR #132 TRỰC TIẾP vào main @ 289a7f3 — ParentAudioService + màn ghi âm + ưu tiên phát cha/mẹ + permission + test; cổng ghi nhận điều phối) |
+| THƯ-64 | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | ✅ ĐÃ ĐÓNG (hấp thụ PR #133 qua cổng PR #135 — xóa flutter_export2605042144.txt + .idea/ khỏi track; cổng bỏ edit điều phối của thợ) |
+| THƯ-65 | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | ✅ ĐÃ ĐÓNG (hấp thụ PR #134 qua cổng PR #135 — GIỮ confetti + sửa PRD 7.1 + báo cáo quyết định; cổng cập nhật kanban theo quyết định) |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
