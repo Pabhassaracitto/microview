@@ -86,7 +86,7 @@
 ## 📬 Đợt thư 7 — xuất 2026-12-13 (main @ 23ac97b = 420 bits / v22)
 
 - [ ] `FOOD-060-FRUITS20` (THƯ-60) — PACK-60: Trái cây Việt Nam 10→20 (10 bits TIER 2 — food/fruits_vietnam) *(📬 trống — đợt 7)*
-- [ ] `JOB-061-PROF20` (THƯ-61) — PACK-61: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) *(📬 trống — đợt 7)*
+- [ ] `JOB-061-PROF20` (THƯ-61) — PACK-61: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) *(🔨 arena/3e3ae823-microview — MV-NHẬN 2026-12-13)*
 - [ ] `HOM-062-HOUSE20` (THƯ-62) — PACK-62: Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household) *(📬 trống — đợt 7)*
 - [ ] `AC43-063-AUDIOP2` (THƯ-63) — PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) *(📬 trống — đợt 7)*
 - [ ] `OPS-064-REPOCLEAN` (THƯ-64) — PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) *(📬 trống — đợt 7)*
