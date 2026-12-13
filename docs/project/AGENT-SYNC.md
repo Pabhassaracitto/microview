@@ -127,6 +127,12 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/0bfc4bb9-microview`~~ (hấp thụ nhánh — thợ không mở PR) | `TRA-057-VEHICLES20` | PACK-57: Xe cộ & giao thông 10→20 (10 bits TIER 2 — transport/vehicles) | ✅ đã lên main qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v22/420 bits | — | — | — |
 | ~~`arena/fff8dea7-microview`~~ (hấp thụ PR #119) | `NAT-058-WEATHER20` | PACK-58: Thời tiết & bầu trời 10→20 (10 bits TIER 2 — nature/weather) | ✅ đã lên main qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v21/380 bits | — | — | — |
 | ~~`arena/0a2293f1-microview`~~ (hấp thụ nhánh — thợ không mở PR) | `CUSB-059-CUSTOMBIT` | PACK-59: Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task file mới + wire gateway) | ✅ đã lên main qua cổng — route /custom-bit + nút ➕ Home + RealmId.custom 👪 + image_picker + NSPhotoLibraryUsageDescription + render base64 + 2 test; cổng áp edit giữ custom bits khi reseed | — | — | — |
+| — | `FOOD-060-FRUITS20` | PACK-60: Trái cây Việt Nam 10→20 (10 bits TIER 2 — food/fruits_vietnam) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
+| — | `JOB-061-PROF20` | PACK-61: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
+| — | `HOM-062-HOUSE20` | PACK-62: Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
+| — | `AC43-063-AUDIOP2` | PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
+| — | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
+| — | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
 
 ## Mã việc & quyết định nhận việc
 
@@ -142,5 +148,5 @@ Bước 0 KHAI BÁO DANH TÍNH bắt buộc: câu đầu của báo cáo đầu 
 - P1-9 phần 2 — nhắc per-category (slot giờ toàn cục hiện tại)
 - AC-25 — parent edit Intelligence levels (IntelligenceScreen có sẵn, đang chỉ xem)
 - Nội dung: 10→20 bits/mục (Doman) + realm mới (Khoa học, Toán học, Giải phẫu…)
-- AC-26 (notes), AC-43 phần 2 (audio cha/mẹ), AC-24 nâng cấp
+- AC-26 (notes), AC-24 nâng cấp (AC-43 phần 2 audio cha/mẹ → THƯ-63 đợt thư 7)
 - TIER 2 HD (khi >100 bits — quyết định đã ghi kanban)

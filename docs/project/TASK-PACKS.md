@@ -2508,3 +2508,278 @@ fallback — không cần ML Kit cho MVP")*: phụ huynh tự tạo thẻ riêng
 - Test mới pass; bit custom tạo xong hiện trong IntelligenceScreen (danh mục
   'Riêng của bé') và dùng được trong session; CI xanh.
 ```
+
+---
+
+## PACK-60 · MÃ VIỆC `FOOD-060-FRUITS20` — Trái cây Việt Nam 10→20 (10 bits TIER 2 — food/fruits_vietnam)
+
+**Thư: THƯ-60** (đợt thư 7 — xuất 2026-12-13, main @ `23ac97b` = 420 bits / v22).
+
+```
+Bước 0 — khai báo: EM NHẬN FOOD-060-FRUITS20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'FOOD-060-FRUITS20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='FOOD-060-FRUITS20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục **Trái cây Việt Nam** từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/fruits_vietnam_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng
+10 bits cũ (hiện có: xem 10 id `foo_fru_*` trong starter_pack — category `fruits_vietnam`).
+
+- Đặt id: `foo_fru_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn — theo mẫu hiện có).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý' — tên 1 âm tiết/vật
+  chung chung bị cổng chối), `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được — bé đọc hình; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/food/fruits_vietnam/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm `food`, category `fruits_vietnam` (GIỮ NGUYÊN — không tạo realm mới).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Chôm chôm, Mít, Bưởi, Khế, Chanh dây, Thanh long, Na (mãng cầu ta), Hồng xiêm, Quả hồng, Mãng cầu Xiêm.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/fruits060.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1 (v23).
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-61 · MÃ VIỆC `JOB-061-PROF20` — Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs)
+
+**Thư: THƯ-61** (đợt thư 7 — xuất 2026-12-13, main @ `23ac97b` = 420 bits / v22).
+
+```
+Bước 0 — khai báo: EM NHẬN JOB-061-PROF20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'JOB-061-PROF20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='JOB-061-PROF20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục **Nghề nghiệp** từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/jobs_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits cũ
+(hiện có: xem 10 id `job_pro_*` trong starter_pack — category `jobs`).
+
+- Đặt id: `job_pro_<slug>_001` … `_010` (slug tiếng Anh không dấu, ngắn — theo mẫu hiện có).
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng (quy tắc 'Ý' → 'Nước Ý'), `name_en`,
+  `intelligence_programs` đúng 3 tầng (1: mô tả nhìn thấy được; 2: sự thật thú vị;
+  3: đào sâu), `image: "assets/tier2/bits/people/jobs/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm `people`, category `jobs` (GIỮ NGUYÊN).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Bác sĩ thú y, Phi hành gia, Thợ điện, Ngư dân, Cảnh sát, Chiến sĩ, Thợ xây, Bưu tá, Nha sĩ, Thợ cắt tóc.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/jobs061.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1 (v23).
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-62 · MÃ VIỆC `HOM-062-HOUSE20` — Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household)
+
+**Thư: THƯ-62** (đợt thư 7 — xuất 2026-12-13, main @ `23ac97b` = 420 bits / v22).
+
+```
+Bước 0 — khai báo: EM NHẬN HOM-062-HOUSE20 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'HOM-062-HOUSE20' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='HOM-062-HOUSE20'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Mở rộng mục **Đồ dùng trong nhà** từ 10 → 20 bits (trọn bộ Doman): tạo pack
+`assets/data/packs/household_extra10.json` gồm ĐÚNG 10 bits mới, KHÔNG trùng 10 bits
+cũ (hiện có: xem 10 id `hom_hou_*` trong starter_pack — category `household`).
+
+- Đặt id: `hom_hou_<slug>_001` … `_010` — slug TIẾNG VIỆT không dấu, ngắn, theo
+  MẪU HIỆN CÓ (ban_an, ghe_ngoi, may_giat…) — KHÔNG dùng slug tiếng Anh cho pack này.
+- Mỗi bit: `name_vi` ĐỦ dài đặc trưng, `name_en`, `intelligence_programs` đúng 3 tầng
+  (1: mô tả nhìn thấy được; 2: sự thật thú vị; 3: đào sâu),
+  `image: "assets/tier2/bits/home/household/<id>.webp"`,
+  **`audio_vi: null`** (CỔNG điền + synth — thợ KHÔNG đặt path audio).
+- Realm `home`, category `household` (GIỮ NGUYÊN).
+
+## Ảnh TIER 2 — 10/10 BẮT BUỘC (điểm mù CI đã bị cổng lấp)
+- 1024×1024, lưu WEBP `quality=90, method=6` (không nén giảm chất lượng).
+- **Nền trắng ≥75% là ngưỡng CỨNG** — CI cổng REJECT dưới 75% (nạn nhân:
+  'Ba chú heo con' 74.5% đã bị đá). Chủ thể <75% khung ⇒ pad trắng
+  `scale 0.80` trở lên; chủ thể tối vùng chủ đề ⇒ pixel `min(r,g,b)<235` ×0.6–0.7.
+- Đề nghị chủ đề (có thể đổi nếu tìm được chủ thể đẹp hơn): Ghế sofa, Cầu thang, Cửa sổ, Máy hút bụi, Nồi cơm điện, Bàn là, Máy điều hòa, Chiếc chăn, Cái tivi, Điện thoại.
+
+## Ràng buộc
+- Chỉ tạo ĐÚNG các file mới: pack JSON + 10 ảnh + log
+  `docs/project/agent-logs/house062.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, seed_data_service, realm_data, pubspec, workflows,
+  MAILBOX, AGENT-SYNC, kanban, TASK-PACKS, PRD, log thợ khác, mọi file `lib/` hiện có.
+- Chạy `python3 tool/validate_packs.py` cục bộ nếu được (PASS, thêm 10 bits).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Hợp nhất 10 bits vào `starter_pack.json`, điền `audio_vi` + synth 10 MP3, seed version +1 (v23).
+
+## Nghiệm thu
+- 10/10 ảnh tồn tại, nền trắng ≥75% (validator cổng chạy PASS 0 REJECT).
+- Pack JSON hợp lệ: 10 bits, id unique, 3 tầng facts, audio_vi null.
+- CI nhánh thợ xanh (analyze + test).
+```
+
+---
+
+## PACK-63 · MÃ VIỆC `AC43-063-AUDIOP2` — AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway)
+
+**Thư: THƯ-63** (đợt thư 7 — xuất 2026-12-13, main @ `23ac97b` = 420 bits / v22).
+
+```
+Bước 0 — khai báo: EM NHẬN AC43-063-AUDIOP2 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'AC43-063-AUDIOP2' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='AC43-063-AUDIOP2'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+AC-43 (P1-10, PR #20) chỉ mới xử lý audio THIẾU (fallback TTS → silent). Phần 2:
+phụ huynh GHI ÂM giọng của mình cho nội dung Bit, app ưu tiên phát giọng cha/mẹ
+trước, thiếu mới rơi về audio/TTS hiện có. MVP:
+
+- Thêm dep `record` (hoặc package ghi âm nhẹ tương đương — ghi rõ lý do chọn).
+- File mới `lib/domain/parent_audio_service.dart`: ghi âm ≤ 15 giây per bit id,
+  lưu file app-directory, đường dẫn ghi vào Hive box riêng, ghi đè/xóa được.
+- File mới `lib/presentation/screens/parent/parent_audio_screen.dart`: tìm Bit theo
+  tên, nút ghi/dừng/phát/xóa — route `/parent-audio`, vào từ SettingsScreen
+  (CHỈ thêm 1 ListTile vào màn Settings có sẵn).
+- Wire phát: điểm phát audio của session ưu tiên file cha/mẹ nếu tồn tại, fallback
+  về path hiện có (đụng TỐI THIỂU 1–2 file phát audio — nêu rõ trong log).
+- Permission: Android `RECORD_AUDIO` + iOS `NSMicrophoneUsageDescription`
+  (CHỈ thêm 2 dòng permission).
+
+## Ràng buộc
+- Được đụng: file mới + đúng danh sách tối thiểu nêu trên (pubspec, 2 permission,
+  SettingsScreen, điểm phát audio). CẤM đụng: pack data, starter_pack,
+  seed_data_service, realm_data, workflows, MAILBOX, AGENT-SYNC, kanban, TASK-PACKS,
+  PRD, log thợ khác.
+- Web/CI không ghi âm được: code phải guard platform (không crash web build;
+  service test được với recorder/storage fake).
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Review wire phát audio trên main — nếu nhánh cắt từ main cũ gây conflict, cổng wire lại tại main.
+
+## Nghiệm thu
+- `flutter analyze` + `flutter test` xanh; service có ít nhất 2 test (ghi → lưu path;
+  ưu tiên phát cha/mẹ khi file tồn tại — fake recorder/storage).
+- CI nhánh thợ xanh.
+```
+
+---
+
+## PACK-64 · MÃ VIỆC `OPS-064-REPOCLEAN` — Dọn repo: bỏ flutter_export2605042144.txt + .idea/ (chore)
+
+**Thư: THƯ-64** (đợt thư 7 — xuất 2026-12-13, main @ `23ac97b` = 420 bits / v22).
+
+```
+Bước 0 — khai báo: EM NHẬN OPS-064-REPOCLEAN — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'OPS-064-REPOCLEAN' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='OPS-064-REPOCLEAN'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Hai mục rác bị track trong Git dù không thuộc app:
+- `flutter_export2605042144.txt` (69 KB, gốc repo) — `git rm`.
+- `.idea/` (config IDE, đã có trong .gitignore nhưng file vẫn track) —
+  `git rm -r --cached .idea` + xóa khỏi repo.
+
+KHÔNG đụng bất kỳ file nào khác; KHÔNG sửa .gitignore (đã ignore sẵn); KHÔNG đổi
+code. Log duy nhất `docs/project/agent-logs/repoclean064.md` (dòng đầu = Bước 0)
+ghi các lệnh đã chạy + `git status` sau khi dọn.
+
+## Ràng buộc
+- Đúng 2 thay đổi: xóa flutter_export2605042144.txt + bỏ .idea/ khỏi track.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Không có — PR thay đổi thuần xóa, cổng merge thẳng.
+
+## Nghiệm thu
+- `git status` sạch; CI nhánh thợ xanh (analyze + test không đụng gì).
+```
+
+---
+
+## PACK-65 · MÃ VIỆC `DEP-065-CELEB` — Quyết định dep celebration: flame vs confetti (PRD 7.1 — báo cáo + áp quyết định)
+
+**Thư: THƯ-65** (đợt thư 7 — xuất 2026-12-13, main @ `23ac97b` = 420 bits / v22).
+
+```
+Bước 0 — khai báo: EM NHẬN DEP-065-CELEB — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'DEP-065-CELEB' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='DEP-065-CELEB'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Kanban chờ quyết định: PRD 7.1 chỉ định `flame`, repo đang dùng `confetti ^0.7.0`
++ `lottie` cho celebration khi bé hoàn thành session. Nhiệm vụ:
+
+1. So sánh NGẮN gọn 2 phương án cho đúng use-case celebration (pháo giấy 2–3 giây
+   khi hoàn thành session; trẻ 1–6 tuổi; web + Android): kích thước build, API mức cao,
+   mức phù hợp, rủi ro maintain.
+2. QUYẾT 1 phương án — ghi rõ lý do.
+3. ÁP quyết định:
+   - Giữ `confetti` ⇒ sửa docs/PRD_v4.md mục 7.1 (flame → confetti + lý do 1 dòng)
+     — ĐÂY là thư duy nhất được sửa PRD.
+   - Chọn `flame` ⇒ thêm dep flame + thay phần celebration đang dùng confetti/lottie
+     bằng hiệu ứng flame tương đương (đụng tối thiểu file celebration hiện có — nêu rõ log).
+4. Báo cáo `docs/project/dep-celebration-decision.md`: bảng so sánh + quyết định +
+   thay đổi đã làm (không quá ~80 dòng).
+
+## Ràng buộc
+- Được đụng: docs/PRD_v4.md (CHỈ mục 7.1), pubspec.yaml (CHỈ dep celebration),
+  file celebration đang dùng confetti/lottie (nếu chọn flame), báo cáo mới, log
+  `docs/project/agent-logs/depceleb065.md`. CẤM: MAILBOX, AGENT-SYNC, kanban,
+  TASK-PACKS, pack data, starter, log thợ khác, mọi vùng khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Cổng cập nhật ghi nhận kanban (card Dep celebration + bảng đối chiếu PRD) theo
+  quyết định — thợ KHÔNG đụng kanban.md.
+
+## Nghiệm thu
+- Báo cáo có bảng so sánh + quyết định rõ ràng + thay đổi nhất quán với quyết định
+  (PRD ↔ code không mâu thuẫn). CI xanh.
+```

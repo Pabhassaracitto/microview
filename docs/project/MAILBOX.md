@@ -149,6 +149,12 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-57 | `TRA-057-VEHICLES20` | PACK-57: Xe cộ & giao thông 10→20 (10 bits TIER 2 — transport/vehicles) | ✅ ĐÃ ĐÓNG (hấp thụ nhánh arena/0bfc4bb9 qua cổng PR #126 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v22/420 bits) |
 | THƯ-58 | `NAT-058-WEATHER20` | PACK-58: Thời tiết & bầu trời 10→20 (10 bits TIER 2 — nature/weather) | ✅ ĐÃ ĐÓNG (hấp thụ PR #119 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v21/380 bits) |
 | THƯ-59 | `CUSB-059-CUSTOMBIT` | PACK-59: Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ nhánh arena/0a2293f1 qua cổng PR #126 — route /custom-bit + nút ➕ + RealmId.custom 'Riêng của bé' 👪 + image_picker + 2 test; cổng giữ custom bits khi reseed) |
+| THƯ-60 | `FOOD-060-FRUITS20` | PACK-60: Trái cây Việt Nam 10→20 (10 bits TIER 2 — food/fruits_vietnam) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
+| THƯ-61 | `JOB-061-PROF20` | PACK-61: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
+| THƯ-62 | `HOM-062-HOUSE20` | PACK-62: Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
+| THƯ-63 | `AC43-063-AUDIOP2` | PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
+| THƯ-64 | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
+| THƯ-65 | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | 📬 CHỜ NHẬN — đợt 7 xuất 2026-12-13 |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
@@ -161,7 +167,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > **ĐỢT 4 (THƯ-30..43): 14 thư MỚI xuất 2026-12-10** — nhận SONG SONG như
 > đợt 3: 7 pack nội dung TIER 2 (30–36) + 4 code task file-mới (37–40) +
 > 2 docs + 1 audit ảnh (41–43). Nhận thư 📬 CỔ NHẤT CÒN TRỐNG THẬT trên
-> bảng (bỏ qua 🟡 đã có người giữ, ✅ đã đóng). Hòm hiện KHÔNG còn thư 📬 trống — đã đóng hết tới THƯ-59 (đợt 7 sẽ xuất khi owner yêu cầu).
+> bảng (bỏ qua 🟡 đã có người giữ, ✅ đã đóng). Đợt 7 (THƯ-60..65) đã xuất 2026-12-13 — xem note ĐỢT 7 dưới bảng.
 > Với thư pack: kiểm trùng tên one-off trong prompt; với thư code: chỉ tạo
 > file mới đúng vùng được giao — không đụng nhau.
 
@@ -170,6 +176,13 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > vietnam_places + 3 mở rộng 10→20 birds / vehicles / weather) + 1 code task file-mới (59 — Custom
 > Bit Creator MVP, PRD 6.3). Nhận thư 📬 CỔ NHẤT CÒN TRỐNG THẬT trên bảng (bỏ qua 🟡 đã có người
 > giữ, ✅ đã đóng). THƯ-46 vẫn ⏳ chờ thợ fcf9bec8 push (hạn 2 phiên) — KHÔNG nằm trong đợt này.
+>
+> **ĐỢT 7 (THƯ-60..65): 6 thư MỚI xuất 2026-12-13 (main @ `23ac97b` = 420 bits / v22)** — nhận SONG SONG
+> như các đợt trước: 3 mở rộng 10→20 (60 trái cây VN / 61 nghề nghiệp / 62 đồ dùng trong nhà —
+> pack JSON + 10 ảnh TIER 2, audio_vi null cổng synth) + 2 code task (63 ghi âm giọng cha/mẹ
+> AC-43 phần 2 · 65 quyết định dep celebration flame-vs-confetti) + 1 chore (64 dọn repo).
+> Nhận thư 📬 CỔ NHẤT CÒN TRỐNG THẬT trên bảng (bỏ qua 🟡 đã có người giữ, ✅ đã đóng).
+> Thợ code đụng ĐÚNG vùng được giao trong thư — không đụng nhau.
 
 
 - ⚠️ Thư ✅ = đừng làm lại; một session đang giữ 1 việc thì không nhận thêm
