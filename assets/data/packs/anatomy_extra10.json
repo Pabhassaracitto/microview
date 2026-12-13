@@ -1,0 +1,242 @@
+[
+ {
+  "id": "ana_body_liver_011",
+  "realm": "anatomy",
+  "category": "body_parts",
+  "name_vi": "Gan người",
+  "name_en": "Human Liver",
+  "image": "assets/tier2/bits/anatomy/body_parts/ana_body_liver_011.webp",
+  "audio_vi": null,
+  "intelligence_programs": [
+   {
+    "level": 1,
+    "fact": "Gan có màu nâu đỏ, hình tam giác to và nằm ở phía bên phải trong bụng."
+   },
+   {
+    "level": 2,
+    "fact": "Gan là nhà máy lọc máu chăm chỉ nhất trong cơ thể, giúp máu luôn sạch."
+   },
+   {
+    "level": 3,
+    "fact": "Gan còn giữ năng lượng từ thức ăn để khi bé đói, cơ thể vẫn có sức chạy nhảy."
+   }
+  ],
+  "created_at": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "ana_body_kidney_012",
+  "realm": "anatomy",
+  "category": "body_parts",
+  "name_vi": "Thận người",
+  "name_en": "Human Kidney",
+  "image": "assets/tier2/bits/anatomy/body_parts/ana_body_kidney_012.webp",
+  "audio_vi": null,
+  "intelligence_programs": [
+   {
+    "level": 1,
+    "fact": "Thận gồm hai quả hình hạt đậu màu nâu đỏ nằm đối xứng hai bên cột sống."
+   },
+   {
+    "level": 2,
+    "fact": "Mỗi ngày hai quả thận lọc sạch máu và tạo ra nước tiểu cho cơ thể."
+   },
+   {
+    "level": 3,
+    "fact": "Thận giữ đúng lượng nước mà cơ thể cần, nên khi bé uống nhiều nước thì thận làm việc nhiều hơn."
+   }
+  ],
+  "created_at": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "ana_body_blood_013",
+  "realm": "anatomy",
+  "category": "body_parts",
+  "name_vi": "Máu trong cơ thể",
+  "name_en": "Human Blood",
+  "image": "assets/tier2/bits/anatomy/body_parts/ana_body_blood_013.webp",
+  "audio_vi": null,
+  "intelligence_programs": [
+   {
+    "level": 1,
+    "fact": "Máu có màu đỏ tươi và những tế bào máu tròn xoe đang lơ lửng quanh giọt máu."
+   },
+   {
+    "level": 2,
+    "fact": "Những tế bào máu đỏ tí hon mang dưỡng khí đi nuôi khắp cơ thể."
+   },
+   {
+    "level": 3,
+    "fact": "Khi bé bị đứt tay, các tế bào máu tụ lại với nhau để làm đông và lành vết thương."
+   }
+  ],
+  "created_at": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "ana_body_muscle_014",
+  "realm": "anatomy",
+  "category": "body_parts",
+  "name_vi": "Cơ bắp tay",
+  "name_en": "Arm Muscle",
+  "image": "assets/tier2/bits/anatomy/body_parts/ana_body_muscle_014.webp",
+  "audio_vi": null,
+  "intelligence_programs": [
+   {
+    "level": 1,
+    "fact": "Cơ bắp là phần thịt chắc khỏe nổi tròn lên khi bé gập cánh tay lại."
+   },
+   {
+    "level": 2,
+    "fact": "Cơ bắp co lại và duỗi ra để kéo xương, giúp cánh tay bé cử động được."
+   },
+   {
+    "level": 3,
+    "fact": "Cơ bắp càng được vận động nhiều thì càng khỏe, nên bé hãy chạy nhảy mỗi ngày."
+   }
+  ],
+  "created_at": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "ana_body_mouth_015",
+  "realm": "anatomy",
+  "category": "body_parts",
+  "name_vi": "Khoang miệng",
+  "name_en": "Human Mouth",
+  "image": "assets/tier2/bits/anatomy/body_parts/ana_body_mouth_015.webp",
+  "audio_vi": null,
+  "intelligence_programs": [
+   {
+    "level": 1,
+    "fact": "Khoang miệng mở ra để lộ hàm răng trắng và chiếc lưỡi màu hồng bên trong."
+   },
+   {
+    "level": 2,
+    "fact": "Răng cắn nhỏ thức ăn, còn lưỡi nếm được vị ngọt, chua, mặn và đắng."
+   },
+   {
+    "level": 3,
+    "fact": "Nước bọt trong miệng giúp làm mềm thức ăn trước khi bé nuốt xuống dạ dày."
+   }
+  ],
+  "created_at": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "ana_body_face_016",
+  "realm": "anatomy",
+  "category": "body_parts",
+  "name_vi": "Khuôn mặt người",
+  "name_en": "Human Face",
+  "image": "assets/tier2/bits/anatomy/body_parts/ana_body_face_016.webp",
+  "audio_vi": null,
+  "intelligence_programs": [
+   {
+    "level": 1,
+    "fact": "Khuôn mặt có đôi mắt, chiếc mũi, đôi môi và hai gò má xinh xắn."
+   },
+   {
+    "level": 2,
+    "fact": "Khuôn mặt có hơn bốn mươi cơ nhỏ xíu giúp bé cười, khóc và nháy mắt."
+   },
+   {
+    "level": 3,
+    "fact": "Nhìn khuôn mặt, bé có thể biết bạn đang vui hay buồn mà không cần nghe lời."
+   }
+  ],
+  "created_at": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "ana_body_neck_017",
+  "realm": "anatomy",
+  "category": "body_parts",
+  "name_vi": "Cổ người",
+  "name_en": "Human Neck",
+  "image": "assets/tier2/bits/anatomy/body_parts/ana_body_neck_017.webp",
+  "audio_vi": null,
+  "intelligence_programs": [
+   {
+    "level": 1,
+    "fact": "Cổ là phần nối chiếc đầu với thân người và hai bờ vai."
+   },
+   {
+    "level": 2,
+    "fact": "Bên trong cổ có những đốt xương cổ bảo vệ và giúp bé quay đầu nhìn khắp nơi."
+   },
+   {
+    "level": 3,
+    "fact": "Cổ còn có cuống họng để bé nói, hát và thở nhẹ nhàng mỗi ngày."
+   }
+  ],
+  "created_at": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "ana_body_finger_018",
+  "realm": "anatomy",
+  "category": "body_parts",
+  "name_vi": "Ngón tay trỏ",
+  "name_en": "Index Finger",
+  "image": "assets/tier2/bits/anatomy/body_parts/ana_body_finger_018.webp",
+  "audio_vi": null,
+  "intelligence_programs": [
+   {
+    "level": 1,
+    "fact": "Ngón tay trỏ vươn cao lên khi bé xòe tay và chỉ về phía trước mặt."
+   },
+   {
+    "level": 2,
+    "fact": "Ngón tay trỏ có ba đốt xương nhỏ nối nhau và một chiếc móng ở đầu ngón."
+   },
+   {
+    "level": 3,
+    "fact": "Đầu ngón tay trỏ rất nhạy cảm, giúp bé cảm nhận đồ vật mềm hay cứng."
+   }
+  ],
+  "created_at": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "ana_body_bone_019",
+  "realm": "anatomy",
+  "category": "body_parts",
+  "name_vi": "Xương đùi",
+  "name_en": "Thighbone",
+  "image": "assets/tier2/bits/anatomy/body_parts/ana_body_bone_019.webp",
+  "audio_vi": null,
+  "intelligence_programs": [
+   {
+    "level": 1,
+    "fact": "Xương đùi là khúc xương to và dài, có hai đầu tròn ở hai bên."
+   },
+   {
+    "level": 2,
+    "fact": "Xương đùi là xương chắc khỏe nhất trong cơ thể, nối hông với đầu gối."
+   },
+   {
+    "level": 3,
+    "fact": "Bên trong xương đùi có tủy xương tạo ra những tế bào máu mới mỗi ngày."
+   }
+  ],
+  "created_at": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "ana_body_joint_020",
+  "realm": "anatomy",
+  "category": "body_parts",
+  "name_vi": "Khớp háng",
+  "name_en": "Hip Joint",
+  "image": "assets/tier2/bits/anatomy/body_parts/ana_body_joint_020.webp",
+  "audio_vi": null,
+  "intelligence_programs": [
+   {
+    "level": 1,
+    "fact": "Khớp háng là nơi đầu xương đùi tròn xoay vừa khít với khối xương hông."
+   },
+   {
+    "level": 2,
+    "fact": "Nhờ khớp háng, bé có thể đá chân, ngồi xổm và nhảy nhót dễ dàng."
+   },
+   {
+    "level": 3,
+    "fact": "Khớp háng có sụn mềm bọc ngoài để hai đầu xương không bị cọ sát khi cử động."
+   }
+  ],
+  "created_at": "2026-12-13T00:00:00Z"
+ }
+]
