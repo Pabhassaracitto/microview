@@ -83,6 +83,15 @@
 - [x] `AUDIT-042-IMGQA` (THƯ-42) — PACK-42: Kiểm duyệt 110 ảnh TIER 2 theo chuẩn ảnh đẹp (báo cáo — docs) *(✅ nghiệm thu (hấp thụ PR #91) — BAO-CAO-ANH-TIER2.md)*
 - [x] `DOC-043-RUNBOOK` (THƯ-43) — PACK-43: Runbook phát hành phiên bản mới vN (docs) *(✅ khôi phục từ refs/pull/98/head qua PR cổng — nội dung thực sự lên main)*
 
+## 📬 Đợt thư 7 — xuất 2026-12-13 (main @ 23ac97b = 420 bits / v22)
+
+- [ ] `FOOD-060-FRUITS20` (THƯ-60) — PACK-60: Trái cây Việt Nam 10→20 (10 bits TIER 2 — food/fruits_vietnam) *(📬 trống — đợt 7)*
+- [ ] `JOB-061-PROF20` (THƯ-61) — PACK-61: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) *(📬 trống — đợt 7)*
+- [ ] `HOM-062-HOUSE20` (THƯ-62) — PACK-62: Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household) *(📬 trống — đợt 7)*
+- [ ] `AC43-063-AUDIOP2` (THƯ-63) — PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) *(📬 trống — đợt 7)*
+- [ ] `OPS-064-REPOCLEAN` (THƯ-64) — PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) *(📬 trống — đợt 7)*
+- [ ] `DEP-065-CELEB` (THƯ-65) — PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) *(📬 trống — đợt 7)*
+
 - [x] **Hợp nhất đợt thư 4 phần 1 (2026-12-11): 290 bits / v17** — 7 pack TIER 2 hấp thụ (BIO-016 sea + GEO-030 châu Âu + HIS-032 thế giới + SCI-033 vũ trụ + BIO-034 bò sát + GEO-035 công trình + LAN-036 chữ cái 10→20) + synth 70 MP3 + 6 category labels + công cụ VALID-023 PASS + cổng fix 5 lỗi (tên Ý + 4 ảnh vũ trụ)
 
 ## 📥 Backlog — P2 (Phase 2+, làm sau MVP)
@@ -94,12 +103,12 @@
 - [ ] **Cloud sync Firebase + Family QR** *(PRD 7.4 TIER 3, Phase 2-3)*
 - [ ] Unlock Phase 2/3 realms *(AC-05)*
 - [ ] CI GitHub Actions: `flutter analyze` + `flutter test`
-- [ ] Dọn tiếp repo: `flutter_export2605042144.txt`, `.idea/` (bị track dù .gitignore có)
+- [ ] Dọn tiếp repo: `flutter_export2605042144.txt`, `.idea/` (bị track dù .gitignore có) *(→ THƯ-64 đợt thư 7)*
 - [ ] App icon thay mặc định Flutter
 
 ## 🚧 Blocked / Chờ quyết định
 
-- [ ] **Dep celebration:** PRD 7.1 chỉ định `flame`, repo đang dùng `confetti` + `lottie` — chọn 1 trước khi làm P1-3
+- [ ] **Dep celebration:** PRD 7.1 chỉ định `flame`, repo đang dùng `confetti` + `lottie` — chọn 1 trước khi làm P1-3 *(→ THƯ-65 đợt thư 7)*
 
 ---
 
