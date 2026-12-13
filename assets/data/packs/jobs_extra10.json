@@ -1,0 +1,242 @@
+[
+  {
+    "id": "job_pro_veterinarian_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Bác sĩ thú y",
+    "name_en": "Veterinarian",
+    "image": "assets/tier2/bits/people/jobs/job_pro_veterinarian_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_veterinarian_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bác sĩ thú y khám và chăm sóc sức khỏe cho các con vật như chó, mèo và chim."
+      },
+      {
+        "level": 2,
+        "fact": "Ống nghe giúp bác sĩ thú y nghe nhịp tim và hơi thở của một con vật."
+      },
+      {
+        "level": 3,
+        "fact": "Bác sĩ thú y có thể dùng hồ sơ sức khỏe và kết quả xét nghiệm để tìm nguyên nhân khiến con vật bị bệnh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_astronaut_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nhà du hành vũ trụ",
+    "name_en": "Astronaut",
+    "image": "assets/tier2/bits/people/jobs/job_pro_astronaut_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_astronaut_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Phi hành gia được huấn luyện để làm việc và nghiên cứu trong không gian."
+      },
+      {
+        "level": 2,
+        "fact": "Bộ đồ du hành vũ trụ cung cấp không khí và giúp bảo vệ cơ thể của phi hành gia."
+      },
+      {
+        "level": 3,
+        "fact": "Trên Trạm Vũ trụ Quốc tế, phi hành gia sống trong môi trường vi trọng lực khi trạm bay quanh Trái Đất."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_electrician_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ điện",
+    "name_en": "Electrician",
+    "image": "assets/tier2/bits/people/jobs/job_pro_electrician_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_electrician_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ điện lắp đặt và sửa chữa dây điện, công tắc cùng các thiết bị điện."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ điện dùng dụng cụ có lớp cách điện để giảm nguy cơ dòng điện truyền qua cơ thể."
+      },
+      {
+        "level": 3,
+        "fact": "Cầu dao tự động có thể ngắt mạch khi dòng điện quá lớn, giúp bảo vệ dây dẫn và thiết bị."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_fisher_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Ngư dân",
+    "name_en": "Fisher",
+    "image": "assets/tier2/bits/people/jobs/job_pro_fisher_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_fisher_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngư dân đánh bắt cá và các loài thủy sản để làm thực phẩm."
+      },
+      {
+        "level": 2,
+        "fact": "Lưới đánh cá có mắt lưới với kích thước phù hợp để bắt đúng loại cá mong muốn."
+      },
+      {
+        "level": 3,
+        "fact": "Ngư dân cần theo dõi thời tiết và tuân thủ quy định đánh bắt để giữ an toàn và bảo vệ nguồn cá."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_police_officer_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Cảnh sát",
+    "name_en": "Police Officer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_police_officer_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_police_officer_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cảnh sát giúp giữ gìn an toàn và hỗ trợ mọi người khi có sự cố."
+      },
+      {
+        "level": 2,
+        "fact": "Cảnh sát có thể hướng dẫn người đi đường và giúp họ qua đường an toàn."
+      },
+      {
+        "level": 3,
+        "fact": "Khi có tình huống khẩn cấp, cảnh sát phối hợp với các lực lượng khác để bảo vệ người dân và xử lý sự việc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_soldier_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Chiến sĩ",
+    "name_en": "Soldier",
+    "image": "assets/tier2/bits/people/jobs/job_pro_soldier_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_soldier_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiến sĩ phục vụ trong quân đội và tham gia bảo vệ đất nước."
+      },
+      {
+        "level": 2,
+        "fact": "Chiến sĩ được rèn luyện thể lực, kỹ năng làm việc nhóm và cách giữ an toàn."
+      },
+      {
+        "level": 3,
+        "fact": "Trong thiên tai, nhiều chiến sĩ phối hợp cứu hộ, sơ tán người dân và chuyển hàng cứu trợ đến nơi cần giúp đỡ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_builder_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ xây",
+    "name_en": "Construction Worker",
+    "image": "assets/tier2/bits/people/jobs/job_pro_builder_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_builder_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ xây dùng gạch, vữa và các vật liệu khác để dựng nên nhà cửa."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ xây xếp gạch thẳng hàng và dùng vữa để gắn các viên gạch với nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Móng nhà truyền trọng lượng của công trình xuống nền đất để giúp ngôi nhà đứng vững."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_postal_carrier_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Bưu tá",
+    "name_en": "Postal Carrier",
+    "image": "assets/tier2/bits/people/jobs/job_pro_postal_carrier_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_postal_carrier_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bưu tá mang thư và bưu phẩm đến đúng địa chỉ người nhận."
+      },
+      {
+        "level": 2,
+        "fact": "Bưu tá sắp xếp thư theo tuyến đường để việc giao thư được thuận tiện hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Mã bưu chính giúp bưu điện phân loại thư đến đúng khu vực trước khi chuyển cho bưu tá."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_dentist_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nha sĩ",
+    "name_en": "Dentist",
+    "image": "assets/tier2/bits/people/jobs/job_pro_dentist_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_dentist_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nha sĩ kiểm tra răng và giúp mọi người chăm sóc miệng khỏe mạnh."
+      },
+      {
+        "level": 2,
+        "fact": "Đánh răng nhẹ nhàng với kem có fluoride giúp làm sạch răng và bảo vệ men răng."
+      },
+      {
+        "level": 3,
+        "fact": "Men răng là lớp cứng bên ngoài bảo vệ răng, nhưng vi khuẩn trong mảng bám có thể tạo axit làm men răng yếu đi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_barber_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ cắt tóc",
+    "name_en": "Barber",
+    "image": "assets/tier2/bits/people/jobs/job_pro_barber_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_barber_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ cắt tóc dùng lược và kéo để cắt tỉa, tạo kiểu tóc cho khách."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ cắt tóc làm sạch và khử trùng dụng cụ giữa các lượt khách để giữ vệ sinh."
+      },
+      {
+        "level": 3,
+        "fact": "Tóc mọc từ nang tóc trong da đầu; phần tóc đã mọc ra ngoài chủ yếu được tạo thành từ chất sừng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

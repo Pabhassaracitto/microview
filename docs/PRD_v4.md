@@ -490,7 +490,7 @@ dependencies:
   just_audio: ^0.9.36                   # Audio (preload next 5 Bits)
   google_mlkit_image_labeling: ^0.10.0  # Custom Bit background removal
   flutter_local_notifications: ^16.0.0  # 3x/day reminders
-  flame: ^1.10.0                        # Celebration animations (confetti)
+  confetti: ^0.7.0                     # Celebration animations (confetti — giữ confetti thay flame: nhẹ, đủ cho pháo giấy 2–3 giây; flame là game engine quá nặng cho use-case này)
   image_picker: ^1.0.0                  # Camera/Gallery for Custom Bits
   flutter_tts: ^4.0.0                   # TTS fallback
 ```

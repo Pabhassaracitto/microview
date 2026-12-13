@@ -1,0 +1,242 @@
+[
+  {
+    "id": "hom_hou_ghe_sofa_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Ghế sofa",
+    "name_en": "Sofa",
+    "image": "assets/tier2/bits/home/household/hom_hou_ghe_sofa_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_ghe_sofa_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ghế sofa là chiếc ghế dài êm ái để cả nhà cùng ngồi xem tivi và nghỉ ngơi."
+      },
+      {
+        "level": 2,
+        "fact": "Ghế sofa có đệm mềm và tay vịn hai bên nên ngồi rất thoải mái."
+      },
+      {
+        "level": 3,
+        "fact": "Ghế sofa thường có gối tựa lưng và gối ôm để bé dựa lưng cho đỡ mỏi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_cau_thang_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Cầu thang",
+    "name_en": "Staircase",
+    "image": "assets/tier2/bits/home/household/hom_hou_cau_thang_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_cau_thang_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cầu thang là dãy bậc thang nối tầng dưới lên tầng trên trong nhà."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi bậc thang cao hơn bậc trước một chút để bé bước lên từng bước."
+      },
+      {
+        "level": 3,
+        "fact": "Cầu thang có lan can chắc chắn để giữ an toàn khi bé lên xuống."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_cua_so_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Cửa sổ",
+    "name_en": "Window",
+    "image": "assets/tier2/bits/home/household/hom_hou_cua_so_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_cua_so_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cửa sổ là ô kính trên tường để bé nhìn ra ngoài và đón ánh sáng vào phòng."
+      },
+      {
+        "level": 2,
+        "fact": "Cửa sổ có thể mở ra để gió mát thổi vào nhà cho thoáng."
+      },
+      {
+        "level": 3,
+        "fact": "Vào buổi sáng, ánh nắng mặt trời chiếu qua cửa sổ làm phòng sáng và ấm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_may_hut_bui_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Máy hút bụi",
+    "name_en": "Vacuum Cleaner",
+    "image": "assets/tier2/bits/home/household/hom_hou_may_hut_bui_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_may_hut_bui_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy hút bụi là máy dùng điện để hút sạch bụi bẩn trên sàn nhà."
+      },
+      {
+        "level": 2,
+        "fact": "Máy hút bụi có ống hút dài để hút bụi ở những chỗ cao và góc nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Khi máy chạy, bụi và tóc sẽ bị hút vào trong hộp đựng bụi của máy."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_noi_com_dien_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Nồi cơm điện",
+    "name_en": "Rice Cooker",
+    "image": "assets/tier2/bits/home/household/hom_hou_noi_com_dien_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_noi_com_dien_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nồi cơm điện là nồi dùng điện để nấu cơm trắng ngon cho cả nhà ăn."
+      },
+      {
+        "level": 2,
+        "fact": "Nồi cơm điện có nắp đậy kín để giữ hơi nóng nấu cơm chín đều."
+      },
+      {
+        "level": 3,
+        "fact": "Khi cơm chín, nồi cơm điện tự chuyển sang chế độ giữ ấm cho cơm không bị nguội."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_ban_la_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Bàn là quần áo",
+    "name_en": "Ironing Board",
+    "image": "assets/tier2/bits/home/household/hom_hou_ban_la_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_ban_la_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn là quần áo là chiếc bàn phẳng để mẹ là quần áo cho phẳng phiu."
+      },
+      {
+        "level": 2,
+        "fact": "Bàn là có chân gập gọn nên cất đi rất tiện trong góc nhà."
+      },
+      {
+        "level": 3,
+        "fact": "Mặt bàn là được lót vải chịu nhiệt để là quần áo không bị cháy vải."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_may_dieu_hoa_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Máy điều hòa",
+    "name_en": "Air Conditioner",
+    "image": "assets/tier2/bits/home/household/hom_hou_may_dieu_hoa_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_may_dieu_hoa_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy điều hòa là máy treo trên tường để làm mát phòng vào ngày nắng nóng."
+      },
+      {
+        "level": 2,
+        "fact": "Máy điều hòa thổi ra gió mát từ những khe nhỏ phía dưới máy."
+      },
+      {
+        "level": 3,
+        "fact": "Bé bấm nút trên điều khiển từ xa để chỉnh nhiệt độ mát vừa phải cho cả nhà."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_chiec_chan_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Chiếc chăn",
+    "name_en": "Blanket",
+    "image": "assets/tier2/bits/home/household/hom_hou_chiec_chan_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_chiec_chan_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiếc chăn là tấm vải mềm để đắp ấm cho bé khi ngủ."
+      },
+      {
+        "level": 2,
+        "fact": "Chăn thường có nhiều màu sắc và họa tiết dễ thương cho bé."
+      },
+      {
+        "level": 3,
+        "fact": "Vào mùa lạnh, chăn dày giúp giữ ấm cơ thể bé ngủ ngon hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_cai_tivi_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Cái tivi",
+    "name_en": "Television",
+    "image": "assets/tier2/bits/home/household/hom_hou_cai_tivi_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_cai_tivi_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cái tivi là màn hình để cả nhà cùng xem phim hoạt hình và tin tức."
+      },
+      {
+        "level": 2,
+        "fact": "Tivi có màn hình phẳng và sáng nên bé ngồi xa vẫn nhìn rõ."
+      },
+      {
+        "level": 3,
+        "fact": "Bé dùng điều khiển từ xa để chọn kênh phim hoạt hình yêu thích."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_dien_thoai_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Điện thoại",
+    "name_en": "Telephone",
+    "image": "assets/tier2/bits/home/household/hom_hou_dien_thoai_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_dien_thoai_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Điện thoại là đồ dùng để gọi điện nói chuyện với ông bà và bố mẹ."
+      },
+      {
+        "level": 2,
+        "fact": "Điện thoại có màn hình cảm ứng để bé bấm gọi và nghe nhạc."
+      },
+      {
+        "level": 3,
+        "fact": "Nhờ điện thoại, bé có thể gọi video nhìn thấy mặt ông bà ở xa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]

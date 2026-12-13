@@ -10134,5 +10134,725 @@
       }
     ],
     "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_rambutan_001",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả chôm chôm",
+    "name_en": "Rambutan",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_rambutan_001.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_rambutan_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vỏ chôm chôm chín có màu đỏ và nhiều gai mềm cong."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong vỏ là phần cùi trắng bao quanh một hạt."
+      },
+      {
+        "level": 3,
+        "fact": "Chôm chôm cùng họ Bồ hòn với nhãn và vải."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_jackfruit_002",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả mít",
+    "name_en": "Jackfruit",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_jackfruit_002.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_jackfruit_002.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả mít có vỏ xanh vàng với nhiều gai nhỏ sát nhau."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong quả mít có nhiều múi vàng, mỗi múi thường chứa một hạt."
+      },
+      {
+        "level": 3,
+        "fact": "Mít là quả phức, hình thành từ nhiều hoa trong một cụm hoa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_pomelo_003",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả bưởi",
+    "name_en": "Pomelo",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_pomelo_003.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_pomelo_003.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả bưởi có vỏ xanh vàng và dáng gần tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Dưới lớp vỏ ngoài là một lớp cùi trắng dày bao quanh các múi."
+      },
+      {
+        "level": 3,
+        "fact": "Vỏ ngoài của bưởi có các túi nhỏ chứa tinh dầu thơm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_starfruit_004",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả khế",
+    "name_en": "Starfruit",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_starfruit_004.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_starfruit_004.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả khế vàng có những đường gờ nổi chạy dọc thân quả."
+      },
+      {
+        "level": 2,
+        "fact": "Khi cắt ngang, quả khế thường có hình ngôi sao năm cánh."
+      },
+      {
+        "level": 3,
+        "fact": "Vị chua của khế một phần đến từ các axit hữu cơ có trong quả."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_passionfruit_005",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả chanh dây tím",
+    "name_en": "Purple passion fruit",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_passionfruit_005.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_passionfruit_005.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả chanh dây tím có vỏ tròn, màu tím sẫm và hơi nhăn."
+      },
+      {
+        "level": 2,
+        "fact": "Bên trong quả có nhiều hạt được bao quanh bởi lớp cơm mọng nước."
+      },
+      {
+        "level": 3,
+        "fact": "Cây chanh dây là dây leo, dùng tua cuốn để bám vào giàn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_dragonfruit_006",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả thanh long",
+    "name_en": "Dragon fruit",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_dragonfruit_006.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_dragonfruit_006.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vỏ thanh long có màu hồng đỏ và những tai xanh nhô ra."
+      },
+      {
+        "level": 2,
+        "fact": "Thịt thanh long có nhiều hạt đen nhỏ nằm rải rác."
+      },
+      {
+        "level": 3,
+        "fact": "Thanh long thuộc họ Xương rồng, hoa thường nở vào ban đêm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_sugarapple_007",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả na (mãng cầu ta)",
+    "name_en": "Sugar apple",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_sugarapple_007.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_sugarapple_007.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Vỏ quả na xanh nhạt có nhiều phần nổi tròn giống những chiếc vảy."
+      },
+      {
+        "level": 2,
+        "fact": "Thịt quả na chín mềm, màu trắng và có nhiều hạt đen."
+      },
+      {
+        "level": 3,
+        "fact": "Cây na có thể rụng lá vào mùa khô, giúp giảm lượng nước mất qua lá."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_sapodilla_008",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả hồng xiêm",
+    "name_en": "Sapodilla",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_sapodilla_008.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_sapodilla_008.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả hồng xiêm có hình bầu dục và vỏ nâu nhám."
+      },
+      {
+        "level": 2,
+        "fact": "Thịt hồng xiêm chín có màu nâu vàng và vị ngọt."
+      },
+      {
+        "level": 3,
+        "fact": "Quả hồng xiêm chưa chín chứa nhựa mủ, nên thường được để chín mềm mới ăn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_persimmon_009",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả hồng",
+    "name_en": "Persimmon",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_persimmon_009.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_persimmon_009.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả hồng chín có màu cam và đài lá rộng ở đầu quả."
+      },
+      {
+        "level": 2,
+        "fact": "Có giống hồng cần chín mềm mới hết vị chát, có giống ăn được khi còn giòn."
+      },
+      {
+        "level": 3,
+        "fact": "Chất tannin hòa tan gây vị chát của nhiều giống hồng khi quả còn xanh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "foo_fru_soursop_010",
+    "realm": "food",
+    "category": "fruits_vietnam",
+    "name_vi": "Quả mãng cầu Xiêm",
+    "name_en": "Soursop",
+    "image": "assets/tier2/bits/food/fruits_vietnam/foo_fru_soursop_010.webp",
+    "audio_vi": "assets/audio/bits/foo_fru_soursop_010.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Quả mãng cầu Xiêm có vỏ xanh và nhiều gai ngắn cong."
+      },
+      {
+        "level": 2,
+        "fact": "Thịt quả màu trắng, có vị chua ngọt và chứa nhiều hạt sẫm màu."
+      },
+      {
+        "level": 3,
+        "fact": "Mãng cầu Xiêm và na cùng thuộc chi Na, nhưng là hai loài khác nhau."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_veterinarian_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Bác sĩ thú y",
+    "name_en": "Veterinarian",
+    "image": "assets/tier2/bits/people/jobs/job_pro_veterinarian_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_veterinarian_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bác sĩ thú y khám và chăm sóc sức khỏe cho các con vật như chó, mèo và chim."
+      },
+      {
+        "level": 2,
+        "fact": "Ống nghe giúp bác sĩ thú y nghe nhịp tim và hơi thở của một con vật."
+      },
+      {
+        "level": 3,
+        "fact": "Bác sĩ thú y có thể dùng hồ sơ sức khỏe và kết quả xét nghiệm để tìm nguyên nhân khiến con vật bị bệnh."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_astronaut_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nhà du hành vũ trụ",
+    "name_en": "Astronaut",
+    "image": "assets/tier2/bits/people/jobs/job_pro_astronaut_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_astronaut_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Phi hành gia được huấn luyện để làm việc và nghiên cứu trong không gian."
+      },
+      {
+        "level": 2,
+        "fact": "Bộ đồ du hành vũ trụ cung cấp không khí và giúp bảo vệ cơ thể của phi hành gia."
+      },
+      {
+        "level": 3,
+        "fact": "Trên Trạm Vũ trụ Quốc tế, phi hành gia sống trong môi trường vi trọng lực khi trạm bay quanh Trái Đất."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_electrician_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ điện",
+    "name_en": "Electrician",
+    "image": "assets/tier2/bits/people/jobs/job_pro_electrician_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_electrician_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ điện lắp đặt và sửa chữa dây điện, công tắc cùng các thiết bị điện."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ điện dùng dụng cụ có lớp cách điện để giảm nguy cơ dòng điện truyền qua cơ thể."
+      },
+      {
+        "level": 3,
+        "fact": "Cầu dao tự động có thể ngắt mạch khi dòng điện quá lớn, giúp bảo vệ dây dẫn và thiết bị."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_fisher_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Ngư dân",
+    "name_en": "Fisher",
+    "image": "assets/tier2/bits/people/jobs/job_pro_fisher_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_fisher_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngư dân đánh bắt cá và các loài thủy sản để làm thực phẩm."
+      },
+      {
+        "level": 2,
+        "fact": "Lưới đánh cá có mắt lưới với kích thước phù hợp để bắt đúng loại cá mong muốn."
+      },
+      {
+        "level": 3,
+        "fact": "Ngư dân cần theo dõi thời tiết và tuân thủ quy định đánh bắt để giữ an toàn và bảo vệ nguồn cá."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_police_officer_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Cảnh sát",
+    "name_en": "Police Officer",
+    "image": "assets/tier2/bits/people/jobs/job_pro_police_officer_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_police_officer_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cảnh sát giúp giữ gìn an toàn và hỗ trợ mọi người khi có sự cố."
+      },
+      {
+        "level": 2,
+        "fact": "Cảnh sát có thể hướng dẫn người đi đường và giúp họ qua đường an toàn."
+      },
+      {
+        "level": 3,
+        "fact": "Khi có tình huống khẩn cấp, cảnh sát phối hợp với các lực lượng khác để bảo vệ người dân và xử lý sự việc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_soldier_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Chiến sĩ",
+    "name_en": "Soldier",
+    "image": "assets/tier2/bits/people/jobs/job_pro_soldier_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_soldier_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiến sĩ phục vụ trong quân đội và tham gia bảo vệ đất nước."
+      },
+      {
+        "level": 2,
+        "fact": "Chiến sĩ được rèn luyện thể lực, kỹ năng làm việc nhóm và cách giữ an toàn."
+      },
+      {
+        "level": 3,
+        "fact": "Trong thiên tai, nhiều chiến sĩ phối hợp cứu hộ, sơ tán người dân và chuyển hàng cứu trợ đến nơi cần giúp đỡ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_builder_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ xây",
+    "name_en": "Construction Worker",
+    "image": "assets/tier2/bits/people/jobs/job_pro_builder_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_builder_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ xây dùng gạch, vữa và các vật liệu khác để dựng nên nhà cửa."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ xây xếp gạch thẳng hàng và dùng vữa để gắn các viên gạch với nhau."
+      },
+      {
+        "level": 3,
+        "fact": "Móng nhà truyền trọng lượng của công trình xuống nền đất để giúp ngôi nhà đứng vững."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_postal_carrier_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Bưu tá",
+    "name_en": "Postal Carrier",
+    "image": "assets/tier2/bits/people/jobs/job_pro_postal_carrier_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_postal_carrier_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bưu tá mang thư và bưu phẩm đến đúng địa chỉ người nhận."
+      },
+      {
+        "level": 2,
+        "fact": "Bưu tá sắp xếp thư theo tuyến đường để việc giao thư được thuận tiện hơn."
+      },
+      {
+        "level": 3,
+        "fact": "Mã bưu chính giúp bưu điện phân loại thư đến đúng khu vực trước khi chuyển cho bưu tá."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_dentist_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Nha sĩ",
+    "name_en": "Dentist",
+    "image": "assets/tier2/bits/people/jobs/job_pro_dentist_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_dentist_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nha sĩ kiểm tra răng và giúp mọi người chăm sóc miệng khỏe mạnh."
+      },
+      {
+        "level": 2,
+        "fact": "Đánh răng nhẹ nhàng với kem có fluoride giúp làm sạch răng và bảo vệ men răng."
+      },
+      {
+        "level": 3,
+        "fact": "Men răng là lớp cứng bên ngoài bảo vệ răng, nhưng vi khuẩn trong mảng bám có thể tạo axit làm men răng yếu đi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "job_pro_barber_001",
+    "realm": "people",
+    "category": "jobs",
+    "name_vi": "Thợ cắt tóc",
+    "name_en": "Barber",
+    "image": "assets/tier2/bits/people/jobs/job_pro_barber_001.webp",
+    "audio_vi": "assets/audio/bits/job_pro_barber_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Thợ cắt tóc dùng lược và kéo để cắt tỉa, tạo kiểu tóc cho khách."
+      },
+      {
+        "level": 2,
+        "fact": "Thợ cắt tóc làm sạch và khử trùng dụng cụ giữa các lượt khách để giữ vệ sinh."
+      },
+      {
+        "level": 3,
+        "fact": "Tóc mọc từ nang tóc trong da đầu; phần tóc đã mọc ra ngoài chủ yếu được tạo thành từ chất sừng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_ghe_sofa_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Ghế sofa",
+    "name_en": "Sofa",
+    "image": "assets/tier2/bits/home/household/hom_hou_ghe_sofa_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_ghe_sofa_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ghế sofa là chiếc ghế dài êm ái để cả nhà cùng ngồi xem tivi và nghỉ ngơi."
+      },
+      {
+        "level": 2,
+        "fact": "Ghế sofa có đệm mềm và tay vịn hai bên nên ngồi rất thoải mái."
+      },
+      {
+        "level": 3,
+        "fact": "Ghế sofa thường có gối tựa lưng và gối ôm để bé dựa lưng cho đỡ mỏi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_cau_thang_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Cầu thang",
+    "name_en": "Staircase",
+    "image": "assets/tier2/bits/home/household/hom_hou_cau_thang_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_cau_thang_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cầu thang là dãy bậc thang nối tầng dưới lên tầng trên trong nhà."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi bậc thang cao hơn bậc trước một chút để bé bước lên từng bước."
+      },
+      {
+        "level": 3,
+        "fact": "Cầu thang có lan can chắc chắn để giữ an toàn khi bé lên xuống."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_cua_so_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Cửa sổ",
+    "name_en": "Window",
+    "image": "assets/tier2/bits/home/household/hom_hou_cua_so_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_cua_so_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cửa sổ là ô kính trên tường để bé nhìn ra ngoài và đón ánh sáng vào phòng."
+      },
+      {
+        "level": 2,
+        "fact": "Cửa sổ có thể mở ra để gió mát thổi vào nhà cho thoáng."
+      },
+      {
+        "level": 3,
+        "fact": "Vào buổi sáng, ánh nắng mặt trời chiếu qua cửa sổ làm phòng sáng và ấm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_may_hut_bui_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Máy hút bụi",
+    "name_en": "Vacuum Cleaner",
+    "image": "assets/tier2/bits/home/household/hom_hou_may_hut_bui_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_may_hut_bui_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy hút bụi là máy dùng điện để hút sạch bụi bẩn trên sàn nhà."
+      },
+      {
+        "level": 2,
+        "fact": "Máy hút bụi có ống hút dài để hút bụi ở những chỗ cao và góc nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Khi máy chạy, bụi và tóc sẽ bị hút vào trong hộp đựng bụi của máy."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_noi_com_dien_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Nồi cơm điện",
+    "name_en": "Rice Cooker",
+    "image": "assets/tier2/bits/home/household/hom_hou_noi_com_dien_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_noi_com_dien_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nồi cơm điện là nồi dùng điện để nấu cơm trắng ngon cho cả nhà ăn."
+      },
+      {
+        "level": 2,
+        "fact": "Nồi cơm điện có nắp đậy kín để giữ hơi nóng nấu cơm chín đều."
+      },
+      {
+        "level": 3,
+        "fact": "Khi cơm chín, nồi cơm điện tự chuyển sang chế độ giữ ấm cho cơm không bị nguội."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_ban_la_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Bàn là quần áo",
+    "name_en": "Ironing Board",
+    "image": "assets/tier2/bits/home/household/hom_hou_ban_la_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_ban_la_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn là quần áo là chiếc bàn phẳng để mẹ là quần áo cho phẳng phiu."
+      },
+      {
+        "level": 2,
+        "fact": "Bàn là có chân gập gọn nên cất đi rất tiện trong góc nhà."
+      },
+      {
+        "level": 3,
+        "fact": "Mặt bàn là được lót vải chịu nhiệt để là quần áo không bị cháy vải."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_may_dieu_hoa_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Máy điều hòa",
+    "name_en": "Air Conditioner",
+    "image": "assets/tier2/bits/home/household/hom_hou_may_dieu_hoa_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_may_dieu_hoa_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy điều hòa là máy treo trên tường để làm mát phòng vào ngày nắng nóng."
+      },
+      {
+        "level": 2,
+        "fact": "Máy điều hòa thổi ra gió mát từ những khe nhỏ phía dưới máy."
+      },
+      {
+        "level": 3,
+        "fact": "Bé bấm nút trên điều khiển từ xa để chỉnh nhiệt độ mát vừa phải cho cả nhà."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_chiec_chan_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Chiếc chăn",
+    "name_en": "Blanket",
+    "image": "assets/tier2/bits/home/household/hom_hou_chiec_chan_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_chiec_chan_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chiếc chăn là tấm vải mềm để đắp ấm cho bé khi ngủ."
+      },
+      {
+        "level": 2,
+        "fact": "Chăn thường có nhiều màu sắc và họa tiết dễ thương cho bé."
+      },
+      {
+        "level": 3,
+        "fact": "Vào mùa lạnh, chăn dày giúp giữ ấm cơ thể bé ngủ ngon hơn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_cai_tivi_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Cái tivi",
+    "name_en": "Television",
+    "image": "assets/tier2/bits/home/household/hom_hou_cai_tivi_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_cai_tivi_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cái tivi là màn hình để cả nhà cùng xem phim hoạt hình và tin tức."
+      },
+      {
+        "level": 2,
+        "fact": "Tivi có màn hình phẳng và sáng nên bé ngồi xa vẫn nhìn rõ."
+      },
+      {
+        "level": 3,
+        "fact": "Bé dùng điều khiển từ xa để chọn kênh phim hoạt hình yêu thích."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "hom_hou_dien_thoai_001",
+    "realm": "home",
+    "category": "household",
+    "name_vi": "Điện thoại",
+    "name_en": "Telephone",
+    "image": "assets/tier2/bits/home/household/hom_hou_dien_thoai_001.webp",
+    "audio_vi": "assets/audio/bits/hom_hou_dien_thoai_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Điện thoại là đồ dùng để gọi điện nói chuyện với ông bà và bố mẹ."
+      },
+      {
+        "level": 2,
+        "fact": "Điện thoại có màn hình cảm ứng để bé bấm gọi và nghe nhạc."
+      },
+      {
+        "level": 3,
+        "fact": "Nhờ điện thoại, bé có thể gọi video nhìn thấy mặt ông bà ở xa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
   }
 ]
