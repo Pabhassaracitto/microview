@@ -163,7 +163,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-71 | `LMK-071-LANDMARK20` | PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-72 | `WTALE-072-WORLDTALE20` | PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-73 | `PLA-073-PLANTS20` | PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
-| THƯ-74 | `DINO-074-DINOS20` | PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-74 | `DINO-074-DINOS20` | PACK-74: Khủng long 10→20 (10 bits TIER 2 — biology/dinosaurs) | 🔨 đang làm (arena/21f2d725-microview — MV-NHẬN 2026-12-13) |
 | THƯ-75 | `FOLK-075-FOLK20` | PACK-75: Trò chơi dân gian VN 10→20 (10 bits TIER 2 — culture/folk_games) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-76 | `VNP-076-VNPLACES20` | PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-77 | `DOC-077-DOCSREFRESH` | PACK-77: Cập nhật README cho phụ huynh (docs-only) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
