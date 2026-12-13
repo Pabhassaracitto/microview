@@ -42,8 +42,14 @@ void main() {
         const Duration(seconds: 5));
     expect(find.text('Crop vuông thủ công'), findsOneWidget);
     // Nút 'Duyệt và lưu' nằm dưới đáy ListView lười-build — chưa có trong tree
-    // cho tới khi cuộn tới (ensureVisible báo "No element" nếu tìm trước).
-    await tester.scrollUntilVisible(find.text('Duyệt và lưu'), 150.0);
+    // cho tới khi cuộn tới. scrollUntilVisible mặc định find.byType(Scrollable)
+    // khớp NHIỀU element (ListView + Scrollable của mỗi TextField) ⇒ drag trực
+    // tiếp trên ListView cho tới khi nút được build.
+    for (var i = 0; i < 6; i++) {
+      if (find.text('Duyệt và lưu').evaluate().isNotEmpty) break;
+      await tester.drag(find.byType(ListView), const Offset(0, -400));
+      await tester.pump();
+    }
     await tester.pumpAndSettle(
         const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate,
         const Duration(seconds: 5));
