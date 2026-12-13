@@ -1,0 +1,242 @@
+[
+  {
+    "id": "cul_fol_dragon_snake_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Rồng rắn lên mây",
+    "name_en": "Dragon Snake",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_dragon_snake_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_dragon_snake_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các bạn nối nhau thành một hàng dài khi chơi rồng rắn lên mây."
+      },
+      {
+        "level": 2,
+        "fact": "Người đứng sau thường nắm áo hoặc vai người đứng trước."
+      },
+      {
+        "level": 3,
+        "fact": "Bài đồng dao đi kèm trò chơi tạo nhịp cho cuộc đối đáp giữa các vai."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_tug_of_war_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi kéo co",
+    "name_en": "Tug of War",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_tug_of_war_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_tug_of_war_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai đội nắm hai đầu dây và kéo về phía mình."
+      },
+      {
+        "level": 2,
+        "fact": "Các thành viên trong đội cần phối hợp sức kéo."
+      },
+      {
+        "level": 3,
+        "fact": "Nghi lễ và trò chơi kéo co ở một số nước Đông Nam Á, trong đó có Việt Nam, được UNESCO ghi danh di sản văn hóa phi vật thể đại diện của nhân loại năm 2015."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_jump_rope_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi nhảy dây",
+    "name_en": "Jump Rope",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_jump_rope_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_jump_rope_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Người chơi nhảy qua sợi dây đang chuyển động."
+      },
+      {
+        "level": 2,
+        "fact": "Nhảy dây có thể chơi một mình hoặc cùng các bạn."
+      },
+      {
+        "level": 3,
+        "fact": "Khi chơi theo nhóm, hai người có thể quay dây cho người khác nhảy."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_mandarin_square_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi ô ăn quan",
+    "name_en": "Mandarin Square Capturing",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_mandarin_square_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_mandarin_square_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn chơi ô ăn quan có những ô chứa các viên sỏi hoặc hạt."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi lần lượt rải quân vào các ô theo chiều đã chọn."
+      },
+      {
+        "level": 3,
+        "fact": "Ô ăn quan là trò chơi tính toán dân gian với nhiều cách chơi theo từng vùng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_blindfold_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Bịt mắt bắt dê",
+    "name_en": "Blind Man’s Bluff",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_blindfold_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_blindfold_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một bạn bị bịt mắt và tìm cách bắt các bạn khác."
+      },
+      {
+        "level": 2,
+        "fact": "Người bị bịt mắt phải lắng nghe để đoán vị trí các bạn."
+      },
+      {
+        "level": 3,
+        "fact": "Trò chơi có nhiều biến thể và nên chơi ở nơi bằng phẳng, an toàn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_jacks_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi đánh chuyền",
+    "name_en": "Vietnamese Bamboo Jacks",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_jacks_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_jacks_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Người chơi tung một quả nhỏ và nhặt các que chuyền."
+      },
+      {
+        "level": 2,
+        "fact": "Các que chuyền thường làm từ những thanh tre nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Người chơi phối hợp mắt và tay để nhặt que rồi đón quả trước khi quả rơi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_kite_flying_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi thả diều",
+    "name_en": "Kite Flying",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_kite_flying_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_kite_flying_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cánh diều bay trên cao và được giữ bằng một sợi dây."
+      },
+      {
+        "level": 2,
+        "fact": "Gió giúp nâng cánh diều lên khỏi mặt đất."
+      },
+      {
+        "level": 3,
+        "fact": "Diều sáo truyền thống có gắn sáo phát tiếng khi gió thổi qua."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_shuttlecock_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi đá cầu",
+    "name_en": "Shuttlecock Kicking",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_shuttlecock_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_shuttlecock_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Người chơi dùng chân đá quả cầu có lông."
+      },
+      {
+        "level": 2,
+        "fact": "Mục đích thường là giữ cho quả cầu không rơi xuống đất."
+      },
+      {
+        "level": 3,
+        "fact": "Người chơi có thể chuyền cầu qua lại với nhau hoặc đá cầu một mình."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_hide_and_seek_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi trốn tìm",
+    "name_en": "Hide and Seek",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_hide_and_seek_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_hide_and_seek_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một bạn che mắt đếm còn các bạn khác tìm chỗ trốn."
+      },
+      {
+        "level": 2,
+        "fact": "Sau khi đếm xong, người tìm sẽ đi tìm các bạn đang ẩn."
+      },
+      {
+        "level": 3,
+        "fact": "Các nhóm có thể thỏa thuận trước ranh giới và nơi an toàn để trốn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_bamboo_stilts_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi đi cà kheo",
+    "name_en": "Bamboo Stilts",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_bamboo_stilts_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_bamboo_stilts_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Người chơi đứng trên hai chỗ đặt chân gắn vào đôi cà kheo."
+      },
+      {
+        "level": 2,
+        "fact": "Cà kheo truyền thống có thể làm từ những cây tre dài."
+      },
+      {
+        "level": 3,
+        "fact": "Người đi cà kheo cần giữ thăng bằng khi bước trên hai thanh cao."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  }
+]

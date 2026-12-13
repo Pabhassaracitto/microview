@@ -9174,5 +9174,965 @@
       }
     ],
     "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": "bio_din_tyrannosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long bạo chúa Tyrannosaurus rex",
+    "name_en": "Tyrannosaurus rex",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_tyrannosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_tyrannosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tyrannosaurus rex có đầu lớn, hàm răng nhọn, hai chân sau khỏe và hai cánh tay rất ngắn."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi bàn tay của nó có hai ngón, còn chiếc đuôi dài giúp cân bằng thân trước khi nó đi bằng hai chân."
+      },
+      {
+        "level": 3,
+        "fact": "Nó sống ở Bắc Mỹ vào khoảng 68–66 triệu năm trước, vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_triceratops_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long ba sừng Triceratops",
+    "name_en": "Triceratops",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_triceratops_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_triceratops_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Triceratops có ba chiếc sừng trên mặt và một tấm xương lớn mở rộng phía sau đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc mỏ cong và nhiều răng xếp thành hàng giúp nó cắt, nghiền thực vật."
+      },
+      {
+        "level": 3,
+        "fact": "Triceratops và Tyrannosaurus rex sống cùng thời ở Bắc Mỹ vào cuối kỷ Phấn Trắng, khoảng 68–66 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_stegosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long lưng tấm Stegosaurus",
+    "name_en": "Stegosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_stegosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_stegosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trên lưng Stegosaurus có hai hàng tấm xương lớn, còn đuôi có những chiếc gai nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Nó đi bằng bốn chân, ăn thực vật và có thể tự vệ bằng chùm bốn gai ở cuối đuôi."
+      },
+      {
+        "level": 3,
+        "fact": "Stegosaurus sống ở Bắc Mỹ vào cuối kỷ Jura, khoảng 155–150 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_brachiosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long cổ dài Brachiosaurus",
+    "name_en": "Brachiosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_brachiosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_brachiosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Brachiosaurus có chiếc cổ rất dài, thân lớn và đôi chân trước cao hơn đôi chân sau."
+      },
+      {
+        "level": 2,
+        "fact": "Hai chân trước dài làm vai cao hơn hông, tạo dáng lưng dốc xuống về phía đuôi."
+      },
+      {
+        "level": 3,
+        "fact": "Loài khủng long ăn thực vật này sống ở Bắc Mỹ vào cuối kỷ Jura, khoảng 154–150 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_velociraptor_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long móng vuốt lưỡi liềm Velociraptor",
+    "name_en": "Velociraptor",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_velociraptor_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_velociraptor_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Velociraptor có mõm dài, răng nhọn, thân nhỏ gọn và một móng cong lớn trên mỗi bàn chân."
+      },
+      {
+        "level": 2,
+        "fact": "Hóa thạch cho thấy nó có lông vũ, nhưng đôi cánh tay ngắn nên không thể bay."
+      },
+      {
+        "level": 3,
+        "fact": "Velociraptor sống ở nơi nay là Mông Cổ vào khoảng 75–71 triệu năm trước, vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_spinosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long buồm lưng Spinosaurus",
+    "name_en": "Spinosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_spinosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_spinosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Spinosaurus có mõm dài hẹp, răng hình nón và một dải gai cao tạo thành buồm trên lưng."
+      },
+      {
+        "level": 2,
+        "fact": "Răng hình nón và hóa thạch cá trong khu vực sống gợi ý rằng nó thường ăn cá."
+      },
+      {
+        "level": 3,
+        "fact": "Spinosaurus sống ở Bắc Phi khoảng 100 triệu năm trước; các nhà khoa học còn tranh luận mức độ nó thích nghi với việc bơi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_ankylosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long giáp xương Ankylosaurus",
+    "name_en": "Ankylosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_ankylosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_ankylosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ankylosaurus có thân thấp, lưng phủ các mảng xương và chiếc đuôi kết thúc bằng một chùy lớn."
+      },
+      {
+        "level": 2,
+        "fact": "Lớp giáp xương bảo vệ cơ thể, còn chiếc chùy đuôi có thể giúp nó tự vệ trước thú săn mồi."
+      },
+      {
+        "level": 3,
+        "fact": "Ankylosaurus ăn thực vật và sống ở Bắc Mỹ vào cuối kỷ Phấn Trắng, khoảng 68–66 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_allosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long ăn thịt Allosaurus",
+    "name_en": "Allosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_allosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_allosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Allosaurus đi bằng hai chân, có đầu dài với răng cong và hai tay ngắn mang ba ngón có móng."
+      },
+      {
+        "level": 2,
+        "fact": "Allosaurus sống vào cuối kỷ Jura, hàng chục triệu năm trước Tyrannosaurus rex."
+      },
+      {
+        "level": 3,
+        "fact": "Hóa thạch Allosaurus được tìm thấy ở Bắc Mỹ; nó là một trong những khủng long săn mồi lớn của thời kỳ đó."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_parasaurolophus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long mào ống Parasaurolophus",
+    "name_en": "Parasaurolophus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_parasaurolophus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_parasaurolophus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Parasaurolophus có chiếc mào dài cong ra sau đầu, mỏ dẹt và thân đứng vững trên bốn chân."
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc mào có những đường ống rỗng nối với mũi, có thể giúp nó tạo âm thanh trầm vang khi gọi."
+      },
+      {
+        "level": 3,
+        "fact": "Parasaurolophus ăn thực vật và sống ở Bắc Mỹ khoảng 76–73 triệu năm trước, vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_diplodocus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long cổ dài Diplodocus",
+    "name_en": "Diplodocus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_diplodocus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_diplodocus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Diplodocus có cổ dài, thân lớn và chiếc đuôi rất dài thuôn nhỏ dần về chóp."
+      },
+      {
+        "level": 2,
+        "fact": "Nó dùng chiếc mỏ hẹp cùng những chiếc răng hình bút chì ở phía trước miệng để tuốt lá."
+      },
+      {
+        "level": 3,
+        "fact": "Diplodocus sống ở miền tây Bắc Mỹ vào cuối kỷ Jura, khoảng 154–152 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_dragon_snake_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Rồng rắn lên mây",
+    "name_en": "Dragon Snake",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_dragon_snake_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_dragon_snake_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Các bạn nối nhau thành một hàng dài khi chơi rồng rắn lên mây."
+      },
+      {
+        "level": 2,
+        "fact": "Người đứng sau thường nắm áo hoặc vai người đứng trước."
+      },
+      {
+        "level": 3,
+        "fact": "Bài đồng dao đi kèm trò chơi tạo nhịp cho cuộc đối đáp giữa các vai."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_tug_of_war_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi kéo co",
+    "name_en": "Tug of War",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_tug_of_war_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_tug_of_war_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai đội nắm hai đầu dây và kéo về phía mình."
+      },
+      {
+        "level": 2,
+        "fact": "Các thành viên trong đội cần phối hợp sức kéo."
+      },
+      {
+        "level": 3,
+        "fact": "Nghi lễ và trò chơi kéo co ở một số nước Đông Nam Á, trong đó có Việt Nam, được UNESCO ghi danh di sản văn hóa phi vật thể đại diện của nhân loại năm 2015."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_jump_rope_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi nhảy dây",
+    "name_en": "Jump Rope",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_jump_rope_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_jump_rope_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Người chơi nhảy qua sợi dây đang chuyển động."
+      },
+      {
+        "level": 2,
+        "fact": "Nhảy dây có thể chơi một mình hoặc cùng các bạn."
+      },
+      {
+        "level": 3,
+        "fact": "Khi chơi theo nhóm, hai người có thể quay dây cho người khác nhảy."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_mandarin_square_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi ô ăn quan",
+    "name_en": "Mandarin Square Capturing",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_mandarin_square_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_mandarin_square_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Bàn chơi ô ăn quan có những ô chứa các viên sỏi hoặc hạt."
+      },
+      {
+        "level": 2,
+        "fact": "Người chơi lần lượt rải quân vào các ô theo chiều đã chọn."
+      },
+      {
+        "level": 3,
+        "fact": "Ô ăn quan là trò chơi tính toán dân gian với nhiều cách chơi theo từng vùng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_blindfold_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Bịt mắt bắt dê",
+    "name_en": "Blind Man’s Bluff",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_blindfold_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_blindfold_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một bạn bị bịt mắt và tìm cách bắt các bạn khác."
+      },
+      {
+        "level": 2,
+        "fact": "Người bị bịt mắt phải lắng nghe để đoán vị trí các bạn."
+      },
+      {
+        "level": 3,
+        "fact": "Trò chơi có nhiều biến thể và nên chơi ở nơi bằng phẳng, an toàn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_jacks_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi đánh chuyền",
+    "name_en": "Vietnamese Bamboo Jacks",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_jacks_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_jacks_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Người chơi tung một quả nhỏ và nhặt các que chuyền."
+      },
+      {
+        "level": 2,
+        "fact": "Các que chuyền thường làm từ những thanh tre nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Người chơi phối hợp mắt và tay để nhặt que rồi đón quả trước khi quả rơi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_kite_flying_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi thả diều",
+    "name_en": "Kite Flying",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_kite_flying_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_kite_flying_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cánh diều bay trên cao và được giữ bằng một sợi dây."
+      },
+      {
+        "level": 2,
+        "fact": "Gió giúp nâng cánh diều lên khỏi mặt đất."
+      },
+      {
+        "level": 3,
+        "fact": "Diều sáo truyền thống có gắn sáo phát tiếng khi gió thổi qua."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_shuttlecock_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi đá cầu",
+    "name_en": "Shuttlecock Kicking",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_shuttlecock_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_shuttlecock_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Người chơi dùng chân đá quả cầu có lông."
+      },
+      {
+        "level": 2,
+        "fact": "Mục đích thường là giữ cho quả cầu không rơi xuống đất."
+      },
+      {
+        "level": 3,
+        "fact": "Người chơi có thể chuyền cầu qua lại với nhau hoặc đá cầu một mình."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_hide_and_seek_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi trốn tìm",
+    "name_en": "Hide and Seek",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_hide_and_seek_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_hide_and_seek_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một bạn che mắt đếm còn các bạn khác tìm chỗ trốn."
+      },
+      {
+        "level": 2,
+        "fact": "Sau khi đếm xong, người tìm sẽ đi tìm các bạn đang ẩn."
+      },
+      {
+        "level": 3,
+        "fact": "Các nhóm có thể thỏa thuận trước ranh giới và nơi an toàn để trốn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "cul_fol_bamboo_stilts_001",
+    "realm": "culture",
+    "category": "folk_games",
+    "name_vi": "Trò chơi đi cà kheo",
+    "name_en": "Bamboo Stilts",
+    "image": "assets/tier2/bits/culture/folk_games/cul_fol_bamboo_stilts_001.webp",
+    "audio_vi": "assets/audio/bits/cul_fol_bamboo_stilts_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Người chơi đứng trên hai chỗ đặt chân gắn vào đôi cà kheo."
+      },
+      {
+        "level": 2,
+        "fact": "Cà kheo truyền thống có thể làm từ những cây tre dài."
+      },
+      {
+        "level": 3,
+        "fact": "Người đi cà kheo cần giữ thăng bằng khi bước trên hai thanh cao."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_turtletower_001",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Tháp Rùa Hồ Gươm",
+    "name_en": "Turtle Tower",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_turtletower_001.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_turtletower_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tháp Rùa có nhiều cửa vòm và đứng trên một gò nhỏ giữa hồ"
+      },
+      {
+        "level": 2,
+        "fact": "Tháp Rùa nằm giữa hồ Hoàn Kiếm ở Hà Nội"
+      },
+      {
+        "level": 3,
+        "fact": "Hồ Hoàn Kiếm còn được gọi thân mật là Hồ Gươm và gắn với truyền thuyết trả gươm"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_onepillar_002",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Chùa Một Cột",
+    "name_en": "One Pillar Pagoda",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_onepillar_002.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_onepillar_002.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngôi chùa nhỏ có mái cong và được đỡ bằng một cột giữa hồ"
+      },
+      {
+        "level": 2,
+        "fact": "Chùa Một Cột nằm ở Hà Nội và còn được gọi là chùa Diên Hựu"
+      },
+      {
+        "level": 3,
+        "fact": "Công trình gợi hình ảnh một bông sen vươn lên từ mặt nước"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_halong_003",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Vịnh Hạ Long",
+    "name_en": "Ha Long Bay",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_halong_003.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_halong_003.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều đảo đá phủ cây xanh nhô lên giữa làn nước xanh"
+      },
+      {
+        "level": 2,
+        "fact": "Vịnh Hạ Long nằm ở tỉnh Quảng Ninh thuộc miền Bắc Việt Nam"
+      },
+      {
+        "level": 3,
+        "fact": "Vịnh nổi tiếng với các đảo đá vôi và hang động được hình thành qua thời gian rất dài"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_japanbridge_004",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Chùa Cầu Hội An",
+    "name_en": "Japanese Covered Bridge",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_japanbridge_004.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_japanbridge_004.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chùa Cầu là chiếc cầu có mái ngói cong che phía trên"
+      },
+      {
+        "level": 2,
+        "fact": "Cầu nằm trong khu phố cổ Hội An bên sông Hoài"
+      },
+      {
+        "level": 3,
+        "fact": "Công trình được các thương nhân Nhật Bản xây dựng từ nhiều thế kỷ trước"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_ponagar_005",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Tháp Bà Ponagar",
+    "name_en": "Po Nagar Cham Towers",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_ponagar_005.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_ponagar_005.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những ngọn tháp có màu gạch đỏ và mái cao nhiều tầng"
+      },
+      {
+        "level": 2,
+        "fact": "Tháp Bà Ponagar là quần thể tháp Chăm ở thành phố Nha Trang"
+      },
+      {
+        "level": 3,
+        "fact": "Quần thể này gắn với tín ngưỡng thờ nữ thần của người Chăm"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_dragonbridge_006",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Cầu Rồng Đà Nẵng",
+    "name_en": "Dragon Bridge",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_dragonbridge_006.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_dragonbridge_006.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trên cây cầu dài có hình một con rồng màu vàng uốn lượn"
+      },
+      {
+        "level": 2,
+        "fact": "Cầu Rồng bắc qua sông Hàn tại thành phố Đà Nẵng"
+      },
+      {
+        "level": 3,
+        "fact": "Vào những dịp theo lịch biểu diễn con rồng trên cầu có thể phun lửa và phun nước"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_benthanh_007",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Chợ Bến Thành",
+    "name_en": "Ben Thanh Market",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_benthanh_007.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_benthanh_007.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cổng chợ màu vàng có tháp đồng hồ ở phía trên"
+      },
+      {
+        "level": 2,
+        "fact": "Chợ Bến Thành là một khu chợ nổi tiếng ở Thành phố Hồ Chí Minh"
+      },
+      {
+        "level": 3,
+        "fact": "Trong chợ có nhiều gian hàng bán thực phẩm quần áo và đồ lưu niệm"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_goldenbridge_008",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Cầu Vàng Bà Nà",
+    "name_en": "Golden Bridge",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_goldenbridge_008.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_goldenbridge_008.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây cầu cong màu vàng như được nâng bởi hai bàn tay khổng lồ"
+      },
+      {
+        "level": 2,
+        "fact": "Cầu Vàng là cầu đi bộ ở khu du lịch Bà Nà Hills gần Đà Nẵng"
+      },
+      {
+        "level": 3,
+        "fact": "Hai bàn tay lớn là một phần của thiết kế tạo cảm giác nâng cây cầu giữa núi"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_ngomon_009",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Cổng Ngọ Môn Huế",
+    "name_en": "Ngo Mon Gate",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_ngomon_009.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_ngomon_009.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cổng thành có phần nền cao bằng gạch đá và lầu mái ngói ở phía trên"
+      },
+      {
+        "level": 2,
+        "fact": "Ngọ Môn là cổng chính phía nam của Hoàng thành Huế"
+      },
+      {
+        "level": 3,
+        "fact": "Phía trên cổng là lầu Ngũ Phụng nơi xưa kia triều đình tổ chức một số nghi lễ"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_notredame_010",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Nhà thờ Đức Bà Sài Gòn",
+    "name_en": "Saigon Notre-Dame Cathedral",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_notredame_010.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_notredame_010.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà thờ bằng gạch đỏ có hai tháp chuông cao ở mặt trước"
+      },
+      {
+        "level": 2,
+        "fact": "Nhà thờ Đức Bà nằm ở trung tâm Thành phố Hồ Chí Minh"
+      },
+      {
+        "level": 3,
+        "fact": "Công trình được xây dựng vào cuối thế kỷ mười chín và có tên chính thức là Vương cung thánh đường Đức Bà Sài Gòn"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_motorcycle_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe mô tô",
+    "name_en": "Motorcycle",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_motorcycle_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_motorcycle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe mô tô có hai bánh và tay lái ở phía trước."
+      },
+      {
+        "level": 2,
+        "fact": "Động cơ giúp xe mô tô quay bánh để di chuyển."
+      },
+      {
+        "level": 3,
+        "fact": "Người đi mô tô cần đội mũ bảo hiểm để bảo vệ đầu."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_dumptruck_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe tải ben",
+    "name_en": "Dump Truck",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_dumptruck_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_dumptruck_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe tải ben có thùng lớn ở phía sau."
+      },
+      {
+        "level": 2,
+        "fact": "Thùng xe có thể nâng lên để đổ cát hoặc sỏi."
+      },
+      {
+        "level": 3,
+        "fact": "Bộ nâng thủy lực dùng chất lỏng có áp suất để nâng thùng xe."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_racecar_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe đua",
+    "name_en": "Racing Car",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_racecar_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_racecar_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe đua có thân thấp và bánh xe rộng."
+      },
+      {
+        "level": 2,
+        "fact": "Xe đua được thiết kế để chạy nhanh trên đường đua."
+      },
+      {
+        "level": 3,
+        "fact": "Cánh gió có thể tạo lực ép giúp xe bám đường khi chạy nhanh."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_cargoship_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Tàu chở hàng",
+    "name_en": "Cargo Ship",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_cargoship_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_cargoship_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tàu chở hàng có thân dài và mang nhiều thùng hàng lớn."
+      },
+      {
+        "level": 2,
+        "fact": "Tàu chở hàng vận chuyển đồ vật qua biển."
+      },
+      {
+        "level": 3,
+        "fact": "Các container có kích thước tiêu chuẩn giúp chuyển hàng giữa tàu và xe tải dễ dàng hơn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_speedboat_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Ca nô cao tốc",
+    "name_en": "Speedboat",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_speedboat_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_speedboat_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ca nô cao tốc là một chiếc thuyền máy nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Động cơ giúp ca nô lướt nhanh trên mặt nước."
+      },
+      {
+        "level": 3,
+        "fact": "Chân vịt quay đẩy nước về phía sau để đưa ca nô tiến lên."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_balloon_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Khinh khí cầu",
+    "name_en": "Hot Air Balloon",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_balloon_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_balloon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khinh khí cầu có quả cầu lớn nhiều màu và giỏ treo bên dưới."
+      },
+      {
+        "level": 2,
+        "fact": "Không khí được làm nóng giúp khinh khí cầu bay lên."
+      },
+      {
+        "level": 3,
+        "fact": "Không khí nóng trong quả cầu nhẹ hơn không khí mát xung quanh nên tạo lực nâng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_policecar_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe cảnh sát",
+    "name_en": "Police Car",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_policecar_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_policecar_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe cảnh sát có đèn tín hiệu trên nóc."
+      },
+      {
+        "level": 2,
+        "fact": "Cảnh sát dùng xe để tuần tra và hỗ trợ mọi người."
+      },
+      {
+        "level": 3,
+        "fact": "Đèn và còi cảnh báo giúp người đi đường nhận biết xe đang làm nhiệm vụ khẩn cấp."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_tractor_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Máy kéo nông nghiệp",
+    "name_en": "Farm Tractor",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_tractor_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_tractor_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy kéo nông nghiệp thường có bánh sau lớn hơn bánh trước."
+      },
+      {
+        "level": 2,
+        "fact": "Máy kéo có thể kéo dụng cụ làm đất trên đồng ruộng."
+      },
+      {
+        "level": 3,
+        "fact": "Bánh xe lớn có rãnh sâu giúp máy kéo bám trên nền đất mềm."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_tram_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Tàu điện mặt đất",
+    "name_en": "Tram",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_tram_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_tram_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tàu điện mặt đất có nhiều cửa sổ và chạy trên đường ray."
+      },
+      {
+        "level": 2,
+        "fact": "Tàu điện đưa hành khách đi lại trong thành phố."
+      },
+      {
+        "level": 3,
+        "fact": "Một số tàu lấy điện từ dây phía trên qua cần tiếp điện trên nóc."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_cyclo_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe xích lô",
+    "name_en": "Cycle Rickshaw",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_cyclo_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_cyclo_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe xích lô có ghế chở khách ở phía trước và bàn đạp ở phía sau."
+      },
+      {
+        "level": 2,
+        "fact": "Người lái đạp bàn đạp để đưa xe chuyển động."
+      },
+      {
+        "level": 3,
+        "fact": "Xích truyền chuyển động từ bàn đạp đến bánh xe giúp xe tiến về phía trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
   }
 ]

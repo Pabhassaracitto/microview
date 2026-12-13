@@ -1,0 +1,242 @@
+[
+  {
+    "id": "geo_vnp_turtletower_001",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Tháp Rùa Hồ Gươm",
+    "name_en": "Turtle Tower",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_turtletower_001.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_turtletower_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tháp Rùa có nhiều cửa vòm và đứng trên một gò nhỏ giữa hồ"
+      },
+      {
+        "level": 2,
+        "fact": "Tháp Rùa nằm giữa hồ Hoàn Kiếm ở Hà Nội"
+      },
+      {
+        "level": 3,
+        "fact": "Hồ Hoàn Kiếm còn được gọi thân mật là Hồ Gươm và gắn với truyền thuyết trả gươm"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_onepillar_002",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Chùa Một Cột",
+    "name_en": "One Pillar Pagoda",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_onepillar_002.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_onepillar_002.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ngôi chùa nhỏ có mái cong và được đỡ bằng một cột giữa hồ"
+      },
+      {
+        "level": 2,
+        "fact": "Chùa Một Cột nằm ở Hà Nội và còn được gọi là chùa Diên Hựu"
+      },
+      {
+        "level": 3,
+        "fact": "Công trình gợi hình ảnh một bông sen vươn lên từ mặt nước"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_halong_003",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Vịnh Hạ Long",
+    "name_en": "Ha Long Bay",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_halong_003.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_halong_003.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhiều đảo đá phủ cây xanh nhô lên giữa làn nước xanh"
+      },
+      {
+        "level": 2,
+        "fact": "Vịnh Hạ Long nằm ở tỉnh Quảng Ninh thuộc miền Bắc Việt Nam"
+      },
+      {
+        "level": 3,
+        "fact": "Vịnh nổi tiếng với các đảo đá vôi và hang động được hình thành qua thời gian rất dài"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_japanbridge_004",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Chùa Cầu Hội An",
+    "name_en": "Japanese Covered Bridge",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_japanbridge_004.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_japanbridge_004.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chùa Cầu là chiếc cầu có mái ngói cong che phía trên"
+      },
+      {
+        "level": 2,
+        "fact": "Cầu nằm trong khu phố cổ Hội An bên sông Hoài"
+      },
+      {
+        "level": 3,
+        "fact": "Công trình được các thương nhân Nhật Bản xây dựng từ nhiều thế kỷ trước"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_ponagar_005",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Tháp Bà Ponagar",
+    "name_en": "Po Nagar Cham Towers",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_ponagar_005.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_ponagar_005.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Những ngọn tháp có màu gạch đỏ và mái cao nhiều tầng"
+      },
+      {
+        "level": 2,
+        "fact": "Tháp Bà Ponagar là quần thể tháp Chăm ở thành phố Nha Trang"
+      },
+      {
+        "level": 3,
+        "fact": "Quần thể này gắn với tín ngưỡng thờ nữ thần của người Chăm"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_dragonbridge_006",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Cầu Rồng Đà Nẵng",
+    "name_en": "Dragon Bridge",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_dragonbridge_006.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_dragonbridge_006.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trên cây cầu dài có hình một con rồng màu vàng uốn lượn"
+      },
+      {
+        "level": 2,
+        "fact": "Cầu Rồng bắc qua sông Hàn tại thành phố Đà Nẵng"
+      },
+      {
+        "level": 3,
+        "fact": "Vào những dịp theo lịch biểu diễn con rồng trên cầu có thể phun lửa và phun nước"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_benthanh_007",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Chợ Bến Thành",
+    "name_en": "Ben Thanh Market",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_benthanh_007.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_benthanh_007.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cổng chợ màu vàng có tháp đồng hồ ở phía trên"
+      },
+      {
+        "level": 2,
+        "fact": "Chợ Bến Thành là một khu chợ nổi tiếng ở Thành phố Hồ Chí Minh"
+      },
+      {
+        "level": 3,
+        "fact": "Trong chợ có nhiều gian hàng bán thực phẩm quần áo và đồ lưu niệm"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_goldenbridge_008",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Cầu Vàng Bà Nà",
+    "name_en": "Golden Bridge",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_goldenbridge_008.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_goldenbridge_008.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cây cầu cong màu vàng như được nâng bởi hai bàn tay khổng lồ"
+      },
+      {
+        "level": 2,
+        "fact": "Cầu Vàng là cầu đi bộ ở khu du lịch Bà Nà Hills gần Đà Nẵng"
+      },
+      {
+        "level": 3,
+        "fact": "Hai bàn tay lớn là một phần của thiết kế tạo cảm giác nâng cây cầu giữa núi"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_ngomon_009",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Cổng Ngọ Môn Huế",
+    "name_en": "Ngo Mon Gate",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_ngomon_009.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_ngomon_009.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cổng thành có phần nền cao bằng gạch đá và lầu mái ngói ở phía trên"
+      },
+      {
+        "level": 2,
+        "fact": "Ngọ Môn là cổng chính phía nam của Hoàng thành Huế"
+      },
+      {
+        "level": 3,
+        "fact": "Phía trên cổng là lầu Ngũ Phụng nơi xưa kia triều đình tổ chức một số nghi lễ"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "geo_vnp_notredame_010",
+    "realm": "geography",
+    "category": "vietnam_places",
+    "name_vi": "Nhà thờ Đức Bà Sài Gòn",
+    "name_en": "Saigon Notre-Dame Cathedral",
+    "image": "assets/tier2/bits/geography/vietnam_places/geo_vnp_notredame_010.webp",
+    "audio_vi": "assets/audio/bits/geo_vnp_notredame_010.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nhà thờ bằng gạch đỏ có hai tháp chuông cao ở mặt trước"
+      },
+      {
+        "level": 2,
+        "fact": "Nhà thờ Đức Bà nằm ở trung tâm Thành phố Hồ Chí Minh"
+      },
+      {
+        "level": 3,
+        "fact": "Công trình được xây dựng vào cuối thế kỷ mười chín và có tên chính thức là Vương cung thánh đường Đức Bà Sài Gòn"
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  }
+]

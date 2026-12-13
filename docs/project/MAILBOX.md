@@ -135,20 +135,20 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-43 | `DOC-043-RUNBOOK` | PACK-43: Runbook phát hành phiên bản mới vN (docs) | ✅ ĐÃ ĐÓNG (khôi phục từ refs/pull/98/head qua PR cổng — PR #98 đóng trước đó, nội dung giờ mới lên main) |
 | THƯ-44 | `SLOT-044-PERCAT` | PACK-44: Nhắc per-category — P1-9 phần 2 (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #106 qua cổng — service luân chuyển + 5 test; cổng thiết kế wire: rotation coordinator + one-shot hôm nay/ngày mai + xác nhận qua payload/lịch chốt) |
 | THƯ-45 | `VIMG-045-IMGVALID` | PACK-45: tool/validate_images.py — kiểm ảnh TIER 2 tồn tại + nền trắng ≥75% (code task — lấp điểm mù CI) | ✅ ĐÃ ĐÓNG (hấp thụ PR #107 qua cổng — tool + self-test 9 ca; cổng thêm bước CI validate_images) |
-| THƯ-46 | `AUDIT-046-SUBJRATIO` | PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) | 📬 CHỜ NHẬN — cổng thu hồi (thợ fcf9bec8 khai báo chat 2026-12-11 nhưng quá 2 phiên không push nhánh/PR — nhận lại được) |
+| THƯ-46 | `AUDIT-046-SUBJRATIO` | PACK-46: Đo % chủ thể 80 ảnh TIER 2 đợt thư 4 theo chuẩn ảnh đẹp (báo cáo — docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #125 qua cổng — báo cáo 2 file docs; thợ fcf9bec8 push đợt 2 sau THƯ 27) |
 | THƯ-47 | `SCI-047-CONCEPTS20` | PACK-47: Khái niệm khoa học 10→20 (10 bits TIER 2 — science/concepts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #108 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + hợp nhất starter v19) |
 | THƯ-48 | `MATH-048-NUMBERS20` | PACK-48: Số & hình học 10→20 (10 bits TIER 2 — mathematics/numbers_shapes) | ✅ ĐÃ ĐÓNG (hấp thụ PR #111 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + hợp nhất starter v19) |
 | THƯ-49 | `ANAT-049-BODYPARTS20` | PACK-49: Bộ phận cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #112 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + hợp nhất starter v19) |
 | THƯ-50 | `LIT-050-VNFAIRY20` | PACK-50: Truyện cổ tích Việt Nam 10→20 (10 bits TIER 2 — literature/vietnamese_fairy_tales) | ✅ ĐÃ ĐÓNG (hấp thụ PR #115 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v20) |
 | THƯ-51 | `INTE-051-EDITLEVELS` | PACK-51: AC-25 — phụ huynh sửa nội dung Intelligence levels (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ PR #109 qua cổng — service + sheet + test; cổng chèn nút ✏️ vào IntelligenceScreen) |
 | THƯ-52 | `BIO-052-PLANTS10` | PACK-52: Thực vật quanh ta (10 bits TIER 2 — biology/plants, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ PR #118 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + label 'Thực vật quanh ta' + starter v21/380 bits) |
-| THƯ-53 | `DINO-053-DINOS10` | PACK-53: Khủng long (10 bits TIER 2 — biology/dinosaurs, realm mới) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
-| THƯ-54 | `CUL-054-FOLKGAMES` | PACK-54: Trò chơi dân gian VN (10 bits TIER 2 — culture/folk_games, realm mới) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-53 | `DINO-053-DINOS10` | PACK-53: Khủng long (10 bits TIER 2 — biology/dinosaurs, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ nhánh arena/c4bb0627 qua cổng PR #126 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + label 'Khủng long' + starter v22/420 bits) |
+| THƯ-54 | `CUL-054-FOLKGAMES` | PACK-54: Trò chơi dân gian VN (10 bits TIER 2 — culture/folk_games, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ nhánh arena/911ff464 qua cổng PR #126 — pack + 10 webp; cổng thêm RealmId.culture 🎭 + synth 10 MP3 + label 'Trò chơi dân gian' + starter v22/420 bits) |
 | THƯ-55 | `BIRD-055-BIRDS20` | PACK-55: Chim quanh ta 10→20 (10 bits TIER 2 — biology/birds) | ✅ ĐÃ ĐÓNG (hấp thụ PR #120 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v21/380 bits) |
-| THƯ-56 | `GEO-056-VNPLACES` | PACK-56: Địa danh Việt Nam (10 bits TIER 2 — geography/vietnam_places, realm mới) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
-| THƯ-57 | `TRA-057-VEHICLES20` | PACK-57: Xe cộ & giao thông 10→20 (10 bits TIER 2 — transport/vehicles) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-56 | `GEO-056-VNPLACES` | PACK-56: Địa danh Việt Nam (10 bits TIER 2 — geography/vietnam_places, realm mới) | ✅ ĐÃ ĐÓNG (hấp thụ nhánh arena/9e90a2b0 qua cổng PR #126 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + label 'Địa danh Việt Nam' + starter v22/420 bits) |
+| THƯ-57 | `TRA-057-VEHICLES20` | PACK-57: Xe cộ & giao thông 10→20 (10 bits TIER 2 — transport/vehicles) | ✅ ĐÃ ĐÓNG (hấp thụ nhánh arena/0bfc4bb9 qua cổng PR #126 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v22/420 bits) |
 | THƯ-58 | `NAT-058-WEATHER20` | PACK-58: Thời tiết & bầu trời 10→20 (10 bits TIER 2 — nature/weather) | ✅ ĐÃ ĐÓNG (hấp thụ PR #119 qua cổng — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v21/380 bits) |
-| THƯ-59 | `CUSB-059-CUSTOMBIT` | PACK-59: Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task file mới + wire gateway) | 📬 CHỜ NHẬN — đợt 6 xuất 2026-12-11 |
+| THƯ-59 | `CUSB-059-CUSTOMBIT` | PACK-59: Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task file mới + wire gateway) | ✅ ĐÃ ĐÓNG (hấp thụ nhánh arena/0a2293f1 qua cổng PR #126 — route /custom-bit + nút ➕ + RealmId.custom 'Riêng của bé' 👪 + image_picker + 2 test; cổng giữ custom bits khi reseed) |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
@@ -161,7 +161,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > **ĐỢT 4 (THƯ-30..43): 14 thư MỚI xuất 2026-12-10** — nhận SONG SONG như
 > đợt 3: 7 pack nội dung TIER 2 (30–36) + 4 code task file-mới (37–40) +
 > 2 docs + 1 audit ảnh (41–43). Nhận thư 📬 CỔ NHẤT CÒN TRỐNG THẬT trên
-> bảng (bỏ qua 🟡 đã có người giữ, ✅ đã đóng). Đợt 3 còn trống: THƯ-28.
+> bảng (bỏ qua 🟡 đã có người giữ, ✅ đã đóng). Hòm hiện KHÔNG còn thư 📬 trống — đã đóng hết tới THƯ-59 (đợt 7 sẽ xuất khi owner yêu cầu).
 > Với thư pack: kiểm trùng tên one-off trong prompt; với thư code: chỉ tạo
 > file mới đúng vùng được giao — không đụng nhau.
 

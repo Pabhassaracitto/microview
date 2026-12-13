@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_din_tyrannosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long bạo chúa Tyrannosaurus rex",
+    "name_en": "Tyrannosaurus rex",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_tyrannosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_tyrannosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tyrannosaurus rex có đầu lớn, hàm răng nhọn, hai chân sau khỏe và hai cánh tay rất ngắn."
+      },
+      {
+        "level": 2,
+        "fact": "Mỗi bàn tay của nó có hai ngón, còn chiếc đuôi dài giúp cân bằng thân trước khi nó đi bằng hai chân."
+      },
+      {
+        "level": 3,
+        "fact": "Nó sống ở Bắc Mỹ vào khoảng 68–66 triệu năm trước, vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_triceratops_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long ba sừng Triceratops",
+    "name_en": "Triceratops",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_triceratops_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_triceratops_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Triceratops có ba chiếc sừng trên mặt và một tấm xương lớn mở rộng phía sau đầu."
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc mỏ cong và nhiều răng xếp thành hàng giúp nó cắt, nghiền thực vật."
+      },
+      {
+        "level": 3,
+        "fact": "Triceratops và Tyrannosaurus rex sống cùng thời ở Bắc Mỹ vào cuối kỷ Phấn Trắng, khoảng 68–66 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_stegosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long lưng tấm Stegosaurus",
+    "name_en": "Stegosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_stegosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_stegosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trên lưng Stegosaurus có hai hàng tấm xương lớn, còn đuôi có những chiếc gai nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Nó đi bằng bốn chân, ăn thực vật và có thể tự vệ bằng chùm bốn gai ở cuối đuôi."
+      },
+      {
+        "level": 3,
+        "fact": "Stegosaurus sống ở Bắc Mỹ vào cuối kỷ Jura, khoảng 155–150 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_brachiosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long cổ dài Brachiosaurus",
+    "name_en": "Brachiosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_brachiosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_brachiosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Brachiosaurus có chiếc cổ rất dài, thân lớn và đôi chân trước cao hơn đôi chân sau."
+      },
+      {
+        "level": 2,
+        "fact": "Hai chân trước dài làm vai cao hơn hông, tạo dáng lưng dốc xuống về phía đuôi."
+      },
+      {
+        "level": 3,
+        "fact": "Loài khủng long ăn thực vật này sống ở Bắc Mỹ vào cuối kỷ Jura, khoảng 154–150 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_velociraptor_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long móng vuốt lưỡi liềm Velociraptor",
+    "name_en": "Velociraptor",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_velociraptor_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_velociraptor_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Velociraptor có mõm dài, răng nhọn, thân nhỏ gọn và một móng cong lớn trên mỗi bàn chân."
+      },
+      {
+        "level": 2,
+        "fact": "Hóa thạch cho thấy nó có lông vũ, nhưng đôi cánh tay ngắn nên không thể bay."
+      },
+      {
+        "level": 3,
+        "fact": "Velociraptor sống ở nơi nay là Mông Cổ vào khoảng 75–71 triệu năm trước, vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_spinosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long buồm lưng Spinosaurus",
+    "name_en": "Spinosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_spinosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_spinosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Spinosaurus có mõm dài hẹp, răng hình nón và một dải gai cao tạo thành buồm trên lưng."
+      },
+      {
+        "level": 2,
+        "fact": "Răng hình nón và hóa thạch cá trong khu vực sống gợi ý rằng nó thường ăn cá."
+      },
+      {
+        "level": 3,
+        "fact": "Spinosaurus sống ở Bắc Phi khoảng 100 triệu năm trước; các nhà khoa học còn tranh luận mức độ nó thích nghi với việc bơi."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_ankylosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long giáp xương Ankylosaurus",
+    "name_en": "Ankylosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_ankylosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_ankylosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ankylosaurus có thân thấp, lưng phủ các mảng xương và chiếc đuôi kết thúc bằng một chùy lớn."
+      },
+      {
+        "level": 2,
+        "fact": "Lớp giáp xương bảo vệ cơ thể, còn chiếc chùy đuôi có thể giúp nó tự vệ trước thú săn mồi."
+      },
+      {
+        "level": 3,
+        "fact": "Ankylosaurus ăn thực vật và sống ở Bắc Mỹ vào cuối kỷ Phấn Trắng, khoảng 68–66 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_allosaurus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long ăn thịt Allosaurus",
+    "name_en": "Allosaurus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_allosaurus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_allosaurus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Allosaurus đi bằng hai chân, có đầu dài với răng cong và hai tay ngắn mang ba ngón có móng."
+      },
+      {
+        "level": 2,
+        "fact": "Allosaurus sống vào cuối kỷ Jura, hàng chục triệu năm trước Tyrannosaurus rex."
+      },
+      {
+        "level": 3,
+        "fact": "Hóa thạch Allosaurus được tìm thấy ở Bắc Mỹ; nó là một trong những khủng long săn mồi lớn của thời kỳ đó."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_parasaurolophus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long mào ống Parasaurolophus",
+    "name_en": "Parasaurolophus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_parasaurolophus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_parasaurolophus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Parasaurolophus có chiếc mào dài cong ra sau đầu, mỏ dẹt và thân đứng vững trên bốn chân."
+      },
+      {
+        "level": 2,
+        "fact": "Chiếc mào có những đường ống rỗng nối với mũi, có thể giúp nó tạo âm thanh trầm vang khi gọi."
+      },
+      {
+        "level": 3,
+        "fact": "Parasaurolophus ăn thực vật và sống ở Bắc Mỹ khoảng 76–73 triệu năm trước, vào cuối kỷ Phấn Trắng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "bio_din_diplodocus_001",
+    "realm": "biology",
+    "category": "dinosaurs",
+    "name_vi": "Khủng long cổ dài Diplodocus",
+    "name_en": "Diplodocus",
+    "image": "assets/tier2/bits/biology/dinosaurs/bio_din_diplodocus_001.webp",
+    "audio_vi": "assets/audio/bits/bio_din_diplodocus_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Diplodocus có cổ dài, thân lớn và chiếc đuôi rất dài thuôn nhỏ dần về chóp."
+      },
+      {
+        "level": 2,
+        "fact": "Nó dùng chiếc mỏ hẹp cùng những chiếc răng hình bút chì ở phía trước miệng để tuốt lá."
+      },
+      {
+        "level": 3,
+        "fact": "Diplodocus sống ở miền tây Bắc Mỹ vào cuối kỷ Jura, khoảng 154–152 triệu năm trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  }
+]

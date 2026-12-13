@@ -1,0 +1,242 @@
+[
+  {
+    "id": "tra_veh_motorcycle_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe mô tô",
+    "name_en": "Motorcycle",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_motorcycle_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_motorcycle_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe mô tô có hai bánh và tay lái ở phía trước."
+      },
+      {
+        "level": 2,
+        "fact": "Động cơ giúp xe mô tô quay bánh để di chuyển."
+      },
+      {
+        "level": 3,
+        "fact": "Người đi mô tô cần đội mũ bảo hiểm để bảo vệ đầu."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_dumptruck_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe tải ben",
+    "name_en": "Dump Truck",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_dumptruck_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_dumptruck_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe tải ben có thùng lớn ở phía sau."
+      },
+      {
+        "level": 2,
+        "fact": "Thùng xe có thể nâng lên để đổ cát hoặc sỏi."
+      },
+      {
+        "level": 3,
+        "fact": "Bộ nâng thủy lực dùng chất lỏng có áp suất để nâng thùng xe."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_racecar_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe đua",
+    "name_en": "Racing Car",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_racecar_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_racecar_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe đua có thân thấp và bánh xe rộng."
+      },
+      {
+        "level": 2,
+        "fact": "Xe đua được thiết kế để chạy nhanh trên đường đua."
+      },
+      {
+        "level": 3,
+        "fact": "Cánh gió có thể tạo lực ép giúp xe bám đường khi chạy nhanh."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_cargoship_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Tàu chở hàng",
+    "name_en": "Cargo Ship",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_cargoship_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_cargoship_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tàu chở hàng có thân dài và mang nhiều thùng hàng lớn."
+      },
+      {
+        "level": 2,
+        "fact": "Tàu chở hàng vận chuyển đồ vật qua biển."
+      },
+      {
+        "level": 3,
+        "fact": "Các container có kích thước tiêu chuẩn giúp chuyển hàng giữa tàu và xe tải dễ dàng hơn."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_speedboat_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Ca nô cao tốc",
+    "name_en": "Speedboat",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_speedboat_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_speedboat_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Ca nô cao tốc là một chiếc thuyền máy nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Động cơ giúp ca nô lướt nhanh trên mặt nước."
+      },
+      {
+        "level": 3,
+        "fact": "Chân vịt quay đẩy nước về phía sau để đưa ca nô tiến lên."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_balloon_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Khinh khí cầu",
+    "name_en": "Hot Air Balloon",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_balloon_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_balloon_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khinh khí cầu có quả cầu lớn nhiều màu và giỏ treo bên dưới."
+      },
+      {
+        "level": 2,
+        "fact": "Không khí được làm nóng giúp khinh khí cầu bay lên."
+      },
+      {
+        "level": 3,
+        "fact": "Không khí nóng trong quả cầu nhẹ hơn không khí mát xung quanh nên tạo lực nâng."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_policecar_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe cảnh sát",
+    "name_en": "Police Car",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_policecar_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_policecar_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe cảnh sát có đèn tín hiệu trên nóc."
+      },
+      {
+        "level": 2,
+        "fact": "Cảnh sát dùng xe để tuần tra và hỗ trợ mọi người."
+      },
+      {
+        "level": 3,
+        "fact": "Đèn và còi cảnh báo giúp người đi đường nhận biết xe đang làm nhiệm vụ khẩn cấp."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_tractor_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Máy kéo nông nghiệp",
+    "name_en": "Farm Tractor",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_tractor_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_tractor_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Máy kéo nông nghiệp thường có bánh sau lớn hơn bánh trước."
+      },
+      {
+        "level": 2,
+        "fact": "Máy kéo có thể kéo dụng cụ làm đất trên đồng ruộng."
+      },
+      {
+        "level": 3,
+        "fact": "Bánh xe lớn có rãnh sâu giúp máy kéo bám trên nền đất mềm."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_tram_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Tàu điện mặt đất",
+    "name_en": "Tram",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_tram_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_tram_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tàu điện mặt đất có nhiều cửa sổ và chạy trên đường ray."
+      },
+      {
+        "level": 2,
+        "fact": "Tàu điện đưa hành khách đi lại trong thành phố."
+      },
+      {
+        "level": 3,
+        "fact": "Một số tàu lấy điện từ dây phía trên qua cần tiếp điện trên nóc."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "tra_veh_cyclo_001",
+    "realm": "transport",
+    "category": "vehicles",
+    "name_vi": "Xe xích lô",
+    "name_en": "Cycle Rickshaw",
+    "image": "assets/tier2/bits/transport/vehicles/tra_veh_cyclo_001.webp",
+    "audio_vi": "assets/audio/bits/tra_veh_cyclo_001.mp3",
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Xe xích lô có ghế chở khách ở phía trước và bàn đạp ở phía sau."
+      },
+      {
+        "level": 2,
+        "fact": "Người lái đạp bàn đạp để đưa xe chuyển động."
+      },
+      {
+        "level": 3,
+        "fact": "Xích truyền chuyển động từ bàn đạp đến bánh xe giúp xe tiến về phía trước."
+      }
+    ],
+    "created_at": "2026-12-11T00:00:00Z"
+  }
+]

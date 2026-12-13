@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
 import 'package:microview/data/models/bit.dart';
 import 'package:microview/domain/tier2_service.dart';
@@ -18,7 +20,17 @@ class BitCardWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final Widget image;
-    if (Tier2Service.isTier2Path(bit.imagePath)) {
+    if (bit.imagePath.startsWith('data:image/png;base64,')) {
+      Widget decoded = const _PlaceholderIcon();
+      try {
+        decoded = Image.memory(base64Decode(bit.imagePath.split(',').last),
+            fit: BoxFit.contain,
+            errorBuilder: (_, __, ___) => const _PlaceholderIcon());
+      } on FormatException {
+        // base64 hỏng → giữ placeholder
+      }
+      image = decoded;
+    } else if (Tier2Service.isTier2Path(bit.imagePath)) {
       image = Tier2Image(imagePath: bit.imagePath);
     } else if (_isNetwork) {
       image = Image.network(
