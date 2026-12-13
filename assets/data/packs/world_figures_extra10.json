@@ -1,0 +1,242 @@
+[
+  {
+    "id": "his_wfig_darwin_011",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Charles Darwin",
+    "name_en": "Charles Darwin",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_darwin_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Charles Darwin sinh năm 1809 tại nước Anh, trong một gia đình bác sĩ khá giả."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, cậu bé Darwin mê sưu tầm vỏ sò và bọ cánh cứng, rồi đi vòng quanh thế giới trên tàu Beagle suốt 5 năm."
+      },
+      {
+        "level": 3,
+        "fact": "Ông là nhà tự nhiên học đưa ra thuyết tiến hóa nhờ chọn lọc tự nhiên, viết cuốn 'Nguồn gốc các loài' năm 1859."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_tesla_012",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Nikola Tesla",
+    "name_en": "Nikola Tesla",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_tesla_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nikola Tesla sinh năm 1856 tại ngôi làng Smiljan, khi đó thuộc Đế quốc Áo (nay là Croatia)."
+      },
+      {
+        "level": 2,
+        "fact": "Thuở nhỏ, Tesla đã nhẩm được các phép tính dài trong đầu và sau này sang Mỹ làm việc cùng Thomas Edison."
+      },
+      {
+        "level": 3,
+        "fact": "Ông là người tiên phong của dòng điện xoay chiều, và đơn vị đo từ trường 'tesla' được đặt theo tên ông."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_shakespeare_013",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "William Shakespeare",
+    "name_en": "William Shakespeare",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_shakespeare_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "William Shakespeare sinh năm 1564 tại thị trấn Stratford-upon-Avon nước Anh."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, ông thích đứng xem các đoàn kịch lưu diễn, rồi lên London vừa làm diễn viên vừa viết kịch."
+      },
+      {
+        "level": 3,
+        "fact": "Ông được xem là nhà viết kịch vĩ đại nhất tiếng Anh, với 'Romeo và Juliet' và 'Hamlet'."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_gandhi_014",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Mahatma Gandhi",
+    "name_en": "Mahatma Gandhi",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_gandhi_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Mahatma Gandhi sinh năm 1869 tại thị trấn Porbandar, miền tây Ấn Độ."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, ông sang Anh học luật và từng làm luật sư nhiều năm ở Nam Phi."
+      },
+      {
+        "level": 3,
+        "fact": "Ông lãnh đạo phong trào đấu tranh bất bạo động, đưa Ấn Độ giành độc lập năm 1947."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_mandela_015",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Nelson Mandela",
+    "name_en": "Nelson Mandela",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_mandela_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Nelson Mandela sinh năm 1918 tại làng Mvezo, Nam Phi."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, ông học luật và bị giam 27 năm trong tù vì đấu tranh chống chế độ phân biệt chủng tộc."
+      },
+      {
+        "level": 3,
+        "fact": "Ông trở thành tổng thống da màu đầu tiên của Nam Phi năm 1994, sau khi nhận Giải Nobel Hòa bình năm 1993."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_cleopatra_016",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Nữ hoàng Cleopatra",
+    "name_en": "Cleopatra",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_cleopatra_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cleopatra sinh khoảng năm 69 trước Công nguyên tại thành Alexandria, Ai Cập."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, bà học rất giỏi và nói được nhiều thứ tiếng, trong khi các vị vua Ai Cập khác chỉ nói tiếng Hy Lạp."
+      },
+      {
+        "level": 3,
+        "fact": "Bà là nữ pharaoh cuối cùng của Ai Cập cổ đại, trị vì vương quốc trong khoảng 21 năm."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_earhart_017",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Amelia Earhart",
+    "name_en": "Amelia Earhart",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_earhart_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Amelia Earhart sinh năm 1897 tại bang Kansas, nước Mỹ."
+      },
+      {
+        "level": 2,
+        "fact": "Thuở nhỏ, cô bé Amelia rất tinh nghịch, mê đọc sách và mơ ước một ngày được bay trên bầu trời."
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1932, bà là người phụ nữ đầu tiên bay một mình qua Đại Tây Dương."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_armstrong_018",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Neil Armstrong",
+    "name_en": "Neil Armstrong",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_armstrong_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Neil Armstrong sinh năm 1930 tại bang Ohio, nước Mỹ."
+      },
+      {
+        "level": 2,
+        "fact": "Thuở nhỏ, ông mê mô hình máy bay và được học lái máy bay khi mới 16 tuổi, trước cả khi có bằng lái xe."
+      },
+      {
+        "level": 3,
+        "fact": "Năm 1969, ông là người đầu tiên đặt chân lên Mặt Trăng trong chuyến bay Apollo 11."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_keller_019",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Helen Keller",
+    "name_en": "Helen Keller",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_keller_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Helen Keller sinh năm 1880 tại bang Alabama, nước Mỹ."
+      },
+      {
+        "level": 2,
+        "fact": "Bà bị mất cả thính giác lẫn thị giác khi mới 19 tháng tuổi và được cô Anne Sullivan dạy chữ bằng cách viết vào lòng bàn tay."
+      },
+      {
+        "level": 3,
+        "fact": "Bà trở thành nhà văn, diễn giả nổi tiếng và là người vừa khiếm thính vừa khiếm thị đầu tiên tốt nghiệp đại học."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "his_wfig_confucius_020",
+    "realm": "history",
+    "category": "world_figures",
+    "name_vi": "Khổng Tử",
+    "name_en": "Confucius",
+    "image": "assets/tier2/bits/history/world_figures/his_wfig_confucius_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Khổng Tử sinh năm 551 trước Công nguyên tại nước Lỗ, Trung Quốc."
+      },
+      {
+        "level": 2,
+        "fact": "Thời trẻ, ông rất ham học và từng giữ các việc nhỏ như trông kho, chăn nuôi gia súc để kiếm sống."
+      },
+      {
+        "level": 3,
+        "fact": "Ông là nhà giáo và nhà tư tưởng lớn thời cổ đại, học trò ghi lại lời dạy của ông trong sách 'Luận Ngữ'."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]
