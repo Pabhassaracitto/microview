@@ -1,0 +1,242 @@
+[
+  {
+    "id": "lit_wta_cinderella_011",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Cô bé Lọ Lem",
+    "name_en": "Cinderella",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_cinderella_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một chiếc giày xanh lấp lánh nằm trên quả bí ngô màu cam."
+      },
+      {
+        "level": 2,
+        "fact": "Trong truyện của Charles Perrault, bà tiên biến quả bí ngô thành cỗ xe đưa Lọ Lem đi dự hội."
+      },
+      {
+        "level": 3,
+        "fact": "Đúng nửa đêm, cỗ xe lại biến thành bí ngô, nhưng chiếc giày thủy tinh Lọ Lem đánh rơi vẫn còn. Nhờ chiếc giày vừa khít ấy, hoàng tử tìm được cô."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_frog_prince_012",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Hoàng tử ếch",
+    "name_en": "The Frog Prince",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_frog_prince_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú ếch xanh đội vương miện vàng, bên cạnh là một quả bóng tròn."
+      },
+      {
+        "level": 2,
+        "fact": "Khi quả bóng vàng rơi xuống giếng, ếch lặn xuống nhặt giúp công chúa."
+      },
+      {
+        "level": 3,
+        "fact": "Trong truyện của anh em Grimm, ếch chỉ xin được làm bạn với công chúa. Khi cô quên lời hứa, nhà vua nhắc cô phải giữ lời."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_puss_boots_013",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Chú mèo đi hia",
+    "name_en": "Puss in Boots",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_puss_boots_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú mèo lông vàng cam đội mũ có lông vũ và đi đôi hia đỏ cao tới đầu gối."
+      },
+      {
+        "level": 2,
+        "fact": "Người con út của bác thợ xay chỉ được thừa kế một chú mèo. Mèo xin chủ một chiếc túi và một đôi hia."
+      },
+      {
+        "level": 3,
+        "fact": "Mèo mang quà đến cho nhà vua và lần nào cũng nói đó là quà của Hầu tước xứ Carabas. Đó là cái tên mèo nghĩ ra để nhà vua tưởng chủ mình là quý tộc."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_ugly_duckling_014",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Chú vịt con xấu xí",
+    "name_en": "The Ugly Duckling",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_ugly_duckling_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một chú chim non lông xám đứng bên mảnh vỏ trứng, hai bàn chân xòe rộng."
+      },
+      {
+        "level": 2,
+        "fact": "Chú nở trong ổ vịt nhưng lại lớn hơn và có màu lông khác hẳn những chú vịt con cùng ổ."
+      },
+      {
+        "level": 3,
+        "fact": "Đến mùa xuân, nhìn bóng mình dưới nước, chú nhận ra mình là thiên nga. Chú vốn là thiên nga từ khi còn trong trứng."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_rapunzel_015",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Nàng Rapunzel tóc dài",
+    "name_en": "Rapunzel",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_rapunzel_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Từ cửa sổ trên cao, một bím tóc vàng dài buông xuống tận chân tháp."
+      },
+      {
+        "level": 2,
+        "fact": "Tòa tháp nhốt Rapunzel không có cửa ra vào, cũng chẳng có cầu thang."
+      },
+      {
+        "level": 3,
+        "fact": "Hoàng tử nghe tiếng hát của Rapunzel nên tìm đến tháp. Thấy bà phù thủy gọi nàng thả tóc xuống để leo lên, chàng học theo cách ấy."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_princess_pea_016",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Nàng công chúa và hạt đậu",
+    "name_en": "The Princess and the Pea",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_princess_pea_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Một nàng công chúa nằm trên chồng đệm cao có nhiều lớp đủ màu."
+      },
+      {
+        "level": 2,
+        "fact": "Hoàng hậu giấu một hạt đậu dưới hai mươi tấm đệm rồi xếp thêm hai mươi tấm nệm lông lên trên."
+      },
+      {
+        "level": 3,
+        "fact": "Sáng ra, cô gái kể rằng có vật gì cứng khiến cô trằn trọc cả đêm. Trong truyện của Andersen, hoàng hậu xem đó là dấu hiệu cô là công chúa thật."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_thumbelina_017",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Cô bé tí hon",
+    "name_en": "Thumbelina",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_thumbelina_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cô bé mặc váy xanh ngồi lọt thỏm giữa những cánh hoa đỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Cô bé chỉ cao bằng ngón tay cái nên một nửa vỏ hạt óc chó cũng đủ làm nôi cho cô."
+      },
+      {
+        "level": 3,
+        "fact": "Mùa đông, cô bé đắp chăn cho một chú chim én bị rét. Khi khỏe lại, chim én chở cô trên lưng đến xứ sở đầy hoa."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_red_shoes_018",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Đôi giày đỏ",
+    "name_en": "The Red Shoes",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_red_shoes_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Hai chiếc giày đỏ có nơ xinh và những chiếc khuy vàng tròn nhỏ."
+      },
+      {
+        "level": 2,
+        "fact": "Trong truyện của Andersen, cô bé Karen mang đôi giày đỏ và bắt đầu nhảy múa."
+      },
+      {
+        "level": 3,
+        "fact": "Lúc đầu Karen rất thích đôi giày, nhưng rồi đôi chân cứ nhảy mãi dù cô muốn nghỉ. Điều từng làm cô vui lại khiến cô sợ hãi."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_sweet_porridge_019",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Nồi cháo thần kỳ",
+    "name_en": "Sweet Porridge",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_sweet_porridge_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cháo vàng sánh trào qua miệng chiếc nồi xanh có hai quai và hình trái tim."
+      },
+      {
+        "level": 2,
+        "fact": "Một bà lão tặng cô bé chiếc nồi biết tự nấu cháo kê khi nghe đúng câu lệnh."
+      },
+      {
+        "level": 3,
+        "fact": "Mẹ cô bé nhớ câu bảo nồi nấu nhưng quên câu bảo nồi dừng. Cháo tràn khắp phố cho tới khi cô bé về và nói đúng câu còn thiếu."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "lit_wta_golden_fish_020",
+    "realm": "literature",
+    "category": "world_fairy_tales",
+    "name_vi": "Ông lão đánh cá và con cá vàng",
+    "name_en": "The Tale of the Fisherman and the Fish",
+    "image": "assets/tier2/bits/literature/world_fairy_tales/lit_wta_golden_fish_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Chú cá vàng đội vương miện đính viên ngọc đỏ, đuôi xòe như chiếc quạt."
+      },
+      {
+        "level": 2,
+        "fact": "Ông lão kéo lưới lên và nghe cá vàng cất tiếng xin được trở về biển. Ông thả cá đi mà không đòi quà."
+      },
+      {
+        "level": 3,
+        "fact": "Lần đầu, bà vợ chỉ xin chiếc máng mới thay cho máng vỡ. Sau nhiều lần đòi hỏi, bà muốn cá vàng phải hầu hạ mình và cuối cùng lại chỉ còn chiếc máng vỡ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]
