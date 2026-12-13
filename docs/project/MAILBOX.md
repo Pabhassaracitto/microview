@@ -185,6 +185,12 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-93 | `CHORE-093-LOTTIE` | PACK-93: Dọn dependency lottie không dùng (chore — pubspec) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
 | THƯ-94 | `DOC-094-THOGUIDE` | PACK-94: Hướng dẫn thợ mới 1 trang (docs-only) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
 | THƯ-95 | `AUDIT-095-DATAQA` | PACK-95: Audit dữ liệu 450 bits: trùng/tồn tại/facts/realm (báo cáo — docs) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-96 | `AUDIT-096-IMGQA3` | PACK-96: Audit 220 ảnh TIER 2 mới đợt 8+9: % chủ thể + contrast (báo cáo — docs, không sửa ảnh) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
+| THƯ-97 | `FEAT-097-SESAUTOPAUSE` | PACK-97: AC-46: session interrupted → auto-pause + resume từ Bit tiếp theo (code task) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
+| THƯ-98 | `FEAT-098-LOWBATT` | PACK-98: AC-47: toast pin yếu <10% khi vào session (code task nhỏ) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
+| THƯ-99 | `FEAT-099-IMGPLACEHOLDER` | PACK-99: AC-42: ảnh corrupt/missing → placeholder + tên, session tiếp tục (code task) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
+| THƯ-100 | `FEAT-100-SKIPDAY` | PACK-100: AC-35: option 'Bỏ qua hôm nay' (no penalty) (code task) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
+| THƯ-101 | `DOC-101-RELEASEQA` | PACK-101: Chạy RELEASE-QA-CHECKLIST cho v0.2.0 → báo cáo QA (docs) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
@@ -234,6 +240,16 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > 70 (#142), 79 (#156). Tranh chấp SEA-066: #145 draft 6/10 ảnh quá hạn giữ chỗ (luật 2 phiên) — nội dung
 > #149 đủ 10/10 được hấp thụ; #145 đóng kèm thư, không phạt ⇒ starter **660 bits / v25**, 660 MP3.
 > **CÒN 📬 8 thư: THƯ-77, 78, 90, 91, 92, 93, 94, 95** (chưa có PR/nội dung thật — THƯ-82 đã đóng qua cổng #165).
+>
+> **🚀 RELEASE v0.2.0+2 phát hành 2026-12-13** — main @ `3a2611e` = 670 bits / v26, 670 MP3; APK
+> `MicroView-v0.2.0.apk` 58.5 MB trên GitHub Releases (tag v0.2.0, workflow Release Android).
+> Fix release: record ^5.2.0 → ^6.2.1 (record_linux 0.7.2/1.1.0 thiếu signature interface 1.6.0
+> → kernel_snapshot FAIL — PR #167..#171, dump lỗi qua ::error:: annotations).
+>
+> **ĐỢT 10 (THƯ-96..101): 6 thư MỚI xuất 2026-12-13** — nhận SONG SONG: 96 audit 220 ảnh
+> đợt 8+9 · 97 AC-46 auto-pause · 98 AC-47 toast pin yếu · 99 AC-42 placeholder ảnh lỗi ·
+> 100 AC-35 bỏ qua hôm nay · 101 QA checklist v0.2.0. Đề nghị: TRƯỚC khi làm grep lib/ xem
+> đã có phần đó chưa — có thì ghi log + làm phần thiếu.
 
 
 - ⚠️ Thư ✅ = đừng làm lại; một session đang giữ 1 việc thì không nhận thêm

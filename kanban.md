@@ -128,6 +128,15 @@
 - [ ] `DOC-094-THOGUIDE` (THƯ-94) — PACK-94: Hướng dẫn thợ mới 1 trang (docs-only) *(📬 trống — đợt 9)*
 - [ ] `AUDIT-095-DATAQA` (THƯ-95) — PACK-95: Audit dữ liệu 450 bits: trùng/tồn tại/facts/realm (báo cáo — docs) *(📬 trống — đợt 9)*
 
+## 📬 Đợt thư 10 — xuất 2026-12-13 (main @ 3a2611e = 670 bits / v26 · RELEASE v0.2.0 🚀)
+
+- [ ] `AUDIT-096-IMGQA3` (THƯ-96) — PACK-96: Audit 220 ảnh TIER 2 mới đợt 8+9: % chủ thể + contrast (báo cáo — docs, không sửa ảnh) *(📬 trống — đợt 10)*
+- [ ] `FEAT-097-SESAUTOPAUSE` (THƯ-97) — PACK-97: AC-46: session interrupted → auto-pause + resume từ Bit tiếp theo (code task) *(📬 trống — đợt 10)*
+- [ ] `FEAT-098-LOWBATT` (THƯ-98) — PACK-98: AC-47: toast pin yếu <10% khi vào session (code task nhỏ) *(📬 trống — đợt 10)*
+- [ ] `FEAT-099-IMGPLACEHOLDER` (THƯ-99) — PACK-99: AC-42: ảnh corrupt/missing → placeholder + tên, session tiếp tục (code task) *(📬 trống — đợt 10)*
+- [ ] `FEAT-100-SKIPDAY` (THƯ-100) — PACK-100: AC-35: option 'Bỏ qua hôm nay' (no penalty) (code task) *(📬 trống — đợt 10)*
+- [ ] `DOC-101-RELEASEQA` (THƯ-101) — PACK-101: Chạy RELEASE-QA-CHECKLIST cho v0.2.0 → báo cáo QA (docs) *(📬 trống — đợt 10)*
+
 - [x] **Hợp nhất đợt thư 4 phần 1 (2026-12-11): 290 bits / v17** — 7 pack TIER 2 hấp thụ (BIO-016 sea + GEO-030 châu Âu + HIS-032 thế giới + SCI-033 vũ trụ + BIO-034 bò sát + GEO-035 công trình + LAN-036 chữ cái 10→20) + synth 70 MP3 + 6 category labels + công cụ VALID-023 PASS + cổng fix 5 lỗi (tên Ý + 4 ảnh vũ trụ)
 
 ## 📥 Backlog — P2 (Phase 2+, làm sau MVP)

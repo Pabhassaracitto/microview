@@ -4236,3 +4236,230 @@ báo cáo docs-only, KHÔNG sửa dữ liệu:
 ## Nghiệm thu
 - Báo cáo đủ 450 bits, số liệu khớp khi chạy lại lệnh trong báo cáo. CI xanh.
 ```
+
+---
+
+## PACK-96 · MÃ VIỆC `AUDIT-096-IMGQA3` — Audit 220 ảnh TIER 2 mới đợt 8+9: % chủ thể + contrast (báo cáo — docs, không sửa ảnh)
+
+**Thư: THƯ-96** (đợt thư 10 — xuất 2026-12-13, main @ `3a2611e` = 670 bits / v26).
+
+```
+Bước 0 — khai báo: EM NHẬN AUDIT-096-IMGQA3 — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'AUDIT-096-IMGQA3' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='AUDIT-096-IMGQA3'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Đo % chủ thể (nền trắng) + contrast của 220 ảnh TIER 2 thêm trong đợt 8+9
+(packs *_extra10.json đã vào starter_pack.json — image path bắt đầu
+`assets/tier2/bits/...` của các pack: sea_creatures, europe_countries, world_figures,
+space, reptiles, landmarks, world_fairy_tales, plants, dinosaurs, folk_games,
+vietnam_places, anatomy, body_parts, concepts, science, literature, vietnamese_fairy_tales,
+math, numbers_shapes, language, professions, vietnamese_alphabet — mỗi pack 10 ảnh mới,
+id suffix _011.._020 trừ math dùng _001).
+
+- Phương pháp AUDIT-046 (docs/project/audit/BAO-CAO-ANH-SUBJECT-RATIO-DOT4.md):
+  mask min(R,G,B)<215 + bbox height; ngưỡng chấm theo validator PRD 2.1
+  (nền trắng ≥75%, contrast ≥1.5 — ngưỡng CỨNG).
+- Báo cáo `docs/project/audit/BAO-CAO-ANH-MOI-DOT8-9.md`: số liệu từng pack,
+  bảng ảnh <ngưỡng, method tái lập được, kết luận ưu tiên fix.
+
+## Ràng buộc
+- Chỉ tạo `docs/project/audit/BAO-CAO-ANH-MOI-DOT8-9.md` + log
+  `docs/project/agent-logs/aud096.md` (dòng đầu = Bước 0).
+- CẤM đụng: ảnh, pack, starter, mọi file khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Cổng đọc báo cáo, lập kế hoạch fix ảnh (thư sau nếu cần).
+
+## Nghiệm thu
+- Báo cáo đủ 220 ảnh (22 pack × 10), số liệu khớp khi chạy lại lệnh trong báo cáo. CI xanh.
+```
+
+---
+
+## PACK-97 · MÃ VIỆC `FEAT-097-SESAUTOPAUSE` — AC-46: session interrupted → auto-pause + resume từ Bit tiếp theo (code task)
+
+**Thư: THƯ-97** (đợt thư 10 — xuất 2026-12-13, main @ `3a2611e` = 670 bits / v26).
+
+```
+Bước 0 — khai báo: EM NHẬN FEAT-097-SESAUTOPAUSE — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'FEAT-097-SESAUTOPAUSE' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='FEAT-097-SESAUTOPAUSE'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+AC-46 (docs/PRD_v4.md bảng lỗi 'Session interrupted (call/app switch)': Auto-pause,
+resume từ Bit tiếp theo). TRƯỚC KHI LÀM: grep lib/ đã có lifecycle pause chưa
+(AppLifecycleState paused/inactive) — nếu đã có ghi vào log phần đã có + làm phần thiếu.
+
+- Session học đang chạy khi app bị phone call/app khác giành foreground ⇒ AUTO-PAUSE
+  (timer + audio + animation dừng đúng trạng thái, KHÔNG tính lượt xem dở dang).
+- Quay lại app ⇒ hiện overlay 'Tiếp tục học?' [Tiếp tục / Kết thúc phiên]; Tiếp tục
+  ⇒ resume từ Bit tiếp theo (không lặp lại bit đang dở).
+- Code task: file MỚI trong `lib/features/session/` hoặc mở rộng widget session hiện có
+  + widget test (lifecycle pause→resume, kiểm đếm lượt không sai).
+
+## Ràng buộc
+- Chỉ tạo/sửa file trong `lib/` vùng session + test mới + log
+  `docs/project/agent-logs/ses097.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, pack JSON, pubspec, docs điều phối, log thợ khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Review UX pause/resume + nghiệm thu theo AC-46.
+
+## Nghiệm thu
+- Phone call lúc học ⇒ timer/audio dừng; quay lại hỏi tiếp tục; resume đúng bit kế.
+- Test PASS; CI nhánh xanh; không broken test hiện có.
+```
+
+---
+
+## PACK-98 · MÃ VIỆC `FEAT-098-LOWBATT` — AC-47: toast pin yếu <10% khi vào session (code task nhỏ)
+
+**Thư: THƯ-98** (đợt thư 10 — xuất 2026-12-13, main @ `3a2611e` = 670 bits / v26).
+
+```
+Bước 0 — khai báo: EM NHẬN FEAT-098-LOWBATT — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'FEAT-098-LOWBATT' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='FEAT-098-LOWBATT'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+AC-47 (docs/PRD_v4.md bảng lỗi 'Low battery <10%': Toast 'Pin yếu - nên sạc trước
+khi học'). TRƯỚC KHI LÀM: grep lib/ + pubspec đã có battery package chưa — ghi kết
+quả vào log; nếu pubspec chưa có `battery_plus` ⇒ ĐƯỢC PHÉP thêm ĐÚNG package này
+(và chỉ nó) + ghi rõ vào log + pubspec.lock cập nhật.
+
+- Khi BẮT ĐẦU session học: đọc pin; nếu <10% hiện SnackBar/Toast 3s
+  'Pin yếu - nên sạc trước khi học' (không chặn session).
+- Không spam: chỉ 1 lần/phiên học.
+
+## Ràng buộc
+- Chỉ tạo/sửa: 1 service/widget nhỏ trong `lib/` vùng session + pubspec(+lock nếu thêm
+  battery_plus) + test + log `docs/project/agent-logs/bat098.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, pack JSON, docs điều phối, log thợ khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Review + nghiệm thu theo AC-47.
+
+## Nghiệm thu
+- Pin <10% ⇒ toast đúng 1 lần/phiên; test PASS (mock battery); CI nhánh xanh.
+```
+
+---
+
+## PACK-99 · MÃ VIỆC `FEAT-099-IMGPLACEHOLDER` — AC-42: ảnh corrupt/missing → placeholder + tên, session tiếp tục (code task)
+
+**Thư: THƯ-99** (đợt thư 10 — xuất 2026-12-13, main @ `3a2611e` = 670 bits / v26).
+
+```
+Bước 0 — khai báo: EM NHẬN FEAT-099-IMGPLACEHOLDER — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'FEAT-099-IMGPLACEHOLDER' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='FEAT-099-IMGPLACEHOLDER'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+AC-42 (docs/PRD_v4.md bảng lỗi 'Image corrupt/missing': Placeholder màu + tên text,
+session tiếp tục — mức Warning). TRƯỚC KHI LÀM: grep lib/ đã có errorBuilder cho
+Image chưa — ghi vào log phần đã có + làm phần thiếu.
+
+- Thẻ flashcard render ảnh từ path: nếu file thiếu/decode lỗi ⇒ HIỂN THỊ placeholder
+  (khối màu pastel + tên bit lớn ở giữa) — session CHẠY TIẾP, không crash, không dừng.
+- Log warning vào console (debugPrint) khi placeholder xuất hiện.
+- Widget test: path không tồn tại ⇒ placeholder + tên hiển thị; session tiến tới bit kế.
+
+## Ràng buộc
+- Chỉ tạo/sửa: widget thẻ/session trong `lib/` + test + log
+  `docs/project/agent-logs/img099.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, pack JSON, pubspec, docs điều phối, log thợ khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Review + nghiệm thu theo AC-42.
+
+## Nghiệm thu
+- Ảnh lỗi không làm session crash; placeholder có tên bit; test PASS; CI nhánh xanh.
+```
+
+---
+
+## PACK-100 · MÃ VIỆC `FEAT-100-SKIPDAY` — AC-35: option 'Bỏ qua hôm nay' (no penalty) (code task)
+
+**Thư: THƯ-100** (đợt thư 10 — xuất 2026-12-13, main @ `3a2611e` = 670 bits / v26).
+
+```
+Bước 0 — khai báo: EM NHẬN FEAT-100-SKIPDAY — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'FEAT-100-SKIPDAY' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='FEAT-100-SKIPDAY'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+AC-35 (docs/PRD_v4.md): 'Không dạy khi trẻ không thoải mái' → UI option
+'Bỏ qua hôm nay' (no penalty). TRƯỚC KHI LÀM: grep lib/ phần reminder/notification
+và dashboard đã có gì — ghi vào log phần đã có + làm phần thiếu.
+
+- Nút 'Bỏ qua hôm nay' trên màn hình nhắc (notification tap → dashboard banner
+  hoặc ngay trên prompt buổi học): bấm ⇒ toàn bộ buổi học hôm nay của danh mục
+  đang chọn được bỏ qua KHÔNG phạt (không streak break, không đếm lỗi, thống kê
+  ghi 'skipped' minh bạch); hôm sau tự trở lại bình thường.
+- Toggle per-category: parent có thể bỏ qua 1 danh mục mà không ảnh hưởng danh mục khác.
+
+## Ràng buộc
+- Chỉ tạo/sửa: file trong `lib/` vùng reminder/dashboard/session + test + log
+  `docs/project/agent-logs/ski100.md` (dòng đầu = Bước 0).
+- CẤM đụng: starter_pack, pack JSON, pubspec, docs điều phối, log thợ khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Review UX + nghiệm thu theo AC-35.
+
+## Nghiệm thu
+- Bỏ qua hôm nay không phạt + minh bạch trong thống kê; test PASS; CI nhánh xanh.
+```
+
+---
+
+## PACK-101 · MÃ VIỆC `DOC-101-RELEASEQA` — Chạy RELEASE-QA-CHECKLIST cho v0.2.0 → báo cáo QA (docs)
+
+**Thư: THƯ-101** (đợt thư 10 — xuất 2026-12-13, main @ `3a2611e` = 670 bits / v26).
+
+```
+Bước 0 — khai báo: EM NHẬN DOC-101-RELEASEQA — nhánh <tên-nhánh-arena-của-em>
+
+Nhận thư theo quy trình 7 bước trong docs/project/MAILBOX.md. Kiểm nhanh:
+grep 'DOC-101-RELEASEQA' docs/project/AGENT-SYNC.md +
+git log --oneline --all --grep='DOC-101-RELEASEQA'. Row 📬 ⇒ NHẬN; ⏳/🔴/✅ ⇒ KHÔNG.
+NHÁNH MỚI cắt từ origin/arena/f249f525-microview MỚI NHẤT — không tái dùng nhánh cũ.
+
+## Việc
+Release v0.2.0 (APK 58.5 MB trên GitHub Releases) vừa phát hành — chạy bộ kiểm thử
+thủ công `docs/project/RELEASE-QA-CHECKLIST.md` VÀO BẢN MỚI NHẤT trên main
+(670 bits / v26 — web deploy của main):
+
+- Đi từng dòng checklist A1..A9+ (theo file), điền ✅/❌ + ghi chú ngắn quan sát được
+  (số liệu màn hình, hành vi thật).
+- Phát hiện ❌ bất kỳ ⇒ ghi rõ bước tái hiện + đề xuất fix (KHÔNG tự sửa code).
+- Xuất `docs/project/release/BAO-CAO-QA-v0.2.0.md` (bảng kết quả + tổng kết
+  + đề xuất cho v0.2.1).
+
+## Ràng buộc
+- Chỉ tạo `docs/project/release/BAO-CAO-QA-v0.2.0.md` + log
+  `docs/project/agent-logs/rel101.md` (dòng đầu = Bước 0).
+- CẤM đụng: mọi file khác.
+
+## CẦN GATEWAY (thợ KHÔNG tự làm)
+- Cổng đọc báo cáo, lập thư fix (đợt sau nếu cần).
+
+## Nghiệm thu
+- Báo cáo đủ từng dòng checklist với kết quả thật (không cop định dạng thôi);
+  mỗi ❌ có bước tái hiện. CI xanh.
+```
