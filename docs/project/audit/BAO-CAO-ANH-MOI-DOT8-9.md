@@ -187,9 +187,10 @@ môi, bánh mì, mây) có median luminance cao ⇒ contrast 1.8–2.5. Nhìn b�
 nét mảnh (outline) tối. Đây là **hạn chế của thước đo**, KHÔNG phải danh sách ảnh cần re-render —
 báo cáo chỉ nêu để cổng biết ngưỡng 4.5 hiện đang WARN (không chặn CI).
 
-Riêng **5 ảnh contrast < 2.0** nên xem khi có dịp (đường viền quá mảnh/tông quá nhạt):
+Riêng **6 ảnh contrast < 2.0** nên xem khi có dịp (đường viền quá mảnh/tông quá nhạt):
 `lit_tal_qua_oi_019` (1.59), `ana_body_chin_014` (1.83), `ana_body_heel_018` (1.95),
-`ana_body_elbow_011` (1.96), `ana_body_ankle_019` (1.96).
+`ana_body_elbow_011` (1.96), `ana_body_ankle_019` (1.96), `lan_alp_t_014` (2.00) —
+dòng cuối đứng ngay sát ngưỡng nên **cùng lúc** là ảnh nền trắng thấp nhất (76.2%).
 
 ### 2.4 Phát hiện phụ (đáng chú ý cho owner): 4 ảnh **không phải nền trắng phẳng**
 
