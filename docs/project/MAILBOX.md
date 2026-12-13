@@ -155,11 +155,11 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-63 | `AC43-063-AUDIOP2` | PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) | ✅ ĐÃ ĐÓNG (thợ d272b343 merge PR #132 TRỰC TIẾP vào main @ 289a7f3 — ParentAudioService + màn ghi âm + ưu tiên phát cha/mẹ + permission + test; cổng ghi nhận điều phối) |
 | THƯ-64 | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | ✅ ĐÃ ĐÓNG (hấp thụ PR #133 qua cổng PR #135 — xóa flutter_export2605042144.txt + .idea/ khỏi track; cổng bỏ edit điều phối của thợ) |
 | THƯ-65 | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | ✅ ĐÃ ĐÓNG (hấp thụ PR #134 qua cổng PR #135 — GIỮ confetti + sửa PRD 7.1 + báo cáo quyết định; cổng cập nhật kanban theo quyết định) |
-| THƯ-66 | `SEA-066-SEA20` | PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-66 | `SEA-066-SEA20` | PACK-66: Động vật biển & đại dương 10→20 (10 bits TIER 2 — biology/sea_creatures) | ✅ ĐÃ ĐÓNG (hấp thụ PR #149 qua cổng PR #163 — pack + 10 webp; PHỤC HỒI — PR #149 bị đóng nhầm khi chưa nghiệm thu, cổng hấp thụ nội dung từ nhánh (đủ 10/10); cổng điền audio_vi + synth 10 MP3 + starter v25/660 bits) |
 | THƯ-67 | `EURO-067-EUROPE20` | PACK-67: Quốc gia châu Âu 10→20 (10 bits TIER 2 — geography/europe_countries) | ✅ ĐÃ ĐÓNG (hấp thụ PR #144 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-68 | `WFIG-068-WORLDFIG20` | PACK-68: Nhân vật nổi tiếng thế giới 10→20 (10 bits TIER 2 — history/world_figures) | ✅ ĐÃ ĐÓNG (hấp thụ PR #138 qua cổng PR #162 — pack + 10 webp; cổng sinh thay ảnh Earhart thiếu (his_wfig_earhart_017); cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-69 | `SPACE-069-SPACE20` | PACK-69: Vũ trụ & không gian 10→20 (10 bits TIER 2 — science/space) | ✅ ĐÃ ĐÓNG (hấp thụ PR #143 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
-| THƯ-70 | `REP-070-REPT20` | PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
+| THƯ-70 | `REP-070-REPT20` | PACK-70: Bò sát 10→20 (10 bits TIER 2 — biology/reptiles) | ✅ ĐÃ ĐÓNG (hấp thụ PR #142 qua cổng PR #163 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v25/660 bits) |
 | THƯ-71 | `LMK-071-LANDMARK20` | PACK-71: Công trình nổi tiếng thế giới 10→20 (10 bits TIER 2 — geography/landmarks) | ✅ ĐÃ ĐÓNG (hấp thụ PR #146 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-72 | `WTALE-072-WORLDTALE20` | PACK-72: Truyện cổ tích thế giới 10→20 (10 bits TIER 2 — literature/world_fairy_tales) | ✅ ĐÃ ĐÓNG (hấp thụ PR #137 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-73 | `PLA-073-PLANTS20` | PACK-73: Thực vật quanh ta 10→20 (10 bits TIER 2 — biology/plants) | ✅ ĐÃ ĐÓNG (hấp thụ PR #140 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
@@ -168,7 +168,7 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-76 | `VNP-076-VNPLACES20` | PACK-76: Địa danh Việt Nam 10→20 (10 bits TIER 2 — geography/vietnam_places) | ✅ ĐÃ ĐÓNG (hấp thụ PR #141 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-77 | `DOC-077-DOCSREFRESH` | PACK-77: Cập nhật README cho phụ huynh (docs-only) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
 | THƯ-78 | `AUDIT-078-IMGQA2` | PACK-78: Đo % chủ thể + contrast 100 ảnh TIER 2 mới đợt 6+7 (báo cáo — docs, không sửa ảnh) | 📬 CHỜ NHẬN — đợt 8 xuất 2026-12-13 |
-| THƯ-79 | `ANA-079-ANAT20` | PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
+| THƯ-79 | `ANA-079-ANAT20` | PACK-79: Cơ quan trong cơ thể 10→20 (10 bits TIER 2 — anatomy/body_parts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #156 qua cổng PR #163 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v25/660 bits) |
 | THƯ-80 | `BODY-080-BODYP20` | PACK-80: Bộ phận cơ thể ngoài 10→20 (10 bits TIER 2 — anatomy/body_parts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #152 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-81 | `CON-081-CONCPT20` | PACK-81: Khái niệm khoa học gần gũi 10→20 (10 bits TIER 2 — science/concepts) | ✅ ĐÃ ĐÓNG (hấp thụ PR #153 qua cổng PR #162 — pack + 10 webp; cổng điền audio_vi + synth 10 MP3 + starter v24/630 bits) |
 | THƯ-82 | `SCI-082-SCINAT20` | PACK-82: Hiện tượng tự nhiên quanh bé 10→20 (10 bits TIER 2 — science/concepts) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
@@ -229,9 +229,11 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > + 93 dọn lottie + 94 hướng dẫn thợ + 95 audit dữ liệu. Nhớ: khai báo + PUSH nhánh + mở PR
 > về main ngay; nền trắng ≥75% + contrast chủ thể ≥1.5 là ngưỡng CỨNG.
 >
-> **TRẠNG THÁI sau nghiệm thu 2026-12-13 (cổng PR #162): ĐÓNG 18 thư** (67..69, 71..76 đợt 8 + 80,81,83..89 đợt 9)
-> ⇒ starter **630 bits / v24**, 630 MP3. CÒN 📬: đợt 8 — THƯ-66 (draft còn dở 6/10 ảnh), THƯ-70 (PR #142 mới có
-> log, chưa pack/ảnh), THƯ-77, THƯ-78; đợt 9 — THƯ-79 (PR #156 mới có log, chưa pack/ảnh), THƯ-82, 90..95.
+> **TRẠNG THÁI sau nghiệm thu 2026-12-13 (cổng #162 + #163): ĐÓNG 21 thư** — 18 (67..69, 71..76, 80, 81,
+> 83..89) + 3 nốt: 66 (PHỤC HỒI từ PR #149 đóng nhầm khi chưa nghiệm thu — nhánh còn nên cổng hấp thụ được),
+> 70 (#142), 79 (#156). Tranh chấp SEA-066: #145 draft 6/10 ảnh quá hạn giữ chỗ (luật 2 phiên) — nội dung
+> #149 đủ 10/10 được hấp thụ; #145 đóng kèm thư, không phạt ⇒ starter **660 bits / v25**, 660 MP3.
+> **CÒN 📬 9 thư: THƯ-77, 78, 82, 90, 91, 92, 93, 94, 95** (đều chưa có PR/nội dung thật).
 
 
 - ⚠️ Thư ✅ = đừng làm lại; một session đang giữ 1 việc thì không nhận thêm

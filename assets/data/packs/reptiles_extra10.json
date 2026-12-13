@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bio_rep_king_cobra_011",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rắn hổ mang",
+    "name_en": "King Cobra",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_king_cobra_011.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rắn hổ mang là loài rắn độc dài nhất thế giới, có thể dài hơn 5 mét."
+      },
+      {
+        "level": 2,
+        "fact": "Rắn hổ mang chủ yếu ăn các loài rắn khác, kể cả rắn độc."
+      },
+      {
+        "level": 3,
+        "fact": "Rắn hổ mang sống trong những khu rừng mưa ở Ấn Độ và Đông Nam Á."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_rock_python_012",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Trăn đá",
+    "name_en": "Indian Rock Python",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_rock_python_012.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Trăn đá là một trong những loài trăn lớn nhất, thân dài với những đốm lốn đốn màu nâu đen."
+      },
+      {
+        "level": 2,
+        "fact": "Trăn đá bắt mồi bằng cách quấn chặt rồi nuốt nguyên con, thường là chuột, chim hoặc dê."
+      },
+      {
+        "level": 3,
+        "fact": "Trăn đá sống ở rừng khô, đồng cỏ và vùng gần nước ở Nam Á."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_american_alligator_013",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Cá sấu Mỹ",
+    "name_en": "American Alligator",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_american_alligator_013.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Cá sấu Mỹ có chiếc mõm ngắn, rộng và hơi tròn, khác hẳn với cá sấu mõm nhọn."
+      },
+      {
+        "level": 2,
+        "fact": "Cá sấu Mỹ ăn cá, chim và nhiều động vật nhỏ khác ở bờ nước."
+      },
+      {
+        "level": 3,
+        "fact": "Cá sấu Mỹ sống ở sông, đầm lầy nước ngọt ở đông nam Hoa Kỳ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_leatherback_turtle_014",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rùa da",
+    "name_en": "Leatherback Sea Turtle",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_leatherback_turtle_014.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rùa da là loài rùa lớn nhất thế giới và có chiếc mai mềm như da thay vì mai cứng."
+      },
+      {
+        "level": 2,
+        "fact": "Rùa da ăn chủ yếu sứa và các loài động vật biển mềm."
+      },
+      {
+        "level": 3,
+        "fact": "Rùa da bơi rất giỏi và có thể lặn sâu dưới đáy biển."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_water_monitor_015",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Kỳ nhông",
+    "name_en": "Asian Water Monitor",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_water_monitor_015.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Kỳ nhông là loài thằn lằn lớn, thân dài với sống mảnh và chiếc đuôi dài bơi rất giỏi."
+      },
+      {
+        "level": 2,
+        "fact": "Kỳ nhông ăn cá, ếch, côn trùng và đôi khi cả động vật đã chết."
+      },
+      {
+        "level": 3,
+        "fact": "Kỳ nhông sống gần sông, kênh và đầm lầy ở Đông Nam Á."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_rattlesnake_016",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rắn đuôi chuông",
+    "name_en": "Western Diamondback Rattlesnake",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_rattlesnake_016.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rắn đuôi chuông có khúc xạ ở đuôi, khi bị đe dọa nó rung đuôi kêu lách cách như chuông."
+      },
+      {
+        "level": 2,
+        "fact": "Rắn đuôi chuông ăn chuột, thỏ và các loài động vật nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Rắn đuôi chuông sống ở vùng cát, sa mạc và rừng khô ở Bắc Mỹ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_copperhead_017",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rắn cạp nong",
+    "name_en": "Copperhead",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_copperhead_017.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rắn cạp nong có chiếc đầu màu nâu đồng và thân với những đốm hình cái giày rất đặc trưng."
+      },
+      {
+        "level": 2,
+        "fact": "Rắn cạp nong ăn chuột, ếch và côn trùng."
+      },
+      {
+        "level": 3,
+        "fact": "Rắn cạp nong sống ở rừng, đồi đá và vùng gần nước ở đông Hoa Kỳ."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_yellow_bellied_sea_snake_018",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rắn biển bụng vàng",
+    "name_en": "Yellow-bellied Sea Snake",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_yellow_bellied_sea_snake_018.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rắn biển bụng vàng có thân phẳng, bơi rất ngoan và chiếc đuôi dẹt như mái chèo."
+      },
+      {
+        "level": 2,
+        "fact": "Rắn biển bụng vàng ăn cá và các loài động vật biển nhỏ."
+      },
+      {
+        "level": 3,
+        "fact": "Rắn biển bụng vàng sống ngoài biển mở và thường bơi theo từng đàn."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_garden_lizard_019",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Tắc kè",
+    "name_en": "Oriental Garden Lizard",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_garden_lizard_019.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Tắc kè có thân mảnh, móng dài bám tường rất giỏi và chiếc đầu nhọn đặc trưng."
+      },
+      {
+        "level": 2,
+        "fact": "Tắc kè ăn côn trùng nhỏ như châu chấu và dế."
+      },
+      {
+        "level": 3,
+        "fact": "Tắc kè thường nằm nghỉ trên tường, gốc cây và hàng rào."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "bio_rep_green_sea_turtle_020",
+    "realm": "biology",
+    "category": "reptiles",
+    "name_vi": "Rùa biển xanh",
+    "name_en": "Green Sea Turtle",
+    "image": "assets/tier2/bits/biology/reptiles/bio_rep_green_sea_turtle_020.webp",
+    "audio_vi": null,
+    "intelligence_programs": [
+      {
+        "level": 1,
+        "fact": "Rùa biển xanh có chiếc mai màu nâu lục bắt mắt và thân bơi rất máy móc."
+      },
+      {
+        "level": 2,
+        "fact": "Rùa biển xanh trưởng thành ăn cỏ biển và rong biển."
+      },
+      {
+        "level": 3,
+        "fact": "Rùa biển xanh bơi khắp các vùng biển nhiệt đới trên thế giới."
+      }
+    ],
+    "created_at": "2026-12-13T00:00:00Z"
+  }
+]
