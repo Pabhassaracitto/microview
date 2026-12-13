@@ -129,7 +129,7 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | ~~`arena/0a2293f1-microview`~~ (hấp thụ nhánh — thợ không mở PR) | `CUSB-059-CUSTOMBIT` | PACK-59: Custom Bit Creator MVP — phụ huynh tạo thẻ riêng (PRD 6.3, AC-26…30 — code task file mới + wire gateway) | ✅ đã lên main qua cổng — route /custom-bit + nút ➕ Home + RealmId.custom 👪 + image_picker + NSPhotoLibraryUsageDescription + render base64 + 2 test; cổng áp edit giữ custom bits khi reseed | — | — | — |
 | — | `FOOD-060-FRUITS20` | PACK-60: Trái cây Việt Nam 10→20 (10 bits TIER 2 — food/fruits_vietnam) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
 | — | `JOB-061-PROF20` | PACK-61: Nghề nghiệp 10→20 (10 bits TIER 2 — people/jobs) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
-| — | `HOM-062-HOUSE20` | PACK-62: Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
+| — | `HOM-062-HOUSE20` | PACK-62: Đồ dùng trong nhà 10→20 (10 bits TIER 2 — home/household) | 🔨 giữ chỗ — arena/99e893e5-microview (MV-NHẬN 2026-12-13) | — | — | — |
 | — | `AC43-063-AUDIOP2` | PACK-63: AC-43 phần 2 — ghi âm giọng cha/mẹ cho Bit (code task — file mới + wire gateway) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
 | — | `OPS-064-REPOCLEAN` | PACK-64: Dọn repo — bỏ flutter_export2605042144.txt + .idea/ (chore) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
 | — | `DEP-065-CELEB` | PACK-65: Quyết định dep celebration — flame vs confetti (PRD 7.1 — báo cáo + áp quyết định) | 📬 trống — đợt 7 xuất 2026-12-13 | — | — | — |
