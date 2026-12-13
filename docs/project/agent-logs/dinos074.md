@@ -16,7 +16,7 @@ EM NHẬN DINO-074-DINOS20 — nhánh arena/7f3de009-microview
 - `.venv/bin/python tool/validate_packs.py`: **PASS**, 0 FAIL, 48 WARNING, 39 INFO. Mười cảnh báo mẫu ID `_001` là do validator hiện chỉ khớp hậu tố `_001`; task này yêu cầu `_011`–`_020`.
 - `.venv/bin/python tool/validate_images.py`: **PASS**, 0 FAIL; `dinosaurs` hiện có 20 bits / 20 ảnh TIER 2, nền trắng TB 84.4%, min 78.1%. Cảnh báo `<90%` chỉ là mức khuyến nghị, không phải REJECT.
 - `python3 tool/test_ma_viec_guard.py`: 14/14 PASS; `python3 tool/test_mv_thu.py`: 17/17 PASS; `.venv/bin/python tool/test_validate_images.py`: 9/9 PASS; `git diff --check`: PASS.
-- Flutter/Dart SDK không có trong môi trường local; CI analyze + test của PR đang là bước kiểm tra tiếp theo.
+- Flutter/Dart SDK không có trong môi trường local. GitHub Actions của PR #148 sau khi cập nhật lên Gate mới nhất: `analyze` PASS, `test` PASS. Lượt CI đầu dùng merge ref cũ còn log SEA-066; sau khi đồng bộ Gate, guard và cả hai job đều xanh.
 
 ## Ranh giới Gateway
 
