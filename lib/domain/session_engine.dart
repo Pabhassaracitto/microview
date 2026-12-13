@@ -83,12 +83,7 @@ class SessionEngine extends StateNotifier<SessionProgress> {
     if (_config?.withAudio != true) return;
     final bit = state.currentBit;
     if (bit == null) return;
-    final audioPath = bit.audioPathVi;
-    if (audioPath != null && audioPath.isNotEmpty) {
-      AudioService.play(audioPath, fallbackText: bit.nameVi);
-    } else {
-      TtsService.speak(bit.nameVi);
-    }
+    AudioService.playBit(bit.id, bit.audioPathVi, bit.nameVi);
   }
 
   /// PRD 4.3 — Hands-Free Mode: [⏸ Tạm dừng] là điều khiển DUY NHẤT
