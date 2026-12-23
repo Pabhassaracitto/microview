@@ -301,7 +301,8 @@ void main() {
     expect(container.read(sessionEngineProvider).currentIndex, 1);
     expect(find.byIcon(Icons.pause), findsOneWidget);
 
-    // AC-46: app ẩn xuống -> tự pause; quay lại -> tự resume ở đúng index 1.
+    // AC-46: app ẩn xuống -> tự pause; quay lại -> hiện overlay 'Tiếp tục học?';
+    // bấm 'Tiếp tục' -> resume từ Bit tiếp theo (index 2).
     tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
     await tester.pump();
     expect(container.read(sessionEngineProvider).state, SessionState.paused);
@@ -309,11 +310,12 @@ void main() {
 
     tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
     await tester.pump();
-    expect(container.read(sessionEngineProvider).state, SessionState.running);
-    expect(container.read(sessionEngineProvider).currentIndex, 1);
+    expect(container.read(sessionEngineProvider).state, SessionState.paused);
+    expect(find.text('Tiếp tục học?'), findsOneWidget);
 
-    await tester.pump(const Duration(milliseconds: 620));
+    await tester.tap(find.text('Tiếp tục'));
     await tester.pump();
+    expect(container.read(sessionEngineProvider).state, SessionState.running);
     expect(container.read(sessionEngineProvider).currentIndex, 2);
     expect(find.text(orderedNames[2]), findsOneWidget);
 
