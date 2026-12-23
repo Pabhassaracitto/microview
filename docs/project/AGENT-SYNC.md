@@ -163,12 +163,12 @@ Agent phụ không cần biết SHA nhánh cổng — chỉ cần ghi log đúng
 | — | `CHORE-093-LOTTIE` | PACK-93: Dọn dependency lottie không dùng (chore — pubspec) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
 | — | `DOC-094-THOGUIDE` | PACK-94: Hướng dẫn thợ mới 1 trang (docs-only) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
 | — | `AUDIT-095-DATAQA` | PACK-95: Audit dữ liệu 450 bits: trùng/tồn tại/facts/realm (báo cáo — docs) | 📬 trống — đợt 9 xuất 2026-12-13 | — | — | — |
-| — | `AUDIT-096-IMGQA3` | PACK-96: Audit 220 ảnh TIER 2 mới đợt 8+9: % chủ thể + contrast (báo cáo — docs, không sửa ảnh) | 📬 trống — đợt 10 xuất 2026-12-13 | — | — | — |
-| — | `FEAT-097-SESAUTOPAUSE` | PACK-97: AC-46: session interrupted → auto-pause + resume từ Bit tiếp theo (code task) | 📬 trống — đợt 10 xuất 2026-12-13 | — | — | — |
-| — | `FEAT-098-LOWBATT` | PACK-98: AC-47: toast pin yếu <10% khi vào session (code task nhỏ) | 📬 trống — đợt 10 xuất 2026-12-13 | — | — | — |
-| — | `FEAT-099-IMGPLACEHOLDER` | PACK-99: AC-42: ảnh corrupt/missing → placeholder + tên, session tiếp tục (code task) | 📬 trống — đợt 10 xuất 2026-12-13 | — | — | — |
+| ~~`arena/63e92bb1-microview`~~ (hấp thụ PR #175) | `AUDIT-096-IMGQA3` | PACK-96: Audit 220 ảnh TIER 2 mới đợt 8+9: % chủ thể + contrast (báo cáo — docs, không sửa ảnh) | ✅ đã lên main qua cổng PR #178 — báo cáo 706 dòng `BAO-CAO-ANH-MOI-DOT8-9.md` | — | — | — |
+| ~~`arena/e96d0746-microview`~~ (hấp thụ PR #174) | `FEAT-097-SESAUTOPAUSE` | PACK-97: AC-46: session interrupted → auto-pause + resume từ Bit tiếp theo (code task) | ✅ đã lên main qua cổng PR #178 — auto-pause + overlay "Tiếp tục học?" + resume Bit kế + test 379 dòng | — | — | — |
+| ~~`arena/7d7a4139-microview`~~ (hấp thụ PR #173) | `FEAT-098-LOWBATT` | PACK-98: AC-47: toast pin yếu <10% khi vào session (code task nhỏ) | ✅ đã lên main qua cổng PR #178 — toast "Pin yếu" <10% + battery_plus ^7.0.0 + test 127 dòng | — | — | — |
+| ~~`arena/da7ffd42-microview`~~ (hấp thụ PR #176) | `FEAT-099-IMGPLACEHOLDER` | PACK-99: AC-42: ảnh corrupt/missing → placeholder + tên, session tiếp tục (code task) | ✅ đã lên main qua cổng PR #178 — placeholder pastel + tên bit + preload đúng nguồn TIER 2/base64 + test 278 dòng | — | — | — |
 | — | `FEAT-100-SKIPDAY` | PACK-100: AC-35: option 'Bỏ qua hôm nay' (no penalty) (code task) | 📬 trống — đợt 10 xuất 2026-12-13 | — | — | — |
-| — | `DOC-101-RELEASEQA` | PACK-101: Chạy RELEASE-QA-CHECKLIST cho v0.2.0 → báo cáo QA (docs) | 📬 trống — đợt 10 xuất 2026-12-13 | — | — | — |
+| ~~`arena/8eaf5439-microview`~~ (hấp thụ PR #177) | `DOC-101-RELEASEQA` | PACK-101: Chạy RELEASE-QA-CHECKLIST cho v0.2.0 → báo cáo QA (docs) | ✅ đã lên main qua cổng PR #178 — BÁO-CAO-QA-v0.2.0.md: tổng BLOCKED trung thực (15/15 dòng cần thiết bị) + 3 finding F1–F3 docs/PWA | — | — | — |
 
 ## Mã việc & quyết định nhận việc
 

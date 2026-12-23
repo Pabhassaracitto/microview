@@ -15,12 +15,14 @@ class SessionProgress {
   final int totalCards;
   final Bit? currentBit;
   final SessionState state;
+  final bool interrupted;
 
   const SessionProgress({
     required this.currentIndex,
     required this.totalCards,
     this.currentBit,
     required this.state,
+    this.interrupted = false,
   });
 }
 
@@ -44,6 +46,7 @@ class SessionEngine extends StateNotifier<SessionProgress> {
   void startSession(List<Bit> bits, [SessionConfig? config]) {
     if (bits.isEmpty) return;
 
+    _timer?.cancel();
     _config = config;
     // AC-10: xáo trộn thứ tự thẻ mỗi buổi (Doman tr.51).
     _bits = bits.toList()..shuffle();
@@ -88,16 +91,17 @@ class SessionEngine extends StateNotifier<SessionProgress> {
 
   /// PRD 4.3 — Hands-Free Mode: [⏸ Tạm dừng] là điều khiển DUY NHẤT
   /// (không Skip, không Replay).
-  void pause() {
+  /// [interrupted] = true khi hệ thống tự tạm dừng do cuộc gọi / app khác giành
+  /// foreground (AC-46): timer + audio dừng ngay, KHÔNG tính lượt xem dở dang.
+  void pause({bool interrupted = false}) {
     if (state.state != SessionState.running) return;
-    _timer?.cancel();
-    TtsService.stop();
-    AudioService.stop();
+    stopMediaAndTimer();
     state = SessionProgress(
       currentIndex: state.currentIndex,
       totalCards: state.totalCards,
       currentBit: state.currentBit,
       state: SessionState.paused,
+      interrupted: interrupted,
     );
   }
 
@@ -107,6 +111,39 @@ class SessionEngine extends StateNotifier<SessionProgress> {
       currentIndex: state.currentIndex,
       totalCards: state.totalCards,
       currentBit: state.currentBit,
+      state: SessionState.running,
+    );
+    _speakCurrent();
+    _scheduleNext();
+  }
+
+  /// AC-46: Tiếp tục sau khi phiên bị ngắt (cuộc gọi / chuyển app) — nhảy sang
+  /// Bit tiếp theo, không lặp lại và không tính lượt xem cho bit đang dở.
+  Future<void> resumeFromNextBit() async {
+    if (state.state != SessionState.paused) return;
+    final nextIndex = state.currentIndex + 1;
+
+    if (nextIndex >= state.totalCards) {
+      if (_config != null) {
+        final profileRepo = _ref.read(profileRepositoryProvider);
+        await profileRepo.updateStreak(_config!.childProfileId);
+        if (!mounted || state.state != SessionState.paused) return;
+      }
+
+      state = SessionProgress(
+        currentIndex: state.totalCards,
+        totalCards: state.totalCards,
+        currentBit: null,
+        state: SessionState.completed,
+      );
+      stopMediaAndTimer();
+      return;
+    }
+
+    state = SessionProgress(
+      currentIndex: nextIndex,
+      totalCards: state.totalCards,
+      currentBit: _bits[nextIndex],
       state: SessionState.running,
     );
     _speakCurrent();
@@ -130,6 +167,7 @@ class SessionEngine extends StateNotifier<SessionProgress> {
     if (currentBit != null && config != null) {
       final progressRepo = _ref.read(progressRepositoryProvider);
       await progressRepo.recordView(config.childProfileId, currentBit.id);
+      if (!mounted || state.state != SessionState.running) return;
     }
     final nextIndex = state.currentIndex + 1;
 
@@ -137,6 +175,7 @@ class SessionEngine extends StateNotifier<SessionProgress> {
       if (_config != null) {
         final profileRepo = _ref.read(profileRepositoryProvider);
         await profileRepo.updateStreak(_config!.childProfileId);
+        if (!mounted || state.state != SessionState.running) return;
       }
 
       state = SessionProgress(
@@ -160,11 +199,18 @@ class SessionEngine extends StateNotifier<SessionProgress> {
     _scheduleNext();
   }
 
-  @override
-  void dispose() {
+  /// Dừng timer và audio ngay lập tức mà không mutate provider state
+  /// (an toàn khi gọi từ Widget.dispose trong BuildOwner.finalizeTree).
+  void stopMediaAndTimer() {
     _timer?.cancel();
+    _timer = null;
     TtsService.stop();
     AudioService.stop();
+  }
+
+  @override
+  void dispose() {
+    stopMediaAndTimer();
     super.dispose();
   }
 
@@ -175,9 +221,7 @@ class SessionEngine extends StateNotifier<SessionProgress> {
   /// chỉ dùng preload cho session đang chạy và `startSession` luôn gán lại,
   /// nên về `idle` + hủy timer là đủ theo pack.
   void cancel() {
-    _timer?.cancel();
-    TtsService.stop();
-    AudioService.stop();
+    stopMediaAndTimer();
     state = const SessionProgress(
       currentIndex: 0,
       totalCards: 0,

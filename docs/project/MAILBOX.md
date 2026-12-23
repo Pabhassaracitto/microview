@@ -185,12 +185,12 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 | THƯ-93 | `CHORE-093-LOTTIE` | PACK-93: Dọn dependency lottie không dùng (chore — pubspec) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
 | THƯ-94 | `DOC-094-THOGUIDE` | PACK-94: Hướng dẫn thợ mới 1 trang (docs-only) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
 | THƯ-95 | `AUDIT-095-DATAQA` | PACK-95: Audit dữ liệu 450 bits: trùng/tồn tại/facts/realm (báo cáo — docs) | 📬 CHỜ NHẬN — đợt 9 xuất 2026-12-13 |
-| THƯ-96 | `AUDIT-096-IMGQA3` | PACK-96: Audit 220 ảnh TIER 2 mới đợt 8+9: % chủ thể + contrast (báo cáo — docs, không sửa ảnh) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
-| THƯ-97 | `FEAT-097-SESAUTOPAUSE` | PACK-97: AC-46: session interrupted → auto-pause + resume từ Bit tiếp theo (code task) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
-| THƯ-98 | `FEAT-098-LOWBATT` | PACK-98: AC-47: toast pin yếu <10% khi vào session (code task nhỏ) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
-| THƯ-99 | `FEAT-099-IMGPLACEHOLDER` | PACK-99: AC-42: ảnh corrupt/missing → placeholder + tên, session tiếp tục (code task) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
-| THƯ-100 | `FEAT-100-SKIPDAY` | PACK-100: AC-35: option 'Bỏ qua hôm nay' (no penalty) (code task) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
-| THƯ-101 | `DOC-101-RELEASEQA` | PACK-101: Chạy RELEASE-QA-CHECKLIST cho v0.2.0 → báo cáo QA (docs) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 |
+| THƯ-96 | `AUDIT-096-IMGQA3` | PACK-96: Audit 220 ảnh TIER 2 mới đợt 8+9: % chủ thể + contrast (báo cáo — docs, không sửa ảnh) | ✅ ĐÃ ĐÓNG (hấp thụ PR #175 qua cổng PR #178 — `docs/project/audit/BAO-CAO-ANH-MOI-DOT8-9.md` 706 dòng, method AUDIT-046) |
+| THƯ-97 | `FEAT-097-SESAUTOPAUSE` | PACK-97: AC-46: session interrupted → auto-pause + resume từ Bit tiếp theo (code task) | ✅ ĐÃ ĐÓNG (hấp thụ PR #174 qua cổng PR #178 — auto-pause + overlay "Tiếp tục học?" + resume Bit kế + `session_autopause_test.dart` 379 dòng) |
+| THƯ-98 | `FEAT-098-LOWBATT` | PACK-98: AC-47: toast pin yếu <10% khi vào session (code task nhỏ) | ✅ ĐÃ ĐÓNG (hấp thụ PR #173 qua cổng PR #178 — toast "Pin yếu" <10% + `battery_plus ^7.0.0` (được phép theo thư) + `low_battery_test.dart` 127 dòng) |
+| THƯ-99 | `FEAT-099-IMGPLACEHOLDER` | PACK-99: AC-42: ảnh corrupt/missing → placeholder + tên, session tiếp tục (code task) | ✅ ĐÃ ĐÓNG (hấp thụ PR #176 qua cổng PR #178 — placeholder pastel + tên bit + preload đúng nguồn TIER 2/base64 + `bit_card_placeholder_test.dart` 278 dòng) |
+| THƯ-100 | `FEAT-100-SKIPDAY` | PACK-100: AC-35: option 'Bỏ qua hôm nay' (no penalty) (code task) | 📬 CHỜ NHẬN — đợt 10 xuất 2026-12-13 (chưa có PR/nội dung thật) |
+| THƯ-101 | `DOC-101-RELEASEQA` | PACK-101: Chạy RELEASE-QA-CHECKLIST cho v0.2.0 → báo cáo QA (docs) | ✅ ĐÃ ĐÓNG (hấp thụ PR #177 qua cổng PR #178 — `docs/project/release/BAO-CAO-QA-v0.2.0.md`: tổng **BLOCKED** trung thực (15/15 dòng cần thiết bị thật, sandbox không có) + 3 finding F1–F3 docs/PWA đề xuất fix v0.2.1) |
 
 > **ĐỢT 3 (THƯ-16..29): 14 thư nhận SONG SONG** — mỗi agent một thư, kiểm
 > 3 lớp chống trùng trước khi nhận, cổ nhất trước (THƯ-16 → THƯ-29).
@@ -250,6 +250,16 @@ tiếp**, không thì cổng thu hồi về 📬 cho thợ khác.
 > đợt 8+9 · 97 AC-46 auto-pause · 98 AC-47 toast pin yếu · 99 AC-42 placeholder ảnh lỗi ·
 > 100 AC-35 bỏ qua hôm nay · 101 QA checklist v0.2.0. Đề nghị: TRƯỚC khi làm grep lib/ xem
 > đã có phần đó chưa — có thì ghi log + làm phần thiếu.
+>
+> **TRẠNG THÁI sau nghiệm thu 2026-12-13 (cổng #178): ĐÓNG 5/6 thư đợt 10** — 96 (PR #175 —
+> audit 220 ảnh đợt 8+9) · 97 (PR #174 — AC-46 auto-pause + overlay "Tiếp tục học?" + resume
+> Bit kế) · 98 (PR #173 — AC-47 toast pin yếu + battery_plus) · 99 (PR #176 — AC-42 placeholder
+> + tên) · 101 (PR #177 — báo cáo QA v0.2.0: tổng **BLOCKED** trung thực — 15/15 dòng checklist
+> cần trình duyệt/máy Android mà sandbox không có; kèm 3 finding F1–F3 docs/PWA cho v0.2.1:
+> checklist + HUONG-DAN-CAI-DAT-APK còn khóa v0.1.0, manifest.json description mặc định).
+> 3 PR thợ đụng session_screen.dart (173+174+176) gộp sạch — cả 3 tính năng cùng tồn tại, CI xanh.
+> **CÒN 📬 đợt 10: THƯ-100 FEAT-100-SKIPDAY (AC-35)** — chưa có PR/nội dung thật.
+> Đợt 8+9 giữ nguyên **8 📬 (77, 78, 90–95)** — chưa có PR/phản hồi nào từ thợ.
 
 
 - ⚠️ Thư ✅ = đừng làm lại; một session đang giữ 1 việc thì không nhận thêm
